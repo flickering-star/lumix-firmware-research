@@ -52,5 +52,9 @@
   "archive_source_catalog_credits_construction_checks_passed": true,
   "Windows_packaging": "Current CPython 3.12 app bytecode and assets; pinned previously tested native Windows runtime unchanged.",
   "firmware_images_calibration_backups_or_camera_keys_included": false,
-  "credits_file": "CREDITS.md"
+  "credits_file": "CREDITS.md",
+  "published": true,
+  "release_url": "https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.15",
+  "source_commit": "a7a080c68e233a25cb9f51820191179965e21c8c",
+  "public_assets_verified": true
 }

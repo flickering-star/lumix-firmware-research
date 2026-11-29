@@ -35,7 +35,7 @@
   "macOS_frozen_selftest_and_GUI_passed": null,
   "new_Windows_execution_verified": false,
   "GM1S_complete_camera_boot_verified": true,
-  "published": false,
+  "published": true,
   "camera_contacted": false,
   "previous_test1_evidence": "docs/gm-backup-app-test.md",
   "GM1S_new_library_fix_physical_verified": true,
@@ -64,5 +64,8 @@
   "owner_acceptance_applies_to": "0.2.15-test5 firmware and app workflows; Help/credits and metadata added afterward.",
   "Help_button": true,
   "repository_and_all_credits_in_Help": true,
-  "automated_runtime_tests_run": false
+  "automated_runtime_tests_run": false,
+  "release_url": "https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.15",
+  "source_commit": "a7a080c68e233a25cb9f51820191179965e21c8c",
+  "public_assets_verified": true
 }

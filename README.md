@@ -50,51 +50,63 @@ its automatic restart confirms stored policy `1 → 0` at `0x40692634` and RAM
 policy `1 → 0` at `0x70a4ebc4`. The full same-body image changed only one intended
 payload byte. See [the procedure, image format and evidence](docs/gm1s-ahx-policy.md).
 This route requires working startup firmware; independent ROM recovery and a
-complete post-update flash readback have not been demonstrated. GM1S desktop
-patch support remains separate from this result.
+complete post-update flash readback have not been demonstrated. The later
+ten-cell desktop patch and AHX/UPD app workflows are now owner-tested; see below.
 
-## GM1/GM5 desktop updater
+## GM1/GM1S/GM5 desktop updater
 
-Version **0.2.14** integrates the GM1 LUT Opacity cache by
-[ShawnMayer](https://github.com/ShawnMayer/gm1-lut-opacity-cache), restoring
-adjustment without recomputing an unchanged blend on every frame. See
-[credits and usage notice](CREDITS.md). GM5 retains its existing released LUT
-implementation; the separate failing cache experiment is excluded.
+Version **0.2.15** adds owner-tested GM1S ten-cell LUT support and backup-based
+AHX/BIN/UPD preparation. The owner confirmed the GM1S patch, macOS AHX workflow,
+Windows UPD workflow and one-click WinUSB setup. The new **? Help** dialog
+contains the repository link and all [project credits](CREDITS.md), including
+the GM1 opacity-cache credit previously shown in the footer.
 
-Exact GM1/GM5 internal0110/0111 profile checks and **Data backup / Resume** remain
-available. The displayed1.1 version is not a unique build identity.
-Data backup saves a complete camera backup for later recovery if something goes wrong. It reads the full32MiB mapped flash window even when patch inspection refuses a build. It saves verified checkpoints, supports pause/disconnect/resume, checks camera identity and source anchors, and verifies the final saved image. The app displays instructions to turn Sleep Mode OFF before reconnecting in service mode. Select the same backup folder to resume. Full-backup AHX restoration is now owner-confirmed for one GM5 case; see the recovery guide above for its mode selection and limits.
+GM1/GM5 retain their 0.2.14 firmware patch targets. GM1 uses ShawnMayer's
+opacity blend cache; brief colored lines after Import/No LUT remain unresolved.
+GM5 keeps its released LUT implementation; the failed cache experiment and
+23-cell targets are excluded. GM1/GM5 retain all 26 native firmware languages.
+GM1S receives no language unlock and uses a verified same-body backup rather
+than an official firmware download.
 
-Both apps include all26 native firmware languages on GM1 and GM5, including
-Korean and Middle East languages in the same catalog. The language-only and
-LUT options use this catalog. See
-[complete-language findings](docs/lumix-all-languages.md).
+Supported profiles are GM1 internal0110/0111, GM5 internal0110/0111 and GM1S
+internal0106. The displayed version alone does not identify a unique layout.
+**Data backup / Resume** saves the complete 32 MiB mapped flash window, even
+when patch inspection refuses a build. It keeps verified checkpoints, checks
+identity/source anchors and supports pause/disconnect/resume in the same
+folder. Disable Setup → Economy → Sleep Mode before copying. Completed backups
+are checked against the connected body before reuse.
 
-Both apps are compiled from source on their target systems. The Windows build uses the previously tested USB library. The read-only backup workflow has full-window and interruption/integrity controls; these offline checks do not replace testing the new workflow on the camera.
-
-- [Mac and Windows apps, checksums and release notes](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.14)
-- [Instructions, build source and limitations](apps/README.md)
+- [Mac and Windows apps, checksums and release notes](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.15)
+- [Current app instructions, update routes and limitations](docs/gm-backup-app-test.md)
+- [GM1S ten-cell implementation and owner result](docs/gm1s-lut10.md)
+- [Build source and instructions](apps/README.md)
+- [Windows WinUSB installation](docs/windows-winusb.md)
 - [Recording-limit withdrawal](evidence/lumix-recording-limit-withdrawal.json)
 
-Supported profiles are GM1 firmware1.1/internal0110/0111 and GM5 internal0110/0111.
-**GM1S is unsupported** and is rejected. Both models expose LUT Opacity. GM1
-uses the new blend cache; GM5 keeps the previously released implementation.
-GM1 can remain slightly slower than native styles and may show brief colored
-lines after Import/No LUT.
-The [previous v0.2.4 release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.4)
-includes GM1 Opacity and its severe-delay warning. See
-[GM1 LUT instructions and limitations](docs/gm1-luts.md).
+Full AHX rewrites the entire same-body image, including unchanged boot and
+calibration bytes. BIN/UPD contain the declared program/graphics/secondary
+components and omit calibration. Startup AHX runs before UPD; remove other
+AHX files before using UPD. Unsigned UPD requires stored policy0. Normal BIN
+uses the Playback updater: disconnect USB before pressing Playback to obtain
+its confirmation. The app supplies route-specific instructions and stock
+restore files; reset settings before returning to stock.
 
-**Disconnect USB before pressing Playback** to obtain the camera's update
-prompt. Insert the prepared card with the camera switched off.
+Windows offers **Install WinUSB**, with only its separate helper requesting
+administrator access. The updater stays unelevated. Touchpad/mouse-wheel
+scrolling is handled over page controls; USB read-request delay is 25 ms.
+macOS is packaged for Apple Silicon with PyInstaller. Windows carries current
+app bytecode/assets with the pinned previously tested native runtime, preserving
+its native DLLs and standard library. New automated runtime, GUI, unit and
+emulator tests were skipped at the owner's request. Packaged source hashes,
+credits, driver resources and deltas were checked during construction; all six
+public release assets were downloaded anonymously and hash-verified.
 
 The apps contain patch deltas and recover the required key from the connected
-service camera. They download or accept only the hash-checked official input.
-The camera installs from SD after manual confirmation. Windows requires WinUSB
-on the exact model's service interface; the app does not install a driver.
-Before returning to stock firmware, reset settings while the patch is running.
-A working ordinary updater is required; stock restore is not independent recovery.
-Compiled apps are release assets; full firmware, captures and keys stay outside Git.
+service camera. They use approved official input or a verified same-body
+backup. Full firmware, body backups/calibration dumps and keys are not shipped.
+Keep a full backup before modifications. Owner acceptance does not establish
+exhaustive recording-mode, endurance or separate stock-restore coverage.
+Compiled apps are release assets; no camera flashing starts automatically.
 
 The original [v0.1.1 GM5-only release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.1.1)
 was owner-tested on Japanese and global GM5 bodies with both desktop versions.
@@ -115,6 +127,7 @@ The tested GM1 LUT port is now included, with its remaining limitation stated.
 
 Start with the guide for your model:
 
+- [GM1S: ten-cell LUT port, backup-based app workflow and owner result](docs/gm1s-lut10.md)
 - [GM1: USB acquisition, complete decoding and signature verification](docs/gm1-reproduction.md)
 - [GM1: experimental LUT port, reproducible components and limitations](docs/gm1-luts.md)
 - [GM5: reproduce the exact tested policy/language patch and package](docs/gm5-reproduction.md)

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "version": "0.2.15",
+  "verified_utc": "2026-11-29T07:06:26.325326+00:00",
+  "release_id": 462091909,
+  "release_url": "https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.15",
+  "tag": "updater-v0.2.15",
+  "source_commit": "a7a080c68e233a25cb9f51820191179965e21c8c",
+  "latest_release_verified": true,
+  "public_assets": [
+    {
+      "name": "Lumix-Firmware-Updater-darwin-arm64.zip",
+      "bytes": 19505230,
+      "sha256": "e939041f7553d2d9d73be0c8e16f7fcbba88c7eba75818b74a275913b2ea1501",
+      "anonymous_download_verified": true
+    },
+    {
+      "name": "Lumix-Firmware-Updater-win32-x86_64.zip",
+      "bytes": 20861598,
+      "sha256": "970d21ffad324313ca6353fc7f8f37cea9fd581e21e1bc4934df612331d06b03",
+      "anonymous_download_verified": true
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 449,
+      "sha256": "3ddf124bbea7f5ea48db9c333e025fba05ffdb39a0983f5af956a6797775ecd3",
+      "anonymous_download_verified": true
+    },
+    {
+      "name": "RELEASE-NOTES.md",
+      "bytes": 2251,
+      "sha256": "f5008d8db1f196daa8d360ae46465445aacebbcf1f1297cf10398dd206ac7410",
+      "anonymous_download_verified": true
+    },
+    {
+      "name": "CREDITS.md",
+      "bytes": 3280,
+      "sha256": "88945b0490d28b37d1b889b667151a75e897a759f1a0fa67a0b95c81ea92c839",
+      "anonymous_download_verified": true
+    },
+    {
+      "name": "SOURCE.txt",
+      "bytes": 865,
+      "sha256": "153acf9244b3b085c13c18110b38ce32284793a5282b36dfd1c26b06e2fe0c68",
+      "anonymous_download_verified": true
+    }
+  ],
+  "tests_run": false,
+  "verification": "Anonymous downloads compared with local release hashes; tag resolves to app source commit."
+}
