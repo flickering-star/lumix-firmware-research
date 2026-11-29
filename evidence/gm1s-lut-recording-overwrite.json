@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "model": "DMC-GM1S",
+  "date": "2026-11-29",
+  "owner_report": "LUT colors reset after recording stopped",
+  "camera_memory_writes": 0,
+  "old_native_manager_record": {
+    "identifier": "0802",
+    "active": 1,
+    "kind": 0,
+    "bus": "0x18600000",
+    "reserved_bytes": 2097152,
+    "owner": "0xb8600000"
+  },
+  "failed_backing_sha256": "e38cbf3be3131ed4189ce6a7343427e999056d93b4f167bc3985ec2922fe4390",
+  "old_LPH1_header_present": false,
+  "writing_routine_or_DMA_identified": false,
+  "new_native_pool": 10,
+  "new_native_pool_descriptor": "0x70383e34",
+  "new_native_pool_bus_range": [
+    "0x13200000",
+    "0x13400000"
+  ],
+  "new_child_request_bytes": 131072,
+  "new_main_sha256": "b3fccad779a98fcee66f73e75d30ab2ad1157f126f8313d2a29ef6b13bb6991a",
+  "new_allocator_bytes": 934,
+  "old_allocator_body_removed": true,
+  "GM1_GM5_targets_unchanged": true,
+  "original_startup_video_allocator_changed": false,
+  "calibration_and_LUT_banks_changed": false,
+  "new_native_execution_tests_run": false,
+  "new_backing_physical_verified": true,
+  "notes": "Earlier intact and current damaged reads are separate captures, not an atomic recording trace.",
+  "source_tool": "tools/gm1s_lut_pool10_backing.py",
+  "failed_retained_area_bytes": 131072,
+  "app_version": "0.2.15",
+  "component_UPD_sha256": "d5b29fff34998337e91f6a78793809ff026469e940466d3145b8ab2b6d51dd82",
+  "verification_source": "Owner reports GM1S patch and macOS AHX / Windows UPD workflows work; no allocation readback or exhaustive recording-mode claim.",
+  "owner_feedback": "evidence/owner-feedback-2026-11-29.json"
+}

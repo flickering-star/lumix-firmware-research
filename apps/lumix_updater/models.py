@@ -31,12 +31,23 @@ MODELS={
         mode=0x7024AC00,mode_offset=0x2AD,key_page=0x405AB400,key_offset=0x60,
         key_sha='555c3fdaafe1cda9d5eb941792bd9c3fac2153e1da17e1203c7c107f533344f5',
         duration_offset=0x1B0147,duration_before='dd46961a',advertised=0x0111,
-        format_duration_offset=0x153193,format_duration_before='83a528c0092e0707a550c308fcce98b70000')}
+        format_duration_offset=0x153193,format_duration_before='83a528c0092e0707a550c308fcce98b70000'),
+    'DMC-GM1S':dict(token='GM1S',filename='GM1S__V10.bin',
+        official_page=None,official_url=None,official_firmware_available=False,
+        firmware_display='1.0',supports_language_unlock=False,
+        destinations={'program':0,'guires':0x800000,'program2':0x1400000},
+        sizes={'program':0x800000,'guires':0xC00000,'program2':0x360000},
+        lut_program_bytes=0x7A0000,profiles={0x0106:'gm1s-factory-0106'},
+        policy_rom=0x40692400,policy_rom_offset=0x234,
+        policy_ram=0x70A4E800,policy_ram_offset=0x3C4,
+        mode=0x702EE000,mode_offset=0x389,key_page=0x40631400,key_offset=0x3C4,
+        key_sha='7b8f9b304ba29c6bd727be81440c3d6d0e26069a7e7f1092de43e4ff42c8eb70',
+        advertised=0x0107)}
 
 
 def model_spec(model,revision=None):
     try:spec=MODELS[model]
-    except (KeyError,TypeError):raise ValueError('Only the reviewed DMC-GM1 and DMC-GM5 profiles are supported') from None
+    except (KeyError,TypeError):raise ValueError('Only the reviewed DMC-GM1, DMC-GM1S and DMC-GM5 profiles are supported') from None
     if revision is None:return spec
     if revision not in spec['profiles']:raise ValueError('The camera revision has no reviewed model profile')
     return dict(spec,**spec.get('profile_overrides',{}).get(revision,{}))

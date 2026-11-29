@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "version": "0.2.15",
+  "release_tag": "updater-v0.2.15",
+  "built_utc": "2026-11-29T05:18:29.873936+00:00",
+  "artifacts": [
+    {
+      "file": "Lumix-Firmware-Updater-darwin-arm64.zip",
+      "bytes": 19505230,
+      "sha256": "e939041f7553d2d9d73be0c8e16f7fcbba88c7eba75818b74a275913b2ea1501"
+    },
+    {
+      "file": "Lumix-Firmware-Updater-win32-x86_64.zip",
+      "bytes": 20861598,
+      "sha256": "970d21ffad324313ca6353fc7f8f37cea9fd581e21e1bc4934df612331d06b03"
+    }
+  ],
+  "application_source_sha256": {
+    "backup.py": "724c674d34b301202c6e7adad14eb1d7c375983ca3535336b13ca2de140ce808",
+    "models.py": "9d48c73afba71826b162ef03fde121f87d8cd1d6576c54104df479e81a24f3ac",
+    "firmware.py": "38fc30a9e83fc34e387dcaedb8dd762a1c8875aa95dfba65d06cb672f8d261c6",
+    "protocol.py": "588b850956ba06a73b02b76ab08e51a1a9ec0907304b9cdaf45f3c6a40f41d4e",
+    "download.py": "c327f24b50e77f1a98c8f9fb8d3af2428efed1b8af33748b8cfb3df4d44c965f",
+    "preservation.py": "08a65d95c8609e14b39ac2caa16442ccce9cf688441ca0bd2517b3de6ee13d66",
+    "__init__.py": "39816b41dbe64e9b380cc5b1b844af4fa6c005b4be0cb755d5e7f7a9f57ded63",
+    "backup_firmware.py": "4b00928e750807a0bd1616b55f3e89aeaca2f7ce4b3501177026e95737b87da2",
+    "windows_driver.py": "ea98fd5d8e1c5f420c8114c42cdc5d27f8c8962c0a34fd490fe282d8be2f2d77",
+    "about.py": "1f8f76d30479af9126fd1be625774fafb468e4af3c1d33acc554b488610fdc8d",
+    "backup_languages.py": "a1375c1fb83095753e2baa7ed24cfe17eca6d7d4a80f3165acd5fa9dd37b84f2",
+    "camera.py": "5cc96adb1f4f2bc24599a90a4d10b5b1698d195f953c96d90e592eeb7635db18",
+    "formats.py": "d38f4d6f7d97866243c43b4d5c5d767f85378b241cdf1ee7ad133a73ee726651",
+    "workflow.py": "99472312749838aeb83aca8cd9e440725579c9f67fd8e3e28f4d77f1111d9378",
+    "codec.py": "a7173fbdb9d9ccc58ff19536f84460225f911fc5813384951e85264dd53309cf",
+    "scrolling.py": "65b2a061580334b469edcadf447d6748ba10000360f51bb71ec98dbf5f6d92aa",
+    "usb.py": "4f3a7cff99e0706cbc8c72ac16d0fcfc25d513f9e5bac24edb53ab37602180f3",
+    "languages.py": "1e93ffdce007a0edf493599a1e9f37381a08bbf3905d46967a448220b8f9200e",
+    "gui.py": "a17838fe908924eb47df37a4ca7298dcf478b33f9e4941d573f17bcc9834f75d",
+    "__main__.py": "9c38b37c0150e1b418a2ed052a232038c2c5fabe4de80cf33ab8f9497dcf2213"
+  },
+  "catalog_sha256": "b5eecf56b2177e910e593e7279e17086acdf7b7b8d0b3c2dc2e5cb7239224f6c",
+  "models": [
+    "DMC-GM5",
+    "DMC-GM1",
+    "DMC-GM1S"
+  ],
+  "GM1_GM5_firmware_targets_changed": false,
+  "GM1S_main_sha256": "b3fccad779a98fcee66f73e75d30ab2ad1157f126f8313d2a29ef6b13bb6991a",
+  "owner_acceptance": "evidence/owner-feedback-2026-11-29.json",
+  "help_dialog_added_after_owner_test": true,
+  "tests_skipped_at_owner_request": true,
+  "runtime_unit_GUI_emulator_tests_run": false,
+  "archive_source_catalog_credits_construction_checks_passed": true,
+  "Windows_packaging": "Current CPython 3.12 app bytecode and assets; pinned previously tested native Windows runtime unchanged.",
+  "firmware_images_calibration_backups_or_camera_keys_included": false,
+  "credits_file": "CREDITS.md"
+}

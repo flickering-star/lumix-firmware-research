@@ -1,0 +1,68 @@
+{
+  "schema": 2,
+  "version": "0.2.15",
+  "status": "owner-accepted-release-builds",
+  "archives": [
+    {
+      "file": "Lumix-Firmware-Updater-darwin-arm64.zip",
+      "bytes": 19505230,
+      "sha256": "e939041f7553d2d9d73be0c8e16f7fcbba88c7eba75818b74a275913b2ea1501"
+    },
+    {
+      "file": "Lumix-Firmware-Updater-win32-x86_64.zip",
+      "bytes": 20861598,
+      "sha256": "970d21ffad324313ca6353fc7f8f37cea9fd581e21e1bc4934df612331d06b03"
+    }
+  ],
+  "supported_models": [
+    "DMC-GM1",
+    "DMC-GM1S",
+    "DMC-GM5"
+  ],
+  "GM1_GM5_existing_patch_targets_unchanged": true,
+  "GM1S_cells": 10,
+  "GM1S_language_unlock": false,
+  "same_body_backup_reuse_verification": true,
+  "formats": [
+    "AHX",
+    "BIN",
+    "UPD"
+  ],
+  "USB_request_delay_ms": 25,
+  "USB_memory_bytes_per_read": 1024,
+  "timing_only_minimum_full_backup_seconds": 819.2,
+  "tests_skipped_at_owner_request": true,
+  "macOS_frozen_selftest_and_GUI_passed": null,
+  "new_Windows_execution_verified": false,
+  "GM1S_complete_camera_boot_verified": true,
+  "published": false,
+  "camera_contacted": false,
+  "previous_test1_evidence": "docs/gm-backup-app-test.md",
+  "GM1S_new_library_fix_physical_verified": true,
+  "GM1S_library_fix_changed_bytes": 59,
+  "Windows_driver_setup_button": true,
+  "main_Windows_app_elevated": false,
+  "driver_installer_separate": true,
+  "Windows_one_click_driver_installation_implemented": true,
+  "Windows_driver_installer_executed": true,
+  "Windows_driver_installation_approach_reference": "https://github.com/LumiMod/Lumix_Tool/tree/aeb7598b465e30aab913601963938fd6a36bd2cb/app/driver",
+  "touchpad_scrolling_child_controls": true,
+  "Windows_driver_helper_sha256": {
+    "install-winusb.ps1": "ad158b0bdd0342c9ce3e6fcead87f5241b81ba6e109b970836571908e71b86bd",
+    "lumix_gm_winusb.inf": "454f9b2eee0da6d4471ecc7d26f6f57b0e0fa189994c397df1885eb5e8197048"
+  },
+  "GM1S_backing_native_pool": 10,
+  "GM1S_backing_native_bus_range": [
+    "0x13200000",
+    "0x13400000"
+  ],
+  "GM1S_backing_child_bytes": 131072,
+  "GM1S_failed_general_manager_backing_removed": true,
+  "GM1S_pool10_camera_verified": true,
+  "preceding_test5_Windows_workflow_owner_verified": true,
+  "owner_feedback": "evidence/owner-feedback-2026-11-29.json",
+  "owner_acceptance_applies_to": "0.2.15-test5 firmware and app workflows; Help/credits and metadata added afterward.",
+  "Help_button": true,
+  "repository_and_all_credits_in_Help": true,
+  "automated_runtime_tests_run": false
+}

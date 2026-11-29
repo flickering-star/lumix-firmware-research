@@ -9,10 +9,11 @@ earlier native switch in this run. Uninitialized idle stacks remain a boundary.
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 import struct
 
-from gm5_emulator import number, run_scenario, sha
+from gm5_emulator import number, restored_registers, run_scenario, sha
 from gm5_region_emulator import SECONDARY_SHA
 from gm5_rtos_emulator import CPU0_CONTEXT, restored_scenario
 
@@ -28,11 +29,15 @@ def snapshot_bytes(directory: Path, address: int, size: int) -> bytes:
     spec = json.loads((directory/"scenario.json").read_text())
     for dump in spec.get("dumps", []):
         at, extent = number(dump["address"]), number(dump["size"])
-        if at <= address and address+size <= at+extent:
-            raw = (directory/dump["name"]).read_bytes()
-            if len(raw) != extent:
+        if 0 <= size and at <= address and address+size <= at+extent:
+            with (directory/dump["name"]).open('rb') as stream:
+                if os.fstat(stream.fileno()).st_size != extent:
+                    raise ValueError("Native task snapshot has a truncated ordinary-storage dump")
+                stream.seek(address-at)
+                raw = stream.read(size)
+            if len(raw) != size:
                 raise ValueError("Native task snapshot has a truncated ordinary-storage dump")
-            return raw[address-at:address-at+size]
+            return raw
     raise ValueError(f"Native task address {address:#x}+{size:#x} is outside retained storage")
 
 
@@ -51,8 +56,7 @@ def inspect_switch(directory: Path, result: dict, secondary: bytes,
     if any(result.get("command_controller", {}).get("pending", [])):
         raise ValueError("Cannot checkpoint a task switch with a pending controller command")
     regs = [number(value) for value in result["registers"]]
-    if any(regs[14:]):
-        raise ValueError("Task switch contains unsupported nonzero extra CPU registers")
+    restored_registers(result["registers"])
     next_slot, previous_slot, outgoing_sp = regs[4], regs[5], regs[8]
     if next_slot == previous_slot or (next_slot | previous_slot | outgoing_sp) & 3:
         raise ValueError("Task switch requires distinct aligned stack slots and a stack")

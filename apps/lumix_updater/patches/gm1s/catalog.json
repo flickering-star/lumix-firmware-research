@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "model": "DMC-GM1S",
+  "profile": "gm1s-factory-0106",
+  "supported_camera_profiles": [
+    "gm1s-factory-0106"
+  ],
+  "choices": {
+    "stable": {
+      "label": "Custom-update access",
+      "description": "Original GM1S application with stored update policy0; no language changes.",
+      "components": {
+        "program": {
+          "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+          "target_sha256": "c9f19e904d2f7c32d1ae322efc450386942998c1bd4fbbf4861a6ea8af2f9815",
+          "file": "stable-program.lxdp",
+          "patch_sha256": "0a3da1c1512ee14026a75e4b72117a59c06d92c85e7b198068ee9247c36e0205",
+          "write_bytes": 8388608
+        },
+        "guires": {
+          "source_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+          "target_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+          "file": null,
+          "patch_sha256": null,
+          "write_bytes": 12582912
+        },
+        "program2": {
+          "source_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+          "target_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+          "file": null,
+          "patch_sha256": null,
+          "write_bytes": 3538944
+        }
+      },
+      "limitations": [
+        "Built from a verified full backup of the connected GM1S, not an official update download.",
+        "No language unlock is applied to GM1S. Full AHX writes this body\u2019s boot/calibration bytes; BIN/UPD omit the data tail."
+      ]
+    },
+    "restore": {
+      "label": "Stock program restore",
+      "description": "Original GM1S0106 program/GUI/secondary, including stock policy1.",
+      "components": {
+        "program": {
+          "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+          "target_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+          "file": null,
+          "patch_sha256": null,
+          "write_bytes": 8388608
+        },
+        "guires": {
+          "source_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+          "target_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+          "file": null,
+          "patch_sha256": null,
+          "write_bytes": 12582912
+        },
+        "program2": {
+          "source_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+          "target_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+          "file": null,
+          "patch_sha256": null,
+          "write_bytes": 3538944
+        }
+      },
+      "limitations": [
+        "Built from a verified full backup of the connected GM1S, not an official update download.",
+        "No language unlock is applied to GM1S. Full AHX writes this body\u2019s boot/calibration bytes; BIN/UPD omit the data tail.",
+        "Reset camera settings before stock restore so experimental style selections are not left active."
+      ]
+    },
+    "luts": {
+      "label": "Experimental LUTs - ten cells",
+      "description": "Ten LUT cells with independent opacity, internal storage and update access.",
+      "components": {
+        "program": {
+          "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+          "target_sha256": "b3fccad779a98fcee66f73e75d30ab2ad1157f126f8313d2a29ef6b13bb6991a",
+          "file": "luts-pool10-program.lxdp",
+          "patch_sha256": "c60946dc12846d14c312cac9f830918be150d42e4f22d9b91d488edd57f869b3",
+          "write_bytes": 7995392
+        },
+        "guires": {
+          "source_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+          "target_sha256": "120605be1c0264dc93e81bfb31b8561da1d931212643f1cb4fd493f2f6890f10",
+          "file": "luts-guires.lxdp",
+          "patch_sha256": "bff0baf6be837410929392419ff5bbfeadc50a2f34bcc32110d60893dd4d1a55",
+          "write_bytes": 12582912
+        },
+        "program2": {
+          "source_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+          "target_sha256": "e58bc51a54de8cf43b04fa76c4aa5bbaf70732ef39a1dc92ac8c8883bef98791",
+          "file": "luts-program2.lxdp",
+          "patch_sha256": "ec97c0243bc30242e70781a60b552fbc6dd407cf0eb54af4db3d6c807a221b87",
+          "write_bytes": 3538944
+        }
+      },
+      "limitations": [
+        "Owner-tested on GM1S using macOS AHX and Windows UPD, including WinUSB setup. The LUT backing uses a native pool10 child; exhaustive recording-mode and long-duration testing is not claimed.",
+        "Built from a verified full backup of the connected GM1S, not an official update download.",
+        "No language unlock is applied to GM1S. Full AHX writes this body\u2019s boot/calibration bytes; BIN/UPD omit the data tail."
+      ]
+    }
+  },
+  "lut_build_sha256": "a4d1c45bffa74996ec720f372ba379016dd49125a3e2db364e3fca8ad6c2fa1a",
+  "owner_test_receipt_sha256": "4e7b671522dd3d2040926e3e05fe7651cda8b173b6f28edbad71d915fa314ecf",
+  "backup_source_required": true,
+  "official_firmware_used": false,
+  "language_unlock_applied": false,
+  "firmware_binaries_included": false,
+  "encryption_key_included": false,
+  "recognized_installed_components": [
+    {
+      "program": {
+        "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+        "target_sha256": "490d348e663b6e607282eef4fff8133fc0960af34189d66d165015be61465f9e",
+        "file": "luts-program.lxdp",
+        "patch_sha256": "4f2f2a6a927e41286da2f1ee91cf10b69b2c422f3f001349759f8723daa94112",
+        "write_bytes": 7995392
+      },
+      "guires": {
+        "source_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+        "target_sha256": "120605be1c0264dc93e81bfb31b8561da1d931212643f1cb4fd493f2f6890f10",
+        "file": "luts-guires.lxdp",
+        "patch_sha256": "bff0baf6be837410929392419ff5bbfeadc50a2f34bcc32110d60893dd4d1a55",
+        "write_bytes": 12582912
+      },
+      "program2": {
+        "source_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+        "target_sha256": "e58bc51a54de8cf43b04fa76c4aa5bbaf70732ef39a1dc92ac8c8883bef98791",
+        "file": "luts-program2.lxdp",
+        "patch_sha256": "ec97c0243bc30242e70781a60b552fbc6dd407cf0eb54af4db3d6c807a221b87",
+        "write_bytes": 3538944
+      }
+    },
+    {
+      "program": {
+        "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+        "target_sha256": "d17bae7bdd79e229182a96d0da603ef04d94e571eb9412388b2a5190dcaddd1d",
+        "file": "luts-library-fix-program.lxdp",
+        "patch_sha256": "b2142d2fd9bc13e89d78b19d050876d1718db1b558071ed8a0dbf833dde961e8",
+        "write_bytes": 7995392
+      },
+      "guires": {
+        "source_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+        "target_sha256": "120605be1c0264dc93e81bfb31b8561da1d931212643f1cb4fd493f2f6890f10",
+        "file": "luts-guires.lxdp",
+        "patch_sha256": "bff0baf6be837410929392419ff5bbfeadc50a2f34bcc32110d60893dd4d1a55",
+        "write_bytes": 12582912
+      },
+      "program2": {
+        "source_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+        "target_sha256": "e58bc51a54de8cf43b04fa76c4aa5bbaf70732ef39a1dc92ac8c8883bef98791",
+        "file": "luts-program2.lxdp",
+        "patch_sha256": "ec97c0243bc30242e70781a60b552fbc6dd407cf0eb54af4db3d6c807a221b87",
+        "write_bytes": 3538944
+      }
+    }
+  ],
+  "library_fix_changed_bytes": 59,
+  "corrected_card_status_and_Library_bindings": true,
+  "preceding_owner_build_boots": true,
+  "current_library_fix_camera_verified": true,
+  "new_execution_tests_run": false,
+  "GM1S_backing_native_pool": 10,
+  "GM1S_backing_native_bus_range": [
+    "0x13200000",
+    "0x13400000"
+  ],
+  "failed_general_manager_backing_removed": true,
+  "current_pool10_camera_verified": true,
+  "owner_test_receipt": "evidence/owner-feedback-2026-11-29.json"
+}

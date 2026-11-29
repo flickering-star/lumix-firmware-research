@@ -44,11 +44,20 @@ GM1_FACTORY_GUARDS={
     0x4036A000:'71989f3e9d92694e801c4a4089ea0e4d3f06dde09341e1386dc1b00e335d412b',
     0x4036B000:'09387a12478688ae176074abb418bc70c62c48a7b64759a4d6c9293eeddc6b03',
     0x405C5800:'3d4da31df7621421f3da0e70ca598dc89ed59feecd3809898e103bd713194745'}
+GM1S_GUARDS={
+    0x40000400:'7f6ac2bbc594e31d1bc03393b355296bcb0d979977e1fe274ad5a9f14c21c157',
+    0x40631400:'e69e0d5b2e09fc437e51efa7bdb38ec5576ecf9cf0f6bd9895e9fdd8c7b1cde2',
+    0x40604800:'78241f719c35318cf7d4c18ab6f0ea0b01594e8b86661e62af92c7051e9f0b36',
+    0x4035EC00:'7b2db2c8376bb642d4cadd5e2990ecafa93ff89e657fa4db7fda316cd6fccb84',
+    0x40360000:'618e55722a8c4ee2b6bb877623ddbee5765549439f16f1d1ef115c4927695e5a',
+    0x40692400:'a800f6513e364e8946360932924c62f3329c0cd38008fafc87c58b3f513d0637',
+    0x4154E400:'29545cae3155e817ce44a3b95dee58f276f9703f4d1f2892e17cd01adea2c41d'}
 
 
 def profile_guards(model):
     model_spec(model)
-    return PROFILE_GUARDS if model=='DMC-GM5' else {0x0110:GM1_GUARDS,0x0111:GM1_FACTORY_GUARDS}
+    return {'DMC-GM5':PROFILE_GUARDS,'DMC-GM1':{0x0110:GM1_GUARDS,0x0111:GM1_FACTORY_GUARDS},
+            'DMC-GM1S':{0x0106:GM1S_GUARDS}}[model]
 
 
 def profile_pages(model):
@@ -59,7 +68,7 @@ def profile_pages(model):
 
 def selected_service(transport):
     model=transport.identity.get('model')
-    if model not in MODELS:raise CameraError('Only the reviewed DMC-GM1 and DMC-GM5 profiles are supported')
+    if model not in MODELS:raise CameraError('Only the reviewed GM1, GM1S and GM5 profiles are supported')
     return Service(transport,profile_pages(model),model=model)
 
 
@@ -102,7 +111,7 @@ class Inspection:
     def profile(self):return model_spec(self.model)['profiles'][self.version]
 
     def report(self):
-        return dict(model=self.model,firmware='1.1',profile=self.profile,
+        return dict(model=self.model,firmware=model_spec(self.model).get('firmware_display','1.1'),profile=self.profile,
             internal_revision=f'{self.version:04x}',
             reviewed_internal_revision=f'{self.version:04x}',
             internal_revision_fields=[f'{value:04x}' for value in self.revision_words],
@@ -115,7 +124,7 @@ class Inspection:
 
 def inspect_service(service,identity,progress=lambda *_:None):
     model=identity.get('model')
-    if model not in MODELS:raise CameraError('Only the reviewed DMC-GM1 and DMC-GM5 profiles are supported')
+    if model not in MODELS:raise CameraError('Only the reviewed GM1, GM1S and GM5 profiles are supported')
     spec=model_spec(model)
     versions=profile_guards(model);allowed=profile_pages(model)
     pages={};guards=None;version=None

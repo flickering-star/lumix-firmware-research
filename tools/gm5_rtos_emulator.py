@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 
-from gm5_emulator import REGISTERS, number, put, run_scenario, sha, word
+from gm5_emulator import REGISTERS, number, put, restored_registers, run_scenario, sha, word
 from gm5_reflash_control import save_json
 from gm5_region_emulator import candidate, inputs
 from gm5_region_persistence import call, from_state
@@ -105,9 +105,7 @@ def restored_scenario(name: str, state: Path, *, cpu_index=0) -> dict:
     spec["nor"].update(path=str(source), sha256=sha(raw))
     preceding_report = json.loads((state/"report.json").read_text())
     preceding = preceding_report["result"]["registers"]
-    if any(int(value, 0) for value in preceding[14:]):
-        raise ValueError("Snapshot contains nonzero registers beyond the frontend's supported register set")
-    spec["registers"] = {name: int(preceding[index], 0) for name, index in REGISTERS.items()}
+    spec["registers"] = restored_registers(preceding)
     spec["assumptions"] = list(preceding_report["assumptions"])
     spec["assumptions"].append(f"RAM, settings, shared RTOS storage and supported registers are restored from{state}; context index{cpu_index} is supplied explicitly.")
     if newly_zeroed:

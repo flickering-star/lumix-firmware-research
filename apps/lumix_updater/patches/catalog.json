@@ -176,10 +176,12 @@
   },
   "models": {
     "DMC-GM5": ".",
-    "DMC-GM1": "gm1"
+    "DMC-GM1": "gm1",
+    "DMC-GM1S": "gm1s"
   },
   "model_catalog_sha256": {
-    "DMC-GM1": "f4374770b530bdebb6d38215d61c63f07f7538a9ff66829b2a05cd7595a03237"
+    "DMC-GM1": "f4374770b530bdebb6d38215d61c63f07f7538a9ff66829b2a05cd7595a03237",
+    "DMC-GM1S": "0f2cf42cebf2556e7e8730a697e0ae575da461ef8cfeba6d352b8ce1cff71bdd"
   },
   "recording_limit_patch_withdrawn": true
 }

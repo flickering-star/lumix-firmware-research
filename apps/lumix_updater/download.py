@@ -23,6 +23,8 @@ def sha(data):
 
 def checked_firmware(data,model='DMC-GM5'):
     spec=model_spec(model)
+    if spec.get('official_firmware_available') is False:
+        raise ValueError('GM1S preparation requires a verified full camera backup; no official firmware download is used')
     if len(data) == spec['bin_size'] and sha(data) == spec['bin_sha']:
         return data
     if data[:4] == b"PK\x03\x04":
@@ -49,6 +51,8 @@ def load_local(path,model='DMC-GM5'):
 
 def download(progress=lambda *_: None,model='DMC-GM5'):
     spec=model_spec(model)
+    if spec.get('official_firmware_available') is False:
+        raise ValueError('GM1S has no official firmware input in this app; choose a full same-body backup')
     request = urllib.request.Request(spec['official_url'], headers={"Referer": spec['official_page'],
         "User-Agent": "LumixFirmwareUpdater/0.1"})
     # Frozen Python must not depend on the build machine's certificate path.

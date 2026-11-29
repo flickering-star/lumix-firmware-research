@@ -12,6 +12,7 @@ import sys
 from .camera import updater_transport
 from .models import MODELS
 from .protocol import Service
+from .protocol import read_reply
 
 BASE, SIZE, BLOCK = 0x40000000, 32*1024*1024, 1024
 PAGES = range(BASE, BASE+SIZE, BLOCK)
@@ -26,6 +27,91 @@ SLEEP_INSTRUCTIONS = (
 
 class BackupError(ValueError):
     pass
+
+
+def load_complete(destination,progress=lambda *_:None):
+    """Read and verify a completed backup without editing its data or journals.
+
+    Accept app journals and the earlier GM1S read-only capture format. Bare
+    binaries without a completed receipt/identity are not silently adopted.
+    """
+    root=Path(destination).expanduser().absolute()
+    native=(root/'flash32m.bin').is_file()
+    if native:
+        image=root/'flash32m.bin';receipt=root/'backup.json';identity=root/'camera.json'
+        if not receipt.is_file() or not identity.is_file():raise BackupError('Completed backup receipts are missing')
+        report=json.loads(receipt.read_text());metadata=json.loads(identity.read_text())
+        camera=metadata.get('camera',{});expected=report.get('sha256')
+        if (not report.get('complete') or report.get('bytes')!=SIZE or
+            metadata.get('base')!=BASE or metadata.get('bytes')!=SIZE or metadata.get('block_bytes')!=BLOCK or
+            report.get('camera')!=camera):raise BackupError('The backup has not completed verification')
+        journal=root/'blocks.jsonl'
+    else:
+        image=root/'nor-window.bin';receipt=root/'report.json';identity=root/'private-identity.json'
+        if not all(p.is_file() for p in (image,receipt,identity,root/'manifest.json',root/'frames.jsonl')):
+            raise BackupError('Choose a completed Data backup folder, or the same folder to resume a copy')
+        report=json.loads(receipt.read_text());metadata=json.loads((root/'manifest.json').read_text())
+        camera=json.loads(identity.read_text());expected=report.get('nor_window_sha256')
+        if (not report.get('complete') or report.get('verified_bytes')!=SIZE or
+            metadata.get('model')!=camera.get('model') or metadata.get('base')!=BASE or
+            metadata.get('target_bytes')!=SIZE or metadata.get('block_bytes')!=BLOCK):
+            raise BackupError('The saved GM1S capture is not a completed32MiB backup')
+        journal=root/'frames.jsonl'
+    if camera.get('model') not in MODELS or image.stat().st_size!=SIZE or not isinstance(expected,str):
+        raise BackupError('Backup size, model or final hash receipt differs')
+    raw=image.read_bytes();full=hashlib.sha256()
+    with journal.open('rb') as source:
+        for index in range(SIZE//BLOCK):
+            line=source.readline()
+            if not line.endswith(b'\n'):raise BackupError('The completed backup journal is truncated')
+            record=json.loads(line);block=raw[index*BLOCK:(index+1)*BLOCK]
+            if native:
+                valid=(record.get('index')==index and record.get('sha256')==digest(block))
+            else:
+                valid=(record.get('address')==BASE+index*BLOCK and
+                    read_reply(bytes.fromhex(record.get('response_hex','')))==block)
+            if not valid:raise BackupError(f'Backup block {index} failed saved-data verification')
+            full.update(block)
+            if index%256==0:progress('Verifying completed backup',index*BLOCK,SIZE)
+        if source.read(1):raise BackupError('Unexpected trailing backup checkpoints')
+    if full.hexdigest()!=expected:raise BackupError('The completed backup hash differs from its receipt')
+    return raw,dict(schema=1,folder=str(root),image=image.name,camera=camera,bytes=SIZE,
+        sha256=expected,complete=True,all_local_checkpoints_verified=True,backup_format='app' if native else 'GM1S-capture')
+
+
+def verify_for_camera(destination,transport_factory=None,progress=lambda *_:None):
+    """Verify local completion and the connected body's entire fixed area.
+
+    USB serial descriptors can be empty on GM1S. Compare all48KiB fixed
+    calibration bytes as well as the available USB identity. Mutable user
+    settings/counters are excluded, allowing reuse after normal camera use.
+    No backup receipt is overwritten on a different-body or USB failure.
+    """
+    raw,report=load_complete(destination,progress)
+    start,end=0x1fe0000,0x1fec000
+    fixed=raw[start:end]
+    if fixed in (bytes(len(fixed)),b'\xff'*len(fixed)):
+        raise BackupError('Backup has no usable fixed calibration fingerprint; same-body reuse cannot be verified')
+    pages=tuple(range(BASE+start,BASE+end,BLOCK))
+    with (transport_factory or updater_transport)() as transport:
+        current=dict(transport.identity);saved=report['camera']
+        if current.get('model')!=saved.get('model') or current.get('usb_release')!=saved.get('usb_release'):
+            raise BackupError('The connected camera identity differs from the completed backup')
+        if (saved.get('serial') or current.get('serial')) and saved.get('serial')!=current.get('serial'):
+            raise BackupError('The connected camera serial differs from the completed backup')
+        service=Service(transport,pages,model=current['model'])
+        for i,address in enumerate(pages):
+            progress('Verifying backup against connected camera',i,len(pages)+2)
+            if service.read(address)!=raw[address-BASE:address-BASE+BLOCK]:
+                raise BackupError('Connected fixed calibration differs from this backup. No files were prepared or camera changes made.')
+        for address in (pages[0],pages[-1]):
+            if service.read(address)!=raw[address-BASE:address-BASE+BLOCK]:
+                raise BackupError('Camera changed during same-body backup verification')
+    report.update(connected_camera_verified=True,calibration_fingerprint_bytes=len(fixed),
+        calibration_fingerprint_sha256=digest(fixed),USB_serial_nonempty=bool(current.get('serial')),
+        existing_completed_backup_reused=True,camera_writes=False,
+        body_match_scope='USB identity plus exact48KiB fixed calibration; does not identify a body whose calibration was cloned.')
+    return raw,report
 
 
 def digest(raw): return hashlib.sha256(raw).hexdigest()
@@ -125,7 +211,7 @@ def copy_flash(destination, transport_factory=None, progress=lambda *_: None, ca
             if len(records)*BLOCK < SIZE:
                 with (transport_factory or updater_transport)() as transport:
                     identity = dict(transport.identity)
-                    if identity.get('model') not in MODELS: raise BackupError('Data backup supports GM1 and GM5 service cameras')
+                    if identity.get('model') not in MODELS: raise BackupError('Data backup supports GM1, GM1S and GM5 service cameras')
                     if metadata is not None and identity != metadata['camera']:
                         raise BackupError('The connected camera identity differs from this backup. Reconnect the original camera or choose a new folder.')
                     if metadata is None:

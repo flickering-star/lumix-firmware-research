@@ -24,6 +24,7 @@ PARENT_SHA='b2c4427c2d441f0734b8b8542eeb49e574944544e743a81f80ec9de2c05c831d'
 ROOT='Lumix Firmware Updater/'
 EXE=ROOT+'Lumix Firmware Updater.exe'
 PATCHES=ROOT+'_internal/apps/lumix_updater/patches/'
+DRIVER=ROOT+'_internal/apps/lumix_updater/driver/'
 COOKIE='!8sIIII64s'
 COOKIE_MAGIC=b'MEI\x0c\x0b\x0a\x0b\x0e'
 
@@ -155,6 +156,8 @@ def repack(output,parent,assets):
     from apps.lumix_updater import __version__
     if sha(parent.read_bytes())!=PARENT_SHA:raise ValueError('The owner-tested Windows parent archive differs')
     expected,profiles=catalog_assets(assets)
+    driver=REPO/'apps/lumix_updater/driver'
+    driver_files={name:(driver/name).read_bytes() for name in ('install-winusb.ps1','lumix_gm_winusb.inf')}
     output.mkdir(mode=0o700,parents=True,exist_ok=False)
     (output/'builder-source.py').write_bytes(Path(__file__).read_bytes())
     modules={'apps':(REPO/'apps/__init__.py',True),'apps.lumix_updater':(REPO/'apps/lumix_updater/__init__.py',True)}
@@ -168,11 +171,13 @@ def repack(output,parent,assets):
         if len(entries)!=len({e.filename for e in entries}):raise ValueError('Duplicate parent ZIP member')
         for entry in entries:
             name=entry.filename
-            if name.startswith(PATCHES):excluded.append(name);continue
+            if name.startswith(PATCHES) or name.startswith(DRIVER):excluded.append(name);continue
             raw=old.read(entry)
             if name==EXE:
                 raw,details=rewrite_exe(raw,modules)
                 new_members[name]=sha(raw)
+            elif name.endswith('/CREDITS.md'):
+                raw=(REPO/'CREDITS.md').read_bytes();new_members[name]=sha(raw)
             else:preserved[name]=sha(raw)
             new.writestr(entry,raw)
         for name,digest in expected.items():
@@ -180,6 +185,12 @@ def repack(output,parent,assets):
             if sha(raw)!=digest:raise ValueError('Catalog changed during assembly')
             member=PATCHES+name.replace('\\','/');new.writestr(member,raw)
             new_members[member]=digest
+        for name,raw in driver_files.items():
+            member=DRIVER+name;new.writestr(member,raw);new_members[member]=sha(raw)
+        credit_member=ROOT+'CREDITS.md'
+        if credit_member not in new_members:
+            raw=(REPO/'CREDITS.md').read_bytes()
+            new.writestr(credit_member,raw);new_members[credit_member]=sha(raw)
     with zipfile.ZipFile(target) as z:
         if z.testzip():raise ValueError('Rebuilt Windows ZIP CRC differs')
         if set(z.namelist())!=set(preserved)|set(new_members):raise ValueError('Undeclared Windows archive contents')
@@ -203,6 +214,8 @@ def repack(output,parent,assets):
         removed_old_patch_members=excluded,bytecode=details,
         windows_executable_assembled=True,windows_execution_verified=False,
         native_dll_pyd_and_stdlib_preserved=True,original_owner_test_does_not_cover_new_code=True,
+        driver_helper_files={name:sha(raw) for name,raw in driver_files.items()},
+        driver_installer_executed=False,
         firmware_binaries_or_camera_keys_bundled=False,camera_contacted=False,published=False)
     (output/'assembly.json').write_text(json.dumps(result,indent=2)+'\n')
     (output/'SHA256SUMS').write_text(result['archive']['sha256']+'  '+target.name+'\n')

@@ -120,7 +120,7 @@ def catalog_assets(root=None):
     root=Path(root) if root else Path(__file__).parent/'patches'
     main=json.loads((root/'catalog.json').read_text(encoding='utf-8'))
     models=main.get('models',{main.get('model'):'.'})
-    if not models or any(m not in ('DMC-GM1','DMC-GM5') for m in models):
+    if not models or any(m not in ('DMC-GM1','DMC-GM1S','DMC-GM5') for m in models):
         raise ValueError('Unexpected model inventory in the patch catalog')
     expected={'catalog.json':sha((root/'catalog.json').read_bytes())};profiles={}
     for model in models:
@@ -130,6 +130,7 @@ def catalog_assets(root=None):
         profiles[model]=manifest['supported_camera_profiles']
         component_sets=[choice['components'] for choice in manifest['choices'].values()]
         component_sets.extend(manifest.get('restore_components_by_profile',{}).values())
+        component_sets.extend(manifest.get('recognized_installed_components',[]))
         for components in component_sets:
             for part in components.values():
                 name=part['file']

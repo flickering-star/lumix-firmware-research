@@ -12,11 +12,14 @@ from tkinter import filedialog,messagebox,ttk
 import webbrowser
 
 from . import __version__
+from .about import show_help
 from .backup import SLEEP_INSTRUCTIONS,copy_flash
 from .download import OFFICIAL_PAGE
 from .firmware import STOCK_RESTORE_RESET,catalog
 from .workflow import Workflow
 from .models import model_spec
+from .formats import FORMATS
+from .scrolling import bind_scrolling
 
 
 class App:
@@ -25,21 +28,31 @@ class App:
         self.assets=assets;self.events=queue.Queue();self.busy=None
         self.backup_cancel=threading.Event();self.backup_folder=None;self.close_after_backup=False
         _,self.catalog=catalog(assets)
-        root.title('Lumix Firmware Updater');root.geometry('840x740');root.minsize(800,690)
+        root.title('Lumix Firmware Updater');root.geometry('840x840');root.minsize(800,690)
         root.protocol('WM_DELETE_WINDOW',self.close)
         outer=ttk.Frame(root,padding=22);outer.pack(fill='both',expand=True)
-        ttk.Label(outer,text='Lumix Firmware Updater',font=('TkDefaultFont',19,'bold')).pack(anchor='w')
+        header=ttk.Frame(outer);header.pack(fill='x')
+        ttk.Label(header,text='Lumix Firmware Updater',font=('TkDefaultFont',19,'bold')).pack(side='left')
+        self.help_window=None
+        ttk.Button(header,text='? Help',command=self.on_help).pack(side='right')
         ttk.Label(outer,text='Prepare an SD update, then install it using the camera.',wraplength=730).pack(anchor='w',pady=(6,18))
         self.tabs=ttk.Notebook(outer);self.tabs.pack(fill='both',expand=True)
         self.pages=[ttk.Frame(self.tabs,padding=18) for _ in range(3)]
         for page,label in zip(self.pages,('1  Camera','2  Firmware','3  Install')):self.tabs.add(page,text=label)
-        self.camera_text=tk.StringVar(value='Connect an awake GM1 or GM5 in service mode, then read its firmware.')
+        self.camera_text=tk.StringVar(value='Connect an awake GM1, GM1S or GM5 in service mode, then read its firmware.')
         page=self.pages[0]
         ttk.Label(page,text='Read the connected camera',font=('TkDefaultFont',13,'bold')).pack(anchor='w')
         ttk.Label(page,textvariable=self.camera_text,wraplength=670,justify='left').pack(anchor='w',pady=(12,18))
         self.read_button=ttk.Button(page,text='Read camera',command=self.on_inspect);self.read_button.pack(anchor='w')
-        ttk.Button(page,text='USB connection help',command=self.connection_help).pack(anchor='w',pady=(12,0))
-        ttk.Label(page,text='Patching requires a recognized GM1/GM5 firmware build. Unrecognized revisions can still use Data backup.',
+        row=ttk.Frame(page);row.pack(fill='x',pady=(12,0))
+        ttk.Button(row,text='USB connection help',command=self.connection_help).pack(side='left')
+        self.driver_button=None;self.driver_install_button=None
+        if sys.platform=='win32':
+            self.driver_install_button=ttk.Button(row,text='Install WinUSB',command=self.on_install_driver)
+            self.driver_install_button.pack(side='left',padx=(10,0))
+            self.driver_button=ttk.Button(row,text='Windows USB driver setup…',command=self.driver_help)
+            self.driver_button.pack(side='left',padx=(10,0))
+        ttk.Label(page,text='Patching requires a recognized GM1/GM1S/GM5 firmware build. Unrecognized revisions can still use Data backup.',
             wraplength=660).pack(anchor='w',pady=(16,0))
         ttk.Separator(page).pack(fill='x',pady=16)
         ttk.Label(page,text='Data backup — entire 32 MiB',font=('TkDefaultFont',12,'bold')).pack(anchor='w')
@@ -47,6 +60,12 @@ class App:
         self.backup_button=ttk.Button(page,text='Data backup / Resume…',command=self.on_backup)
         self.backup_button.pack(anchor='w')
         page=self.pages[1]
+        canvas=tk.Canvas(page,highlightthickness=0,width=1,height=1)
+        scroll=ttk.Scrollbar(page,orient='vertical',command=canvas.yview)
+        canvas.configure(yscrollcommand=scroll.set);scroll.pack(side='right',fill='y');canvas.pack(fill='both',expand=True)
+        page=ttk.Frame(canvas);window=canvas.create_window(0,0,window=page,anchor='nw')
+        page.bind('<Configure>',lambda e:canvas.configure(scrollregion=canvas.bbox('all')))
+        canvas.bind('<Configure>',lambda e:canvas.itemconfigure(window,width=e.width))
         ttk.Label(page,text='Choose the firmware',font=('TkDefaultFont',13,'bold')).pack(anchor='w')
         self.choice=tk.StringVar(value='stable')
         self.choice_buttons=[]
@@ -57,16 +76,35 @@ class App:
             label=ttk.Label(page,text=item['description'],wraplength=620)
             label.pack(anchor='w',padx=23,pady=(2,0));self.choice_descriptions.append(label)
         ttk.Separator(page).pack(fill='x',pady=18)
-        self.source=tk.StringVar(value='download');self.local=tk.StringVar()
+        self.format=tk.StringVar(value='ahx');self.format_hint=tk.StringVar(value=FORMATS['ahx'][1])
+        row=ttk.Frame(page);row.pack(fill='x')
+        ttk.Label(row,text='Output format:').pack(side='left')
+        self.format_menu=ttk.Combobox(row,state='readonly',values=[FORMATS[k][0] for k in FORMATS],width=47)
+        self.format_menu.current(0);self.format_menu.pack(side='left',padx=(8,0))
+        self.format_menu.bind('<<ComboboxSelected>>',self.format_changed)
+        ttk.Label(page,textvariable=self.format_hint,wraplength=610).pack(anchor='w',pady=(6,12))
+        self.source=tk.StringVar(value='backup');self.local=tk.StringVar();self.backup_source=tk.StringVar()
+        ttk.Radiobutton(page,text='Use a full backup of the connected camera (copy or resume if needed)',
+            variable=self.source,value='backup').pack(anchor='w')
+        row=ttk.Frame(page);row.pack(fill='x',pady=(5,0))
+        ttk.Entry(row,textvariable=self.backup_source).pack(side='left',fill='x',expand=True)
+        ttk.Button(row,text='Backup folder…',command=self.choose_backup).pack(side='left',padx=(7,0))
+        ttk.Label(page,text='A completed backup is verified against this camera and reused. Before copying: '
+            'Setup → Economy → Sleep Mode → OFF. A new32MiB copy can take an hour or longer; use the same folder to resume.',
+            wraplength=610).pack(anchor='w',pady=(6,12))
         self.download_text=tk.StringVar(value='Download the official firmware for the detected camera')
-        ttk.Radiobutton(page,textvariable=self.download_text,variable=self.source,value='download').pack(anchor='w')
+        self.download_button=ttk.Radiobutton(page,textvariable=self.download_text,variable=self.source,value='download',
+            command=self.source_changed);self.download_button.pack(anchor='w')
         row=ttk.Frame(page);row.pack(fill='x',pady=(8,0))
-        ttk.Radiobutton(row,text='Use an official BIN or ZIP:',variable=self.source,value='local').pack(side='left')
+        self.local_button=ttk.Radiobutton(row,text='Use an official BIN or ZIP:',variable=self.source,value='local',
+            command=self.source_changed);self.local_button.pack(side='left')
         ttk.Entry(row,textvariable=self.local).pack(side='left',fill='x',expand=True,padx=7)
-        ttk.Button(row,text='Choose file…',command=self.choose_file).pack(side='left')
-        ttk.Label(page,text='The official input and every reconstructed component are verified before saving.',wraplength=650).pack(anchor='w',pady=(12,0))
+        self.local_choose=ttk.Button(row,text='Choose file…',command=self.choose_file);self.local_choose.pack(side='left')
+        ttk.Label(page,text='Every reconstructed component is verified before saving. AHX requires a full same-body backup. '
+            'GM1S always uses a backup and does not receive a language unlock.',wraplength=610).pack(anchor='w',pady=(12,0))
         self.build_button=ttk.Button(page,text='Prepare update and stock restore…',command=self.on_prepare,state='disabled')
         self.build_button.pack(anchor='w',pady=(18,0))
+        bind_scrolling(self.pages[1],canvas)
         page=self.pages[2]
         instructions=ttk.Frame(page);instructions.pack(fill='both',expand=True)
         self.steps=tk.Text(instructions,width=1,height=9,wrap='word',relief='flat',font=('TkDefaultFont',11))
@@ -74,6 +112,7 @@ class App:
         self.steps.configure(yscrollcommand=steps_scroll.set)
         steps_scroll.pack(side='right',fill='y');self.steps.pack(side='left',fill='both',expand=True)
         self.set_steps('Prepare the firmware files first. The camera performs installation from its SD card.')
+        bind_scrolling(instructions,self.steps)
         row=ttk.Frame(page);row.pack(fill='x',pady=(12,6))
         self.open_button=ttk.Button(row,text='Open prepared folder',command=self.open_folder,state='disabled');self.open_button.pack(side='left')
         self.card=tk.BooleanVar(value=False)
@@ -86,16 +125,18 @@ class App:
         self.limitations.configure(yscrollcommand=limits_scroll.set)
         limits_scroll.pack(side='right',fill='y');self.limitations.pack(side='left',fill='x',expand=True)
         self.set_limitations([])
+        bind_scrolling(limits,self.limitations)
         self.status=tk.StringVar(value='Ready')
         self.bar=ttk.Progressbar(outer,mode='determinate');self.bar.pack(fill='x',pady=(15,6))
         ttk.Label(outer,textvariable=self.status,wraplength=730).pack(anchor='w')
         footer=ttk.Frame(outer);footer.pack(fill='x')
-        credit=ttk.Label(footer,text='GM1 Opacity cache: ShawnMayer',font=('TkDefaultFont',9),
-            foreground='#2165b0',cursor='hand2')
-        credit.pack(side='left')
-        credit.bind('<Button-1>',lambda event:webbrowser.open('https://github.com/ShawnMayer/gm1-lut-opacity-cache'))
         ttk.Label(footer,text='Version '+__version__,font=('TkDefaultFont',9)).pack(side='right')
         root.after(80,self.poll)
+
+    def on_help(self):
+        if self.help_window is not None and self.help_window.winfo_exists():
+            self.help_window.lift();return
+        self.help_window=show_help(self.root)
 
     def set_steps(self,text):
         self.steps.configure(state='normal');self.steps.delete('1.0','end');self.steps.insert('1.0',text);self.steps.configure(state='disabled')
@@ -109,7 +150,10 @@ class App:
         if self.busy:return
         self.busy=action;self.status.set('Working…')
         for button in (self.read_button,self.build_button,self.enable_button,self.open_button,self.backup_button):button.configure(state='disabled')
-        if action=='backup':self.backup_button.configure(state='normal',text='Pause backup')
+        if self.driver_button:self.driver_button.configure(state='disabled')
+        if self.driver_install_button:self.driver_install_button.configure(state='disabled')
+        if action=='backup' or action=='prepare' and self.source.get()=='backup':
+            self.backup_button.configure(state='normal',text='Pause backup')
         self.card_check.configure(state='disabled')
         if action in ('inspect','prepare'):self.card.set(False)
         def progress(label,done,total):self.events.put(('progress',(label,done,total)))
@@ -127,15 +171,17 @@ class App:
                     self.bar.configure(maximum=max(1,total),value=done)
                     continue
                 action,result=payload;self.busy=None;self.read_button.configure(state='normal')
+                if self.driver_button:self.driver_button.configure(state='normal')
+                if self.driver_install_button:self.driver_install_button.configure(state='normal')
                 self.backup_button.configure(state='normal',text='Data backup / Resume…')
                 self.build_button.configure(state='normal' if self.workflow.inspection else 'disabled')
-                if action in ('enable','backup'):
+                if action in ('enable','backup','driver'):
                     ready=bool(self.workflow.inspection and self.workflow.output and self.workflow.manifest
                         and self.workflow.manifest['temporary_flag_needed'])
                     self.enable_button.configure(state='normal' if ready else 'disabled')
                     self.card_check.configure(state='normal' if ready else 'disabled')
                     if self.workflow.output:self.open_button.configure(state='normal')
-                if action=='backup' and self.close_after_backup:
+                if action in ('backup','prepare') and self.close_after_backup:
                     self.root.destroy();return
                 if kind=='error':
                     error=result;result=str(error)
@@ -153,21 +199,32 @@ class App:
                     if action=='prepare' and self.source.get()=='download':
                         self.source.set('local')
                         result+='\n\nIf the download is unavailable, choose the official 1.1 BIN or ZIP for the detected model. Its hash must match.'
-                    messagebox.showerror('Could not complete this step',result,parent=self.root)
+                    if sys.platform=='win32' and getattr(error,'driver_setup_needed',False):self.driver_help(result)
+                    else:messagebox.showerror('Could not complete this step',result,parent=self.root)
+                elif action=='driver':
+                    self.status.set('WinUSB is installed. Reconnect the awake service camera and click Read camera.')
+                    messagebox.showinfo('USB driver installed',result['message']+
+                        ('\n\nWindows reports that a restart is required.' if result.get('rebootRequired') else ''),parent=self.root)
                 elif action=='inspect':
                     enabled=result['modified_updates_enabled']
                     _,self.catalog=catalog(self.assets,model=result['model'])
                     for i,key in enumerate(('stable','luts','restore')):
                         self.choice_buttons[i].configure(text=self.catalog['choices'][key]['label'])
                         self.choice_descriptions[i].configure(text=self.catalog['choices'][key]['description'])
-                    self.download_text.set('Download the official '+model_spec(result['model'])['token']+' 1.1 firmware')
+                    spec=model_spec(result['model']);official=spec.get('official_firmware_available',True)
+                    self.download_text.set('Download the official '+spec['token']+' 1.1 firmware' if official else
+                        'GM1S has no official update download; use a full backup')
+                    for widget in (self.download_button,self.local_button,self.local_choose):
+                        widget.configure(state='normal' if official else 'disabled')
+                    if not official:self.source.set('backup')
                     self.camera_text.set(result['model']+' — firmware '+result['firmware']+' (internal '+result['internal_revision']+')\n\n'+
                         ('This camera already accepts custom updates. No temporary USB change is needed.' if enabled else
-                         'The update policy is stock. After preparing the card, reconnect service USB to enable this update.'))
+                         'The update policy is stock. AHX needs no policy change; unsigned BIN/UPD require policy0.'))
                     self.open_button.configure(state='disabled');self.enable_button.configure(state='disabled')
                     self.card.set(False);self.set_steps('Choose a patch and prepare the firmware files.');self.set_limitations([])
                     self.status.set('Camera firmware checked');self.tabs.select(1)
                 elif action=='backup':
+                    self.backup_source.set(result['folder']);self.source.set('backup')
                     self.status.set('Data backup complete — 32 MiB saved and verified.')
                     messagebox.showinfo('Data backup complete','Saved a complete 32 MiB recovery backup of this camera.\n\n'+
                         str(Path(result['folder'])/'flash32m.bin')+'\n\nSHA-256: '+result['sha256'],parent=self.root)
@@ -193,8 +250,19 @@ class App:
     def on_inspect(self):
         self.start('inspect',lambda p:self.workflow.inspect(p))
 
+    def on_install_driver(self):
+        if self.busy:return
+        from .windows_driver import install_winusb
+        # Driver replacement invalidates the previous USB inspection/readiness.
+        self.workflow.inspection=None;self.workflow.output=None;self.workflow.manifest=None
+        self.workflow.enabled=False;self.card.set(False)
+        self.camera_text.set('USB driver installation in progress. Read the camera again after reconnecting.')
+        self.set_steps('Read the camera after driver installation, then prepare the update.')
+        self.set_limitations([])
+        self.start('driver',install_winusb)
+
     def on_backup(self):
-        if self.busy=='backup':
+        if self.busy=='backup' or self.busy=='prepare' and self.source.get()=='backup':
             self.backup_cancel.set();self.backup_button.configure(state='disabled')
             self.status.set('Pausing after the current block is saved…');return
         if self.busy:return
@@ -204,21 +272,39 @@ class App:
         self.backup_folder=Path(folder);self.backup_cancel.clear()
         self.start('backup',lambda p:copy_flash(self.backup_folder,self.workflow.transport_factory,p,self.backup_cancel))
 
+    def choose_backup(self):
+        folder=filedialog.askdirectory(parent=self.root,title='Choose a completed backup folder, or an empty folder for a resumable copy',
+            **({'initialdir':self.backup_source.get()} if self.backup_source.get() else {}))
+        if folder:self.backup_source.set(folder);self.source.set('backup')
+
+    def format_changed(self,event=None):
+        key=list(FORMATS)[self.format_menu.current()];self.format.set(key);self.format_hint.set(FORMATS[key][1])
+        if key=='ahx':self.source.set('backup')
+
+    def source_changed(self):
+        if self.source.get()!='backup' and self.format.get()=='ahx':
+            self.format_menu.current(1);self.format_changed()
+
     def choose_file(self):
         path=filedialog.askopenfilename(parent=self.root,title='Official camera firmware',
             filetypes=[('Firmware BIN or ZIP','*.bin *.BIN *.zip *.ZIP'),('All files','*')])
-        if path:self.local.set(path);self.source.set('local')
+        if path:self.local.set(path);self.source.set('local');self.source_changed()
 
     def on_prepare(self):
+        if self.source.get()=='backup' and not self.backup_source.get():self.choose_backup()
+        if self.source.get()=='backup' and not self.backup_source.get():return
         if self.source.get()=='local' and not self.local.get():self.choose_file()
         if self.source.get()=='local' and not self.local.get():return
         parent=filedialog.askdirectory(parent=self.root,title='Choose where to save the prepared firmware')
         if not parent:return
         choice=self.choice.get();local=self.local.get() if self.source.get()=='local' else None
+        backup=self.backup_source.get() if self.source.get()=='backup' else None
+        output_format=self.format.get();self.backup_cancel.clear()
         model=self.workflow.inspection.model
         destination=Path(parent)/(model_spec(model)['token']+'-'+choice+'-'+datetime.now().strftime('%Y%m%d-%H%M%S'))
         self.open_button.configure(state='disabled');self.enable_button.configure(state='disabled')
-        self.start('prepare',lambda p:self.workflow.prepare(choice,destination,local_firmware=local,progress=p))
+        self.start('prepare',lambda p:self.workflow.prepare(choice,destination,local_firmware=local,
+            backup_folder=backup,output_format=output_format,progress=p,cancel=self.backup_cancel))
 
     def on_enable(self):
         if not self.card.get():
@@ -235,17 +321,49 @@ class App:
 
     def connection_help(self):
         messagebox.showinfo('Connect service USB',
-            'Use an awake GM1 or GM5 in service mode. Close other camera applications, and reconnect the cable if it has slept.\n\n'
+            'Use an awake GM1, GM1S or GM5 in service mode. Close other camera applications, and reconnect the cable if it has slept.\n\n'
             'Windows: the camera service interface must use WinUSB. Install it for the exact camera entry (USB ID04DA:2370), then retry. '
-            'The updater does not install or change drivers.\n\n'
+            'Click Install WinUSB on the Camera tab for automatic installation through a separate helper. '
+            'Windows USB driver setup provides the manual alternative. '
+            'The updater itself does not need administrator access.\n\n'
             'The initial camera check only reads firmware. A temporary RAM flag can be changed after the update is built and the card is prepared.',parent=self.root)
 
+    def driver_help(self,error=None):
+        if self.busy:return
+        from .windows_driver import INSTRUCTIONS,ZADIG_URL,ZADIG_GUIDE,open_zadig
+        dialog=tk.Toplevel(self.root);dialog.title('Windows USB driver setup');dialog.geometry('700x570')
+        dialog.minsize(620,520);dialog.transient(self.root)
+        frame=ttk.Frame(dialog,padding=20);frame.pack(fill='both',expand=True)
+        ttk.Label(frame,text='Install WinUSB for the camera service interface',font=('TkDefaultFont',13,'bold'),
+            wraplength=640).pack(anchor='w')
+        body=ttk.Frame(frame);body.pack(fill='both',expand=True,pady=(12,10))
+        instructions=tk.Text(body,wrap='word',width=1,height=15,relief='flat',font=('TkDefaultFont',11))
+        scroll=ttk.Scrollbar(body,orient='vertical',command=instructions.yview)
+        instructions.configure(yscrollcommand=scroll.set);scroll.pack(side='right',fill='y')
+        instructions.pack(side='left',fill='both',expand=True)
+        instructions.insert('1.0',(str(error)+'\n\n' if error else '')+INSTRUCTIONS)
+        instructions.configure(state='disabled')
+        bind_scrolling(body,instructions)
+        ttk.Button(frame,text='Install WinUSB',command=lambda:(dialog.destroy(),self.on_install_driver())).pack(anchor='w',pady=(0,10))
+        row=ttk.Frame(frame);row.pack(fill='x')
+        ttk.Button(row,text='Download Zadig…',command=lambda:webbrowser.open(ZADIG_URL)).pack(side='left')
+        def launch():
+            path=filedialog.askopenfilename(parent=dialog,title='Choose official zadig-2.9.exe',
+                filetypes=[('Zadig executable','*.exe')])
+            if not path:return
+            try:open_zadig(path)
+            except Exception as exc:messagebox.showerror('Could not start driver setup',str(exc),parent=dialog)
+        ttk.Button(row,text='Open downloaded Zadig…',command=launch).pack(side='left',padx=8)
+        ttk.Button(row,text='Official guide',command=lambda:webbrowser.open(ZADIG_GUIDE)).pack(side='left')
+        ttk.Button(frame,text='Close',command=dialog.destroy).pack(anchor='e',pady=(10,0))
+
     def close(self):
-        if self.busy=='backup':
+        if self.busy=='backup' or self.busy=='prepare' and self.source.get()=='backup':
             self.close_after_backup=True;self.backup_cancel.set()
             self.status.set('Saving the current backup block before closing…');return
-        if self.busy=='enable':
-            self.status.set('Finishing the camera flag check; keep USB connected.');return
+        if self.busy in ('enable','driver'):
+            self.status.set('Finishing USB driver installation…' if self.busy=='driver' else
+                'Finishing the camera flag check; keep USB connected.');return
         self.root.destroy()
 
 

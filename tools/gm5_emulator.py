@@ -15,18 +15,39 @@ import struct
 import subprocess
 import time
 import zlib
+from gm5_core_irq import values as core_irq_values
+from gm5_irq_group import values as irq_group_values
+from gm5_irq_controller import values as irq_controller_values
 
 MAIN = ("work/gm5-v11-decoded-verified/00_program.decoded.bin", 0x40000000,
         "e6ce3a0764fd56e0f255d4412d30b1f9f73b5282b333c0fe80f16dc11833078c")
 SECONDARY = ("work/gm5-v11-decoded-verified/02_program2.decoded.bin", 0x7BC00000,
              "90dd3e4a19c6008571f1623e4d849f245b279473f43e3b13f8b763e6c94a53a5")
 REGISTERS = {**{f"d{i}": i for i in range(4)}, **{f"a{i}": 4+i for i in range(4)},
-             "sp": 8, "pc": 9, "mdr": 10, "psw": 11, "lir": 12, "lar": 13}
-DEFAULT_BACKEND = Path("work/toolchain/gdb-mn10300-build/gm5-mn103-sim")
+             "sp": 8, "pc": 9, "mdr": 10, "psw": 11, "lir": 12, "lar": 13,
+             "mdrq": 14, "mcrh": 26, "mcrl": 27, "mcvf": 28}
+DEFAULT_BACKEND = Path("work/toolchain/gdb-mn10300-build/gm5-mn103-sim-unsigned_immediates_v2")
+SYSTEMIC_SPI_RANGES = ((0x9C005030, 1), (0x9C005034, 1), (0x9C005118, 2),
+                       (0x9C00511A, 1), (0x9C00511C, 1), (0x9C00511F, 1), (0x9C00C084, 2))
+REGION_TABLE_RANGES = ((0x9C02A000, 0x100), (0x9C02A200, 2), (0x9C02A240, 4))
 
 
 def number(value) -> int:
     return int(value, 0) if isinstance(value, str) else int(value)
+
+
+def restored_registers(values: list) -> dict:
+    """Retain every named register; refuse to silently drop other CPU state."""
+    if not isinstance(values, list) or len(values) != 32:
+        raise ValueError("MN103 snapshot requires all32 reported CPU registers")
+    registers = [number(value) for value in values]
+    if any(not 0 <= value <= 0xFFFFFFFF for value in registers):
+        raise ValueError("MN103 snapshot register is outside32bits")
+    if any(value for index,value in enumerate(registers) if index not in REGISTERS.values()):
+        raise ValueError("Snapshot contains unsupported nonzero CPU registers")
+    if registers[REGISTERS["mcvf"]] not in (0,1):
+        raise ValueError("MN103 multiply-accumulate overflow flag is not one bit")
+    return {name: registers[index] for name,index in REGISTERS.items()}
 
 
 def sha(data: bytes) -> str:
@@ -39,6 +60,25 @@ def put(address: int, raw: bytes) -> dict:
 
 def word(address: int, value: int) -> dict:
     return put(address, struct.pack("<I", value & 0xFFFFFFFF))
+
+
+def nor_fault_values(faults, cut_after=0):
+    names = ("silent_erase", "silent_program", "corrupt_offset", "corrupt_mask",
+             "cut_erase", "cut_program", "cut_bytes")
+    if not isinstance(faults, dict) or set(faults) - set(names):
+        raise ValueError("NOR fault fixture requires known corruption/interruption fields")
+    values = [number(faults.get(name, 0)) for name in names]
+    if any(not 0 <= value <= 0xFFFFFFFF for value in values):
+        raise ValueError("NOR fault fixture fields must fit unsigned32 bits")
+    silent_erase, silent_program, offset, mask, cut_erase, cut_program, partial = values
+    corrupt_size, partial_size = (1024 if silent_program else 0x20000), (1024 if cut_program else 0x20000)
+    if ((silent_erase or silent_program) and not (0 <= offset < corrupt_size and 1 <= mask <= 255)
+            or not (silent_erase or silent_program) and (offset or mask)
+            or cut_erase and cut_program
+            or (cut_erase or cut_program) and (partial >= partial_size or cut_after)
+            or not (cut_erase or cut_program) and partial):
+        raise ValueError("NOR fault fixture has invalid extent/mask or conflicting interruption settings")
+    return values
 
 
 def base_scenario(name: str) -> dict:
@@ -68,9 +108,11 @@ def run_scenario(spec: dict, backend: Path, output: Path) -> dict:
     alias_regions = {}
     for item in aliases:
         at, size, shadow = (number(item[key]) for key in ("address", "size", "alias"))
-        if (not 0x70000000 <= at < at+size <= 0x71000000 or shadow != at+0x40000000
+        known_ram = (0x70000000 <= at < at+size <= 0x71000000
+                     or 0x7BC00000 <= at < at+size <= 0x7BF60000)
+        if (not known_ram or shadow != at+0x40000000
                 or any(at < other+length and other < at+size for other, length in alias_regions)):
-            raise ValueError("RAM aliases require nonoverlapping bounded0x70 RAM intervals and matching0xb0 views")
+            raise ValueError("RAM aliases require nonoverlapping bounded ordinary/secondary RAM and matching uncached views")
         alias_regions[at, size] = shadow
     used_aliases = set()
     for address, size in spec["maps"]:
@@ -98,6 +140,11 @@ def run_scenario(spec: dict, backend: Path, output: Path) -> dict:
     nor_source = None
     if "nor" in spec:
         device = spec["nor"]
+        misplaced_faults = set(device) & {"silent_erase", "silent_program", "corrupt_offset",
+                                         "corrupt_mask", "cut_erase", "cut_program", "cut_bytes"}
+        if misplaced_faults:
+            raise ValueError("NOR corruption/interruption fields must be inside nor.faults: "
+                             + ", ".join(sorted(misplaced_faults)))
         path = Path(device["path"]).resolve()
         if "\n" in str(path) or "\r" in str(path):
             raise ValueError("Newline in NOR input path")
@@ -109,6 +156,9 @@ def run_scenario(spec: dict, backend: Path, output: Path) -> dict:
                   (("busy_reads", 2), ("fail_erase", 0), ("fail_program", 0), ("cut_after", 0))]
         commands += ["NOR "+" ".join(str(v) for v in values)+f" {path}",
                      f"NOR_LOG {(output/'nor-events.jsonl').resolve()}"]
+        faults = nor_fault_values(device.get("faults", {}), values[3])
+        if any(faults):
+            commands.append("NOR_FAULTS " + " ".join(str(value) for value in faults))
         if "single_thread_sync" in spec:
             sync = spec["single_thread_sync"]
             commands.append(f"SYNC {number(sync['lock_pc']):#x} {number(sync['unlock_pc']):#x} {number(sync['id'])}")
@@ -121,6 +171,261 @@ def run_scenario(spec: dict, backend: Path, output: Path) -> dict:
         if not 0 <= busy <= 1000000 or not 0 <= stuck <= 3:
             raise ValueError("Command-controller fixture requires bounded latency and a two-bit stuck mask")
         commands.append(f"CONTROL {busy} {stuck} {(output/'control-events.jsonl').resolve()}")
+    if "cache_control" in spec:
+        profile=spec["cache_control"]
+        if not isinstance(profile,dict) or set(profile)!={"busy_reads","stuck_mask"}:
+            raise ValueError("Cache-command fixture requires explicit latency and stuck mask")
+        busy,stuck=(number(profile[name]) for name in ("busy_reads","stuck_mask"))
+        if not 0<=busy<=1000000 or not 0<=stuck<=3:
+            raise ValueError("Cache-command latency/stuck mask exceeds model bounds")
+        for item in spec["maps"]:
+            at,size=map(number,item)
+            if any(at<address+2 and address<at+size for address in (0x9C010000,0x9C010200)):
+                raise ValueError("Cache-command device must not overlap ordinary mapped memory")
+        for item in [*spec.get("dumps",[]),*spec.get("memory",[])]:
+            at=number(item["address"])
+            size=number(item["size"]) if "size" in item else len(bytes.fromhex(item["hex"]))
+            if any(at<address+2 and address<at+size for address in (0x9C010000,0x9C010200)):
+                raise ValueError("Cache-command registers cannot be seeded/observed as ordinary memory")
+        commands.append(f"CACHE_CONTROL {busy} {stuck} {(output/'cache-control-events.jsonl').resolve()}")
+    if "peer_command_controller" in spec:
+        profile=spec['peer_command_controller']
+        if (not isinstance(profile,dict) or set(profile)-{'busy_reads','stuck_mask','quiescent_state'}
+                or not {'busy_reads','stuck_mask'}<=set(profile)):
+            raise ValueError('CPU1 command-controller requires explicit latency and stuck mask')
+        busy,stuck=(number(profile[name]) for name in ('busy_reads','stuck_mask'))
+        if not 0<=busy<=1000000 or not 0<=stuck<=3:
+            raise ValueError('CPU1 command-controller latency/stuck mask exceeds bounds')
+        spans=[(number(at),number(size)) for at,size in spec['maps']]
+        spans += [(number(i['address']),Path(i['path']).stat().st_size) for i in spec.get('images',[])]
+        spans += [(number(i['address']),number(i['size'])) for i in spec.get('dumps',[])]
+        spans += [(number(i['address']),len(bytes.fromhex(i['hex']))) for i in spec.get('memory',[])]
+        if any(at<address+2 and address<at+size for at,size in spans for address in (0x9C010208,0x9C01020E)):
+            raise ValueError('CPU1 command-controller must not overlap flat memory/images/dumps or seeded bytes')
+        commands.append(f"PEER_CONTROL {busy} {stuck} {(output/'peer-control-events.jsonl').resolve()}")
+        if 'quiescent_state' in profile:
+            from gm5_peer_command_state import counters
+            commands.append('PEER_CONTROL_QUIESCENT '+' '.join(map(str,counters(profile['quiescent_state']))))
+    if "region_table" in spec:
+        profile = spec["region_table"]
+        if (not isinstance(profile, dict) or set(profile)-{'bits','selected_bank','snapshot','state','sha256'}
+                or not {'bits','selected_bank'}<=set(profile)
+                or not isinstance(profile.get('snapshot',False),bool)):
+            raise ValueError("Region table requires explicit256-byte bit8 state, selected bank and known snapshot options")
+        bits, bank = bytes.fromhex(profile["bits"]), number(profile["selected_bank"])
+        if len(bits) != 256 or not 0 <= bank < 16:
+            raise ValueError("Region bit8 state or bank exceeds model bounds")
+        ordinary = [(number(at), number(size)) for at, size in spec["maps"]]
+        ordinary += [(number(item["address"]), number(item["size"])) for item in spec.get("dumps", [])]
+        ordinary += [(number(item["address"]), len(bytes.fromhex(item["hex"]))) for item in spec.get("memory", [])]
+        ordinary += [(number(item["address"]), Path(item["path"]).stat().st_size) for item in spec["images"]]
+        if any(at < first + length and first < at + size
+               for at, size in ordinary for first, length in REGION_TABLE_RANGES):
+            raise ValueError("Region table cannot overlap ordinary maps/images/bytes/dumps")
+        path = output / "region-bits-input.data"
+        path.write_bytes(bits)
+        commands += [f"REGION_TABLE {bank} {path.resolve()}",
+                     f"REGION_LOG {(output/'region-events.jsonl').resolve()}"]
+        if ('state' in profile)!=('sha256' in profile):
+            raise ValueError('Complete region input needs both state path and hash')
+        if 'state' in profile:
+            state_path=Path(profile['state']);raw=state_path.read_bytes()
+            if (not profile.get('snapshot') or '\n' in str(state_path) or '\r' in str(state_path)
+                    or len(raw)!=308 or sha(raw)!=profile['sha256'] or raw[:4]!=struct.pack('<I',0x31534752)
+                    or struct.unpack_from('<I',raw,4)[0]!=bank or raw[52:]!=bits):
+                raise ValueError('Complete region-state path/hash/extent/data differs')
+            commands.append(f'REGION_LOAD {state_path.resolve()}')
+    if "adc0" in spec:
+        adc = spec["adc0"]
+        if not isinstance(adc, dict) or set(adc) - {"samples", "busy_reads", "stuck", "snapshot", "state", "sha256"}:
+            raise ValueError("AD0 fixture requires explicit samples and supported scan-model options")
+        if (not isinstance(adc.get('snapshot',False),bool)
+                or ('state' in adc)!=('sha256' in adc)
+                or 'state' in adc and not adc.get('snapshot')):
+            raise ValueError('Complete AD0 input requires snapshot=true and both state path/hash')
+        samples = adc.get("samples")
+        if not isinstance(samples, list) or len(samples) != 12:
+            raise ValueError("AD0 fixture requires exactly12explicit channel samples")
+        samples = [number(value) for value in samples]
+        busy, stuck = number(adc.get("busy_reads", 2)), number(adc.get("stuck", 0))
+        if not all(0 <= value <= 65535 for value in samples) or not 0 <= busy <= 1000000 or stuck not in (0, 1):
+            raise ValueError("AD0 samples/latency/stuck input exceeds model bounds")
+        adc_first, adc_end = 0x9C005200, 0x9C00521C
+        for start, length in spec["maps"]:
+            at, size = number(start), number(length)
+            if at < adc_end and adc_first < at+size:
+                raise ValueError("AD0 must not overlap ordinary mapped storage")
+        for item in spec.get("dumps", []):
+            at, size = number(item["address"]), number(item["size"])
+            if at < adc_end and adc_first < at+size:
+                raise ValueError("Use the AD0 report instead of an observing device read")
+        for item in spec.get('memory',[])+spec.get('images',[]):
+            at=number(item['address'])
+            size=len(bytes.fromhex(item['hex'])) if 'hex' in item else Path(item['path']).stat().st_size
+            if at<adc_end and adc_first<at+size:
+                raise ValueError('AD0 state cannot be replaced by ordinary bytes or images')
+        commands.append(f"ADC0 {busy} {stuck} " + " ".join(map(str, samples)) + f" {(output/'adc-events.jsonl').resolve()}")
+        if 'state' in adc:
+            from gm5_adc_state import validate as validate_adc
+            path=Path(adc['state']);raw=path.read_bytes()
+            if '\n' in str(path) or '\r' in str(path) or sha(raw)!=adc['sha256']:
+                raise ValueError('Complete AD0 snapshot path or hash differs')
+            validate_adc(raw,adc)
+            commands.append(f'ADC0_LOAD {path.resolve()}')
+    from gm5_adc_banks import configure as configure_adc_banks,ranges as adc_bank_ranges
+    commands.extend(configure_adc_banks(spec,output))
+    from lumix_nor_query import configure as configure_nor_query
+    commands.extend(configure_nor_query(spec,output))
+    if "systemic_spi" in spec:
+        systemic = spec["systemic_spi"]
+        if not isinstance(systemic, dict) or set(systemic) - {"registers", "dummy_responses", "busy_reads", "stuck_mask", "gpio", "snapshot", "state", "sha256"}:
+            raise ValueError("SystemIC fixture has unsupported options")
+        if not isinstance(systemic.get('snapshot',False),bool):
+            raise ValueError('SystemIC snapshot option must be a boolean')
+        if ('state' in systemic)!=('sha256' in systemic) or 'state' in systemic and not systemic.get('snapshot'):
+            raise ValueError('SystemIC continuation requires complete hashed state and snapshot output')
+        registers, dummy = systemic.get("registers"), systemic.get("dummy_responses")
+        if not isinstance(registers, list) or not 1 <= len(registers) <= 256 or not isinstance(dummy, list) or len(dummy) != 2:
+            raise ValueError("SystemIC fixture requires1..256explicit registers and two dummy response bytes")
+        busy, stuck = number(systemic.get("busy_reads", 2)), number(systemic.get("stuck_mask", 0))
+        gpio, dummy = number(systemic.get("gpio", 0)), [number(value) for value in dummy]
+        if not 0 <= busy <= 1000000 or not 0 <= stuck <= 7 or not 0 <= gpio <= 65535 or gpio & 0x1000 or not all(0 <= v <= 255 for v in dummy):
+            raise ValueError("SystemIC input/latency/stuck parameters exceed model bounds")
+        encoded, addresses = bytearray(), set()
+        for item in registers:
+            if not isinstance(item, dict) or set(item) - {"address", "value", "writable"}:
+                raise ValueError("SystemIC register input has unsupported fields")
+            at, value, writable = number(item["address"]), number(item["value"]), number(item.get("writable", 0))
+            if not 0 <= at <= 65534 or at & 1 or at in addresses or not 0 <= value <= 255 or writable not in (0, 1):
+                raise ValueError("SystemIC register input requires distinct even16-bit addresses and explicit byte values/permissions")
+            addresses.add(at); encoded += struct.pack("<HBB", at, value, writable)
+        for first, length in SYSTEMIC_SPI_RANGES:
+            for at, size in spec["maps"]:
+                if number(at) < first+length and first < number(at)+number(size):
+                    raise ValueError("SystemIC must not overlap ordinary mapped storage")
+            for item in spec.get("dumps", []):
+                at, size = number(item["address"]), number(item["size"])
+                if at < first+length and first < at+size:
+                    raise ValueError("Use the SystemIC report instead of observing device reads")
+        systemic_input = output / "systemic-registers.data"
+        systemic_input.write_bytes(encoded); systemic_input.chmod(0o400)
+        commands.append(f"SYSTEMIC {busy} {stuck} {gpio} {dummy[0]} {dummy[1]} {systemic_input.resolve()}")
+        commands.append(f"SYSTEMIC_LOG {(output/'systemic-events.jsonl').resolve()}")
+        if 'state' in systemic:
+            state_path=Path(systemic['state']);state_bytes=state_path.read_bytes()
+            if ('\n' in str(state_path) or '\r' in str(state_path)
+                    or sha(state_bytes)!=systemic['sha256'] or len(state_bytes)!=184+4*len(registers)):
+                raise ValueError('Complete SystemIC state hash/path/extent differs')
+            commands.append(f'SYSTEMIC_LOAD {state_path.resolve()}')
+    write_capture = spec.get("write_capture", [])
+    board = spec.get("board_io")
+    board_ranges = []
+    if board is not None:
+        if (not isinstance(board, dict) or set(board) - {"ranges", "state", "sha256"}
+                or not isinstance(board.get("ranges"), list) or not 1 <= len(board["ranges"]) <= 128):
+            raise ValueError("Board I/O requires1..128explicit write-initialized ranges and known options")
+        excluded = [(number(a), number(n)) for a, n in spec["maps"]]
+        excluded += [(number(i["address"]), Path(i["path"]).stat().st_size) for i in spec.get("images", [])]
+        excluded += [(number(i["address"]), len(bytes.fromhex(i["hex"]))) for i in spec.get("memory", [])]
+        excluded += [(number(i["address"]), number(i["size"])) for i in spec.get("dumps", [])]
+        if "command_controller" in spec: excluded += [(0x9C010008,2),(0x9C01000E,2)]
+        if "cache_control" in spec: excluded += [(0x9C010000,2),(0x9C010200,2)]
+        if "peer_command_controller" in spec: excluded += [(0x9C010208,2),(0x9C01020E,2)]
+        if "region_table" in spec: excluded += list(REGION_TABLE_RANGES)
+        if "adc0" in spec: excluded += [(0x9C005200,28)]
+        excluded += adc_bank_ranges(spec)
+        if "systemic_spi" in spec: excluded += list(SYSTEMIC_SPI_RANGES)
+        for item in board["ranges"]:
+            if not isinstance(item, dict) or set(item) != {"address", "size"}:
+                raise ValueError("Board register ranges must not supply initial values")
+            at, size = number(item["address"]), number(item["size"])
+            if not (1 <= size <= 32 and (0x8800 <= at < at+size <= 0x8C00 or 0x9C000000 <= at < at+size <= 0x9C040000)):
+                raise ValueError("Board register range exceeds reviewed I/O bounds")
+            if any(at < lo+n and lo < at+size for lo,n in excluded + board_ranges):
+                raise ValueError("Board register ranges must not overlap memory/dumps/other devices")
+            board_ranges.append((at,size)); commands.append(f"BOARD_IO {at:#x} {size:#x}")
+        if ("state" in board) != ("sha256" in board):
+            raise ValueError("Complete board-I/O input requires both path and hash")
+        if "state" in board:
+            path = Path(board["state"])
+            if "\n" in str(path) or "\r" in str(path) or sha(path.read_bytes()) != board["sha256"]:
+                raise ValueError("Complete board-I/O input changed")
+            commands.append(f"BOARD_IO_LOAD {path.resolve()}")
+        commands.append(f"BOARD_IO_LOG {(output/'board-io-events.jsonl').resolve()}")
+    if not isinstance(write_capture, list) or len(write_capture) > 8:
+        raise ValueError("Write-only register recording requires at most8bounded ranges")
+    checked_capture = []
+    for item in write_capture:
+        at, size = number(item["address"]), number(item["size"])
+        if not (0 < size <= 4096 and 0x9C000000 <= at < at+size <= 0x9C040000):
+            raise ValueError("Write-only recorder requires bounded offline device ranges")
+        overlaps = [(number(start), number(length)) for start, length in spec["maps"]]+checked_capture+board_ranges
+        if "command_controller" in spec:
+            overlaps += [(0x9C010008, 2), (0x9C01000E, 2)]
+        if "cache_control" in spec:
+            overlaps += [(0x9C010000,2),(0x9C010200,2)]
+        if "peer_command_controller" in spec:
+            overlaps += [(0x9C010208,2),(0x9C01020E,2)]
+        if "region_table" in spec:
+            overlaps += list(REGION_TABLE_RANGES)
+        if "adc0" in spec:
+            overlaps += [(0x9C005200, 28)]
+        overlaps += adc_bank_ranges(spec)
+        if "systemic_spi" in spec:
+            overlaps += list(SYSTEMIC_SPI_RANGES)
+        if any(at < start+length and start < at+size for start, length in overlaps):
+            raise ValueError("Write-only recorder must not overlap another recorder or readable memory/device model")
+        checked_capture.append((at, size))
+        commands.append(f"WRITE_CAPTURE {at:#x} {size:#x}")
+    if write_capture:
+        commands.append(f"WRITE_CAPTURE_LOG {(output/'register-writes.jsonl').resolve()}")
+    rom_guards = spec.get("rom_write_protection", [])
+    if not isinstance(rom_guards, list) or len(rom_guards) > 8 or (rom_guards and "nor" in spec):
+        raise ValueError("ROM write protection requires at most8ranges and excludes the writable NOR command model")
+    checked_guards = []
+    for item in rom_guards:
+        at, size = number(item["address"]), number(item["size"])
+        if not (0x40000000 <= at < at+size <= 0x40800000
+                or 0x40800000 <= at < at+size <= 0x41400000
+                or 0x41400000 <= at < at+size <= 0x41760000
+                or 0x41FA0000 <= at < at+size <= 0x41FE0000
+                or 0x41FE0000 <= at < at+size <= 0x41FEC000
+                or 0x7BC00000 <= at < at+size <= 0x7BF60000):
+            raise ValueError("ROM write protection requires bounded main/GUI/secondary source or RAM, or retained settings/adjustment ranges")
+        if any(at < start+length and start < at+size for start, length in checked_guards):
+            raise ValueError("Overlapping ROM write-protection ranges")
+        checked_guards.append((at, size))
+        commands.append(f"ROM_GUARD {at:#x} {size:#x}")
+    if 'irq_controller' in spec and 'irq_group' in spec:
+        raise ValueError('IRQ controller and legacy single-group profiles are exclusive')
+    if 'irq_controller' in spec:
+        groups,accepted,iagr_reads=irq_controller_values(spec['irq_controller'])
+        ranges=[(0x8900+4*g[0],4) for g in groups]+[(0x8A70,2)]
+        spans=[(number(a),number(n)) for a,n in spec['maps']]
+        spans += [(number(i['address']),Path(i['path']).stat().st_size) for i in spec['images']]
+        spans += [(number(i['address']),number(i['size'])) for i in spec.get('dumps',[])]
+        spans += [(number(i['address']),len(bytes.fromhex(i['hex']))) for i in spec.get('memory',[])]
+        spans += board_ranges+checked_capture
+        if any(at<start+length and start<at+size for at,size in spans for start,length in ranges):
+            raise ValueError('IRQ-controller registers overlap ordinary storage or other devices')
+        commands.append(f"IRQ_CONTROLLER {accepted} {iagr_reads} {(output/'irq-controller-events.jsonl').resolve()}")
+        commands += ['IRQ_CONTROLLER_GROUP '+' '.join(str(v) for v in g[:5]) for g in groups]
+    if 'irq_group' in spec:
+        group=irq_group_values(spec['irq_group']);ranges=((0x8900+4*group[0],4),(0x8A70,2))
+        spans=[(number(a),number(n)) for a,n in spec['maps']]
+        spans += [(number(i['address']),Path(i['path']).stat().st_size) for i in spec['images']]
+        spans += [(number(i['address']),number(i['size'])) for i in spec.get('dumps',[])]
+        spans += [(number(i['address']),len(bytes.fromhex(i['hex']))) for i in spec.get('memory',[])]
+        spans += board_ranges+checked_capture
+        if any(at<start+length and start<at+size for at,size in spans for start,length in ranges):
+            raise ValueError('IRQ-group registers cannot overlap ordinary storage or other devices')
+        commands.append('IRQ_GROUP '+' '.join(str(v) for v in group)+f" {(output/'irq-group-events.jsonl').resolve()}")
+    if 'core_irq' in spec:
+        irq=core_irq_values(spec['core_irq'])
+        for at,size in ((0x8050,4),(irq[2],1)):
+            if not any(number(start)<=at and at+size<=number(start)+number(length) for start,length in spec['maps']):
+                raise ValueError('Core IRQ requires mapped CPU selector8050 and explicit vector')
+        commands.append('CORE_IRQ '+' '.join(hex(value) for value in irq))
     for name, value in spec["registers"].items():
         commands.append(f"REG {REGISTERS[name]} {number(value):#x}")
     for label, address in spec["stops"].items():
@@ -147,6 +452,7 @@ def run_scenario(spec: dict, backend: Path, output: Path) -> dict:
         if (not isinstance(label, str) or not re.fullmatch(r"[A-Za-z0-9_]{1,79}", label)
                 or label in labels or not 1 <= size <= 64
                 or not (0x70000000 <= at and at+size <= 0x71000000
+                        or 0x7BC00000 <= at and at+size <= 0x7BF60000
                         or 0x7BFB0000 <= at and at+size <= 0x7BFF0000)):
             raise ValueError("Memory observations require distinct valid labels and bounded ordinary RAM intervals")
         labels.add(label)
@@ -162,6 +468,18 @@ def run_scenario(spec: dict, backend: Path, output: Path) -> dict:
         commands.append(f"DUMP {number(item['address']):#x} {number(item['size'])} {(output/name).resolve()}")
     if nor_source:
         commands.append(f"NOR_SAVE {(output/'virtual-nor.bin').resolve()}")
+    if board is not None:
+        commands.append(f"BOARD_IO_SAVE {(output/'board-io-state.bin').resolve()}")
+    if spec.get('systemic_spi',{}).get('snapshot'):
+        commands.append(f"SYSTEMIC_SAVE {(output/'systemic-state.bin').resolve()}")
+    if spec.get('adc0',{}).get('snapshot'):
+        commands.append(f"ADC0_SAVE {(output/'adc-state.bin').resolve()}")
+    from gm5_adc_banks import save_commands as save_adc_bank_commands
+    commands.extend(save_adc_bank_commands(spec,output))
+    if 'nor_query' in spec:
+        commands.append(f"NOR_QUERY_SAVE {(output/'nor-query-state.bin').resolve()}")
+    if spec.get('region_table',{}).get('snapshot'):
+        commands.append(f"REGION_SAVE {(output/'region-state.bin').resolve()}")
     protocol = output / "scenario.protocol"
     protocol.write_text("\n".join(commands)+"\n")
     (output / "scenario.json").write_text(json.dumps(spec, indent=2)+"\n")
@@ -198,6 +516,81 @@ def run_scenario(spec: dict, backend: Path, output: Path) -> dict:
     if "command_controller" in spec:
         record["command_controller"] = spec["command_controller"]
         record["control_event_sha256"] = sha((output/"control-events.jsonl").read_bytes())
+    if 'irq_controller' in spec:
+        from gm5_irq_controller import checked_result
+        checked_result(spec['irq_controller'],result,allow_error=True)
+        record['irq_controller']=dict(profile=spec['irq_controller'],
+            events_sha256=sha((output/'irq-controller-events.jsonl').read_bytes()))
+    if "cache_control" in spec:
+        if (result.get("cache_control",{}).get("model")!="abstract_bit4_completion"
+                or result["cache_control"].get("addresses")!=["0x9c010000","0x9c010200"]):
+            raise ValueError("Backend did not enforce the requested cache-command bank")
+        record["cache_control"]=dict(profile=spec["cache_control"],
+            event_sha256=sha((output/"cache-control-events.jsonl").read_bytes()),
+            cache_lines_data_bus_completion_or_physical_timing_modeled=False)
+    if "peer_command_controller" in spec:
+        if (result.get('peer_command_controller',{}).get('model')!='abstract_bit4_completion'
+                or result['peer_command_controller'].get('addresses')!=['0x9c010208','0x9c01020e']):
+            raise ValueError('Backend did not enforce the requested CPU1 command-controller bank')
+        record['peer_command_controller']=dict(profile=spec['peer_command_controller'],
+            event_sha256=sha((output/'peer-control-events.jsonl').read_bytes()),
+            cache_data_bus_completion_irq_or_physical_timing_verified=False)
+    if "region_table" in spec:
+        if result.get("region_table", {}).get("model") != "abstract_banked_region_bit8":
+            raise ValueError("Backend did not supply the declared region-state contract")
+        record["region_table"] = dict(profile=spec["region_table"],
+                                      events_sha256=sha((output/"region-events.jsonl").read_bytes()))
+        if spec['region_table'].get('snapshot'):
+            saved=(output/'region-state.bin').read_bytes()
+            if len(saved)!=308:raise ValueError('Backend did not save complete native region state')
+            record['region_table']['complete_state_sha256']=sha(saved)
+    if "adc0" in spec:
+        if "adc0" not in result or result["adc0"].get("model") != "abstract_ad0_scan":
+            raise ValueError("Backend did not enforce the requested AD0 conversion model")
+        record["adc0"] = spec["adc0"]
+        record["adc_event_sha256"] = sha((output/"adc-events.jsonl").read_bytes())
+        if spec['adc0'].get('snapshot'):
+            from gm5_adc_state import validate as validate_adc
+            path=output/'adc-state.bin';raw=path.read_bytes()
+            validate_adc(raw,spec['adc0'],result['adc0'],allow_error=True)
+            record['adc_complete_state']=dict(path=str(path),bytes=len(raw),sha256=sha(raw))
+        if 'state' in spec['adc0'] and sha(Path(spec['adc0']['state']).read_bytes())!=spec['adc0']['sha256']:
+            raise ValueError('AD0 input snapshot changed during native execution')
+    from gm5_adc_banks import record_results as record_adc_bank_results
+    record.update(record_adc_bank_results(spec,result,output))
+    from lumix_nor_query import record as record_nor_query
+    record.update(record_nor_query(spec,result,output))
+    if "systemic_spi" in spec:
+        if "systemic_spi" not in result or result["systemic_spi"].get("model") != "abstract_systemic_spi":
+            raise ValueError("Backend did not enforce the requested SystemIC exchange model")
+        record["systemic_spi"] = spec["systemic_spi"]
+        record["systemic_input_sha256"] = sha((output/"systemic-registers.data").read_bytes())
+        record["systemic_event_sha256"] = sha((output/"systemic-events.jsonl").read_bytes())
+        if spec['systemic_spi'].get('snapshot'):
+            path=output/'systemic-state.bin';raw=path.read_bytes()
+            if len(raw)!=184+4*len(spec['systemic_spi']['registers']) or raw[:4]!=struct.pack('<I',0x31535953):
+                raise ValueError('Backend omitted complete native SystemIC state')
+            record['systemic_complete_state']=dict(path=str(path),bytes=len(raw),sha256=sha(raw))
+    if write_capture:
+        if "write_capture" not in result or result["write_capture"].get("read_values_supplied") is not False:
+            raise ValueError("Backend did not enforce the requested write-only register recorder")
+        record["write_capture"] = write_capture
+        record["register_writes_sha256"] = sha((output/"register-writes.jsonl").read_bytes())
+    if board is not None:
+        if result.get("board_io", {}).get("initial_values_supplied") is not False:
+            raise ValueError("Backend omitted strict board-I/O evidence")
+        state_path = output / "board-io-state.bin"
+        if state_path.stat().st_size != 24 + 72 * len(board_ranges):
+            raise ValueError("Backend omitted complete board-I/O state")
+        if "state" in board and sha(Path(board["state"]).read_bytes()) != board["sha256"]:
+            raise ValueError("Board-I/O continuation source changed during execution")
+        record["board_io_state"] = dict(path=str(state_path), sha256=sha(state_path.read_bytes()),
+                                        bytes=state_path.stat().st_size)
+        record["board_io_event_sha256"] = sha((output/"board-io-events.jsonl").read_bytes())
+    if rom_guards:
+        if "rom_write_protection" not in result:
+            raise ValueError("Backend did not enforce the requested ROM write protection")
+        record["rom_write_protection"] = rom_guards
     if nor_source:
         if sha(Path(nor_source["path"]).read_bytes()) != nor_source["sha256"]:
             raise ValueError("Virtual NOR source changed during execution")

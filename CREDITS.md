@@ -10,10 +10,47 @@ The original add-on assembly and recipe are retained in
 [research/gm1-luts/opacity-cache](research/gm1-luts/opacity-cache).
 The GM5 experiment is excluded; its released LUT implementation is unchanged.
 
-Upstream usage notice, preserved verbatim:
+Upstream usage notice for ShawnMayer's add-on, preserved verbatim:
 
 > This add-on: personal, non-commercial use only. Check rights with the upstream
 > author and Panasonic before any commercial use or redistribution of builds.
+
+**gavenomix**, [lumix-gx8-emulator](https://github.com/gavenomix/lumix-gx8-emulator),
+commit `78bb821a3c7120c05a84668977a6c2d3629ed5e5`, supplied the software
+OpenVG renderer used in our GM5 functional Quick Menu and picture-size previews.
+That integration helped expose missing label drawing and font measurements.
+It produces partial UI previews; complete LCD/live-view emulation remains
+unfinished. See the [display research](docs/gm5-lcd-emulation.md).
+
+**LumiMod**, [s5-emulator](https://github.com/LumiMod/s5-emulator) at
+`974416e4f118ac3fdae8f1a0e3120429f13cfada` and
+[lumix-s5-v29-firmware](https://github.com/LumiMod/lumix-s5-v29-firmware) at
+`49991333379384b23f5d583580f3484ab2ca7ddb`, provided references for the GX9
+graphics export mapping and native-file plugin loader. GX9 bindings were
+recovered independently; the S5 renderer has not been integrated as a working
+GX9 LCD emulator. See the [reference comparison](docs/gx9-lumimod-reference.md).
+
+**LumiMod**, [Lumix_Tool](https://github.com/LumiMod/Lumix_Tool) at
+`aeb7598b465e30aab913601963938fd6a36bd2cb`, supplied the
+reference approach for one-click Windows WinUSB setup: an unelevated app starts
+a separate elevated PowerShell helper, signs a local INF/catalog and installs
+it through Windows PnP. Our GM-specific helper is independently implemented;
+it checks the connected GM model and verifies the resulting WinUSB binding.
+
+The emulator research also benefited from **cmdada**'s
+[em10-fw](https://github.com/cmdada/em10-fw) and **flatpanda**'s
+[om-emu](https://github.com/flatpanda/om-emu): instruction-extension references,
+graphics architecture comparisons and documented SD-loader limitations.
+Their camera addresses and peripheral models are not GM bindings. No OM-Emu
+code was transplanted. See the [source comparison](docs/gm5-olympus-emulator-references.md).
+
+The desktop applications use [Python](https://www.python.org/),
+[Tcl/Tk](https://www.tcl.tk/), [libusb](https://libusb.info/) through
+[libusb-package](https://github.com/pyocd/libusb-package), and
+[certifi](https://github.com/certifi/python-certifi), and are packaged with
+[PyInstaller](https://pyinstaller.org/). The firmware research uses the
+MN10300 tools from [GNU Binutils and GDB](https://sourceware.org/binutils-gdb/).
+These projects retain their respective licenses and bundled notices.
 
 Firmware belongs to Panasonic. This repository and the desktop applications
 contain patch source/deltas rather than complete Panasonic firmware or camera keys.

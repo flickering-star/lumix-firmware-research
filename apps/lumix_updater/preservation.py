@@ -28,9 +28,27 @@ RANGES = {
         'program2': (
             ('native filesystem workers', 0x1BC000, 0x1F4000),
             ('native kernel startup', 0x200000, 0x205000),
-            ('native SD dispatcher tables', 0x237000, 0x238000))}}
+            ('native SD dispatcher tables', 0x237000, 0x238000))},
+    'DMC-GM1S': {
+        'program': (
+            ('native reset and early startup',0,0x20000),
+            ('native main startup',0x1d000,0x1f000),
+            ('native file API',0x233c00,0x233e00)),
+        'program2': (
+            ('native filesystem workers',0x1b5000,0x1f4000),
+            ('native kernel startup',0x1f7400,0x203000),
+            ('native pool and SD descriptors',0x224000,0x225000))}}
 
 HASHES = {
+    'gm1s-factory-0106': {
+        'program': (
+            '70c3ff36c77c25d8486263fc7b5df8df9807eb06dcec3d2a97e5d7912e97be7a',
+            'c1e070f89be4db7ec7f6d899be69a51da837c9a3d30dd1134790a9f6a89df7a0',
+            'a49d6d1525860c804e3308fc81ebebdd156fdcdd60d5154a5e02f78827e6835f'),
+        'program2': (
+            'b9bbd0f52cb06d5f0d94513d3559f1305c2e04ff0ecf6123cdb7be08760d3157',
+            '8d1e05a76163d640476070d8447d378285dc1a89557b3d62e6c3237455a7b406',
+            'b50c772348044c6fb7e7115b848db824eb74a35b9e6dc4c4c4276226b09a298f')},
     'gm1-factory-0111': {
         'program': (
             'b07bf2f02fac39335dad471a2c809f795a67e6a6819517d9c6043b5c99eb6a48',

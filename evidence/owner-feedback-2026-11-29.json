@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "date": "2026-11-29",
+  "source": "owner report in this session",
+  "tested_app_version": "0.2.15-test5",
+  "report": "ive tested gm1s patch. tested app on mac using ahx route and tested upd route on win. all works, winusb too.",
+  "model": "DMC-GM1S",
+  "macOS_AHX_workflow_passed": true,
+  "Windows_UPD_workflow_passed": true,
+  "Windows_WinUSB_setup_passed": true,
+  "GM1S_patch_owner_test_passed": true,
+  "exhaustive_recording_modes_or_long_duration_testing_claimed": false,
+  "release_authorized": true,
+  "new_Help_dialog_owner_tested": false
+}

@@ -12,6 +12,10 @@ class USBError(RuntimeError):
     pass
 
 
+class DriverRequiredError(USBError):
+    driver_setup_needed=True
+
+
 class Device(C.Structure):
     _fields_=[('length',U8),('type',U8),('usb',U16),('cls',U8),('sub',U8),('protocol',U8),
         ('packet0',U8),('vid',U16),('pid',U16),('release',U16),('manufacturer',U8),
@@ -41,7 +45,7 @@ class Configuration(C.Structure):
 
 class Transport:
     def __init__(self,library=None,*,expected_model='DMC-GM5'):
-        if expected_model not in (None,'DMC-GM5','DMC-GM1'):
+        if expected_model not in (None,'DMC-GM5','DMC-GM1','DMC-GM1S'):
             raise USBError('Unsupported service camera profile')
         self.expected_model=expected_model
         if library is None:
@@ -70,6 +74,9 @@ class Transport:
                    -6:'Another program is using the service interface.',
                    -7:'USB timed out. Wake/reconnect the camera before trying again.',
                    -12:'Install WinUSB for this exact camera service interface on Windows.'}
+            if sys.platform=='win32' and (status==-12 or status==-3 and label in ('Open USB','Claim service USB')):
+                raise DriverRequiredError(hints.get(status,'The camera service interface needs WinUSB')+
+                    ' Use Windows USB driver setup on the Camera tab for installation steps.')
             raise USBError(hints.get(status,label+' failed (libusb '+str(status)+')'))
         return status
 
@@ -107,8 +114,8 @@ class Transport:
             finally:self.function('libusb_free_config_descriptor',None,[C.POINTER(Configuration)])(cfg)
             self.check('Open USB',self.function('libusb_open',C.c_int,[C.c_void_p,C.POINTER(C.c_void_p)])(device,C.byref(self.handle)))
             product=self.string(d.product)
-            if product not in ('DMC-GM1','DMC-GM5') or self.expected_model and product!=self.expected_model:
-                raise USBError('Detected '+product+'. This operation requires '+(self.expected_model or 'DMC-GM1 or DMC-GM5')+'.')
+            if product not in ('DMC-GM1','DMC-GM1S','DMC-GM5') or self.expected_model and product!=self.expected_model:
+                raise USBError('Detected '+product+'. This operation requires '+(self.expected_model or 'DMC-GM1, DMC-GM1S or DMC-GM5')+'.')
             self.identity=dict(model=product,serial=self.string(d.serial),usb_release=d.release)
             active=C.c_int()
             self.check('Read active USB configuration',self.function('libusb_get_configuration',C.c_int,
@@ -137,7 +144,7 @@ class Transport:
         if not self.claimed:raise USBError('Service USB is not open')
         if (kind,size,len(request)) not in ((1,1030,1030),(8,16,16)):
             raise USBError('Unreviewed service transfer geometry')
-        self.prepare(0);self.bulk(1,request,len(request));time.sleep(0.1)
+        self.prepare(0);self.bulk(1,request,len(request));time.sleep(0.025)
         self.prepare(1)
         if self.bulk(0x82,None,1)!=bytes([kind]):raise USBError('Unexpected service response type')
         self.prepare(1);return self.bulk(0x82,None,size)

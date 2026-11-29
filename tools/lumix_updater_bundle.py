@@ -70,6 +70,11 @@ def bundle(output,assets,*,architecture=None,cc=None,skip_checks=False,usb_libra
         '--exclude-module','pytest']
     if sys.platform=='darwin':command+=['--target-arch',target,
         '--osx-bundle-identifier','research.lumix.firmware-updater']
+    if sys.platform=='win32':
+        driver=REPO/'apps/lumix_updater/driver'
+        if not all((driver/name).is_file() for name in ('install-winusb.ps1','lumix_gm_winusb.inf')):
+            raise ValueError('The Windows USB driver helper sources are missing')
+        command+=['--add-data',str(driver)+':apps/lumix_updater/driver']
     command+=[REPO/'apps/lumix_updater_launcher.py'];run(command,log)
     app=output/'dist'/(name+'.app' if sys.platform=='darwin' else name)
     executable=app/('Contents/MacOS/'+name if sys.platform=='darwin' else name+'.exe')

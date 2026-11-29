@@ -13,6 +13,9 @@ from .download import download,load_local,sha
 from .firmware import STOCK_RESTORE_RESET,build,catalog
 from .usb import Transport
 from .models import model_spec
+from .backup import copy_flash,verify_for_camera
+from .backup_firmware import build as build_from_backup
+from .formats import FORMATS,filename as output_filename,write_ahx,route_instructions
 
 
 class Workflow:
@@ -26,38 +29,80 @@ class Workflow:
         self.inspection=inspection;self.output=None;self.manifest=None;self.enabled=False
         return inspection.report()
 
-    def prepare(self,choice,destination,*,local_firmware=None,progress=lambda *_:None):
+    def prepare(self,choice,destination,*,local_firmware=None,backup_folder=None,
+                output_format='bin',progress=lambda *_:None,cancel=None):
         if self.inspection is None:raise ValueError('Read the connected camera first')
         # Invalidate old readiness before any attempted replacement build.
         self.output=None;self.manifest=None;self.enabled=False
-        model=self.inspection.model;spec=model_spec(model);filename=spec['filename']
-        raw=load_local(local_firmware,model) if local_firmware else download(
-            lambda done,total:progress('Downloading official firmware',done,total),model)
-        codec=self.codec_factory()
-        candidate,report=build(raw,self.inspection.key,codec,choice,assets=self.assets,progress=progress,
-            camera_profile=self.inspection.profile,model=model)
-        restore,restore_report=(candidate,report) if choice=='restore' else build(
-            raw,self.inspection.key,codec,'restore',assets=self.assets,progress=progress,
-            camera_profile=self.inspection.profile,model=model)
+        model=self.inspection.model;spec=model_spec(model)
+        if output_format not in FORMATS:raise ValueError('Choose AHX, BIN or UPD')
+        if backup_folder is not None and local_firmware is not None:
+            raise ValueError('Choose one firmware source: a camera backup or an official file')
+        if (model=='DMC-GM1S' or output_format=='ahx') and backup_folder is None:
+            raise ValueError('GM1S and full AHX output require a verified backup of the connected camera')
         root=Path(destination).expanduser().absolute()
         if root.exists():raise FileExistsError('Choose a new folder for the prepared firmware')
+        filename=output_filename(model,output_format);backup_report=None
+        codec=self.codec_factory()
+        candidate_image=restore_image=None
+        if backup_folder is not None:
+            folder=Path(backup_folder).expanduser().absolute()
+            if folder==root or root in folder.parents or folder in root.parents:
+                raise ValueError('Keep the backup and prepared files in separate folders')
+            complete=any((folder/name).is_file() for name in ('flash32m.bin','nor-window.bin'))
+            if not complete:copy_flash(folder,self.transport_factory,progress,cancel)
+            raw,backup_report=verify_for_camera(folder,self.transport_factory,progress)
+            if backup_report['camera']['model']!=model:
+                raise ValueError('The verified backup is for a different model. Read the camera again.')
+            # Recheck the patch profile/key after a potentially long backup.
+            current=inspect_camera(self.transport_factory,progress)
+            if (current.model,current.serial,current.usb_release,current.version,current.key)!=(
+                    self.inspection.model,self.inspection.serial,self.inspection.usb_release,
+                    self.inspection.version,self.inspection.key):
+                raise ValueError('The connected camera changed. Read it again before preparing files.')
+            self.inspection=current
+            backup_report['existing_completed_backup_reused']=complete
+            if cancel is not None and cancel.is_set():raise ValueError('Preparation paused. The verified backup is retained for reuse.')
+            candidate_image,candidate,report=build_from_backup(raw,current.key,codec,choice,
+                assets=self.assets,progress=progress,camera_profile=current.profile,model=model)
+            restore_image,restore,restore_report=(candidate_image,candidate,report) if choice=='restore' else build_from_backup(
+                raw,current.key,codec,'restore',assets=self.assets,progress=progress,
+                camera_profile=current.profile,model=model)
+        else:
+            raw=load_local(local_firmware,model) if local_firmware else download(
+                lambda done,total:progress('Downloading official firmware',done,total),model)
+            candidate,report=build(raw,self.inspection.key,codec,choice,assets=self.assets,progress=progress,
+                camera_profile=self.inspection.profile,model=model)
+            restore,restore_report=(candidate,report) if choice=='restore' else build(
+                raw,self.inspection.key,codec,'restore',assets=self.assets,progress=progress,
+                camera_profile=self.inspection.profile,model=model)
         root.parent.mkdir(parents=True,exist_ok=True)
         # Publish the complete folder only after both firmware files and all
         # instructions are saved. A failed save must not leave a plausible
         # update file in the user-selected destination.
         with tempfile.TemporaryDirectory(prefix='.'+root.name+'-',dir=root.parent) as staging:
             pending=Path(staging)
-            for name,data in ((filename,candidate),('stock-restore/'+filename,restore)):
+            saved=[]
+            for name,data,image,details in ((filename,candidate,candidate_image,report),
+                    ('stock-restore/'+filename,restore,restore_image,restore_report)):
                 path=pending/name;path.parent.mkdir(parents=True,exist_ok=True)
-                with path.open('xb') as stream:stream.write(data)
-                if sha(path.read_bytes())!=sha(data):raise ValueError('The saved firmware file failed verification')
-            manifest=dict(schema=1,time_utc=datetime.now(timezone.utc).isoformat(),
-                camera=self.inspection.report(),candidate=report,stock_restore=restore_report,
-                update_filename=filename,
-                temporary_flag_needed=self.inspection.rom_policy==1,
+                if cancel is not None and cancel.is_set():raise ValueError('Preparation paused. The verified backup is retained for reuse.')
+                selected=dict(details,output_format=output_format)
+                if output_format=='ahx':
+                    selected['component_UPD_sha256']=details['sha256']
+                    selected.update(write_ahx(path,image,progress))
+                else:
+                    with path.open('xb') as stream:stream.write(data)
+                    if sha(path.read_bytes())!=sha(data):raise ValueError('The saved firmware file failed verification')
+                saved.append(selected)
+            manifest=dict(schema=2,time_utc=datetime.now(timezone.utc).isoformat(),
+                camera=self.inspection.report(),candidate=saved[0],stock_restore=saved[1],
+                update_filename=filename,output_format=output_format,backup=backup_report,
+                temporary_flag_needed=output_format=='bin' and self.inspection.rom_policy==1,
+                stored_policy_change_needed=output_format=='upd' and self.inspection.rom_policy==1,
                 automatic_camera_flash=False,sd_card_written=False)
             (pending/'preparation.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')
-            (pending/'SHA256SUMS').write_text(report['sha256']+'  '+filename+'\n'+restore_report['sha256']+
+            (pending/'SHA256SUMS').write_text(saved[0]['sha256']+'  '+filename+'\n'+saved[1]['sha256']+
                 '  stock-restore/'+filename+'\n',encoding='utf-8')
             (pending/'NEXT-STEPS.txt').write_text(self.instructions(manifest),encoding='utf-8')
             if root.exists():raise FileExistsError('The destination folder appeared during preparation')
@@ -67,6 +112,15 @@ class Workflow:
 
     @staticmethod
     def instructions(manifest):
+        if manifest.get('output_format','bin')!='bin':
+            model=manifest['camera']['model'];format=manifest['output_format']
+            text=route_instructions(model,format,manifest.get('stored_policy_change_needed',False))
+            if manifest.get('stored_policy_change_needed'):
+                text=('Stored update policy is1. This unsigned UPD requires stored policy0 before it can run. '
+                    'A temporary USB flag will not survive switching off; install BIN or AHX first.\n\n'+text)
+            if manifest['candidate']['choice']=='restore':text=STOCK_RESTORE_RESET+'\n\n'+text
+            else:text+='\nStock restore is in stock-restore/. '+STOCK_RESTORE_RESET+'\n'
+            return text+'\nLimitations:\n'+''.join('- '+item+'\n' for item in manifest['candidate']['limitations'])
         filename=model_spec(manifest['camera']['model'])['filename']
         text=('1. Copy '+filename+' to the root of a camera-formatted SD card.\n'
             '2. Select Standard, switch the camera OFF, then insert the card.\n'
@@ -90,7 +144,7 @@ class Workflow:
     def verify_output(self):
         if self.inspection is None or self.output is None or self.manifest is None:
             raise ValueError('Prepare and save a verified firmware build first')
-        path=self.output/model_spec(self.inspection.model)['filename']
+        path=self.output/self.manifest['update_filename']
         if not path.is_file() or sha(path.read_bytes())!=self.manifest['candidate']['sha256']:
             raise ValueError('The prepared update file changed or is missing. Build it again.')
         return path
@@ -98,6 +152,8 @@ class Workflow:
     def enable(self,*,card_inserted_with_power_off,progress=lambda *_:None):
         self.enabled=False
         self.verify_output()
+        if self.manifest.get('output_format','bin')!='bin':
+            raise ValueError('Temporary USB enable is only used for the normal BIN update route')
         if not card_inserted_with_power_off:
             raise ValueError('Insert the prepared card with the camera switched off, then reconnect service USB')
         result=enable_update(self.inspection,self.transport_factory,progress)
