@@ -19,11 +19,11 @@ function Camera {
     $devices = @(Get-PnpDevice -PresentOnly | Where-Object {
         $_.InstanceId -match '^USB\\VID_04DA&PID_2370\\[^\\]+$'
     })
-    if ($devices.Count -ne 1) { throw 'Connect exactly one awake GM1, GM1S or GM5 in service mode, then retry Install WinUSB.' }
+    if ($devices.Count -ne 1) { throw 'Connect exactly one awake GM1, GM1S, GM5, GX9 or GX7MK3 in service mode, then retry Install WinUSB.' }
     $device = $devices[0]
     $model = Property $device 'DEVPKEY_Device_BusReportedDeviceDesc'
-    if ($model -notin @('DMC-GM1','DMC-GM1S','DMC-GM5')) {
-        throw ('The service device does not identify as a supported GM camera: ' + $model)
+    if ($model -notin @('DMC-GM1','DMC-GM1S','DMC-GM5','DC-GX9','DC-GX7MK3')) {
+        throw ('The service device does not identify as a supported Lumix camera: ' + $model)
     }
     return $device
 }

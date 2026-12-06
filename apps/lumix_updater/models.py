@@ -44,10 +44,30 @@ MODELS={
         key_sha='7b8f9b304ba29c6bd727be81440c3d6d0e26069a7e7f1092de43e4ff42c8eb70',
         advertised=0x0107)}
 
+GX9_MODELS=('DC-GX9','DC-GX7MK3')
+for _model in GX9_MODELS:
+    MODELS[_model]=dict(token='MC282',family='gx9',catalog_model='DC-GX9',
+        filename='GX9__V15.bin',playback_filename='GX7M3V15.bin' if _model=='DC-GX7MK3' else 'GX9__V15.bin',
+        bin_filenames=('GX9__V15.bin','GX7M3V15.bin'),
+        firmware_display='1.5',supports_language_unlock=False,supports_backup=False,
+        official_page=('https://av.jpn.support.panasonic.com/support/dsc/download/fts/dl/gx7mk3.html'
+            if _model=='DC-GX7MK3' else
+            'https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/fts/dl/gx9.html'),
+        official_url='https://av.jpn.support.panasonic.com/support/share2/eww/com/dsc/fts/zip/'+
+            ('GX7M3V15.zip' if _model=='DC-GX7MK3' else 'GX9__V15.zip'),
+        bin_sha='c08354c91d083d74b274c4884ab4f06d3f72e47ea289ea80c9685f2292f5b801',
+        zip_sha=('72f1906fe1bd5a0f045171a9b03d07b7dafcf912fae915743262bd0e14a81df0'
+            if _model=='DC-GX7MK3' else
+            '6e26fb0086a2be3f5e5c36e91fdec3794f50585dcecf618f8977312f0a367ee6'),
+        bin_size=102538240,zip_size=100196752,max_firmware_bytes=120*1024*1024,
+        profiles={0x0151:'gx9-v15'},policy_ram=0x83f18000,policy_ram_offset=0x1a,
+        key_page=0x84750000,key_offset=0x2c4,
+        key_sha='527bb069f7940900d77f3878a71e9c8bc9a4ac39145a505a4b6fda83c331ac9b')
+
 
 def model_spec(model,revision=None):
     try:spec=MODELS[model]
-    except (KeyError,TypeError):raise ValueError('Only the reviewed DMC-GM1, DMC-GM1S and DMC-GM5 profiles are supported') from None
+    except (KeyError,TypeError):raise ValueError('Only reviewed GM1, GM1S, GM5 and GX9/GX7MK3 profiles are supported') from None
     if revision is None:return spec
     if revision not in spec['profiles']:raise ValueError('The camera revision has no reviewed model profile')
     return dict(spec,**spec.get('profile_overrides',{}).get(revision,{}))

@@ -39,7 +39,7 @@ class App:
         self.tabs=ttk.Notebook(outer);self.tabs.pack(fill='both',expand=True)
         self.pages=[ttk.Frame(self.tabs,padding=18) for _ in range(3)]
         for page,label in zip(self.pages,('1  Camera','2  Firmware','3  Install')):self.tabs.add(page,text=label)
-        self.camera_text=tk.StringVar(value='Connect an awake GM1, GM1S or GM5 in service mode, then read its firmware.')
+        self.camera_text=tk.StringVar(value='Connect an awake GM1, GM1S, GM5, GX9 or GX7MK3 in service mode, then read its firmware.')
         page=self.pages[0]
         ttk.Label(page,text='Read the connected camera',font=('TkDefaultFont',13,'bold')).pack(anchor='w')
         ttk.Label(page,textvariable=self.camera_text,wraplength=670,justify='left').pack(anchor='w',pady=(12,18))
@@ -52,7 +52,7 @@ class App:
             self.driver_install_button.pack(side='left',padx=(10,0))
             self.driver_button=ttk.Button(row,text='Windows USB driver setup…',command=self.driver_help)
             self.driver_button.pack(side='left',padx=(10,0))
-        ttk.Label(page,text='Patching requires a recognized GM1/GM1S/GM5 firmware build. Unrecognized revisions can still use Data backup.',
+        ttk.Label(page,text='Patching requires a reviewed camera build. GX9/GX7MK3 supports firmware 1.5. Data backup is for GM cameras.',
             wraplength=660).pack(anchor='w',pady=(16,0))
         ttk.Separator(page).pack(fill='x',pady=16)
         ttk.Label(page,text='Data backup — entire 32 MiB',font=('TkDefaultFont',12,'bold')).pack(anchor='w')
@@ -75,17 +75,26 @@ class App:
             b=ttk.Radiobutton(page,text=item['label'],variable=self.choice,value=key);b.pack(anchor='w',pady=(13,0));self.choice_buttons.append(b)
             label=ttk.Label(page,text=item['description'],wraplength=620)
             label.pack(anchor='w',padx=23,pady=(2,0));self.choice_descriptions.append(label)
-        ttk.Separator(page).pack(fill='x',pady=18)
-        self.format=tk.StringVar(value='ahx');self.format_hint=tk.StringVar(value=FORMATS['ahx'][1])
+        self.delivery=tk.StringVar(value='plugin')
+        self.delivery_frame=ttk.Frame(page)
+        ttk.Label(self.delivery_frame,text='GX9 LUT delivery:').pack(side='left')
+        self.delivery_menu=ttk.Combobox(self.delivery_frame,state='readonly',width=34,
+            values=('Baked into firmware','SD plugin (recommended)'))
+        self.delivery_menu.current(1);self.delivery_menu.pack(side='left',padx=(8,0))
+        self.delivery_menu.bind('<<ComboboxSelected>>',lambda e:self.delivery.set(
+            'plugin' if self.delivery_menu.current()==1 else 'baked'))
+        self.delivery_anchor=ttk.Separator(page);self.delivery_anchor.pack(fill='x',pady=18)
+        self.format=tk.StringVar(value='upd');self.format_hint=tk.StringVar(value=FORMATS['upd'][1])
         row=ttk.Frame(page);row.pack(fill='x')
         ttk.Label(row,text='Output format:').pack(side='left')
         self.format_menu=ttk.Combobox(row,state='readonly',values=[FORMATS[k][0] for k in FORMATS],width=47)
-        self.format_menu.current(0);self.format_menu.pack(side='left',padx=(8,0))
+        self.format_menu.current(2);self.format_menu.pack(side='left',padx=(8,0))
         self.format_menu.bind('<<ComboboxSelected>>',self.format_changed)
         ttk.Label(page,textvariable=self.format_hint,wraplength=610).pack(anchor='w',pady=(6,12))
         self.source=tk.StringVar(value='backup');self.local=tk.StringVar();self.backup_source=tk.StringVar()
-        ttk.Radiobutton(page,text='Use a full backup of the connected camera (copy or resume if needed)',
-            variable=self.source,value='backup').pack(anchor='w')
+        self.backup_source_button=ttk.Radiobutton(page,text='Use a full GM backup (copy or resume if needed)',
+            variable=self.source,value='backup')
+        self.backup_source_button.pack(anchor='w')
         row=ttk.Frame(page);row.pack(fill='x',pady=(5,0))
         ttk.Entry(row,textvariable=self.backup_source).pack(side='left',fill='x',expand=True)
         ttk.Button(row,text='Backup folder…',command=self.choose_backup).pack(side='left',padx=(7,0))
@@ -198,7 +207,8 @@ class App:
                     self.status.set('Stopped: '+result)
                     if action=='prepare' and self.source.get()=='download':
                         self.source.set('local')
-                        result+='\n\nIf the download is unavailable, choose the official 1.1 BIN or ZIP for the detected model. Its hash must match.'
+                        version=model_spec(self.workflow.inspection.model).get('firmware_display','1.1')
+                        result+='\n\nIf the download is unavailable, choose the official '+version+' BIN or ZIP for the detected model. Its hash must match.'
                     if sys.platform=='win32' and getattr(error,'driver_setup_needed',False):self.driver_help(result)
                     else:messagebox.showerror('Could not complete this step',result,parent=self.root)
                 elif action=='driver':
@@ -212,14 +222,28 @@ class App:
                         self.choice_buttons[i].configure(text=self.catalog['choices'][key]['label'])
                         self.choice_descriptions[i].configure(text=self.catalog['choices'][key]['description'])
                     spec=model_spec(result['model']);official=spec.get('official_firmware_available',True)
-                    self.download_text.set('Download the official '+spec['token']+' 1.1 firmware' if official else
+                    gx9=spec.get('family')=='gx9'
+                    if gx9:
+                        self.delivery_frame.pack(before=self.delivery_anchor,fill='x',pady=(12,0))
+                        self.delivery.set('plugin');self.delivery_menu.current(1)
+                    else:
+                        self.delivery_frame.pack_forget();self.delivery.set('baked');self.delivery_menu.current(0)
+                    self.backup_source_button.configure(state='disabled' if gx9 else 'normal')
+                    self.backup_button.configure(state='disabled' if gx9 else 'normal')
+                    if gx9:
+                        if self.source.get()=='backup':self.source.set('download')
+                        if self.format.get()=='ahx':self.format_menu.current(2);self.format_changed()
+                    self.download_text.set('Download the official '+result['model']+' '+spec.get('firmware_display','1.1')+' firmware' if official else
                         'GM1S has no official update download; use a full backup')
                     for widget in (self.download_button,self.local_button,self.local_choose):
                         widget.configure(state='normal' if official else 'disabled')
                     if not official:self.source.set('backup')
+                    self.format_changed()
                     self.camera_text.set(result['model']+' — firmware '+result['firmware']+' (internal '+result['internal_revision']+')\n\n'+
-                        ('This camera already accepts custom updates. No temporary USB change is needed.' if enabled else
-                         'The update policy is stock. AHX needs no policy change; unsigned BIN/UPD require policy0.'))
+                        (('Current GX9 RAM policy: '+str(result['ram_policy'])+'. Modified updates use policy1. '
+                          'RAM inspection does not prove persistence over a power cycle.') if gx9 else
+                         ('This camera already accepts custom updates. No temporary USB change is needed.' if enabled else
+                          'The update policy is stock. AHX needs no policy change; unsigned BIN/UPD require policy0.')))
                     self.open_button.configure(state='disabled');self.enable_button.configure(state='disabled')
                     self.card.set(False);self.set_steps('Choose a patch and prepare the firmware files.');self.set_limitations([])
                     self.status.set('Camera firmware checked');self.tabs.select(1)
@@ -242,7 +266,7 @@ class App:
                         'Press Playback, then follow the update confirmation on the camera. Keep power stable until it finishes.\n\n'
                         'If the camera sleeps or restarts before installation, reconnect service USB and click Enable this update again. '
                         'The prepared firmware does not need to be rebuilt.\n\n'
-                        'After restart, verify the installed firmware.\n\n'+STOCK_RESTORE_RESET)
+                        'After restart, verify the installed firmware.\n\n'+('GX9 uses policy1; the USB change is live RAM state.' if model_spec(self.workflow.inspection.model).get('family')=='gx9' else STOCK_RESTORE_RESET))
                 self.bar.configure(value=0)
         except queue.Empty:pass
         self.root.after(80,self.poll)
@@ -262,6 +286,8 @@ class App:
         self.start('driver',install_winusb)
 
     def on_backup(self):
+        if self.workflow.inspection and model_spec(self.workflow.inspection.model).get('family')=='gx9':
+            messagebox.showinfo('GM data backup','The 32 MiB backup and AHX routes are for GM cameras.',parent=self.root);return
         if self.busy=='backup' or self.busy=='prepare' and self.source.get()=='backup':
             self.backup_cancel.set();self.backup_button.configure(state='disabled')
             self.status.set('Pausing after the current block is saved…');return
@@ -279,11 +305,18 @@ class App:
 
     def format_changed(self,event=None):
         key=list(FORMATS)[self.format_menu.current()];self.format.set(key);self.format_hint.set(FORMATS[key][1])
+        if self.workflow.inspection and model_spec(self.workflow.inspection.model).get('family')=='gx9':
+            if key=='ahx':key='upd';self.format_menu.current(2);self.format.set(key)
+            startup=('GX7MK3: hold Playback + AF/AE LOCK + UP while powering on.'
+                if self.workflow.inspection.model=='DC-GX7MK3' else 'Global GX9 startup buttons remain unconfirmed.')
+            self.format_hint.set('MC282.upd requires established policy1. '+startup if key=='upd' else
+                'GX9/GX7MK3: normal Playback update, using the detected model’s filename. Modified firmware requires live policy1; Enable this update is available after preparation.')
+            return
         if key=='ahx':self.source.set('backup')
 
     def source_changed(self):
         if self.source.get()!='backup' and self.format.get()=='ahx':
-            self.format_menu.current(1);self.format_changed()
+            self.format_menu.current(2);self.format_changed()
 
     def choose_file(self):
         path=filedialog.askopenfilename(parent=self.root,title='Official camera firmware',
@@ -300,11 +333,12 @@ class App:
         choice=self.choice.get();local=self.local.get() if self.source.get()=='local' else None
         backup=self.backup_source.get() if self.source.get()=='backup' else None
         output_format=self.format.get();self.backup_cancel.clear()
+        delivery=self.delivery.get() if choice=='luts' else 'baked'
         model=self.workflow.inspection.model
         destination=Path(parent)/(model_spec(model)['token']+'-'+choice+'-'+datetime.now().strftime('%Y%m%d-%H%M%S'))
         self.open_button.configure(state='disabled');self.enable_button.configure(state='disabled')
         self.start('prepare',lambda p:self.workflow.prepare(choice,destination,local_firmware=local,
-            backup_folder=backup,output_format=output_format,progress=p,cancel=self.backup_cancel))
+            backup_folder=backup,output_format=output_format,delivery=delivery,progress=p,cancel=self.backup_cancel))
 
     def on_enable(self):
         if not self.card.get():
@@ -321,7 +355,7 @@ class App:
 
     def connection_help(self):
         messagebox.showinfo('Connect service USB',
-            'Use an awake GM1, GM1S or GM5 in service mode. Close other camera applications, and reconnect the cable if it has slept.\n\n'
+            'Use an awake GM1, GM1S, GM5, GX9 or GX7MK3 in service mode. Close other camera applications, and reconnect the cable if it has slept.\n\n'
             'Windows: the camera service interface must use WinUSB. Install it for the exact camera entry (USB ID04DA:2370), then retry. '
             'Click Install WinUSB on the Camera tab for automatic installation through a separate helper. '
             'Windows USB driver setup provides the manual alternative. '

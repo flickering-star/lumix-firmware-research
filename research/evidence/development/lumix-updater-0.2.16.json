@@ -1,0 +1,48 @@
+{
+  "version": "0.2.16",
+  "Mac_archive": {
+    "path": "/Volumes/X9 Pro/lumix-firmware-research/private/lumix-updater-0.2.16-release-macos-2/Lumix-Firmware-Updater-darwin-arm64.zip",
+    "bytes": 19741334,
+    "sha256": "7ee516a37c6f4cbf8581f326c2e072b09f1db3aacc42986cd1c2e3b9e5cbc78e"
+  },
+  "Windows_archive": {
+    "path": "/Volumes/X9 Pro/lumix-firmware-research/private/lumix-updater-0.2.16-release-windows-2/Lumix-Firmware-Updater-win32-x86_64.zip",
+    "bytes": 21096624,
+    "sha256": "514ae84ce4a5e39b5111f4b11dc988646579ed6d8711c52591f51b8edb855d84"
+  },
+  "source_sha256": {
+    "backup.py": "4cca1d48e33dfc724b813181f6ebed90185f796f373554370aa106d462ac3826",
+    "models.py": "7663bbad7efc12c84f9c0e40fe6bbf3715f1ccd12a661e236d9db4dc99e9a9ef",
+    "firmware.py": "d7db551d226103b9d253fa9d62df976bc971d97b092c7c94d607b299d858358d",
+    "protocol.py": "588b850956ba06a73b02b76ab08e51a1a9ec0907304b9cdaf45f3c6a40f41d4e",
+    "download.py": "253965411459dc1b49452b49382b0e226ba9165e286b313d19b545f6de1f07a0",
+    "preservation.py": "08a65d95c8609e14b39ac2caa16442ccce9cf688441ca0bd2517b3de6ee13d66",
+    "__init__.py": "2194a70585cb3309f2f5fde8eea4c734af79d074b50b230deafdb7045b440ada",
+    "backup_firmware.py": "4b00928e750807a0bd1616b55f3e89aeaca2f7ce4b3501177026e95737b87da2",
+    "windows_driver.py": "a293b579f4287dc1ec428b555b0a09cf52f30b57280d11bd68e802a748fd7a09",
+    "about.py": "1f8f76d30479af9126fd1be625774fafb468e4af3c1d33acc554b488610fdc8d",
+    "backup_languages.py": "a1375c1fb83095753e2baa7ed24cfe17eca6d7d4a80f3165acd5fa9dd37b84f2",
+    "camera.py": "86697e5bc9bee5903f2e4a1dbc50b0643aa8474674d4052bcb18e6a75143f9ca",
+    "formats.py": "69213464dab2daff60aa3334e2fca7b26b494e141b0b3944f2a2122be031df0c",
+    "workflow.py": "f16db0284345de008027e9715c6e9bfac8c86bb8a9f5d2e7790d1d8e07a66462",
+    "codec.py": "a7173fbdb9d9ccc58ff19536f84460225f911fc5813384951e85264dd53309cf",
+    "scrolling.py": "65b2a061580334b469edcadf447d6748ba10000360f51bb71ec98dbf5f6d92aa",
+    "usb.py": "350b3c8ff81278a7ffab5902a14f40275764e6863b67334c2547079719ecfdf8",
+    "languages.py": "1e93ffdce007a0edf493599a1e9f37381a08bbf3905d46967a448220b8f9200e",
+    "gui.py": "647aa5e944e7927f18867b9a7b09e5325a37efca41e0dd1a87b1dd165d58a3e0",
+    "__main__.py": "9c38b37c0150e1b418a2ed052a232038c2c5fabe4de80cf33ab8f9497dcf2213",
+    "gx9.py": "f9eaac0b3bfe49c075e95874292b70192b827f84ffea99ca386f30015cf3bff7"
+  },
+  "patch_catalog_sha256": "3d3a65d1d24abdb18a6251f58d226c5c517b946c4e67c9e1ef8f3832940879e7",
+  "GM5_payload_identical_to_0_2_15": true,
+  "withheld_GM5_UI_target_restore_recognition_only": true,
+  "GX9_plugin_recommended_and_default": true,
+  "GX7MK3_UPD_combination": "Playback + AF/AE LOCK + UP while powering on",
+  "owner_tested_Mac_Windows_apps": true,
+  "GX9_on_Mac_camera_tested": false,
+  "app_generated_plugin_newly_flashed_by_owner": false,
+  "GX9_quick_menu_flicker_in_LCD_and_viewfinder": true,
+  "GX9_intermittent_activation_unresolved": true,
+  "unit_emulator_tests_run": false,
+  "camera_contacted": false
+}

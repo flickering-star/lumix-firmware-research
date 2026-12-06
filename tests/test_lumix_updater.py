@@ -38,7 +38,7 @@ class ProtocolTests(unittest.TestCase):
         raw=policy_packet(0,'DMC-GM1')
         self.assertEqual(struct.unpack_from('<IH',raw,4),(0x70903814,0))
         self.assertEqual(raw[-2],checksum(raw))
-        with self.assertRaises(ValueError):policy_packet(0,'DC-GX9')
+        with self.assertRaises(ValueError):policy_packet(0,'DC-G9')
 
     def test_gm1_factory_offsets_are_selected_only_for_its_exact_revision(self):
         official=model_spec('DMC-GM1',0x0110);factory=model_spec('DMC-GM1',0x0111)

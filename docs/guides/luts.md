@@ -25,9 +25,12 @@ The public GM app documents FAT32 import. Native camera exFAT recording does
 not establish custom-importer support: the latter has its own callback and
 request path. Experimental exFAT changes are not a confirmed repair.
 
-GX9 baked/plugin implementations remain under private app testing. Their LUT
-logic is shared; baked stores tables/tuning internally, while the plugin uses
-SD. There is no automatic migration between those stores.
+GX9 baked/plugin implementations share LUT logic. The SD plugin is recommended;
+baked stores tables/tuning internally, while the plugin uses SD. There is no
+automatic migration between those stores. Baked Quick Menu flicker and
+intermittent power-cycle activation remain unresolved. GM5 in updater 0.2.16
+keeps the unchanged 0.2.15 LUT payload; the newer GM5 UI candidate is withheld
+while its post-recording color reset is investigated.
 
 Live view, recording, post-shot preview, playback and menu previews may use
 different paths. Validate them separately; see [known issues](known-issues.md).

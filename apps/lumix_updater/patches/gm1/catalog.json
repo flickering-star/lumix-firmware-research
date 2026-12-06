@@ -44,7 +44,7 @@
     },
     "luts": {
       "label": "Experimental LUTs",
-      "description": "Ten saved LUT cells with cached Opacity control; includes language unlock and update access.",
+      "description": "Ten LUT cells with carousel redraw and Fn Photo Style rows; native aspect ratios.",
       "limitations": [
         "Original project code was written by a chatbot; the GM1 cache add-on is credited separately. Flashing Panasonic cameras is risky because independent processor-ROM recovery is unproven.",
         "Only the exact reviewed model/revision and compatible research patches are supported. Settings/body calibration are excluded.",
@@ -52,15 +52,16 @@
         "LUT import requires a FAT32 card. exFAT import is unavailable. Put compatible VLT/CUBE files with short ASCII names in the card root.",
         "LUTs are reduced to a 9 \u00d7 9 \u00d7 9 hardware table with 6-bit values. The update preserves existing saved LUT banks.",
         "GM1 Opacity uses the blend cache by ShawnMayer (https://github.com/ShawnMayer/gm1-lut-opacity-cache). The owner reports responsive controls with slight overhead versus fixed strength. Brief colored lines after Import or No LUT remain unresolved.",
-        "Native recording limits are preserved. The withdrawn limit-removal patch can corrupt video files beyond30 minutes; install a newly prepared update to restore native limits if it was previously used."
+        "Native recording limits are preserved. The withdrawn limit-removal patch can corrupt video files beyond30 minutes; install a newly prepared update to restore native limits if it was previously used.",
+        "Carousel page highlights and Fn Photo Style rows use native drawing APIs. These UI changes await this app build\u2019s camera test; 65:24 and experimental exFAT changes are excluded."
       ],
       "components": {
         "program": {
           "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
-          "target_sha256": "a2543e4171aa1afc22e375d8fdce13a45d0c29f3830cee5b6be763f7e106a5d9",
+          "target_sha256": "d79989f344b948098b7649075b28d9a38ab7aefac22a9fb15906011990494c00",
           "write_bytes": 8912896,
-          "file": "luts-program.lxdp",
-          "patch_sha256": "30982729e8d7a6e7870fed3185e699ce1ec78a41c9779c4da89f3aab8898901b"
+          "file": "ui-luts-program.lxdp",
+          "patch_sha256": "dfda1a8cad4f5909c83f9124628de5597a85b89a849a67fdba3a8411f7a41f61"
         },
         "guires": {
           "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
@@ -179,5 +180,63 @@
     "program": "d678b9a9a225e70f1b1144564cb5c15c01340b2877c80a47e76a256ee51b7ef3",
     "guires": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
     "program2": "3c6c9ddd4665f102f6d6e66631f1271120ba829deb1c88bc834d774f839b1ea8"
+  },
+  "recognized_installed_components": [
+    {
+      "program": {
+        "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+        "target_sha256": "a2543e4171aa1afc22e375d8fdce13a45d0c29f3830cee5b6be763f7e106a5d9",
+        "write_bytes": 8912896,
+        "file": "luts-program.lxdp",
+        "patch_sha256": "30982729e8d7a6e7870fed3185e699ce1ec78a41c9779c4da89f3aab8898901b"
+      },
+      "guires": {
+        "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "target_sha256": "60be5b5cff9c0f1f8f0bfc1be139c961fb00831500f3e767ea7f029315c35465",
+        "write_bytes": 11534336,
+        "file": "luts-guires.lxdp",
+        "patch_sha256": "95f68034409da9897f4a7daf4fa1098d5d56f34db86b9bd274a39ba86490e78c"
+      },
+      "program2": {
+        "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+        "target_sha256": "21b5cdae4fd4ee66892028a611f345a7eab985f56c4ac30f27cd39c643479cbc",
+        "write_bytes": 3538944,
+        "file": "luts-program2.lxdp",
+        "patch_sha256": "f547951db5cd2043e1b26d50341f104b27358833302fc7e72ba1b4ba335c3359"
+      }
+    }
+  ],
+  "UI_update": {
+    "carousel_source_sha256": "1e89f1f8ffd787e8951a32e48bd1872d9d971fb39feaccb87d176277fa3ed7bc",
+    "Fn_source_sha256": "af76af8c360ac776f0fbd6aa5f83755c12d49234cf88ab0ed4d5aae637fec66e",
+    "edits": [
+      {
+        "address": 1082302464,
+        "bytes": 512,
+        "role": "owned carousel redraw"
+      },
+      {
+        "address": 1081909828,
+        "bytes": 4,
+        "role": "main-screen callback DATA"
+      },
+      {
+        "address": 1081821184,
+        "bytes": 344,
+        "role": "Patch-owned Photo Style case calls original native grid and painters"
+      },
+      {
+        "address": 1078310812,
+        "bytes": 4,
+        "role": "Photo Style UI hash DATA entry only"
+      },
+      {
+        "address": 1081821952,
+        "bytes": 108,
+        "role": "Owned copy of seven native caption rows plus existing ten LUT names/icons"
+      }
+    ],
+    "new_filesystem_or_boot_changes": false,
+    "xpan_included": false
   }
 }

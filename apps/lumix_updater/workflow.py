@@ -30,11 +30,17 @@ class Workflow:
         return inspection.report()
 
     def prepare(self,choice,destination,*,local_firmware=None,backup_folder=None,
-                output_format='bin',progress=lambda *_:None,cancel=None):
+                output_format='upd',delivery=None,progress=lambda *_:None,cancel=None):
         if self.inspection is None:raise ValueError('Read the connected camera first')
         # Invalidate old readiness before any attempted replacement build.
         self.output=None;self.manifest=None;self.enabled=False
         model=self.inspection.model;spec=model_spec(model)
+        gx9=spec.get('family')=='gx9'
+        if delivery is None:delivery='plugin' if gx9 else 'baked'
+        if delivery not in ('baked','plugin') or delivery=='plugin' and not gx9:
+            raise ValueError('SD plugin delivery is available for GX9/GX7MK3 only')
+        if gx9 and (backup_folder is not None or output_format=='ahx'):
+            raise ValueError('GX9/GX7MK3 uses the reviewed official 1.5 input. Full backup and AHX output are supported for GM cameras only.')
         if output_format not in FORMATS:raise ValueError('Choose AHX, BIN or UPD')
         if backup_folder is not None and local_firmware is not None:
             raise ValueError('Choose one firmware source: a camera backup or an official file')
@@ -72,7 +78,7 @@ class Workflow:
             raw=load_local(local_firmware,model) if local_firmware else download(
                 lambda done,total:progress('Downloading official firmware',done,total),model)
             candidate,report=build(raw,self.inspection.key,codec,choice,assets=self.assets,progress=progress,
-                camera_profile=self.inspection.profile,model=model)
+                camera_profile=self.inspection.profile,model=model,delivery=delivery)
             restore,restore_report=(candidate,report) if choice=='restore' else build(
                 raw,self.inspection.key,codec,'restore',assets=self.assets,progress=progress,
                 camera_profile=self.inspection.profile,model=model)
@@ -95,15 +101,24 @@ class Workflow:
                     with path.open('xb') as stream:stream.write(data)
                     if sha(path.read_bytes())!=sha(data):raise ValueError('The saved firmware file failed verification')
                 saved.append(selected)
+            extras=[]
+            if report.get('extra_files'):
+                asset_root,_=catalog(self.assets,model=model)
+                for extra in report['extra_files']:
+                    if not gx9 or extra['file']!='GX9V15.PLG':raise ValueError('Unexpected firmware companion file')
+                    data=(asset_root/extra['file']).read_bytes()
+                    if sha(data)!=extra['sha256'] or len(data)!=extra['bytes']:
+                        raise ValueError('The model/version-bound GX9 plugin differs')
+                    (pending/extra['file']).write_bytes(data);extras.append(dict(extra))
             manifest=dict(schema=2,time_utc=datetime.now(timezone.utc).isoformat(),
                 camera=self.inspection.report(),candidate=saved[0],stock_restore=saved[1],
                 update_filename=filename,output_format=output_format,backup=backup_report,
-                temporary_flag_needed=output_format=='bin' and self.inspection.rom_policy==1,
-                stored_policy_change_needed=output_format=='upd' and self.inspection.rom_policy==1,
-                automatic_camera_flash=False,sd_card_written=False)
+                temporary_flag_needed=output_format=='bin' and self.inspection.ram_policy==(0 if gx9 else 1),
+                stored_policy_change_needed=output_format=='upd' and self.inspection.rom_policy==(0 if gx9 else 1),
+                automatic_camera_flash=False,sd_card_written=False,extra_files=extras)
             (pending/'preparation.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')
             (pending/'SHA256SUMS').write_text(saved[0]['sha256']+'  '+filename+'\n'+saved[1]['sha256']+
-                '  stock-restore/'+filename+'\n',encoding='utf-8')
+                '  stock-restore/'+filename+'\n'+''.join(x['sha256']+'  '+x['file']+'\n' for x in extras),encoding='utf-8')
             (pending/'NEXT-STEPS.txt').write_text(self.instructions(manifest),encoding='utf-8')
             if root.exists():raise FileExistsError('The destination folder appeared during preparation')
             os.rename(pending,root)
@@ -112,6 +127,19 @@ class Workflow:
 
     @staticmethod
     def instructions(manifest):
+        if model_spec(manifest['camera']['model']).get('family')=='gx9':
+            text=route_instructions(manifest['camera']['model'],manifest['output_format'],
+                manifest.get('temporary_flag_needed') or manifest.get('stored_policy_change_needed'))
+            if manifest.get('stored_policy_change_needed'):
+                text+='The current GX9 policy is0. Prepare/install BIN with Enable this update before relying on startup UPD.\n'
+            text+='\nThe separate stock-restore folder contains the original official 1.5 payload.\n'
+            if manifest['candidate'].get('delivery')=='plugin':
+                text+=('\nCopy GX9V15.PLG to the SD root together with the selected loader update. After installation, '
+                    'leave GX9V15.PLG on SD for startup loading. The plugin stores its library, opacity and tuning '
+                    'on SD only. Without that plugin file the loader follows standard startup.\n')
+            elif manifest['candidate']['choice']=='luts':
+                text+='\nBaked LUTs store their library and tuning internally; no SD plugin is required.\n'
+            return text+'\nLimitations:\n'+''.join('- '+x+'\n' for x in manifest['candidate']['limitations'])
         if manifest.get('output_format','bin')!='bin':
             model=manifest['camera']['model'];format=manifest['output_format']
             text=route_instructions(model,format,manifest.get('stored_policy_change_needed',False))

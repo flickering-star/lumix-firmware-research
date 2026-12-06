@@ -7,7 +7,7 @@ import struct
 
 from .protocol import Service
 from .usb import Transport
-from .models import MODELS,model_spec
+from .models import MODELS,model_spec,GX9_MODELS
 
 MODEL='DMC-GM5'
 POLICY_ROM,POLICY_RAM,MODE=0x406B1800,0x70A68400,0x702FF800
@@ -61,6 +61,9 @@ def profile_guards(model):
 
 
 def profile_pages(model):
+    if model in GX9_MODELS:
+        from .gx9 import READ_PAGES
+        return READ_PAGES
     spec=model_spec(model)
     rom_pages=frozenset(next(iter(profile_guards(model).values())))
     return rom_pages|{spec['policy_ram'],spec['mode']}
@@ -102,7 +105,7 @@ class Inspection:
     version_fields:tuple[int,int]|None=None
 
     @property
-    def modified_updates_enabled(self):return self.rom_policy==0
+    def modified_updates_enabled(self):return self.rom_policy==(1 if self.model in GX9_MODELS else 0)
 
     @property
     def revision_words(self):return self.version_fields or (self.version,self.version)
@@ -124,6 +127,9 @@ class Inspection:
 
 def inspect_service(service,identity,progress=lambda *_:None):
     model=identity.get('model')
+    if model in GX9_MODELS:
+        from .gx9 import inspect_service as inspect_gx9
+        return inspect_gx9(service,identity,progress)
     if model not in MODELS:raise CameraError('Only the reviewed GM1, GM1S and GM5 profiles are supported')
     spec=model_spec(model)
     versions=profile_guards(model);allowed=profile_pages(model)
@@ -182,6 +188,9 @@ def inspect_camera(transport_factory=None,progress=lambda *_:None):
 
 def enable_update(previous,transport_factory=None,progress=lambda *_:None):
     """Repeat the exact reviewed-build check before the one fixed RAM write."""
+    if previous.model in GX9_MODELS:
+        from .gx9 import enable_update as enable_gx9
+        return enable_gx9(previous,transport_factory or updater_transport,progress)
     with (transport_factory or updater_transport)() as transport:
         if transport.identity.get('model')!=previous.model:
             raise CameraError('The connected camera model changed after preparation. Read it again.')

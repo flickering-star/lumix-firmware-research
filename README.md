@@ -16,7 +16,7 @@ reported corrupt. Use firmware with native recording limits.
 
 | I want to… | Read |
 | --- | --- |
-| Use the desktop updater | [App guide](docs/guides/desktop-app.md) · [Public 0.2.15 release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.15) |
+| Use the desktop updater | [App guide](docs/guides/desktop-app.md) · [Public 0.2.16 release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.16) |
 | Back up or recover a GM camera | [Backup and recovery](docs/guides/backup-recovery.md) |
 | Understand BIN, UPD and AHX | [Update formats](docs/guides/update-formats.md) · [AHX contract](docs/reference/firmware/ahx.md) |
 | Check model compatibility | [Model index](docs/models/README.md) |
@@ -28,9 +28,9 @@ reported corrupt. Use firmware with native recording limits.
 
 | Area | Established | Remaining limits |
 | --- | --- | --- |
-| GM1 / GM1S / GM5 | Public updater 0.2.15; ten-cell LUTs; reviewed model/build profiles | Exact profile required; [known issues](docs/guides/known-issues.md) |
+| GM1 / GM1S / GM5 | Updater 0.2.16; ten-cell LUTs; GM5 uses the previous released payload | Exact profile required; [known issues](docs/guides/known-issues.md) |
 | GM recovery | GM1S AHX installation, GM5 same-body AHX recovery, GM1 startup UPD installation | Existing startup/card/updater code must survive; no independent ROM recovery |
-| GX9 / Japanese GX7MK3 | Decoding, authentication/policy research; baked/plugin LUT candidates | New app builds remain under private testing; startup UPD chord unconfirmed |
+| GX9 / Japanese GX7MK3 | Updater 0.2.16; plugin recommended; GX7MK3 startup UPD confirmed | Quick Menu flicker and intermittent activation; global GX9 chord unconfirmed |
 | USB | Routing for 481 active model/command entries, command fields, reviewed C | Complete asynchronous behavior and physical completion remain incomplete |
 | 65:24 / Dual I.S. 2 | Experimental code and interface research | No completed 65:24 release or validated Dual I.S. 2 upgrade |
 | Emulation | Bounded CPU, RTOS, flash and rendering experiments | No complete camera or LCD emulation |

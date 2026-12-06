@@ -49,8 +49,9 @@ retains its tested DLL hash check and creates an artifact, not a release.
 
 The builder normally runs its frozen-app checks. `--skip-checks` is available
 for an explicitly requested packaging-only build. Neither choice establishes
-that a camera update works. Keep new app releases held until the owner tests
-the exact archives.
+that a camera update works. The 0.2.16 app release uses the owner-tested candidates with the
+previous GM5 LUT target and a recommended plugin default. Future payload
+changes still need camera testing.
 
 ## Existing checks
 

@@ -29,4 +29,4 @@ HKR,,DeviceInterfaceGUIDs,0x10000,"{4EE722DE-E378-44C9-B03F-FFBA060C8F48}"
 
 [Strings]
 Provider="Lumix Firmware Updater"
-Camera="Lumix GM service interface (WinUSB)"
+Camera="Lumix service interface (WinUSB)"

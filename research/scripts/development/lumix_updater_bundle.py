@@ -22,12 +22,30 @@ def run(args,log,*,env=None):
         subprocess.run([str(arg) for arg in args],check=True,stdout=stream,stderr=subprocess.STDOUT,env=env)
 
 
+def prepare_tkinter():
+    import tkinter
+    # Relocated python.org installations retain their original Tcl search path.
+    # Point the build hooks at the matching scripts shipped with this Python.
+    for variable,name,version,marker in (
+            ('TCL_LIBRARY','tcl',tkinter.TclVersion,'init.tcl'),
+            ('TK_LIBRARY','tk',tkinter.TkVersion,'tk.tcl')):
+        data=Path(sys.base_prefix)/'lib'/(name+str(version))
+        if variable not in os.environ and (data/marker).is_file():
+            os.environ[variable]=str(data)
+    try:
+        tkinter.Tcl()
+    except tkinter.TclError as error:
+        raise ValueError('Tcl/Tk cannot initialize; refusing to build an app without its GUI. '
+                         'Set TCL_LIBRARY and TK_LIBRARY to this Python installation\'s '
+                         'matching Tcl/Tk data directories.') from error
+
+
 def bundle(output,assets,*,architecture=None,cc=None,skip_checks=False,usb_library=None):
     if sys.platform not in ('darwin','win32'):
         raise ValueError('Build the Mac app on macOS or the Windows app on Windows')
     if sys.version_info<(3,11):raise ValueError('Use a supported Python 3.11 or newer build environment')
     import certifi
-    import tkinter
+    prepare_tkinter()
     import PyInstaller
     assets=assets.resolve();_,manifest=catalog(assets)
     allowed_files,profiles=catalog_assets(assets)
@@ -83,7 +101,8 @@ def bundle(output,assets,*,architecture=None,cc=None,skip_checks=False,usb_libra
         report=output/'bundle-selftest.json'
         # Tests must work without the private build interpreter or its library paths.
         clean_env={key:value for key,value in os.environ.items() if key not in
-            ('PYTHONHOME','PYTHONPATH','DYLD_FRAMEWORK_PATH','DYLD_LIBRARY_PATH','SSL_CERT_FILE','SSL_CERT_DIR')}
+            ('PYTHONHOME','PYTHONPATH','DYLD_FRAMEWORK_PATH','DYLD_LIBRARY_PATH',
+             'TCL_LIBRARY','TK_LIBRARY','TCLLIBPATH','SSL_CERT_FILE','SSL_CERT_DIR')}
         run([executable,'--self-test-report',report],log,env=clean_env)
         checked=json.loads(report.read_text())
         if (not checked['codec_selftest'] or not checked['usb_library_loaded']

@@ -10,7 +10,8 @@ from pathlib import Path
 import sys
 
 from .camera import updater_transport
-from .models import MODELS
+from .models import MODELS as ALL_MODELS
+MODELS={m:s for m,s in ALL_MODELS.items() if m.startswith('DMC-GM')}
 from .protocol import Service
 from .protocol import read_reply
 

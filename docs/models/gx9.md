@@ -1,9 +1,11 @@
 # GX9 / Japanese GX7MK3
 
-The new app candidates target firmware 1.5 only. Japanese GX7MK3 and global GX9
+The app targets firmware 1.5 only. Japanese GX7MK3 and global GX9
 use the same retained 1.5 payload, with different normal Playback filenames:
 `GX7M3V15.bin` and `GX9__V15.bin`. Both startup paths use `MC282.upd`.
-The physical startup-UPD combination remains unconfirmed.
+Japanese GX7MK3 startup UPD is owner-confirmed with Playback +
+AF/AE LOCK + UP while powering on. Global GX9 activation remains
+independently unconfirmed.
 
 ## Update policy and components
 
@@ -25,8 +27,9 @@ imaging control are not simply a Linux application. The recovered Linux device
 tree exposes CPU3 and a 47 MiB region; that does not identify every RTOS task/core.
 
 Baked and SD-plugin LUT candidates share an implementation and differ in
-storage policy. Their new desktop app builds remain private pending testing;
-public app 0.2.15 does not support GX9. No full camera/LCD emulator or validated
+storage policy. Updater 0.2.16 includes both; the SD plugin is recommended. Baked Quick Menu
+switching can flicker on LCD and viewfinder for imported and stock styles, and both deliveries can
+intermittently fail to activate after a power cycle. No full camera/LCD emulator or validated
 Dual I.S. 2 upgrade is available.
 
 [Formats](../guides/update-formats.md) · [USB](../guides/usb-protocol.md) ·

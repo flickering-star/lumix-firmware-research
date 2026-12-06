@@ -71,13 +71,13 @@
     },
     "luts": {
       "label": "Experimental LUTs - ten cells",
-      "description": "Ten LUT cells with independent opacity, internal storage and update access.",
+      "description": "Ten LUT cells with carousel redraw and Fn Photo Style rows; native aspect ratios.",
       "components": {
         "program": {
           "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
-          "target_sha256": "b3fccad779a98fcee66f73e75d30ab2ad1157f126f8313d2a29ef6b13bb6991a",
-          "file": "luts-pool10-program.lxdp",
-          "patch_sha256": "c60946dc12846d14c312cac9f830918be150d42e4f22d9b91d488edd57f869b3",
+          "target_sha256": "694920a2c55f0d5d559bb0e3b0136bb3e3396581ed2b215083d05d031d950c65",
+          "file": "ui-luts-program.lxdp",
+          "patch_sha256": "01c05ea7fd9997b585af5bebdb06fcb7c1f950864cad6e2d2e24d4b23a9fe810",
           "write_bytes": 7995392
         },
         "guires": {
@@ -98,7 +98,8 @@
       "limitations": [
         "Owner-tested on GM1S using macOS AHX and Windows UPD, including WinUSB setup. The LUT backing uses a native pool10 child; exhaustive recording-mode and long-duration testing is not claimed.",
         "Built from a verified full backup of the connected GM1S, not an official update download.",
-        "No language unlock is applied to GM1S. Full AHX writes this body\u2019s boot/calibration bytes; BIN/UPD omit the data tail."
+        "No language unlock is applied to GM1S. Full AHX writes this body\u2019s boot/calibration bytes; BIN/UPD omit the data tail.",
+        "Carousel page highlights and Fn Photo Style rows use native drawing APIs. These UI changes await this app build\u2019s camera test; 65:24 and experimental exFAT changes are excluded."
       ]
     }
   },
@@ -155,6 +156,29 @@
         "patch_sha256": "ec97c0243bc30242e70781a60b552fbc6dd407cf0eb54af4db3d6c807a221b87",
         "write_bytes": 3538944
       }
+    },
+    {
+      "program": {
+        "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+        "target_sha256": "b3fccad779a98fcee66f73e75d30ab2ad1157f126f8313d2a29ef6b13bb6991a",
+        "file": "luts-pool10-program.lxdp",
+        "patch_sha256": "c60946dc12846d14c312cac9f830918be150d42e4f22d9b91d488edd57f869b3",
+        "write_bytes": 7995392
+      },
+      "guires": {
+        "source_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+        "target_sha256": "120605be1c0264dc93e81bfb31b8561da1d931212643f1cb4fd493f2f6890f10",
+        "file": "luts-guires.lxdp",
+        "patch_sha256": "bff0baf6be837410929392419ff5bbfeadc50a2f34bcc32110d60893dd4d1a55",
+        "write_bytes": 12582912
+      },
+      "program2": {
+        "source_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+        "target_sha256": "e58bc51a54de8cf43b04fa76c4aa5bbaf70732ef39a1dc92ac8c8883bef98791",
+        "file": "luts-program2.lxdp",
+        "patch_sha256": "ec97c0243bc30242e70781a60b552fbc6dd407cf0eb54af4db3d6c807a221b87",
+        "write_bytes": 3538944
+      }
     }
   ],
   "library_fix_changed_bytes": 59,
@@ -169,5 +193,33 @@
   ],
   "failed_general_manager_backing_removed": true,
   "current_pool10_camera_verified": true,
-  "owner_test_receipt": "evidence/owner-feedback-2026-11-29.json"
+  "owner_test_receipt": "evidence/owner-feedback-2026-11-29.json",
+  "UI_update": {
+    "carousel_source_sha256": "373b71117f3c05410fbbed0fe62c54a9662217f3c6e956c7843032c7e965ff21",
+    "Fn_source_sha256": "7ca1edfb93955adcb4424efeb2fdeaaa736c303d8a41639ef188325362f26175",
+    "edits": [
+      {
+        "address": 1081735680,
+        "bytes": 512,
+        "role": "owned carousel redraw"
+      },
+      {
+        "address": 1081279152,
+        "bytes": 4,
+        "role": "main-screen callback DATA"
+      },
+      {
+        "address": 1081468928,
+        "bytes": 347,
+        "role": "Patch-owned Photo Style case calls original native grid and painters"
+      },
+      {
+        "address": 1078891792,
+        "bytes": 4,
+        "role": "Photo Style UI hash DATA entry only"
+      }
+    ],
+    "new_filesystem_or_boot_changes": false,
+    "xpan_included": false
+  }
 }

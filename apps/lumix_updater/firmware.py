@@ -110,7 +110,7 @@ def catalog(root=None,*,model='DMC-GM5'):
         raw=(root/'catalog.json').read_bytes()
         if expected is None or sha(raw)!=expected:raise ValueError('The model-specific catalog hash differs')
         value=json.loads(raw)
-    if value.get('schema')!=1 or value.get('model')!=model or set(value['choices'])!={'stable','luts','restore'}:
+    if value.get('schema')!=1 or value.get('model')!=model_spec(model).get('catalog_model',model) or set(value['choices'])!={'stable','luts','restore'}:
         raise ValueError('Unsupported bundled patch catalog')
     return root,value
 
@@ -120,7 +120,7 @@ def catalog_assets(root=None):
     root=Path(root) if root else Path(__file__).parent/'patches'
     main=json.loads((root/'catalog.json').read_text(encoding='utf-8'))
     models=main.get('models',{main.get('model'):'.'})
-    if not models or any(m not in ('DMC-GM1','DMC-GM1S','DMC-GM5') for m in models):
+    if not models or any(m not in ('DMC-GM1','DMC-GM1S','DMC-GM5','DC-GX9','DC-GX7MK3') for m in models):
         raise ValueError('Unexpected model inventory in the patch catalog')
     expected={'catalog.json':sha((root/'catalog.json').read_bytes())};profiles={}
     for model in models:
@@ -129,6 +129,14 @@ def catalog_assets(root=None):
         expected[str(prefix/'catalog.json')]=sha((directory/'catalog.json').read_bytes())
         profiles[model]=manifest['supported_camera_profiles']
         component_sets=[choice['components'] for choice in manifest['choices'].values()]
+        for choice in manifest['choices'].values():
+            for variant in choice.get('deliveries',{}).values():
+                component_sets.append(variant['components'])
+                for extra in variant.get('extra_files',[]):
+                    name=extra['file']
+                    if name!='GX9V15.PLG' or sha((directory/name).read_bytes())!=extra['sha256']:
+                        raise ValueError('Bundled GX9 plugin differs')
+                    expected[str(prefix/name)]=extra['sha256']
         component_sets.extend(manifest.get('restore_components_by_profile',{}).values())
         component_sets.extend(manifest.get('recognized_installed_components',[]))
         for components in component_sets:
@@ -144,7 +152,12 @@ def catalog_assets(root=None):
 
 
 def build(raw, key, codec, choice, *, assets=None, progress=lambda *_:None,camera_profile='gm5-factory-0111',
-          model='DMC-GM5'):
+          model='DMC-GM5',delivery='baked'):
+    if model_spec(model).get('family')=='gx9':
+        from .gx9 import build as build_gx9
+        return build_gx9(raw,key,codec,choice,assets=assets,progress=progress,
+            camera_profile=camera_profile,model=model,delivery=delivery)
+    if delivery!='baked':raise ValueError('SD plugin delivery is available for GX9/GX7MK3 only')
     spec=model_spec(model);destinations=spec['destinations']
     raw=checked_firmware(raw,model)
     root,manifest=catalog(assets,model=model)

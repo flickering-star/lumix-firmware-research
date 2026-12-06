@@ -1,9 +1,9 @@
 # Desktop updater source
 
-The public app is [0.2.15](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.15),
-for reviewed GM1, GM1S and GM5 layouts. Read the [app guide](../docs/guides/desktop-app.md)
-for compatibility, backup, driver and installation instructions. New GX9/GX7MK3
-app builds remain private until testing is complete.
+The public app is [0.2.16](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.16),
+for reviewed GM1, GM1S, GM5 and GX9/GX7MK3 layouts. Read the [app guide](../docs/guides/desktop-app.md)
+for compatibility, backup, driver and installation instructions. GX9 firmware 1.5 offers an SD plugin (recommended) and baked LUTs. GM5 keeps
+the unchanged previous released LUT target while the newer build is repaired.
 
 **AI slop warning:** all original project code was written by a chatbot.
 Flashing can leave a camera unusable. Keep a complete same-body backup before

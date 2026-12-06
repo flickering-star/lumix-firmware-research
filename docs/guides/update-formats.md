@@ -31,8 +31,9 @@ select a calibration-preserving writer mode.
 
 The established GM startup combination is **Playback + Q.Menu/Delete/Return +
 UP held while powering on**. GM1 UPD installation, GM1S AHX installation and
-GM5 AHX recovery have physical owner reports. GX9's startup-UPD combination
-remains unconfirmed; do not substitute the GM combination.
+GM5 AHX recovery have physical owner reports. Japanese GX7MK3 startup UPD is
+also owner-confirmed: **Playback + AF/AE LOCK + UP while powering on**
+(the service-mode chord uses RIGHT). Global GX9 startup buttons remain independently unconfirmed.
 
 See the [AHX contract](../reference/firmware/ahx.md) for exact record, entry and
 writer rules.

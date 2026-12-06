@@ -5846,8 +5846,9 @@
     {
       "legacy": "tools/lumix_updater_bundle.py",
       "path": "research/scripts/development/lumix_updater_bundle.py",
-      "sha256": "77b86c1892ab397e3b8894ed737e2b8d52a3d032b2fff54d1fa150c41f0cace9",
-      "mode": "100644"
+      "sha256": "423a82069b3a02ea751a3981a1c4ea86c2e429ac38d0d77b7a5a244139b291fb",
+      "mode": "100644",
+      "legacy_sha256": "77b86c1892ab397e3b8894ed737e2b8d52a3d032b2fff54d1fa150c41f0cace9"
     },
     {
       "legacy": "tools/lumix_updater_gm1s_assets.py",
@@ -6275,6 +6276,589 @@
       "legacy": "tools/tz30_control_verify.py",
       "path": "research/scripts/usb/tz30_control_verify.py",
       "sha256": "280f0921339dcad56d882dab3933064ca4c4dde63f46aac14de2c778f9dc1a8a",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_bind.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_bind.c",
+      "sha256": "6ec1625c84fa338841d6c3b9176be4744c0b38b562b8745f2ce03a779d3a6a53",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_bind.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_bind.h",
+      "sha256": "a6daa32bb7692e33fc3c7810a6b915e31c10ca1f38e53b1525cfecc8e3c38f2d",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_calls.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_calls.h",
+      "sha256": "627e7d8fbc86ef6e56a9dddeb2b72e976baf7e15e6139cc0d9ed2cd5b7146e6c",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_core.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_core.c",
+      "sha256": "8815b0d2c2693e18a1c33ec5d79cc5514f4843775298259052a6d2a21f931149",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_core.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_core.h",
+      "sha256": "617b988e2777b828d78cfd8f3b3e11ead555e7e9636da94bf2a741475a65cfe8",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_directory.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_directory.c",
+      "sha256": "44198e9f18f191a0f2b24081ef038a64c78ae1cefed68306014cf2ace46bedd0",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_directory.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_directory.h",
+      "sha256": "21dd37e8ad8629829d96fcec22b143d8c3e158581644bd81a07cef744f06c9ac",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_firmware_entry.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_firmware_entry.c",
+      "sha256": "174dec11d8361e004c15641994b0a1e5a593d1466bae3922b29cb19ddfad9dd9",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_icons.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_icons.c",
+      "sha256": "910d05f8a4b16a2296350502aa010ca22bea9bf3b253d26a4cd26958c7573960",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_image_lease.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_image_lease.c",
+      "sha256": "42801300fa6e29161a51767756ab844f34e874197b7ec84ff22613a071b3c0fd",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_image_lease.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_image_lease.h",
+      "sha256": "ea65584f663f15d3610534c9b359224d489f751d087b972df6464fe63427ac06",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_import.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_import.c",
+      "sha256": "4444c3bc432aa22ccad195883225cab22b72e50585a785f7780e8c34b69bdf44",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_import.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_import.h",
+      "sha256": "97295af397c76f0ba1725f9c32e07add0832baebf48d9047e7128e693e075e76",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_install.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_install.c",
+      "sha256": "56a9a397c283e6e7afea32a753705fc8b3f423f504237f7ace4029718ffa16db",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_install_sd.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_install_sd.c",
+      "sha256": "538112966932192dbd7714e72298089894d59fff06a2c9280cf923f3219e9ad5",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_internal.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_internal.c",
+      "sha256": "13d39b8a68d3aacef8d6093d3e702726e58f867bcce7603878794e8ffd60a212",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_layout.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_layout.h",
+      "sha256": "28e2432b7221884e7b35139c94565ab7610f1131e9875853b615f1c8d1ccb08f",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_library.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_library.c",
+      "sha256": "d3aa23f2baea0c50433a2b9b710873100db30ad1f704f05c1595750be0321306",
+      "mode": "100644",
+      "legacy_sha256": "38a370e82ec7c58a9b86bf52835f68d67da4e4a6917070d7cd43a7897c06aa82"
+    },
+    {
+      "legacy": "research/gx9_lut_library.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_library.h",
+      "sha256": "d260fbae0704710f6f2950606768ba8b927c81dec46fdb549c4df13af93c7fe7",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_library_controller.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_library_controller.c",
+      "sha256": "88d89d41001e0454220abd5d070215a051a502e7b1eb007d9a90e9aa31917333",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_library_controller.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_library_controller.h",
+      "sha256": "4b2e6f82e9626c1bd22398ea1291dd82e0bbc3bea50f85c79cb59872c9ee9df9",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_library_entries.S",
+      "path": "research/code/patches/gx9-luts/gx9_lut_library_entries.S",
+      "sha256": "8e5d22b4e086e3197e87eedef04b8b4bfea17e17640ad6bd43dc6e4ba6077a66",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_library_text.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_library_text.c",
+      "sha256": "820220023f9ee840cc8c4bbdecde188083250943fccf52fe9f76faa981f3c1de",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_library_touch.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_library_touch.c",
+      "sha256": "b85992fe29f561fff707b63c33e2a715422d3e0c2f24c05d8a5ae1750464c8f6",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_library_touch.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_library_touch.h",
+      "sha256": "0716302a41b985515c0eab15538c3cd24ec530b63817b3f88849517254a37f9a",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_library_worker.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_library_worker.c",
+      "sha256": "f173702ba9db5fc651e0f1934424685c9dc27202a0bdc14079b7c6cd2eabe584",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_library_worker.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_library_worker.h",
+      "sha256": "fb937bbe58da386c3a8f40a34ee921f3c2de1a5263e4d2e0500e8a10abd713fb",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_persistence.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_persistence.c",
+      "sha256": "8edfbb437ab04c81dd31931037f639a7bb7885d797cb87924279e8bad1cfd727",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_persistence.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_persistence.h",
+      "sha256": "5eb9a615a48174669003f98d735ca5cad902c54b9a69ffaa1178623b99752988",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_preset_entries.S",
+      "path": "research/code/patches/gx9-luts/gx9_lut_preset_entries.S",
+      "sha256": "26a78b8c2eff532187bcbd072f4914fa1e8c555dd044f11ce9818276592e545e",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_render.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_render.c",
+      "sha256": "4522f793ae09948f6322b01457028e1e5da1c95a55fa664519688fc0067c9462",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_render.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_render.h",
+      "sha256": "5a43b1d9ea5f698180c4a1657054680e98ee08e56bc25cb3099267006ed94ebb",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_render_entries.S",
+      "path": "research/code/patches/gx9-luts/gx9_lut_render_entries.S",
+      "sha256": "9307f1cc31a999843cfedf8051d0763c224bb5d41986f376349d0bd7eafeb2d7",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_runtime.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_runtime.c",
+      "sha256": "d97f51d2c489af760ac6441f640c7e90723f92d228069ed745cb60e41cf65b33",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_sd.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_sd.h",
+      "sha256": "1357c32d07adb5b3f26f58629fc41a445925e3bab12e18eba6c60b75aa0b65de",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_sd_read.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_sd_read.c",
+      "sha256": "d54527f05c6661afb0be7d56e850fcfbf9cdd870f7d22a1c7caedad853634bc0",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_sd_write.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_sd_write.c",
+      "sha256": "9ae1045d16bf631582d9fe745586274df8015df9b021876c7f8ea82d2706546c",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_settings.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_settings.c",
+      "sha256": "395d8816e9cc2f5f5d667c293d1052ea863e1b5c1b8fab02ae24097668ff80fa",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_settings.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_settings.h",
+      "sha256": "7d8b924e76ddbb10f0b080ba765989cf24cf491754529721d5fc723abfb8272d",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_setup.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_setup.c",
+      "sha256": "839e587b343b2008f0e8be3585881192d57d116fc6ae6e1d9b747b462b6df285",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_setup.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_setup.h",
+      "sha256": "184f425585a5a46b3ce6ce62ccc6e442e62117b0ca2b816e1c050c0a127dde79",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_setup_entries.S",
+      "path": "research/code/patches/gx9-luts/gx9_lut_setup_entries.S",
+      "sha256": "475cfa3415fcc4fda12aff1d0b8dc7391e3a8e656b3af02dba8d79245b5584da",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_snapshot.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_snapshot.c",
+      "sha256": "c11c20894524356b97f78da7bd563025b4b07b1f183ff9918d63049ec466697a",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_snapshot.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_snapshot.h",
+      "sha256": "2e56ce4117fbbe76e5b17cfc9c93b4f26dd079439e668d2b4d169221f90252a9",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_start.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_start.c",
+      "sha256": "29b59f65a133f9eaf5cc5a7c3c32e2add088c635b70c2e7f5aa66f552a7168e9",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_style_entries.S",
+      "path": "research/code/patches/gx9-luts/gx9_lut_style_entries.S",
+      "sha256": "81498baa6c80080fbd17bb2780b7f282264528f139c694db678927586999f467",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_style_session.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_style_session.c",
+      "sha256": "025b3995648eef73db9a2caf961f23a554361afff5203991160e1a409207875d",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_style_session.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_style_session.h",
+      "sha256": "55b8cf9e903702a009dc2a23582978cd855f9a0e39c057eb9d62c7025834a3e3",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_text_convert.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_text_convert.c",
+      "sha256": "720a0f3d7cb3430d781e93177bcd50e45063e7e6ccb5a928b40ae95ecc6dbee5",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_text_convert.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_text_convert.h",
+      "sha256": "49f929e34a3ab4094e0358afa83739ebcf958367060c2c71c33a5067bd7c7472",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_text_decimal.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_text_decimal.c",
+      "sha256": "8623c1b024a32741ef62f4f585d429fc262d656b0b7afc098c77129056502ad6",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_text_parser.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_text_parser.c",
+      "sha256": "88e15a8ce76a4d999f65952fe2299334bab47ffa1a5c089a4746e97a375938e6",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_text_parser.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_text_parser.h",
+      "sha256": "da95d7a8af0c61220d5b335089518f85345664c762121b9e22e4f33300290ef7",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_ui.c",
+      "path": "research/code/patches/gx9-luts/gx9_lut_ui.c",
+      "sha256": "5b9950908c1c0ee49beab41dbd9f4716ae7414fd3dd9733f24ecc0d6159b1d68",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_lut_ui.h",
+      "path": "research/code/patches/gx9-luts/gx9_lut_ui.h",
+      "sha256": "56f83086568cfc61c9331495af357e0ba322166f088444556b4ec497510556a7",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_native_file_modes.h",
+      "path": "research/code/patches/gx9-luts/gx9_native_file_modes.h",
+      "sha256": "4a0b803547d9872a9e8f36e40e40bd145bf49fe08d7389d6e1ee21a8850eba71",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_native_plugin_loader.c",
+      "path": "research/code/patches/gx9-luts/gx9_native_plugin_loader.c",
+      "sha256": "4da62bdb91e8912bc0a4be2c5b1b4ebfc291d410da9a9812355bc4dbc1e36376",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_native_plugin_loader.h",
+      "path": "research/code/patches/gx9-luts/gx9_native_plugin_loader.h",
+      "sha256": "49a49f1dcd50e435b76f70aa7f63794bb644865f407df019266d78b6bb5301ff",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_plugin_cache.c",
+      "path": "research/code/patches/gx9-luts/gx9_plugin_cache.c",
+      "sha256": "56cb2edcfcd4b8925e30f25d655e5f9c41bdfb84081fe4978f371fba08235a73",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_plugin_cache.h",
+      "path": "research/code/patches/gx9-luts/gx9_plugin_cache.h",
+      "sha256": "1c44c7dc822d7d8db9516f3b5dbf8278b137afa293dc8f5af7d42248f7afb826",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_plugin_fixed.c",
+      "path": "research/code/patches/gx9-luts/gx9_plugin_fixed.c",
+      "sha256": "543cb8abaa2b34ab9ad25a97f44c82aa5469b76d57d6898709a360bc81831fc2",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_plugin_fixed_hook.S",
+      "path": "research/code/patches/gx9-luts/gx9_plugin_fixed_hook.S",
+      "sha256": "f4866c124e0e8f7f5dd0375847ac40a93023a94be4261db1af48af50446e929d",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_plugin_hook.S",
+      "path": "research/code/patches/gx9-luts/gx9_plugin_hook.S",
+      "sha256": "ccd9bfd2fd07faf43e8d26a8bd31724da5ce8ce607a4aa114fa19307e13167ee",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_plugin_platform.c",
+      "path": "research/code/patches/gx9-luts/gx9_plugin_platform.c",
+      "sha256": "e100dafcc6113c1bd87f0f3bdc5c4ed18c5004e8f903cbb6881a51dde57b0204",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_plugin_platform.h",
+      "path": "research/code/patches/gx9-luts/gx9_plugin_platform.h",
+      "sha256": "c3c06d1d885b49e0cef97f06bdb9b0d146daa464a5b35c4563c6e261645943c3",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_plugin_sync_entry.S",
+      "path": "research/code/patches/gx9-luts/gx9_plugin_sync_entry.S",
+      "sha256": "784f1b6e474305b76f25e067a4755396335eed9e8c64384e2e36441da6ba64cb",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_policy_toggle_plugin.c",
+      "path": "research/code/patches/gx9-luts/gx9_policy_toggle_plugin.c",
+      "sha256": "e71935ad690baf8662c7692c6cf333f749329eb9afbb1a5836bee3fb66eb32f9",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_sd_boot_router.h",
+      "path": "research/code/patches/gx9-luts/gx9_sd_boot_router.h",
+      "sha256": "1e35bfc39474ccf92834c25422d09cda3724af462fc00abe8300d81dde3ad68c",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gx9_sd_plugin.h",
+      "path": "research/code/patches/gx9-luts/gx9_sd_plugin.h",
+      "sha256": "42593737803e9085a9a444b3d74ade50c5ad168ffd6fa26dcb9505d55f7ef663",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_custom_quick_page_profile.py",
+      "path": "research/scripts/patches/gx9_custom_quick_page_profile.py",
+      "sha256": "4342d2c7a141c0d7f9557d2dfaf2158c4ca7afd4dba599345261ffaa5aa1255d",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_build.py",
+      "path": "research/scripts/patches/gx9_lut_build.py",
+      "sha256": "0a5ed87a097c5a22332d808668c31c6cb1245ff53fd839edf7aa37265cba7d7a",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_controller_profile.py",
+      "path": "research/scripts/patches/gx9_lut_controller_profile.py",
+      "sha256": "51b20a53eb52a000e4cfcf1aaeea3a540614c05eef1daa1cb7adc763fff3fedc",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_feedback_profile.py",
+      "path": "research/scripts/patches/gx9_lut_feedback_profile.py",
+      "sha256": "1aff3c59dd5a79fb911a1c08615090cc24f5bac54e15b6abda2f96bb799f2eba",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_first_frame_profile.py",
+      "path": "research/scripts/patches/gx9_lut_first_frame_profile.py",
+      "sha256": "c3c840e4af23ec6cd83c2181de8c8687d2149ff688a75a66a9c48490b5fd5c6f",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_icon_assets.py",
+      "path": "research/scripts/patches/gx9_lut_icon_assets.py",
+      "sha256": "15df68fd40ddd3c1d534e30d872107cae7856e54a76a08c5774f0369c7b063ad",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_image_memory_profile.py",
+      "path": "research/scripts/patches/gx9_lut_image_memory_profile.py",
+      "sha256": "2f95abfe3edbd02c906858123773573863270e9b706b0722ac8b4627a1c45e01",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_installer_lifetime.py",
+      "path": "research/scripts/patches/gx9_lut_installer_lifetime.py",
+      "sha256": "f90244556391af21214b1bcded0e6bbce0f8ff2cd855b3dc42d58fe8c0287320",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_internal_profile.py",
+      "path": "research/scripts/patches/gx9_lut_internal_profile.py",
+      "sha256": "aac184c56ac300c16a9e6d35156539a71c182d50a65cb1dd6367b6a31aa2ee9b",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_layout.py",
+      "path": "research/scripts/patches/gx9_lut_layout.py",
+      "sha256": "c84383ee9790c29cfb5ca0ace9b0b55b3f03b40c6bc0d6d7c660b82bb7409b08",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_library.py",
+      "path": "research/scripts/patches/gx9_lut_library.py",
+      "sha256": "9107b78341942bb4b656f6bd0498173ef40c678d9afcff902a248a2876e188cf",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_link.py",
+      "path": "research/scripts/patches/gx9_lut_link.py",
+      "sha256": "17173a880eda7d5006579d90b6afc6a74f6f72a35eabb01e08bc01f11c384e51",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_native_bindings.py",
+      "path": "research/scripts/patches/gx9_lut_native_bindings.py",
+      "sha256": "a581d31b612a83b7d828ca93c6239317e8013d22bc8e21f95cb63b79f7447a7e",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_native_imports.py",
+      "path": "research/scripts/patches/gx9_lut_native_imports.py",
+      "sha256": "c0bc1014194d38a975ae20766e065bef31954243b1ac26ecab801f66f38d8192",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_plugin_candidate.py",
+      "path": "research/scripts/patches/gx9_lut_plugin_candidate.py",
+      "sha256": "12f8d31e8744cedf900292abf986d0955cff51600470e7509e57a4097580b1ef",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_preset_profile.py",
+      "path": "research/scripts/patches/gx9_lut_preset_profile.py",
+      "sha256": "467072321e7a89bf3aa6259ce832d3479e1b9958ea2e0c9fbfa38d74ab1e6e94",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_quick_width_profile.py",
+      "path": "research/scripts/patches/gx9_lut_quick_width_profile.py",
+      "sha256": "1dd48d10090a7a153a21b32179608fb74e1cb0bdfa3276ec50a6674b019271d3",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_render_lifetime_profile.py",
+      "path": "research/scripts/patches/gx9_lut_render_lifetime_profile.py",
+      "sha256": "bae5a14a5549ff8c71bf76fef69d33f09bdf0e696a0ee6d91a868cb153dfad6a",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_sd_profile.py",
+      "path": "research/scripts/patches/gx9_lut_sd_profile.py",
+      "sha256": "e90e8b9e926a142b32b3baf0ab7bcff338f289640f5c1d14b695ea93b0e55273",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_setup_profile.py",
+      "path": "research/scripts/patches/gx9_lut_setup_profile.py",
+      "sha256": "8b0a91cf1de2a5c7f9f8054267dfc193903a3a40fb778d6fa15c9d433be053e8",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_style_session_profile.py",
+      "path": "research/scripts/patches/gx9_lut_style_session_profile.py",
+      "sha256": "48afeb5af9a219460ac860928235cdbb9f5e73fdc16ccd9e2eb9d259b093e005",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_touch_profile.py",
+      "path": "research/scripts/patches/gx9_lut_touch_profile.py",
+      "sha256": "d66b4646259a8594b73e6422049fe96367d6bb042ce12ee0306cba41aa57c4e7",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_ui_timer_profile.py",
+      "path": "research/scripts/patches/gx9_lut_ui_timer_profile.py",
+      "sha256": "ed5e5c01c3b74b02c8dd6c42a6962f163b92a9b86623d602ddc38dea3a66a79b",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_worker_profile.py",
+      "path": "research/scripts/patches/gx9_lut_worker_profile.py",
+      "sha256": "a37dcadb0d6264e7c39e854f2210a33d1cd409a21769362ee6f4c62a68a1e87d",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_plugin_fixed_build.py",
+      "path": "research/scripts/patches/gx9_plugin_fixed_build.py",
+      "sha256": "a59d29589716af2d0002a488e10e67dc3c6c5ee15c81a38a1e679ffaaf506a75",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_plugin_format.py",
+      "path": "research/scripts/patches/gx9_plugin_format.py",
+      "sha256": "dd03ff7c3643e43c526610931abf23413bd35988966509319144895eee84ebbd",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_plugin_resident_build.py",
+      "path": "research/scripts/patches/gx9_plugin_resident_build.py",
+      "sha256": "7a3795d1db9b444533d45a2e9bbdbd846cf70870c6021ab8b139661c29a20c68",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/lumix_updater_ui_and_gx9_assets.py",
+      "path": "research/scripts/patches/lumix_updater_ui_and_gx9_assets.py",
+      "sha256": "01b09ce1cc2ae71b61344493c4d6ec34bf7cc81f8adf0425fac7334b28969ab5",
       "mode": "100644"
     }
   ],

@@ -28,23 +28,24 @@ def checked_firmware(data,model='DMC-GM5'):
     if len(data) == spec['bin_size'] and sha(data) == spec['bin_sha']:
         return data
     if data[:4] == b"PK\x03\x04":
-        if len(data) > 40 * 1024 * 1024:
+        if len(data) > spec.get('max_firmware_bytes',40*1024*1024):
             raise ValueError("The firmware archive is larger than the supported download")
         with zipfile.ZipFile(io.BytesIO(data)) as archive:
             files = [i for i in archive.infolist() if not i.is_dir()]
-            if (len(files) != 1 or files[0].filename != spec['filename']
+            names=spec.get('bin_filenames',(spec['filename'],))
+            if (len(files) != 1 or files[0].filename not in names
                     or files[0].file_size != spec['bin_size'] or files[0].flag_bits & 1):
-                raise ValueError("Expected the official ZIP containing only "+spec['filename'])
+                raise ValueError("Expected an official ZIP containing only "+' or '.join(names))
             # Read exactly one named member; never extract paths from a ZIP.
             raw = archive.read(files[0])
             if sha(raw) == spec['bin_sha']:
                 return raw
-    raise ValueError("This is not the supported official "+spec['token']+" 1.1 firmware (SHA-256 differs)")
+    raise ValueError("This is not the supported official "+model+" "+spec.get('firmware_display','1.1')+" firmware (SHA-256 differs)")
 
 
 def load_local(path,model='DMC-GM5'):
     path = Path(path)
-    if not path.is_file() or path.stat().st_size > 40 * 1024 * 1024:
+    if not path.is_file() or path.stat().st_size > model_spec(model).get('max_firmware_bytes',40*1024*1024):
         raise ValueError("Select a supported "+model_spec(model)['token']+" firmware BIN or ZIP")
     return checked_firmware(path.read_bytes(),model)
 
