@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "passed": true,
+  "scope": "Compare official GM1 header eligibility under normal and extended startup.\n\nOne bounded native batch supplies explicit header/request API inputs. It does\nnot open an SD file, verify signatures, decode components or program flash.\nTwo synthetic header/request contrasts isolate the extended flag/version gates;\nthey are not valid update packages and are never prepared for installation.\n",
+  "official_package_sha256": "3e8b4aab23f79db160cd016af0e466011f047add07bb7441c642f6b70df30d90",
+  "official_outer_version": "0x0110/0x0110",
+  "official_header_flags": "0x4",
+  "main_sha256": "66d9bf3d7d29b985335d390f48ab015f83be3594848d144ba6950075df834427",
+  "secondary_sha256": "21b5cdae4fd4ee66892028a611f345a7eab985f56c4ac30f27cd39c643479cbc",
+  "cases": [
+    {
+      "name": "official-normal-startup",
+      "selector": 2,
+      "request_version_baseline": "0x0",
+      "synthetic_header_flags_zero": false,
+      "status": "0x0"
+    },
+    {
+      "name": "official-extended-startup",
+      "selector": 3,
+      "request_version_baseline": "0x0",
+      "synthetic_header_flags_zero": false,
+      "status": "0x80000064"
+    },
+    {
+      "name": "synthetic-extended-flags-zero",
+      "selector": 3,
+      "request_version_baseline": "0x0",
+      "synthetic_header_flags_zero": true,
+      "status": "0x0"
+    },
+    {
+      "name": "synthetic-normal-equal-version-baseline",
+      "selector": 2,
+      "request_version_baseline": "0x110",
+      "synthetic_header_flags_zero": false,
+      "status": "0x80000064"
+    }
+  ],
+  "native_steps": 1169,
+  "native_report_sha256": "0083ea4c64710c078d48e4837db79ca5c8492d641cda88b0efb441652f72f32d",
+  "driver_sha256": "0392e5866efaeee6b24e07da202df1aa5a618b48236211bfc8d58a4452fef4ff",
+  "camera_contacted": false,
+  "signature_decode_file_open_or_flash_executed": false,
+  "physical_official_UPD_failure_stage_identified": false,
+  "findings": [
+    "The actual normal startup request compares official0110 against zero and passes this gate.",
+    "Extended selector3 rejects the ordinary flags4 header before the signature stage.",
+    "A zero low header-flag nibble skips this version/selector restriction; it does not bypass later checks.",
+    "An equal110 version baseline rejects the official header, but that baseline is not what the traced startup wrapper supplies."
+  ],
+  "private_run": "gm1-startup-upd-official-gates-1",
+  "private_summary_sha256": "2ae9bcc0fc5135d056d435e49397248c69880335f3304f8d833eedf135851370",
+  "owner_official_filename_confirmed": "GM1.upd",
+  "owner_official_file_rejection_reported": true
+}

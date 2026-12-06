@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T16:46:19.533762+00:00",
+  "scope": "Audit original-store provenance in the bounded paired GX9 handshake.\n\nReplays the original QEMU window-helper oracle, re-decodes actual instruction\nbytes and reconstructs every shared output byte from ordered original stores.\nThe authored peer model, initialized ARM suffix and declared coherent bridge\nremain explicit limits; this is not physical cache, full boot or Dual IS 2 proof.\n",
+  "passed": true,
+  "paired_cases": 15,
+  "positive_handshakes": 8,
+  "negative_controls": 7,
+  "ARM_instructions": 550,
+  "interpreted_peer_instructions": 551,
+  "reconstructed_shared_output_bytes": 1835008,
+  "original_QEMU_window_comparisons_replayed": 1440,
+  "checked_ARM_operands": 16,
+  "executed_peer_opcodes": [
+    "beq",
+    "iiu",
+    "j",
+    "jx",
+    "l32i.n",
+    "l32r",
+    "movi.n",
+    "nop.n",
+    "rsil",
+    "s32i.n",
+    "wsr.intenable",
+    "wsr.vecbase"
+  ],
+  "boundary": {
+    "peer_pc": "0x13e20878",
+    "instruction": "IIU a3,0",
+    "later_ready_flag_still_zero": true
+  },
+  "observations": [
+    {
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "terminal": "peer_boundary",
+      "ARM_instructions": 27,
+      "interpreted_peer_instructions": 27,
+      "final_shared_word": 2
+    },
+    {
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "negative": null,
+      "terminal": "peer_boundary",
+      "ARM_instructions": 26,
+      "interpreted_peer_instructions": 27,
+      "final_shared_word": 2
+    },
+    {
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": null,
+      "terminal": "peer_boundary",
+      "ARM_instructions": 27,
+      "interpreted_peer_instructions": 27,
+      "final_shared_word": 2
+    },
+    {
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "negative": null,
+      "terminal": "peer_boundary",
+      "ARM_instructions": 26,
+      "interpreted_peer_instructions": 27,
+      "final_shared_word": 2
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "terminal": "peer_boundary",
+      "ARM_instructions": 27,
+      "interpreted_peer_instructions": 27,
+      "final_shared_word": 2
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "negative": null,
+      "terminal": "peer_boundary",
+      "ARM_instructions": 26,
+      "interpreted_peer_instructions": 27,
+      "final_shared_word": 2
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": null,
+      "terminal": "peer_boundary",
+      "ARM_instructions": 27,
+      "interpreted_peer_instructions": 27,
+      "final_shared_word": 2
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "negative": null,
+      "terminal": "peer_boundary",
+      "ARM_instructions": 26,
+      "interpreted_peer_instructions": 27,
+      "final_shared_word": 2
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "readonly-ARM-state",
+      "terminal": "ARM_boundary",
+      "ARM_instructions": 15,
+      "interpreted_peer_instructions": 14,
+      "final_shared_word": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "readonly-peer-state",
+      "terminal": "peer_boundary",
+      "ARM_instructions": 6,
+      "interpreted_peer_instructions": 6,
+      "final_shared_word": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "missing-ARM-state",
+      "terminal": "ARM_boundary",
+      "ARM_instructions": 1,
+      "interpreted_peer_instructions": 0,
+      "final_shared_word": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "missing-peer-state",
+      "terminal": "peer_boundary",
+      "ARM_instructions": 6,
+      "interpreted_peer_instructions": 6,
+      "final_shared_word": null
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "missing-output-capture",
+      "terminal": "ARM_boundary",
+      "ARM_instructions": 10,
+      "interpreted_peer_instructions": 9,
+      "final_shared_word": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "no-ARM",
+      "terminal": "scheduler_budget",
+      "ARM_instructions": 0,
+      "interpreted_peer_instructions": 300,
+      "final_shared_word": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "no-peer",
+      "terminal": "scheduler_budget",
+      "ARM_instructions": 300,
+      "interpreted_peer_instructions": 0,
+      "final_shared_word": 0
+    }
+  ],
+  "paired_summary_sha256": "2ffc622a98a7f3d62c7bfc6ee09aad934fb0e4f6f2b9c721324242588a630fb1",
+  "window_reference_sha256": "36be75d43d4fee210320da0ea910c7094b6f29458048d7542e3b7ae979156256",
+  "loaded_ARM_library_sha256": "fe152614716165d73858b3616ba263e1bc0da47b1b5f050552f0d4156d1d92bd",
+  "original_peer_components": {
+    "apu_boot": "7e483ed6772e5c27f1c814af33c35f4d912a1f56851cdf9b593b33ea57082263",
+    "apu_inst": "1621dc473b3f4f86f565d22281d349df9eb5e702074e99f7fe976effecae5076"
+  },
+  "peer_is_authored_common_ISA_model_not_identified_physical_core": true,
+  "ARM_entry_after_unexecuted_device_setup": "0x040e2488",
+  "coherent_bridge_is_explicit_model_not_measured_hardware": true,
+  "real_cache_operations_full_startup_controller_or_Dual_IS_2_verified": false,
+  "camera_contacted": false,
+  "source_pins": [
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gx9_is_paired_startup_probe.py",
+      "sha256": "85e806cfe3851e8bf05eaa3376f333dbc422904eb4fb8b7dc4d6c97d8ff6d927"
+    },
+    {
+      "path": "tools/gx9_xtensa_execution.py",
+      "sha256": "b4e8e160187ff73fe6f44c1c5e11877d505c3b156968de7d08e21c49b181fe1d"
+    },
+    {
+      "path": "tools/gx9_xtensa_window_reference.py",
+      "sha256": "0ffa939def9076203fcfb824fb157739328e94af42ed0b68868bbe34b65d8ab4"
+    },
+    {
+      "path": "research/gx9_xtensa_window_reference.c",
+      "sha256": "0285087fff84e7d37f4ecde36614d9f6997c0e1550dd426a3fd969c922dc97e5"
+    },
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gx9_is_paired_startup_audit.py",
+      "sha256": "bd3340649ceb18e36846a178cfa3936dcd0fc17bff6c902b0303c305ab4854aa"
+    }
+  ]
+}

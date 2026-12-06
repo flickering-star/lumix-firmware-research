@@ -1,0 +1,1813 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T13:54:20.826331+00:00",
+  "passed": true,
+  "scope": "Independent native gain production and original post-peer startup-suffix audit",
+  "producer_summary_sha256": "70fbd7f1434af1a41edcebaecb16582ef9bd38e5f709e48cdcaf8a1d6dbcdbd3",
+  "initializer_summary_sha256": "c27b8a2a473521f8c1e65ddfc17a27607a3e7b3a33f7061d1c0b162d9ffd8524",
+  "native_stages": 156,
+  "returned_gain_calls": 96,
+  "returned_initializer_calls": 16,
+  "strict_negative_controls": 44,
+  "native_instructions": 376844,
+  "reconstructed_valid_native_writes": 64008,
+  "all_returned_output_bytes_reconstructed": true,
+  "exact_archived_sources_core_and_compiled_callers_verified": true,
+  "run_and_single_step_equal": true,
+  "gain_matrix_matches_independent_scalar_oracle": true,
+  "native_initialized_argument": 35.0,
+  "native_initialized_coefficient": 1.0,
+  "body_ready_field_is_native_output": true,
+  "peer_handshake_executed": false,
+  "real_controller_or_physical_Dual_IS_2_proven": false,
+  "new_firmware_patch_or_update_package_produced": false,
+  "firmware_memory_settings_or_keys_included": false,
+  "camera_contacted": false,
+  "auditor_source_sha256": "a00d4da445fb2849f64524b39c9de0410f15c54cd0b3a678ad7e40dd9b8f243e",
+  "cases": [
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 242,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 242,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1834,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1834,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 241,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 241,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1833,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1833,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 246,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 246,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1838,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1838,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 286,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 286,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1878,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1878,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 290,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 290,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1882,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1882,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 290,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 290,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1882,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1882,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 292,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 292,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1884,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1884,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 270,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 270,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1862,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1862,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 295,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 295,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1887,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1887,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 285,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 285,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1877,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1877,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 245,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 245,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1837,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 1837,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 527,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 527,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 2101,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 2101,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 72,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5ec4cb8",
+          "bytes": 8,
+          "pc": "0x4138fde"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 72,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5ec4cb8",
+          "bytes": 8,
+          "pc": "0x4138fde"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 157,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5f9ba88",
+          "bytes": 4,
+          "pc": "0x41391a2"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 157,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5f9ba88",
+          "bytes": 4,
+          "pc": "0x41391a2"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 157,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5f9ba88",
+          "bytes": 4,
+          "pc": "0x41391a2"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 157,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5f9ba88",
+          "bytes": 4,
+          "pc": "0x41391a2"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 102,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5ec4ca8",
+          "bytes": 8,
+          "pc": "0x4139052"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 102,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5ec4ca8",
+          "bytes": 8,
+          "pc": "0x4139052"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 203,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5f9b9f8",
+          "bytes": 4,
+          "pc": "0x41391c6"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 203,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5f9b9f8",
+          "bytes": 4,
+          "pc": "0x41391c6"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 242,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 242,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1834,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1834,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 241,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 241,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1833,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1833,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 246,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 246,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1838,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1838,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 286,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 286,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1878,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1878,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 290,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 290,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1882,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1882,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 290,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 290,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1882,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1882,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 292,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 292,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1884,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1884,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 270,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 270,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1862,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1862,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 295,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 295,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1887,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1887,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 285,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 285,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1877,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1877,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 245,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 245,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1837,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 1837,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 527,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 527,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 2101,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 2101,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 72,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5ec4cb8",
+          "bytes": 8,
+          "pc": "0x4138fe2"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 72,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5ec4cb8",
+          "bytes": 8,
+          "pc": "0x4138fe2"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 157,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5f9ba88",
+          "bytes": 4,
+          "pc": "0x41391a6"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 157,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5f9ba88",
+          "bytes": 4,
+          "pc": "0x41391a6"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 157,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5f9ba88",
+          "bytes": 4,
+          "pc": "0x41391a6"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 157,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5f9ba88",
+          "bytes": 4,
+          "pc": "0x41391a6"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 102,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5ec4ca8",
+          "bytes": 8,
+          "pc": "0x4139056"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 102,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5ec4ca8",
+          "bytes": 8,
+          "pc": "0x4139056"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 203,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5f9b9f8",
+          "bytes": 4,
+          "pc": "0x41391ca"
+        }
+      ]
+    },
+    {
+      "kind": "gain-producer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 203,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5f9b9f8",
+          "bytes": 4,
+          "pc": "0x41391ca"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 5063,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x20036758",
+          "bytes": 4,
+          "pc": "0x4139776"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "access": 20,
+          "address": "0x20036758",
+          "bytes": 4,
+          "pc": "0x4139776"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 5063,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x20036758",
+          "bytes": 4,
+          "pc": "0x4139776"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "access": 20,
+          "address": "0x20036758",
+          "bytes": 4,
+          "pc": "0x4139776"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 815,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5ec5ae8",
+          "bytes": 4,
+          "pc": "0x4139d68"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 815,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5ec5ae8",
+          "bytes": 4,
+          "pc": "0x4139d68"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 5072,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "access": 19,
+          "address": "0x5fa2dd4",
+          "bytes": 4,
+          "pc": "0x41397b4"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 5072,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "access": 19,
+          "address": "0x5fa2dd4",
+          "bytes": 4,
+          "pc": "0x41397b4"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 5443,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5ec5920",
+          "bytes": 8,
+          "pc": "0x413a564"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 5443,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5ec5920",
+          "bytes": 8,
+          "pc": "0x413a564"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 19,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5ec4c64",
+          "bytes": 4,
+          "pc": "0x413ac76"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 19,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5ec4c64",
+          "bytes": 4,
+          "pc": "0x413ac76"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 28,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x20009df4",
+          "bytes": 4,
+          "pc": "0x413ac94"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.4",
+      "status": "native_boundary",
+      "instructions": 28,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x20009df4",
+          "bytes": 4,
+          "pc": "0x413ac94"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "run",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "returned",
+      "instructions": 12744,
+      "declared_negative": false,
+      "mode": "step",
+      "faults": []
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 5063,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x20036758",
+          "bytes": 4,
+          "pc": "0x413977a"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "access": 20,
+          "address": "0x20036758",
+          "bytes": 4,
+          "pc": "0x413977a"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 5063,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x20036758",
+          "bytes": 4,
+          "pc": "0x413977a"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "access": 20,
+          "address": "0x20036758",
+          "bytes": 4,
+          "pc": "0x413977a"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 815,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5ec5ae8",
+          "bytes": 4,
+          "pc": "0x4139d6c"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 815,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5ec5ae8",
+          "bytes": 4,
+          "pc": "0x4139d6c"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 5072,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "access": 19,
+          "address": "0x5fa2dd4",
+          "bytes": 4,
+          "pc": "0x41397b8"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 5072,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "access": 19,
+          "address": "0x5fa2dd4",
+          "bytes": 4,
+          "pc": "0x41397b8"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 5443,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5ec5920",
+          "bytes": 8,
+          "pc": "0x413a568"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 5443,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5ec5920",
+          "bytes": 8,
+          "pc": "0x413a568"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 19,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5ec4c64",
+          "bytes": 4,
+          "pc": "0x413ac7a"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 19,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5ec4c64",
+          "bytes": 4,
+          "pc": "0x413ac7a"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 28,
+      "declared_negative": true,
+      "mode": "run",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x20009df4",
+          "bytes": 4,
+          "pc": "0x413ac98"
+        }
+      ]
+    },
+    {
+      "kind": "controller-initializer",
+      "version": "1.5",
+      "status": "native_boundary",
+      "instructions": 28,
+      "declared_negative": true,
+      "mode": "step",
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x20009df4",
+          "bytes": 4,
+          "pc": "0x413ac98"
+        }
+      ]
+    }
+  ]
+}

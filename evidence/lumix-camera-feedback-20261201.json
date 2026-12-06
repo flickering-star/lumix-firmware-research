@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "date": "2026-12-01",
+  "owner_confirmed": true,
+  "agent_camera_or_card_access": false,
+  "agent_tests_run": false,
+  "GM5": {
+    "full_latest_patch_AHX_recovery_succeeded": true,
+    "AHX_sha256": "d61beaa5369dae9b026e6982f8225a8659dfdff6a9d5df9590cd1b5477bdaa43",
+    "carousel_correct": true,
+    "Quick_65_24_selection_correct": true,
+    "PRESET_five_columns_correct": true,
+    "remaining": [
+      "aspect selector text too small",
+      "CUSTOM cell/header labels should use PRESET-like complete size/ratio labels",
+      "PRESET header icon blank",
+      "live view geometry incorrect",
+      "older65:24 playback still stretched",
+      "new large65:24 playback loads in5\u201310seconds"
+    ],
+    "newly_captured_playback_geometry_correct": true,
+    "all_playback_geometry_complete": false,
+    "new_playback_adapter_bytes": 91,
+    "new_playback_adapter_does_pixel_reconstruction_or_EXIF_writing": false,
+    "slow_playback_cause_proven": false,
+    "playback_adapter_changes_native_source_canvas_request": true,
+    "native_decode_or_resampling_performance_change_excluded": false
+  },
+  "GX9": {
+    "candidates_tested": [
+      5,
+      6
+    ],
+    "FAT32": {
+      "startup_library_and_Quick_LUT_cells": true,
+      "Library_names": true,
+      "SD_import": true
+    },
+    "exFAT": {
+      "startup_library": false,
+      "Library_open_loads_names_and_Quick_cells": true,
+      "import": "No file"
+    },
+    "ordinary_power_cycle_hides_added_menu_and_cells": true,
+    "battery_removal_restores_added_menu_and_cells": true,
+    "shutdown_overwrite_cause_captured": false,
+    "live_view_LUT_effect": false,
+    "recorded_photo_LUT_effect": false,
+    "remaining_UI": [
+      "Quick LUT cells have no icons",
+      "Quick container too narrow for added column",
+      "Photo Style opacity/calibration control has no title, icon or right-side value"
+    ],
+    "selection_survives_in_Photo_Styles": true,
+    "Quick_reopen_highlights_selected_LUT": false,
+    "retained_selection_proves_payload_applied": false
+  },
+  "static_source_findings": {
+    "warm_initializer_early_return_skips_binding_reapplication": true,
+    "native_request_zero_retains_cached_LUT_ID": true,
+    "old_adapter_only_accepts_explicit_Standard_ID1": true,
+    "native_compatibility_directory_paths_enforce8dot3": true,
+    "full_native_directory_next_validation_and_mutex_wrapper": "0x03ff04f2",
+    "actual_camera_request_ID_or_directory_record_captured": false,
+    "native_Quick_and_Opacity_bitmap_mode_cannot_render_private_text_resources": true,
+    "native_Quick_value_dispatcher_later_overwrites_virtual_projection": true
+  },
+  "research_C": {
+    "source": "research/decompiled/gx9_native_lut_loader.c",
+    "source_sha256": "e16e5670c916f153f809eb42de962b6e5a3ea9e01d03ee3be480e14350131910",
+    "object_sha256": "00bfce9e0e864d5a2aaf6503589e9399b74ba820b989dacd7831e987a0ced6fd",
+    "original_extent": [
+      "0x0403e87e",
+      "0x0403e990"
+    ],
+    "ARM_compilation_only": true,
+    "installed_or_executed": false,
+    "original_extent_end_exclusive": true,
+    "original_bytes": 274
+  },
+  "additional_research_C": {
+    "source": "research/decompiled/gx9_native_directory_next.c",
+    "source_sha256": "83463b11dce2a131dcba78efa91b2a03c049fff449c4a6ebac64d949cc5a3ab2",
+    "object_sha256": "acf01ef7900c1c991b94ee7dcb7a866d2ee55b109cf1f1cd74c8603a262dae7d",
+    "original_extent": [
+      "0x03ff04f2",
+      "0x03ff05a6"
+    ],
+    "original_extent_end_exclusive": true,
+    "shared_return": "0x03ff01ca",
+    "ARM_compilation_only": true,
+    "installed_or_executed": false,
+    "opaque_native_imports_retained": true
+  },
+  "new_private_candidates": {
+    "GM5": {
+      "revision": 6,
+      "package_receipt_sha256": "fef5bd807001b2ab8e512275f816e81e53bb5efead04997ca0f4cb53f7616098",
+      "firmware_sha256": "e69cd0af58815a6c27e1a7f5cff333600977c3b858d19834bb55af21769f4f6e",
+      "camera_confirmed": false,
+      "tests_run": false,
+      "published": false
+    },
+    "GX9": {
+      "revision": 10,
+      "shared_build": 87,
+      "package_receipt_sha256": "193ae584acd180e65896fb53c96172460a227c17c4a161c847952983a43a995f",
+      "firmware_sha256": "baf93d13d9afe6aa50d09d0cbb9e9e4eb40063ab4ffda4dd37e65b842f717296",
+      "camera_confirmed": false,
+      "tests_run": false,
+      "published": false,
+      "local_text_drawing_adapted": true,
+      "Quick_width_or_reopening_highlight_fixed": false,
+      "Quick_initial_value_projection_adapter_included": true,
+      "Quick_projection_requires_owned_native_child": true,
+      "Quick_container_width_fixed": false,
+      "physical_Quick_highlight_repair_confirmed": false,
+      "Quick_horizontal_popup_width_adapted": true,
+      "Quick_horizontal_popup_width_pixels": 652,
+      "physical_width_repair_confirmed": false
+    }
+  },
+  "additional_research_C_resource_size": {
+    "file": "research/decompiled/gx9_native_resource_size.c",
+    "sha256": "54e460c70ec6af9f73fe720d248f1982582d22b2d665e84529201f02d82424c7",
+    "complete_functions": 2,
+    "compile_command": [
+      "clang",
+      "--target=armv7a-none-eabi",
+      "-mcpu=cortex-a7",
+      "-mthumb",
+      "-mfloat-abi=soft",
+      "-mno-unaligned-access",
+      "-Oz",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-stack-protector",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "research/decompiled/gx9_native_resource_size.c",
+      "-o",
+      "/Volumes/X9 Pro/lumix-firmware-research/private/gx9-lut-label-profile-20261201-1/native-resource-size.o"
+    ],
+    "object_sha256": "89b422d6bbabc96ba3d49bcdd08f891cf93d2c2cda2f2576300a013272b91ae6",
+    "installed": false,
+    "executed": false,
+    "execution_parity_proven": false
+  },
+  "additional_research_C_Quick_value_state": {
+    "file": "research/decompiled/gx9_native_quick_value_state.c",
+    "sha256": "bcbf83d76b05b7f99f068e93647ea7856bf2b6c1fb0a2df89bfeb5db717cf693",
+    "complete_functions": 2,
+    "compile_command": [
+      "clang",
+      "--target=armv7a-none-eabi",
+      "-mcpu=cortex-a7",
+      "-mthumb",
+      "-mfloat-abi=soft",
+      "-mno-unaligned-access",
+      "-Oz",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-stack-protector",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "research/decompiled/gx9_native_quick_value_state.c",
+      "-o",
+      "/Volumes/X9 Pro/lumix-firmware-research/private/gx9-lut-quick-value-profile-20261202-4/native-quick-value-state.o"
+    ],
+    "object_sha256": "9b7c66a1eff660aadc521d0d46199a337d1690a1bcc2e9dda939783e25dc2497",
+    "installed": false,
+    "executed": false,
+    "execution_parity_proven": false
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T13:58:00.217782+00:00",
+  "passed": true,
+  "scope": "Original controller binding/init/gain production and synthetic reply20/submode1 application in one CPU",
+  "native_summary_sha256": "52b74cc17a321f3e667bd65cd8ddf3c94dad2371e7eea2ea2ced1aca4824b124",
+  "initializer_proof_sha256": "c27b8a2a473521f8c1e65ddfc17a27607a3e7b3a33f7061d1c0b162d9ffd8524",
+  "initializer_audit_sha256": "ec454d8c78a3414a92bba51850efab584d2f9cc31ba50c42824e3fa451171fd8",
+  "native_stages": 16,
+  "complete_returned_chains": 8,
+  "strict_reply_fault_controls": 8,
+  "native_instructions": 217716,
+  "reconstructed_valid_native_writes": 23040,
+  "all_returned_output_bytes_reconstructed": true,
+  "exact_archived_sources_core_and_callers_verified": true,
+  "compiled_artifacts": [
+    {
+      "name": "1.4-controller-init.o",
+      "bytes": 476,
+      "sha256": "754bde297df686e51b7f1e1086929b7d96b83a02b1cf9b762e6b17ed2163c854"
+    },
+    {
+      "name": "1.4-controller-init.data",
+      "bytes": 52,
+      "sha256": "daf88e069ef725005992a8b6330065e7efe11eeb09aebaeab936e7f4192aa10d"
+    },
+    {
+      "name": "1.4-gain-copy-body.o",
+      "bytes": 460,
+      "sha256": "e4afdd49df5f6e6cd4b4aad38727a7aa8a35e95a0e0899e55d51b06d2c4a585c"
+    },
+    {
+      "name": "1.4-gain-copy-body.data",
+      "bytes": 36,
+      "sha256": "f210bcaae9a4748f3149bde6e92c7e16879a11f58dfd0471c34bc8449e663cfe"
+    },
+    {
+      "name": "1.4-initialized-body.o",
+      "bytes": 448,
+      "sha256": "fc790b5ee43adb3039a50e7ebf85e73045e75c143e998bede9e792fefd7499c2"
+    },
+    {
+      "name": "1.4-initialized-body.data",
+      "bytes": 24,
+      "sha256": "ae9801613eb62eaa3877f6724df0a451f815251ed3a3607cbb32f0cd48351c25"
+    },
+    {
+      "name": "1.4-initialized-application.o",
+      "bytes": 444,
+      "sha256": "636dedabe3ae37273e72181e365b149317b60d895a9da9d37d702f1214c23417"
+    },
+    {
+      "name": "1.4-initialized-application.data",
+      "bytes": 20,
+      "sha256": "21b5d9c2215f302dbb9351bc9e3e55a380a2a7076759710266840a4f9f03663c"
+    },
+    {
+      "name": "1.5-controller-init.o",
+      "bytes": 476,
+      "sha256": "3c3ea927b60b4ec29f98accbdce4bf8f36c4a14934b8a0c4c50d562342331b79"
+    },
+    {
+      "name": "1.5-controller-init.data",
+      "bytes": 52,
+      "sha256": "770092a62c7b68508698898be84403f44ef66950fa4f94e797847a7a6a2435f2"
+    },
+    {
+      "name": "1.5-gain-copy-body.o",
+      "bytes": 460,
+      "sha256": "9ea677344aad113688476281c703173f83aa7d636e2b2dd67125a3346496c7ba"
+    },
+    {
+      "name": "1.5-gain-copy-body.data",
+      "bytes": 36,
+      "sha256": "3c96c48303bcfd0268ba5e186d9d8130ab25f02b8b36d8ac9c3e921803f5254b"
+    },
+    {
+      "name": "1.5-initialized-body.o",
+      "bytes": 448,
+      "sha256": "e7635fc94143b00cee91a21782a8fb67b21077f7f55a0ff1741eff1197ac36dd"
+    },
+    {
+      "name": "1.5-initialized-body.data",
+      "bytes": 24,
+      "sha256": "e339bdd09b58335b0957c204303127c00f28a630029fc00f7f6d42e38aa3d02b"
+    },
+    {
+      "name": "1.5-initialized-application.o",
+      "bytes": 444,
+      "sha256": "636dedabe3ae37273e72181e365b149317b60d895a9da9d37d702f1214c23417"
+    },
+    {
+      "name": "1.5-initialized-application.data",
+      "bytes": 20,
+      "sha256": "21b5d9c2215f302dbb9351bc9e3e55a380a2a7076759710266840a4f9f03663c"
+    }
+  ],
+  "no_host_output_handoff_between_calls": true,
+  "native_context_pointers_gains_and_initialization_flag_verified": true,
+  "explicit_inputs": [
+    "Ordinary workspace and its binary index",
+    "Original scatter/BSS global inputs",
+    "Processing submode1 and synthetic reply20"
+  ],
+  "actual_peer_handshake_or_lens_acknowledgement_executed": false,
+  "mode_getter_executed": false,
+  "physical_Dual_IS_2_verified": false,
+  "firmware_update_package_produced": false,
+  "firmware_memory_settings_or_keys_included": false,
+  "camera_contacted": false,
+  "auditor_source_sha256": "4aff3ed194c58deaa7119f17f4c9b5dd8f7a73aff011e676ccb06f347dd9f1c5",
+  "cases": [
+    {
+      "version": "1.4",
+      "mode": "run",
+      "fill": 0,
+      "workspace_index": 0,
+      "negative": null,
+      "status": "returned",
+      "native_instructions": 14410,
+      "faults": []
+    },
+    {
+      "version": "1.4",
+      "mode": "step",
+      "fill": 0,
+      "workspace_index": 0,
+      "negative": null,
+      "status": "returned",
+      "native_instructions": 14410,
+      "faults": []
+    },
+    {
+      "version": "1.4",
+      "mode": "run",
+      "fill": 165,
+      "workspace_index": 1,
+      "negative": null,
+      "status": "returned",
+      "native_instructions": 14410,
+      "faults": []
+    },
+    {
+      "version": "1.4",
+      "mode": "step",
+      "fill": 165,
+      "workspace_index": 1,
+      "negative": null,
+      "status": "returned",
+      "native_instructions": 14410,
+      "faults": []
+    },
+    {
+      "version": "1.4",
+      "mode": "run",
+      "fill": 0,
+      "workspace_index": 0,
+      "negative": "missing_reply",
+      "status": "native_boundary",
+      "native_instructions": 12804,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x62194c2",
+          "bytes": 1,
+          "pc": "0x403a712"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "mode": "step",
+      "fill": 0,
+      "workspace_index": 0,
+      "negative": "missing_reply",
+      "status": "native_boundary",
+      "native_instructions": 12804,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x62194c2",
+          "bytes": 1,
+          "pc": "0x403a712"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "mode": "run",
+      "fill": 0,
+      "workspace_index": 0,
+      "negative": "readonly_reply_state",
+      "status": "native_boundary",
+      "native_instructions": 12805,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x635093a",
+          "bytes": 1,
+          "pc": "0x403a714"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "mode": "step",
+      "fill": 0,
+      "workspace_index": 0,
+      "negative": "readonly_reply_state",
+      "status": "native_boundary",
+      "native_instructions": 12805,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x635093a",
+          "bytes": 1,
+          "pc": "0x403a714"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "mode": "run",
+      "fill": 0,
+      "workspace_index": 0,
+      "negative": null,
+      "status": "returned",
+      "native_instructions": 14410,
+      "faults": []
+    },
+    {
+      "version": "1.5",
+      "mode": "step",
+      "fill": 0,
+      "workspace_index": 0,
+      "negative": null,
+      "status": "returned",
+      "native_instructions": 14410,
+      "faults": []
+    },
+    {
+      "version": "1.5",
+      "mode": "run",
+      "fill": 165,
+      "workspace_index": 1,
+      "negative": null,
+      "status": "returned",
+      "native_instructions": 14410,
+      "faults": []
+    },
+    {
+      "version": "1.5",
+      "mode": "step",
+      "fill": 165,
+      "workspace_index": 1,
+      "negative": null,
+      "status": "returned",
+      "native_instructions": 14410,
+      "faults": []
+    },
+    {
+      "version": "1.5",
+      "mode": "run",
+      "fill": 0,
+      "workspace_index": 0,
+      "negative": "missing_reply",
+      "status": "native_boundary",
+      "native_instructions": 12804,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x62194c2",
+          "bytes": 1,
+          "pc": "0x403a712"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "mode": "step",
+      "fill": 0,
+      "workspace_index": 0,
+      "negative": "missing_reply",
+      "status": "native_boundary",
+      "native_instructions": 12804,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x62194c2",
+          "bytes": 1,
+          "pc": "0x403a712"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "mode": "run",
+      "fill": 0,
+      "workspace_index": 0,
+      "negative": "readonly_reply_state",
+      "status": "native_boundary",
+      "native_instructions": 12805,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x635093a",
+          "bytes": 1,
+          "pc": "0x403a714"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "mode": "step",
+      "fill": 0,
+      "workspace_index": 0,
+      "negative": "readonly_reply_state",
+      "status": "native_boundary",
+      "native_instructions": 12805,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x635093a",
+          "bytes": 1,
+          "pc": "0x403a714"
+        }
+      ]
+    }
+  ]
+}

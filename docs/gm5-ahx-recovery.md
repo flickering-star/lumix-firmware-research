@@ -5,6 +5,19 @@ backup from that same body was encoded as `GM5.AHX`, with one update-policy byte
 changed. After the file was copied to the SD card and verified, the owner
 reported **"restored"**. This is an owner-confirmed GM5 recovery through AHX.
 
+On December 1 the owner also reported successful recovery using a new AHX made
+from that same body's backup with the latest patch components overlaid. Before
+writing began, repeated restarts included shutter actuation and occasional
+no-card display; holding the updater buttons through restarts eventually reached
+the writer. That observation does not establish an SD-driver change. Offline
+comparison found the failed patch retained the original startup, AHX, file API,
+programmer and native SD/filesystem spans. The known overwrite was in display
+callbacks. The owner subsequently confirmed correct carousel redraw, Quick Menu
+65:24 selection and five PRESET columns, with display/label defects remaining.
+No post-recovery flash readback was performed. This later recovery image includes
+patches; the original November recovery described below contains only a policy
+change. See [current feedback](../evidence/lumix-camera-feedback-20261201.json).
+
 **Make and verify a complete backup of your own camera before any firmware
 modification.** For GM1/GM5 this means the entire 32 MiB mapped flash, including
 the body's settings, identity and calibration. Keep an untouched copy off the
@@ -19,13 +32,6 @@ that every damaged camera can enter AHX: the path depends on surviving startup,
 card and programming code in the installed firmware.
 
 ## What was restored
-
-A separate [startup `.upd` route](gm1-startup-upd-route.md) is now
-owner-confirmed for flashing on GM1 and statically traced on GM5. Its normal
-component directory allows a package to exclude calibration sectors. It is a
-potential alternative when the UI is damaged; GM5 UPD flashing and actual brick
-recovery through UPD remain unconfirmed. This does not change full-image AHX
-behavior or replace a same-body backup.
 
 The source backup contains 33,554,432 bytes and was captured on November 6 UTC.
 Its original internal revision is `0x0111/0x0111`. Before preparing the recovery

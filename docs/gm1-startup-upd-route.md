@@ -24,6 +24,13 @@ normal update container, not Motorola S-record text. The firmware searches for
 the reviewed package fails its early header gate under that selector. The
 successful route uses the plain name.
 
+The extended route converges on that same update job with selector3 instead of
+2. At the early gate, a nonzero low nibble in outer-header flags makes selector3
+fail with `80000064`. Ordinary official and released LUT headers have flags4.
+When that nibble is zero, this particular version/selector restriction is
+skipped; later model/format/CRC/authentication/decoding still apply. It is not a
+separate AHX writer mode or a calibration-preserving switch.
+
 No LED timing or new readback was recorded for the successful attempt. The
 earlier brief blinking/normal-boot observation belongs to the incorrectly named
 file and is not evidence of a signature rejection.
@@ -75,6 +82,16 @@ Four offline native calls totaling 1,160 instructions pass the released package
 through the early header gate under normal selector 2, reject extended selector
 3 and a wrong model, and show signature processing is later. They are separate
 from the owner report. See the [case evidence](../evidence/gm1-startup-upd-route.json).
+
+The owner later reported the official BIN failing under the correctly named
+`GM1.upd`. A separate native batch checks its actual0110 header: normal selector2
+with the traced startup version baseline0 passes; extended selector3 rejects.
+An explicitly synthetic equal0110 baseline rejects, demonstrating the version
+condition, but that is not the baseline supplied by the startup wrapper. Thus
+the observed official-file rejection has not been explained by this early
+version gate. The [official-header evidence](../evidence/gm1-startup-upd-official-gates.json)
+records four calls in1,169 instructions; no physical file read or later
+signature/decode/programming stage was exercised by that control.
 
 ## Other cameras and evidence limits
 

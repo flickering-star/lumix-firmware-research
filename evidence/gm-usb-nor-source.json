@@ -1,0 +1,504 @@
+{
+  "schema": 1,
+  "date": "2026-12-01",
+  "models": [
+    {
+      "model": "GM1",
+      "original_secondary_path": "work/gm1-v11-decoded-verified/02_program2.decoded.bin",
+      "original_secondary_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+      "functions": [
+        {
+          "name": "erase",
+          "start": 2077339824,
+          "end_exclusive": 2077339921,
+          "bytes": 97,
+          "instructions": 40,
+          "original_sha256": "8592578539d0ad4e2fe44c656a8dd6252d3cd6c2aea15e1e8b08b2af2bed7af1",
+          "listing_sha256": "41e2a7b46056015109f714c8001bffa78a05e84fa63a2c44da95ea5777159ece",
+          "complete_original_body": true,
+          "calls": [],
+          "common_erase_core": {
+            "start": 2077339824,
+            "bytes": 94,
+            "sha256": "c4a976007cd8f80fc416a9479b34d0d3213ae314dd5bfd65cd6cae4715f47405"
+          }
+        },
+        {
+          "name": "program",
+          "start": 2077339926,
+          "end_exclusive": 2077340080,
+          "bytes": 154,
+          "instructions": 70,
+          "original_sha256": "4c4f42b771c7ca95d9df7205f468739c552a3c49cfa106e706b37d6cbd8c9e29",
+          "listing_sha256": "3ccccb4d21b81124caff1a1645cfb2f934f29ae1fc21b3b14e6fa3a4e4800986",
+          "complete_original_body": true,
+          "calls": [],
+          "normal_entry": 2077339921,
+          "normal_entry_prologue_hex": "cff0f8fef8"
+        }
+      ],
+      "bank_save": null,
+      "model_bindings": {}
+    },
+    {
+      "model": "GM5",
+      "original_secondary_path": "captures/gm5-program2-readback-59e_a1ln/result/program2.bin",
+      "original_secondary_sha256": "d3953f29553723e7375c537f2cf8e673ade4924e6c0de161243cf106575a74e7",
+      "functions": [
+        {
+          "name": "erase",
+          "start": 2077341031,
+          "end_exclusive": 2077341195,
+          "bytes": 164,
+          "instructions": 60,
+          "original_sha256": "74f13ba686ea884afc198c27a1c1c77bf287c423234d8221086ce9d1cb2ad61e",
+          "listing_sha256": "80c84513fa81b78c0079f97edc2ab596715c4d8c0fe0c36b5ce2aeb45ffb2317",
+          "complete_original_body": true,
+          "calls": [
+            {
+              "site": 2077341040,
+              "target": 2078311022,
+              "frame_bytes": 20,
+              "save_mask": 240,
+              "bytes": 7
+            },
+            {
+              "site": 2077341047,
+              "target": 2077551262,
+              "frame_bytes": 0,
+              "save_mask": 0,
+              "bytes": 7
+            },
+            {
+              "site": 2077341058,
+              "target": 2077340547,
+              "frame_bytes": 8,
+              "save_mask": 192,
+              "bytes": 5
+            },
+            {
+              "site": 2077341162,
+              "target": 2077340547,
+              "frame_bytes": 8,
+              "save_mask": 192,
+              "bytes": 5
+            },
+            {
+              "site": 2077341170,
+              "target": 2077551274,
+              "frame_bytes": 0,
+              "save_mask": 0,
+              "bytes": 7
+            },
+            {
+              "site": 2077341184,
+              "target": 2078302877,
+              "frame_bytes": 16,
+              "save_mask": 224,
+              "bytes": 7
+            }
+          ],
+          "common_erase_core": {
+            "start": 2077341065,
+            "bytes": 94,
+            "sha256": "c4a976007cd8f80fc416a9479b34d0d3213ae314dd5bfd65cd6cae4715f47405"
+          }
+        },
+        {
+          "name": "program",
+          "start": 2077341200,
+          "end_exclusive": 2077341424,
+          "bytes": 224,
+          "instructions": 87,
+          "original_sha256": "4004bd3a49f682218e5471a76f11c5bdc3d1edf46f4af6c66951fa859f8db6cc",
+          "listing_sha256": "e38889e4febedd7909eb42895dd82cac318cdce32dd2720aa6a98948a3f72b63",
+          "complete_original_body": true,
+          "calls": [
+            {
+              "site": 2077341218,
+              "target": 2078311022,
+              "frame_bytes": 20,
+              "save_mask": 240,
+              "bytes": 7
+            },
+            {
+              "site": 2077341225,
+              "target": 2077551262,
+              "frame_bytes": 0,
+              "save_mask": 0,
+              "bytes": 7
+            },
+            {
+              "site": 2077341236,
+              "target": 2077340547,
+              "frame_bytes": 8,
+              "save_mask": 192,
+              "bytes": 5
+            },
+            {
+              "site": 2077341390,
+              "target": 2077340547,
+              "frame_bytes": 8,
+              "save_mask": 192,
+              "bytes": 5
+            },
+            {
+              "site": 2077341398,
+              "target": 2077551274,
+              "frame_bytes": 0,
+              "save_mask": 0,
+              "bytes": 7
+            },
+            {
+              "site": 2077341412,
+              "target": 2078302877,
+              "frame_bytes": 16,
+              "save_mask": 224,
+              "bytes": 7
+            }
+          ],
+          "normal_entry": 2077341195,
+          "normal_entry_prologue_hex": "cff0f8feec"
+        },
+        {
+          "name": "gate",
+          "start": 2077340547,
+          "end_exclusive": 2077340677,
+          "bytes": 130,
+          "instructions": 57,
+          "original_sha256": "d79b90f588974f22f8458421300a7b03b24a052840ceba01754a3517b162bbb5",
+          "listing_sha256": "3c30629158d7e5f5acda2b72f303f72b52e8087bfc39325b7c43bee745f0d4d9",
+          "complete_original_body": true,
+          "calls": []
+        }
+      ],
+      "bank_save": {
+        "start": 1076323260,
+        "end_exclusive": 1076323467,
+        "instructions": 54,
+        "calls": [
+          {
+            "site": 1076323305,
+            "target": 2077341031,
+            "frame_bytes": 24,
+            "save_mask": 240,
+            "bytes": 7
+          },
+          {
+            "site": 1076323342,
+            "target": 2077341031,
+            "frame_bytes": 24,
+            "save_mask": 240,
+            "bytes": 7
+          },
+          {
+            "site": 1076323370,
+            "target": 2077341200,
+            "frame_bytes": 36,
+            "save_mask": 240,
+            "bytes": 7
+          },
+          {
+            "site": 1076323391,
+            "target": 2077341031,
+            "frame_bytes": 24,
+            "save_mask": 240,
+            "bytes": 7
+          }
+        ],
+        "original_sha256": "0087a1f0ace57eb4ef2b0863b6fbb1be3eb1670acf2316b6c9b564989803001c",
+        "normalized_GM5_logic_sha256": null,
+        "ignores_erase_and_program_return_codes": true,
+        "accepted_selector_status": 0,
+        "invalid_selector_status": 2147483656,
+        "erase_poll_count": 8730000,
+        "program_poll_count_per_block": 440000,
+        "complete_original_body": true,
+        "all_five_source_lengths_multiple_of_1024": true
+      },
+      "model_bindings": {}
+    },
+    {
+      "model": "GM1S",
+      "original_secondary_path": "work/goal-20261124/gm-usb-protocol-map-survey-1/gm1s-secondary.bin",
+      "original_secondary_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+      "functions": [
+        {
+          "name": "erase",
+          "start": 2077337405,
+          "end_exclusive": 2077337569,
+          "bytes": 164,
+          "instructions": 60,
+          "original_sha256": "da16a3a26a3280f41ef2d019bf15ae25d6cca1aa3f84924f996debfd5cc476a1",
+          "listing_sha256": "d83a9490d488ef63dd362189f8d73c1aec2b899fc5a2d8e42dea3cbebcf5786d",
+          "complete_original_body": true,
+          "calls": [
+            {
+              "site": 2077337414,
+              "target": 2078271206,
+              "frame_bytes": 20,
+              "save_mask": 240,
+              "bytes": 7
+            },
+            {
+              "site": 2077337421,
+              "target": 2077546102,
+              "frame_bytes": 0,
+              "save_mask": 0,
+              "bytes": 7
+            },
+            {
+              "site": 2077337432,
+              "target": 2077336933,
+              "frame_bytes": 8,
+              "save_mask": 192,
+              "bytes": 5
+            },
+            {
+              "site": 2077337536,
+              "target": 2077336933,
+              "frame_bytes": 8,
+              "save_mask": 192,
+              "bytes": 5
+            },
+            {
+              "site": 2077337544,
+              "target": 2077546114,
+              "frame_bytes": 0,
+              "save_mask": 0,
+              "bytes": 7
+            },
+            {
+              "site": 2077337558,
+              "target": 2078263061,
+              "frame_bytes": 16,
+              "save_mask": 224,
+              "bytes": 7
+            }
+          ],
+          "normalized_GM5_logic_sha256": "1a064b8cf70955d1b9420ff3376f8c0d81a53de86334b3353c4e59c8cb20c46f",
+          "common_erase_core": {
+            "start": 2077337439,
+            "bytes": 94,
+            "sha256": "c4a976007cd8f80fc416a9479b34d0d3213ae314dd5bfd65cd6cae4715f47405"
+          }
+        },
+        {
+          "name": "program",
+          "start": 2077337574,
+          "end_exclusive": 2077337798,
+          "bytes": 224,
+          "instructions": 87,
+          "original_sha256": "fd2f0567085c6bb69cb9dd98d45d7ff02e961d1010ea2c14b6b76124a623375b",
+          "listing_sha256": "d92bf3fafe1740349aa7f243c15b4c9580b0830c457247524b5886ee4c11fda8",
+          "complete_original_body": true,
+          "calls": [
+            {
+              "site": 2077337592,
+              "target": 2078271206,
+              "frame_bytes": 20,
+              "save_mask": 240,
+              "bytes": 7
+            },
+            {
+              "site": 2077337599,
+              "target": 2077546102,
+              "frame_bytes": 0,
+              "save_mask": 0,
+              "bytes": 7
+            },
+            {
+              "site": 2077337610,
+              "target": 2077336933,
+              "frame_bytes": 8,
+              "save_mask": 192,
+              "bytes": 5
+            },
+            {
+              "site": 2077337764,
+              "target": 2077336933,
+              "frame_bytes": 8,
+              "save_mask": 192,
+              "bytes": 5
+            },
+            {
+              "site": 2077337772,
+              "target": 2077546114,
+              "frame_bytes": 0,
+              "save_mask": 0,
+              "bytes": 7
+            },
+            {
+              "site": 2077337786,
+              "target": 2078263061,
+              "frame_bytes": 16,
+              "save_mask": 224,
+              "bytes": 7
+            }
+          ],
+          "normal_entry": 2077337569,
+          "normal_entry_prologue_hex": "cff0f8feec",
+          "normalized_GM5_logic_sha256": "358509b39d4935bf705beaf00c48c386872c204840397930a5746ef3d4cd00c2"
+        },
+        {
+          "name": "gate",
+          "start": 2077336933,
+          "end_exclusive": 2077337063,
+          "bytes": 130,
+          "instructions": 57,
+          "original_sha256": "d79b90f588974f22f8458421300a7b03b24a052840ceba01754a3517b162bbb5",
+          "listing_sha256": "720f2ebe788748588078e0303ad4df3034cdcc551390331df6788a3a4306c590",
+          "complete_original_body": true,
+          "calls": [],
+          "normalized_GM5_logic_sha256": "1292aa117886239eb17622ac98bf42729ab8a6496c86b0ad792efc16253981bd"
+        }
+      ],
+      "bank_save": {
+        "start": 1076315875,
+        "end_exclusive": 1076316082,
+        "instructions": 54,
+        "calls": [
+          {
+            "site": 1076315920,
+            "target": 2077337405,
+            "frame_bytes": 24,
+            "save_mask": 240,
+            "bytes": 7
+          },
+          {
+            "site": 1076315957,
+            "target": 2077337405,
+            "frame_bytes": 24,
+            "save_mask": 240,
+            "bytes": 7
+          },
+          {
+            "site": 1076315985,
+            "target": 2077337574,
+            "frame_bytes": 36,
+            "save_mask": 240,
+            "bytes": 7
+          },
+          {
+            "site": 1076316006,
+            "target": 2077337405,
+            "frame_bytes": 24,
+            "save_mask": 240,
+            "bytes": 7
+          }
+        ],
+        "original_sha256": "33f6e6841502ca949122af5eba76e2d7bce691d9931953c903887289e1023f0d",
+        "normalized_GM5_logic_sha256": "00d1fedeed7aaf948732cb4b6ee00d582269bedbec9779ef9368cbacade3d692",
+        "ignores_erase_and_program_return_codes": true,
+        "accepted_selector_status": 0,
+        "invalid_selector_status": 2147483656,
+        "erase_poll_count": 8730000,
+        "program_poll_count_per_block": 440000,
+        "complete_original_body": true,
+        "all_five_source_lengths_multiple_of_1024": true
+      },
+      "model_bindings": {
+        "address:0x7be3e4a8": 2078491214,
+        "code:0x7be0826e": 2078271206,
+        "code:0x7bd4ea9e": 2077546102,
+        "code:0x7bd1b383": 2077336933,
+        "address:0x80000aaa": 2147486378,
+        "address:0x80000554": 2147485012,
+        "code:0x7bd4eaaa": 2077546114,
+        "code:0x7be0629d": 2078263061,
+        "address:0x9c01202c": 2617319468,
+        "address:0x28a00000": 681574400,
+        "address:0x28a80000": 682098688,
+        "address:0x81fa0000": 2180644864,
+        "address:0x853590": 8730000,
+        "code:0x7bd1b567": 2077337405,
+        "address:0x7bfb0000": 2080047104,
+        "address:0x81fc0000": 2180775936,
+        "address:0x6b6c0": 440000,
+        "code:0x7bd1b610": 2077337574,
+        "address:0x81fe0000": 2180907008,
+        "address:0x7bfd4800": 2080196608,
+        "address:0x7bfc0000": 2080112640,
+        "address:0x81fb0000": 2180710400,
+        "address:0x81fd0000": 2180841472,
+        "address:0x10000": 65536,
+        "address:0x80000008": 2147483656
+      }
+    }
+  ],
+  "complete_original_model_function_bodies": 10,
+  "original_instructions": 626,
+  "reviewed_original_C_functions": 6,
+  "emitted_model_C_functions": 10,
+  "shared_program_C_factor_is_not_original_function": true,
+  "common_erase_core_bytes": 94,
+  "common_erase_core_sha256": "c4a976007cd8f80fc416a9479b34d0d3213ae314dd5bfd65cd6cae4715f47405",
+  "erase_return_codes": {
+    "0": "bit7 reports ready",
+    "3": "bit5 then second bit7 read still clear",
+    "4": "poll countdown exhausted"
+  },
+  "program": {
+    "buffer_words": 512,
+    "buffer_bytes": 1024,
+    "confirm": 41,
+    "write_buffer_command": 37,
+    "validation": "last halfword bit7 only; not full readback",
+    "return_success": 0,
+    "return_failure": 1,
+    "polling_break_mask": 34,
+    "timeout_is_poll_count_not_proven_wallclock": true,
+    "timeout_reloaded_each_block": true,
+    "no_local_alignment_or_length_guard": true,
+    "non_multiple_1024_byte_remainder_underflows": true
+  },
+  "bank_wrapper_discards_device_status": true,
+  "outer_gate_has_unbounded_status_register_wait": true,
+  "research_C": {
+    "source": "research/decompiled/gm_native_nor.c",
+    "sha256": "e5961ca25a3e46905990a7e87a31ae1eb1874f48db941bf7f3babdf9ffcbdf22",
+    "model_views": [
+      {
+        "model": "GM1_and_GM5",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-nor-source-20261201-3/gm_native_nor.c",
+        "sha256": "e5961ca25a3e46905990a7e87a31ae1eb1874f48db941bf7f3babdf9ffcbdf22",
+        "functions": 6,
+        "compile_command": [
+          "clang",
+          "-std=c11",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fsyntax-only",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-nor-source-20261201-3/gm_native_nor.c"
+        ],
+        "syntax_compilation_only": true
+      },
+      {
+        "model": "GM1S",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-nor-source-20261201-3/gm1s_native_nor.c",
+        "sha256": "8a1b7d1db68cf00c688870e06117546c55a34456ab8b1ecdcb3dca9794d4a4db",
+        "functions": 4,
+        "compile_command": [
+          "clang",
+          "-std=c11",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fsyntax-only",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-nor-source-20261201-3/gm1s_native_nor.c"
+        ],
+        "syntax_compilation_only": true
+      }
+    ]
+  },
+  "normalizer_source_sha256": "e683b3b9b0450de45c655d62f47e6a3abe780125f801506659c1f1719a228c30",
+  "source_sha256": "8f52babc2f882508a5bd2d7612e1fad20c0be478905a424358cc44577375a370",
+  "decoder_sha256": "5c32f2795ae86e4c56c45a0e540a8fab9208464f37d0c43669a3eb260abbfbde",
+  "tests_run": false,
+  "native_or_C_execution": false,
+  "physical_flash_completion_proven": false,
+  "camera_contacted": false,
+  "unchanged_firmware": true,
+  "scope": "Map original GM NOR polling and settings-save return propagation statically.\n\nNo firmware/C execution, emulator, camera I/O, flash command or test suite.\nThe original code is decoded as data; research C receives syntax compilation.\nPhysical status/timeout behavior is not supplied by this inventory.\n"
+}

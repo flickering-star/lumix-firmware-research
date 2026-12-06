@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "passed": true,
+  "static_only": true,
+  "parent_source_sha256": "4a15b9bbc6895a614b976259aeeb83ece1ce75263c939d86a920832f2036a4e2",
+  "source_sha256": "3a8ea774e595851b57959124f1a95061d89dbdd5eac355b1a772aa0487403cd1",
+  "models": [
+    {
+      "model": "GM1",
+      "worker": 2077838627,
+      "setter": 2077798996,
+      "query": 2077799194,
+      "copy": 2076672434,
+      "message_slot": 1882385460,
+      "pending": 1882385456,
+      "mode_word": 1882394840,
+      "mode_gate": 2077821935,
+      "acceptor": 2077838392,
+      "control": 1882382828,
+      "main_state": 1882382728,
+      "request_words": [
+        1882385484,
+        1882385486
+      ],
+      "query_array": 1882382732,
+      "status_word": 1882385488,
+      "query14_words": [
+        1882384108,
+        1882384110,
+        1882383672
+      ],
+      "diagnostic_API": 2077653826,
+      "worker_caller": 2077803680,
+      "completion": 2077839342,
+      "completion_call": 2077803687,
+      "reply_event_helper": 2077839750,
+      "reply_sender": 2077654329,
+      "reply_event": 111112,
+      "ring_index": 1888682988,
+      "ring_base": 1881977288,
+      "event_context_query": 2078239751,
+      "context_table": 2481979440,
+      "context": 2078461444,
+      "context_flags": 1888391436,
+      "event_posts": [
+        {
+          "at": 2077654414,
+          "target": 2078221541,
+          "frame": 24,
+          "role": "interrupt"
+        },
+        {
+          "at": 2077654427,
+          "target": 2078231106,
+          "frame": 28,
+          "role": "ordinary"
+        }
+      ],
+      "manifest_sha256": "3814cb6e41a911da8542f60fcbfa5383f86cdfb62ccf86c5b22c839b731c1900",
+      "source_functions": 10,
+      "source_instruction_rows": 419
+    },
+    {
+      "model": "GM5",
+      "worker": 2077902189,
+      "setter": 2077859731,
+      "query": 2077859929,
+      "copy": 2076676064,
+      "message_slot": 1883285740,
+      "pending": 1883285736,
+      "mode_word": 1883294408,
+      "mode_gate": 2077884225,
+      "acceptor": 2077901954,
+      "control": 1883282320,
+      "main_state": 1883282180,
+      "request_words": [
+        1883285768,
+        1883285770
+      ],
+      "query_array": 1883282184,
+      "status_word": 1883285772,
+      "query14_words": [
+        1883283920,
+        1883283922,
+        1883283484
+      ],
+      "diagnostic_API": 2077674774,
+      "worker_caller": 2077864580,
+      "completion": 2077902904,
+      "completion_call": 2077864587,
+      "reply_event_helper": 2077903312,
+      "reply_sender": 2077675354,
+      "reply_event": 107016,
+      "ring_index": 1890138012,
+      "ring_base": 1882773476,
+      "event_context_query": 2078303746,
+      "context_table": 2481979452,
+      "context": 2078546960,
+      "context_flags": 1889541464,
+      "event_posts": [
+        {
+          "at": 2077675439,
+          "target": 2078286736,
+          "frame": 24,
+          "role": "interrupt"
+        },
+        {
+          "at": 2077675452,
+          "target": 2078295739,
+          "frame": 28,
+          "role": "ordinary"
+        }
+      ],
+      "manifest_sha256": "e4c4db9783c36ecfec627b0b4130922b80ff7c8e671afa69e48562c75a69f7bc",
+      "source_functions": 10,
+      "source_instruction_rows": 419
+    },
+    {
+      "model": "GM1S",
+      "worker": 2077862248,
+      "setter": 2077820081,
+      "query": 2077820279,
+      "copy": 2076674337,
+      "message_slot": 1883211080,
+      "pending": 1883211076,
+      "mode_word": 1883219748,
+      "mode_gate": 2077844311,
+      "acceptor": 2077862013,
+      "control": 1883207660,
+      "main_state": 1883207520,
+      "request_words": [
+        1883211108,
+        1883211110
+      ],
+      "query_array": 1883207524,
+      "status_word": 1883211112,
+      "query14_words": [
+        1883209260,
+        1883209262,
+        1883208824
+      ],
+      "diagnostic_API": 2077668928,
+      "worker_caller": 2077824930,
+      "completion": 2077862963,
+      "completion_call": 2077824937,
+      "reply_event_helper": 2077863371,
+      "reply_sender": 2077669508,
+      "reply_event": 107016,
+      "ring_index": 1890031064,
+      "ring_base": 1882702464,
+      "event_context_query": 2078263930,
+      "context_table": 2481979452,
+      "context": 2078505300,
+      "context_flags": 1889459500,
+      "event_posts": [
+        {
+          "at": 2077669593,
+          "target": 2078246920,
+          "frame": 24,
+          "role": "interrupt"
+        },
+        {
+          "at": 2077669606,
+          "target": 2078255923,
+          "frame": 28,
+          "role": "ordinary"
+        }
+      ],
+      "manifest_sha256": "73e2954a13beee848a4f91a99568bcb30acfe61853d97484b5a41f198f181bf2",
+      "source_functions": 10,
+      "source_instruction_rows": 419
+    }
+  ],
+  "camera_contacted": false,
+  "native_CPU_executed": false,
+  "scope": "Collect original B0 special-query and completion source on legacy cameras.\n\nOnly original instruction/table/CALL evidence is collected. No firmware,\nnative CPU, peripheral, task or USB operation is changed or executed.\n"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "date": "2026-11-28",
+  "GM5_aspect_ratio": {
+    "source": "Owner report in this conversation; no new device read or screenshot.",
+    "exact_tested_file_hash_acquired": false,
+    "quick_menu_still_has_four_columns": true,
+    "quick_menu_labels_misaligned": true,
+    "quick_menu_top_label_empty": true,
+    "quick_menu_text_too_large": true,
+    "live_view_geometry_still_wrong": true,
+    "playback_geometry_still_wrong": true,
+    "physical_fix_confirmed": false,
+    "software_fixture_checks_do_not_override_owner_result": true
+  },
+  "current_LUT_request": {
+    "model": "DMC-GM1S",
+    "cells": 10,
+    "GM1_and_GM5_LUT_patches_must_remain_unchanged": true,
+    "twenty_three_cell_work_stopped": true,
+    "cold_start_trace_work_stopped": true
+  },
+  "camera_contacted_by_agent": false,
+  "github_written": false
+}

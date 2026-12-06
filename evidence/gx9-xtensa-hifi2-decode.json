@@ -1,0 +1,299 @@
+{
+  "schema": 1,
+  "date": "2026-11-24",
+  "status": "pass",
+  "scope": "Exact multi-slot encoding inventory and original table state-input audit only; no new target instruction execution or physical GX9 core identification.",
+  "inventory_summary_sha256": "579c2e6db3bdbd762dcbefcd983733934d259ceedf43e75101e73db1bda0ee68",
+  "audit_summary_sha256": "c1fba5ca7873242eda2f195704934914c4895e9c9b167b0e6489ca118f813986",
+  "audit": {
+    "schema": 1,
+    "status": "pass",
+    "scope": "Independently check the retained HiFi2 decoding inventory and its limits.\n\nReplays original bytes through five frozen strict decoders, checks table Git\nblobs and unchanged legacy rejection, and inspects implicit CPENABLE inputs.\nThis does not audit the earlier complete coupled CPU model, verify the new\npacked operations' execution semantics, or identify physical GX9 hardware.\n",
+    "strict_decode_requests_replayed": 1750,
+    "distinct_original_pcs": 350,
+    "prior_distinct_executed_peer_pcs": 343,
+    "decoder_binary_sha256": {
+      "GNU-default": "cbf942fbfe87eb816e8aa50798ec11733aec2d373e9381c0fb67da3b8ec12389",
+      "QEMU-controller": "8f39dcab0305b717d02d1c8bc5068d063fdd96d84053cd87d6fc177db3ac030d",
+      "QEMU-dsp3400": "fad37cbb30ef75fa081532ee115078103ddb6b812d549f7787d2e1abdd152ed4",
+      "Zephyr-Intel-HiFi3": "c3867db7e59598d47bd72c9ebe7193d45dba43f0b8e8afa5860ad21b8c4406cf",
+      "QEMU-HiFi2": "3bbe4bb5feccf5b5a9cb8e6b82667243b97b1b424a80ac263a4d67cbab57cd87"
+    },
+    "full_original_peer_sha256": [
+      "7e483ed6772e5c27f1c814af33c35f4d912a1f56851cdf9b593b33ea57082263",
+      "1621dc473b3f4f86f565d22281d349df9eb5e702074e99f7fe976effecae5076"
+    ],
+    "candidate_table": {
+      "sha256": "17838dc3616fa272c187135b17b86b16e37cc11e70d80cd369955b9554039b19",
+      "git_blob_sha1": "28561147fce70e0cab22e5293b0a01325e52d381",
+      "url": "https://github.com/qemu/qemu/blob/ae35f033b874c627d81d51070187fbf55f0bf1a7/target/xtensa/core-test_mmuhifi_c3/xtensa-modules.c.inc"
+    },
+    "candidate_implicit_state": {
+      "zerop48": {
+        "CPENABLE": "input",
+        "original_block_sha256": "cd45ef9a82e73917b77afae6c112bbce05942e4bbb19d2d9271b63d0f159ad92"
+      },
+      "sp24x2s_iu": {
+        "CPENABLE": "input",
+        "original_block_sha256": "c52483c66903f705004eb4bdacf4cde3f1ec59e25019ca7cc55628624ceec03a"
+      }
+    },
+    "CPENABLE_initialized_or_written_in_prior_model": false,
+    "CPENABLE_physical_value_established": false,
+    "missing_bundle_byte_rejected": true,
+    "legacy_guards_unchanged": true,
+    "original_common_isa_differences": [
+      "iiu",
+      "iiu",
+      "iiu",
+      "iiu",
+      "diu",
+      "diu",
+      "diu",
+      "diu"
+    ],
+    "linux_register_references": [
+      {
+        "url": "https://raw.githubusercontent.com/torvalds/linux/8d7fe9885c62fc9a95bf55d9db244d9672a8aadc/arch/xtensa/variants/test_mmuhifi_c3/include/variant/tie-asm.h",
+        "sha256": "0b10d35c8b1d1022fa3a977500b932c52bdd94cc7eb2f17a0c4f13c83d4eab5f",
+        "git_blob_sha1": "6e9d69caf7e69cff44a55111e638b6106c84ab66"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/torvalds/linux/8d7fe9885c62fc9a95bf55d9db244d9672a8aadc/arch/xtensa/variants/test_mmuhifi_c3/include/variant/tie.h",
+        "sha256": "9e60d8db208963e9146b2b52cdedf73b7f3005d9d47da43732f280143d35a008",
+        "git_blob_sha1": "fb1f5f004c92acb217b8babdf0923b5d634756fa"
+      }
+    ],
+    "candidate_packed_registers": 8,
+    "candidate_packed_register_bits": 48,
+    "candidate_save_slot_bytes": 8,
+    "inventory_summary_sha256": "579c2e6db3bdbd762dcbefcd983733934d259ceedf43e75101e73db1bda0ee68",
+    "private_records_sha256": "bcc3dc7c305beb410edd703e68efcbaa5ff6d182893f5e7f17066769a155665e",
+    "source_pins": [
+      {
+        "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gx9_is_peer_hifi2_audit.py",
+        "sha256": "c29e7e55ad53b0380918c98174b547033bd258a3c65edac51af2621e5caabe4f"
+      }
+    ],
+    "packed_operations_executed": false,
+    "packed_store_semantics_independently_verified": false,
+    "physical_core_identified": false,
+    "previous_coupled_model_independently_audited": false,
+    "original_CPU_or_firmware_changed": false,
+    "physical_operations": 0
+  },
+  "configuration_comparisons": {
+    "GNU-default": {
+      "prior_trace_distinct_pcs": 343,
+      "primary_exact_decodes": 342,
+      "identical_to_primary": 342,
+      "rejected_prior_pcs": [
+        333590254
+      ],
+      "differs_from_primary": []
+    },
+    "QEMU-controller": {
+      "prior_trace_distinct_pcs": 343,
+      "primary_exact_decodes": 342,
+      "identical_to_primary": 323,
+      "rejected_prior_pcs": [
+        333580408,
+        333580411,
+        333580414,
+        333580417,
+        333580434,
+        333580437,
+        333580440,
+        333580443,
+        333580460,
+        333580463,
+        333580466,
+        333580469,
+        333580483,
+        333580486,
+        333580489,
+        333580492,
+        333588010,
+        333608374,
+        333608377
+      ],
+      "differs_from_primary": [
+        333580408,
+        333580411,
+        333580414,
+        333580417,
+        333580434,
+        333580437,
+        333580440,
+        333580443,
+        333580460,
+        333580463,
+        333580466,
+        333580469,
+        333580483,
+        333580486,
+        333580489,
+        333580492,
+        333588010,
+        333608374,
+        333608377
+      ]
+    },
+    "QEMU-dsp3400": {
+      "prior_trace_distinct_pcs": 343,
+      "primary_exact_decodes": 342,
+      "identical_to_primary": 342,
+      "rejected_prior_pcs": [
+        333590254
+      ],
+      "differs_from_primary": []
+    },
+    "Zephyr-Intel-HiFi3": {
+      "prior_trace_distinct_pcs": 343,
+      "primary_exact_decodes": 342,
+      "identical_to_primary": 342,
+      "rejected_prior_pcs": [
+        333590254
+      ],
+      "differs_from_primary": []
+    },
+    "QEMU-HiFi2": {
+      "prior_trace_distinct_pcs": 343,
+      "primary_exact_decodes": 342,
+      "identical_to_primary": 334,
+      "rejected_prior_pcs": [
+        333580408,
+        333580411,
+        333580414,
+        333580417,
+        333580460,
+        333580463,
+        333580466,
+        333580469,
+        333590254
+      ],
+      "differs_from_primary": [
+        333580408,
+        333580411,
+        333580414,
+        333580417,
+        333580460,
+        333580463,
+        333580466,
+        333580469
+      ]
+    }
+  },
+  "stopping_instruction_decode": {
+    "address": 333607462,
+    "length": 8,
+    "format": "ae_format",
+    "slot_count": 2,
+    "slots": [
+      {
+        "slot": 0,
+        "opcode": "addi",
+        "operands": [
+          {
+            "name": "art",
+            "value": 2,
+            "register": true,
+            "PC_relative": false,
+            "inout": "o",
+            "register_file": "AR",
+            "register_count": 1
+          },
+          {
+            "name": "ars",
+            "value": 7,
+            "register": true,
+            "PC_relative": false,
+            "inout": "i",
+            "register_file": "AR",
+            "register_count": 1
+          },
+          {
+            "name": "simm8",
+            "value": 4294967288,
+            "register": false,
+            "PC_relative": false,
+            "inout": "i"
+          }
+        ]
+      },
+      {
+        "slot": 1,
+        "opcode": "ae_zerop48",
+        "operands": [
+          {
+            "name": "ps",
+            "value": 0,
+            "register": true,
+            "PC_relative": false,
+            "inout": "o",
+            "register_file": "AE_PR",
+            "register_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "subsequent_static_store_decode": {
+    "address": 333607473,
+    "length": 3,
+    "format": "x24",
+    "slot_count": 1,
+    "slots": [
+      {
+        "slot": 0,
+        "opcode": "ae_sp24x2s.iu",
+        "operands": [
+          {
+            "name": "pr",
+            "value": 0,
+            "register": true,
+            "PC_relative": false,
+            "inout": "i",
+            "register_file": "AE_PR",
+            "register_count": 1
+          },
+          {
+            "name": "ars",
+            "value": 2,
+            "register": true,
+            "PC_relative": false,
+            "inout": "m",
+            "register_file": "AR",
+            "register_count": 1
+          },
+          {
+            "name": "ae_lsimm64",
+            "value": 8,
+            "register": false,
+            "PC_relative": false,
+            "inout": "i"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gx9_is_peer_hifi2_inventory.py",
+      "sha256": "f0ac2fbf49599a50a58466ed1853a814644c0540028b2e60d6da7291fff990b0"
+    },
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gx9_is_peer_hifi2_audit.py",
+      "sha256": "c29e7e55ad53b0380918c98174b547033bd258a3c65edac51af2621e5caabe4f"
+    }
+  ],
+  "limits": {
+    "packed_store_semantics_independently_verified": false,
+    "CPENABLE_established": false,
+    "physical_core_identified": false,
+    "full_coupled_model_independently_audited": false,
+    "new_packed_instructions_executed": false,
+    "old_CPU_or_firmware_changed": false,
+    "physical_operations": 0
+  }
+}

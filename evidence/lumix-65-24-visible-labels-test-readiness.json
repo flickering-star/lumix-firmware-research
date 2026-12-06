@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-25T05:13:35.483226+00:00",
+  "status": "validated-experimental-camera-tests",
+  "models": [
+    {
+      "model": "DMC-GM1",
+      "seal_sha256": "7f74ab58bdb819e11acda84455e590f1be7ae4aee0c08a6fab42e996f573edfb",
+      "build_manifest_sha256": "9cc98f8fe1a522bc18d2980606cc16bc9312fd8dc9da56057a367ee2c4159631",
+      "main_sha256": "743a0a4ac013932c573c5fbffcf1852fb0661d00ad996f65950e15586b44e137",
+      "packages": [
+        {
+          "role": "candidate",
+          "filename": "GM1__V11.bin",
+          "bytes": 23987712,
+          "sha256": "0e34f1827970108c2758ec3f093578345286467dbaa07ac332b1089d5434fba4"
+        },
+        {
+          "role": "rollback",
+          "filename": "GM1__V11.bin",
+          "bytes": 23987712,
+          "sha256": "c7b195e542d493d33a60ebd71837a87f083c44205056ff73a79560a04c322c4a"
+        }
+      ],
+      "main_bytes_changed": 4,
+      "language_banks": 26,
+      "renderer_variants": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "chained_inputs": 6344,
+      "xpan_chains": 1352,
+      "old_image_zero_regressions": 1014,
+      "original_aspect_chains_byte_identical": 4992,
+      "native_label_regression_and_exact_package_review_passed": true,
+      "saved_lut_preservation_and_post_install_restore_checked": true,
+      "native_instructions": 2360573811,
+      "native_installer_controls": null,
+      "physical_lcd_visibility_verified": false
+    },
+    {
+      "model": "DMC-GM5",
+      "seal_sha256": "0c920cd19ccb4cf506f5ae4648cfa23ce5d0bbda5bac24171554ffa48a6f9737",
+      "build_manifest_sha256": "61393a0198bacb0e490b7393b9f3f201a0ec605b867f1cb16d8a16340c3ebf7d",
+      "main_sha256": "d95677e0c166882555bd353699a96368158fd6f96063d94ee40f5845c40fa8bc",
+      "packages": [
+        {
+          "role": "candidate",
+          "filename": "GM5__V11.bin",
+          "bytes": 24118784,
+          "sha256": "9a3c330c9d6fd49f30eb765c09fc0da1674260042c92e79c0052e904c0c6548a"
+        },
+        {
+          "role": "rollback",
+          "filename": "GM5__V11.bin",
+          "bytes": 24118784,
+          "sha256": "fa17315ef8527dfad4bd72444caac786fe0a2e96d85e4802e26c68995989597d"
+        }
+      ],
+      "main_bytes_changed": 4,
+      "language_banks": 26,
+      "renderer_variants": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "chained_inputs": 6344,
+      "xpan_chains": 1352,
+      "old_image_zero_regressions": 1014,
+      "original_aspect_chains_byte_identical": 4992,
+      "native_label_regression_and_exact_package_review_passed": true,
+      "saved_lut_preservation_and_post_install_restore_checked": true,
+      "native_instructions": null,
+      "native_installer_controls": 12,
+      "physical_lcd_visibility_verified": false
+    }
+  ],
+  "physical_label_rendering_or_cold_boot_verified": false,
+  "desktop_apps_modified": false,
+  "camera_contacted": false,
+  "sd_card_written": false,
+  "firmware_ram_settings_or_keys_included": false,
+  "source_sha256": "e7d491769e9c41bfb091577608c470e6b180a6738373341e75c8fad5d4c75e8d",
+  "owner_camera_test_20261125": {
+    "models": [
+      "GM1",
+      "GM5"
+    ],
+    "main_ratio_selector_label_visible": false,
+    "quick_menu_labels_visible": false,
+    "label_fix_verified": false,
+    "replacement_required": true,
+    "main_ratio_65_24_option_selectable": false,
+    "quick_menu_65_24_option_selectable": false,
+    "clarification": "No selectable fifth option; not an artwork-only failure",
+    "GM1_earlier_build_also_lacked_fifth_option": true,
+    "GM5_earlier_build_had_fifth_row": true
+  },
+  "ready_for_camera_test": false
+}

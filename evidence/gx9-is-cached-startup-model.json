@@ -1,0 +1,523 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T19:00:42.421675+00:00",
+  "scope": "Reconstruct cached GX9 startup bytes independently from the retained journal.\n\nAudits actual architectural stores versus physical writebacks, all payloads and\ninitialization masks, independent LRU/FIFO victim selection, original fetch\nbytes, native clear-table bounds and retained boundaries. The input profiles\nremain hypotheses. This does not validate the entire authored ISA or physical\nGX9 configuration, boot, bus, device setup or Dual I.S. 2 behavior.\n",
+  "passed": true,
+  "cases": 22,
+  "cache_contracts_replayed": 53,
+  "checked_native_operands": [
+    {
+      "pc": "0x13e262ab",
+      "opcode": "l32r",
+      "operands": [
+        10,
+        333587744
+      ]
+    },
+    {
+      "pc": "0x13e262b9",
+      "opcode": "s32i.n",
+      "operands": [
+        4,
+        10,
+        0
+      ]
+    },
+    {
+      "pc": "0x13e269b3",
+      "opcode": "l32r",
+      "operands": [
+        3,
+        333587856
+      ]
+    },
+    {
+      "pc": "0x13e269e1",
+      "opcode": "s32i.n",
+      "operands": [
+        11,
+        3,
+        0
+      ]
+    },
+    {
+      "pc": "0x13e22603",
+      "opcode": "l32r",
+      "operands": [
+        6,
+        333587208
+      ]
+    },
+    {
+      "pc": "0x13e22606",
+      "opcode": "l32r",
+      "operands": [
+        7,
+        333587212
+      ]
+    },
+    {
+      "pc": "0x13e22f30",
+      "opcode": "s32i.n",
+      "operands": [
+        9,
+        10,
+        0
+      ]
+    },
+    {
+      "pc": "0x13e22f41",
+      "opcode": "l32i.n",
+      "operands": [
+        14,
+        2,
+        0
+      ]
+    }
+  ],
+  "reconstructed_output_and_mask_bytes": 4328864,
+  "reconstructed_events": {
+    "data-read": 10713,
+    "backing-write": 18038,
+    "data-store": 171656,
+    "external-ARM-store": 20,
+    "data-fill": 10473,
+    "data-hit": 162809,
+    "data-evict": 9288,
+    "writeback-request": 9236,
+    "I_bypass": 9972,
+    "I_fill": 306,
+    "I_hit": 258046,
+    "instruction-evict": 12
+  },
+  "ARM_instructions": 258259,
+  "interpreted_peer_instructions": 258259,
+  "profile_results": [
+    {
+      "case": "external-WB-LRU-hypothesis",
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "terminal": "peer_boundary",
+      "peer_boundary": {
+        "kind": "window_overflow",
+        "pc": 333599795,
+        "words": 4
+      },
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9575,
+      "backing_writes": 542,
+      "final_shared_word": 0,
+      "dirty_lines": 60
+    },
+    {
+      "case": "external-WB-LRU-hypothesis",
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "terminal": "peer_boundary",
+      "peer_boundary": {
+        "kind": "window_overflow",
+        "pc": 333599795,
+        "words": 4
+      },
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9575,
+      "backing_writes": 542,
+      "final_shared_word": 0,
+      "dirty_lines": 60
+    },
+    {
+      "case": "external-WB-LRU-hypothesis",
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "scheduler_budget",
+      "peer_boundary": null,
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9596,
+      "backing_writes": 557,
+      "final_shared_word": 0,
+      "dirty_lines": 53
+    },
+    {
+      "case": "external-WB-LRU-hypothesis",
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "terminal": "scheduler_budget",
+      "peer_boundary": null,
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9596,
+      "backing_writes": 557,
+      "final_shared_word": 0,
+      "dirty_lines": 53
+    },
+    {
+      "case": "external-WB-LRU-hypothesis",
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "terminal": "peer_boundary",
+      "peer_boundary": {
+        "kind": "window_overflow",
+        "pc": 333599795,
+        "words": 4
+      },
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9575,
+      "backing_writes": 542,
+      "final_shared_word": 0,
+      "dirty_lines": 60
+    },
+    {
+      "case": "external-WB-LRU-hypothesis",
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "terminal": "peer_boundary",
+      "peer_boundary": {
+        "kind": "window_overflow",
+        "pc": 333599795,
+        "words": 4
+      },
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9575,
+      "backing_writes": 542,
+      "final_shared_word": 0,
+      "dirty_lines": 60
+    },
+    {
+      "case": "external-WB-LRU-hypothesis",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "scheduler_budget",
+      "peer_boundary": null,
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9596,
+      "backing_writes": 557,
+      "final_shared_word": 0,
+      "dirty_lines": 53
+    },
+    {
+      "case": "external-WB-LRU-hypothesis",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "terminal": "scheduler_budget",
+      "peer_boundary": null,
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9596,
+      "backing_writes": 557,
+      "final_shared_word": 0,
+      "dirty_lines": 53
+    },
+    {
+      "case": "FIFO-replacement-hypothesis",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "scheduler_budget",
+      "peer_boundary": null,
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9596,
+      "backing_writes": 557,
+      "final_shared_word": 0,
+      "dirty_lines": 53
+    },
+    {
+      "case": "local-shared-memory-hypothesis",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "ARM_boundary",
+      "peer_boundary": null,
+      "ARM_boundary": [
+        {
+          "kind": "undeclared_or_protected",
+          "pc": 68035752,
+          "address": 99347644,
+          "bytes": 4,
+          "access": "w"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 68035752,
+          "address": 99347644,
+          "bytes": 4,
+          "access": 20
+        }
+      ],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9596,
+      "backing_writes": 8795,
+      "final_shared_word": 8448,
+      "dirty_lines": 41
+    },
+    {
+      "case": "shared-poison-A5",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "scheduler_budget",
+      "peer_boundary": null,
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9596,
+      "backing_writes": 557,
+      "final_shared_word": 0,
+      "dirty_lines": 53
+    },
+    {
+      "case": "private-poison-3C",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "scheduler_budget",
+      "peer_boundary": null,
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9596,
+      "backing_writes": 557,
+      "final_shared_word": 0,
+      "dirty_lines": 53
+    },
+    {
+      "case": "direct-mapped-data-hypothesis",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "scheduler_budget",
+      "peer_boundary": null,
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9596,
+      "backing_writes": 556,
+      "final_shared_word": 0,
+      "dirty_lines": 54
+    },
+    {
+      "case": "four-way-data-hypothesis",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "scheduler_budget",
+      "peer_boundary": null,
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9596,
+      "backing_writes": 557,
+      "final_shared_word": 0,
+      "dirty_lines": 53
+    },
+    {
+      "case": "unresolved-data-profile",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "peer_boundary",
+      "peer_boundary": {
+        "kind": "data_cache_configuration_unknown",
+        "pc": 333587959,
+        "address": 333587200,
+        "access": "r"
+      },
+      "ARM_boundary": [],
+      "native_zero_stores": 0,
+      "architectural_stores": 1,
+      "backing_writes": 1,
+      "final_shared_word": 2,
+      "dirty_lines": 0
+    },
+    {
+      "case": "unresolved-replacement",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "peer_boundary",
+      "peer_boundary": {
+        "kind": "data_cache_replacement_unresolved",
+        "pc": 333588013,
+        "index": 11,
+        "physical": 268176064,
+        "policy": null
+      },
+      "ARM_boundary": [],
+      "native_zero_stores": 688,
+      "architectural_stores": 689,
+      "backing_writes": 1,
+      "final_shared_word": 2,
+      "dirty_lines": 43
+    },
+    {
+      "case": "unresolved-instruction-replacement",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "peer_boundary",
+      "peer_boundary": {
+        "kind": "instruction_cache_replacement_unresolved",
+        "pc": 333590232,
+        "index": 11,
+        "physical": 333590232,
+        "policy": null
+      },
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9586,
+      "backing_writes": 547,
+      "final_shared_word": 0,
+      "dirty_lines": 56
+    },
+    {
+      "case": "original-RX-control",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "peer_boundary",
+      "peer_boundary": {
+        "kind": "protected_memory",
+        "pc": 333588013,
+        "address": 333609568,
+        "bytes": 1,
+        "access": "w"
+      },
+      "ARM_boundary": [],
+      "native_zero_stores": 8772,
+      "architectural_stores": 8773,
+      "backing_writes": 487,
+      "final_shared_word": 0,
+      "dirty_lines": 63
+    },
+    {
+      "case": "readonly-private-BSS-control",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "peer_boundary",
+      "peer_boundary": {
+        "kind": "protected_memory",
+        "pc": 333588013,
+        "address": 333609568,
+        "bytes": 1,
+        "access": "w"
+      },
+      "ARM_boundary": [],
+      "native_zero_stores": 8772,
+      "architectural_stores": 8773,
+      "backing_writes": 487,
+      "final_shared_word": 0,
+      "dirty_lines": 63
+    },
+    {
+      "case": "readonly-initialized-word-control",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "peer_boundary",
+      "peer_boundary": {
+        "kind": "protected_memory",
+        "pc": 333603513,
+        "address": 333609084,
+        "bytes": 1,
+        "access": "w"
+      },
+      "ARM_boundary": [],
+      "native_zero_stores": 9572,
+      "architectural_stores": 9574,
+      "backing_writes": 540,
+      "final_shared_word": 0,
+      "dirty_lines": 61
+    },
+    {
+      "case": "missing-shared-control",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "peer_boundary",
+      "peer_boundary": {
+        "kind": "undeclared_memory",
+        "pc": 333580371,
+        "address": 268173312,
+        "bytes": 1,
+        "access": "w"
+      },
+      "ARM_boundary": [],
+      "native_zero_stores": 0,
+      "architectural_stores": 0,
+      "backing_writes": 0,
+      "final_shared_word": null,
+      "dirty_lines": 64
+    },
+    {
+      "case": "readonly-shared-control",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "terminal": "peer_boundary",
+      "peer_boundary": {
+        "kind": "protected_memory",
+        "pc": 333580371,
+        "address": 268173312,
+        "bytes": 1,
+        "access": "w"
+      },
+      "ARM_boundary": [],
+      "native_zero_stores": 0,
+      "architectural_stores": 0,
+      "backing_writes": 0,
+      "final_shared_word": 0,
+      "dirty_lines": 64
+    }
+  ],
+  "source_pins": [
+    {
+      "path": "tools/gx9_is_cached_startup_probe.py",
+      "sha256": "4eca6a08a46f3589e5211f60c08ef3b5f6cede764cae414212ff87782e2cbd44"
+    },
+    {
+      "path": "tools/gx9_xtensa_data_cache.py",
+      "sha256": "449de77bdfe0509b29930a75364834489cb0e56253827f078668d025bcdfd0e0"
+    },
+    {
+      "path": "tools/gx9_xtensa_region_tlb.py",
+      "sha256": "855f009e5979e294dd67f1d85569d0f7aed07c11d8ff7c518f5b5fd4388c2d32"
+    },
+    {
+      "path": "tools/gx9_xtensa_cache_index.py",
+      "sha256": "70bd7b75db57a6e03fccfa0389ecdfddb3c857f4a4e9b4cc78a01a1aeb9afdd9"
+    },
+    {
+      "path": "tools/gx9_xtensa_execution.py",
+      "sha256": "b4e8e160187ff73fe6f44c1c5e11877d505c3b156968de7d08e21c49b181fe1d"
+    },
+    {
+      "path": "tools/gx9_is_paired_startup_probe.py",
+      "sha256": "85e806cfe3851e8bf05eaa3376f333dbc422904eb4fb8b7dc4d6c97d8ff6d927"
+    },
+    {
+      "path": "tools/gx9_is_cached_startup_audit.py",
+      "sha256": "ea90c66135dbb6bf9f2f1c0f62570fd62876e2daf7cef09617a2b61cff4fc531"
+    },
+    {
+      "path": "tools/gx9_xtensa_data_cache_controls.py",
+      "sha256": "536451d0c3072b7ca2a7dd4ac3f88d82157a4d49fdd31d8cb2649ee2cfe121aa"
+    }
+  ],
+  "cached_startup_summary_sha256": "614e766a05af941c0e5a4f10272027b3beed3d5fed204dc0afcd70d0f2dad1ab",
+  "cache_contract_summary_sha256": "d176f0f16c077f9475d0abaf66cc0015b0d0832e847e87d5851e472948cf927c",
+  "physical_commit_bridge_and_cached_store_separation_verified_in_model": true,
+  "physical_register_count_or_cache_or_local_memory_or_coherence_verified": false,
+  "complete_authored_ISA_or_full_startup_or_DualIS2_verified": false,
+  "camera_contacted": false
+}

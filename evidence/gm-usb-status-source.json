@@ -1,0 +1,532 @@
+{
+  "schema": 1,
+  "date": "2026-12-04",
+  "models": [
+    {
+      "model": "GM5",
+      "main_sha256": "c918553771018e171605ecb1f177a4d64bc94b221fe5304b8ff419f4509d208d",
+      "functions": [
+        {
+          "name": "status_event",
+          "entry": 1077376698,
+          "end_exclusive": 1077377404,
+          "instructions": 182,
+          "original_sha256": "647ec8ec367f7c82e21d0259cce5f481d10160f0e403fade070909fba5cb01be",
+          "research_C": "gm5_usb_status_event",
+          "calls": [
+            {
+              "site": 1077376762,
+              "text": "call\t0x40363289,[],4",
+              "hex": "dd8fbbfeff0004"
+            },
+            {
+              "site": 1077376782,
+              "text": "call\t0x403630a1,[],4",
+              "hex": "dd93b9feff0004"
+            },
+            {
+              "site": 1077376819,
+              "text": "call\t0x40362ee2,[d2,d3],20",
+              "hex": "ddafb7feffc014"
+            },
+            {
+              "site": 1077376918,
+              "text": "call\t0x403663e4,[],0",
+              "hex": "dd4eecfeff0000"
+            },
+            {
+              "site": 1077376980,
+              "text": "call\t0x40365e66,[],0",
+              "hex": "dd92e6feff0000"
+            },
+            {
+              "site": 1077376995,
+              "text": "call\t0x4036990d,[d2,d3,a2,a3],100",
+              "hex": "dd2a21fffff064"
+            },
+            {
+              "site": 1077377020,
+              "text": "call\t0x7bd4e4ea,[d2,d3,a2,a3],56",
+              "hex": "ddee6c9d3bf038"
+            },
+            {
+              "site": 1077377087,
+              "text": "call\t0x403663e4,[],0",
+              "hex": "dda5ebfeff0000"
+            },
+            {
+              "site": 1077377125,
+              "text": "call\t0x40378504,[],4",
+              "hex": "cd9f0c0004"
+            },
+            {
+              "site": 1077377222,
+              "text": "call\t0x40363222,[d2,a2],12",
+              "hex": "dd5cb9feffa00c"
+            },
+            {
+              "site": 1077377248,
+              "text": "call\t0x40365e2f,[d2],8",
+              "hex": "dd4fe5feff8008"
+            },
+            {
+              "site": 1077377274,
+              "text": "call\t0x7be013c5,[d2,d3,a2,a3],24",
+              "hex": "ddcb9aa83bf018"
+            },
+            {
+              "site": 1077377353,
+              "text": "call\t0x403761d9,[],4",
+              "hex": "cd90e80004"
+            }
+          ],
+          "normalized_logic_sha256": "77424a1f15c6f5fd5a77c14466b3fae6983dc2281a706ee7bcb1e4c3c4fae100"
+        }
+      ],
+      "model_address_bindings": {
+        "address:0x702fe74e": 1882187598,
+        "address:0xffff0000": 4294901760,
+        "address:0x702ff4a6": 1882191014,
+        "address:0x702ff4a4": 1882191012,
+        "address:0x702ffa8c": 1882192524,
+        "code:0x40363289": 1077293705,
+        "address:0x702ff586": 1882191238,
+        "code:0x403630a1": 1077293217,
+        "address:0x702ff588": 1882191240,
+        "address:0x702ff4ac": 1882191020,
+        "code:0x40362ee2": 1077292770,
+        "address:0x14008": 81928,
+        "address:0x702ff360": 1882190688,
+        "address:0x702ffb08": 1882192648,
+        "address:0x702ff364": 1882190692,
+        "address:0x702ffb0c": 1882192652,
+        "address:0x702fe75c": 1882187612,
+        "address:0xb1485c00": 2974309376,
+        "address:0x702ffb10": 1882192656,
+        "code:0x403663e4": 1077306340,
+        "address:0xfffffff": 268435455,
+        "address:0xb0000000": 2952790016,
+        "address:0x4037851f": 1077380383,
+        "address:0x702fe75a": 1882187610,
+        "code:0x40365e66": 1077304934,
+        "address:0x702ff837": 1882191927,
+        "code:0x4036990d": 1077319949,
+        "address:0x14009": 81929,
+        "code:0x7bd4e4ea": 2077549802,
+        "address:0x40378597": 1077380503,
+        "address:0x702ffb04": 1882192644,
+        "code:0x40378504": 1077380356,
+        "address:0x1400a": 81930,
+        "address:0x702fe8e0": 1882188000,
+        "address:0x14011": 81937,
+        "address:0x702fe964": 1882188132,
+        "code:0x40363222": 1077293602,
+        "address:0x702ff4e2": 1882191074,
+        "address:0x7bfb0338": 2080047928,
+        "code:0x40365e2f": 1077304879,
+        "address:0x70a841b6": 1890075062,
+        "address:0x70a841b4": 1890075060,
+        "code:0x7be013c5": 2078282693,
+        "address:0x702ff4d8": 1882191064,
+        "address:0x1e005": 122885,
+        "address:0x702ff4b0": 1882191024,
+        "code:0x403761d9": 1077371353
+      },
+      "worker_event2_status_call": {
+        "at": 1077374943,
+        "target": 1077376698,
+        "frame": 24
+      },
+      "queue_header_variants": {},
+      "formatter83_class": 1,
+      "formatter83_target": 1077334656,
+      "main_consumer83_present": false,
+      "main_consumer_table": 1078514656,
+      "main_consumer_table_sha256": "ca1a768c072e1214859ca9d40b99d223823550803837f167e64ef33b0dcb18ea",
+      "formatter_table": 1080158308,
+      "formatter_table_sha256": "88e1c3fdfe61450adeb0407c8b80aecce68cdd2212f4bd883c8f1dd4c7845841"
+    },
+    {
+      "model": "GM1",
+      "main_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+      "functions": [
+        {
+          "name": "status_event",
+          "entry": 1077364302,
+          "end_exclusive": 1077365008,
+          "instructions": 182,
+          "original_sha256": "ac52d60a2d19aeef80a14f0696dce6c5a61349db212eaa1a32cb969c1d4f5fe8",
+          "research_C": "gm1_usb_status_event",
+          "calls": [
+            {
+              "site": 1077364366,
+              "text": "call\t0x4036057c,[],4",
+              "hex": "ddeebefeff0004"
+            },
+            {
+              "site": 1077364386,
+              "text": "call\t0x40360394,[],4",
+              "hex": "ddf2bcfeff0004"
+            },
+            {
+              "site": 1077364423,
+              "text": "call\t0x403601d5,[d2,d3],20",
+              "hex": "dd0ebbfeffc014"
+            },
+            {
+              "site": 1077364522,
+              "text": "call\t0x403636d7,[],0",
+              "hex": "ddadeffeff0000"
+            },
+            {
+              "site": 1077364584,
+              "text": "call\t0x40363159,[],0",
+              "hex": "ddf1e9feff0000"
+            },
+            {
+              "site": 1077364599,
+              "text": "call\t0x40366c00,[d2,d3,a2,a3],100",
+              "hex": "dd8924fffff064"
+            },
+            {
+              "site": 1077364624,
+              "text": "call\t0x7bd48df3,[d2,d3,a2,a3],56",
+              "hex": "dd63469d3bf038"
+            },
+            {
+              "site": 1077364691,
+              "text": "call\t0x403636d7,[],0",
+              "hex": "dd04effeff0000"
+            },
+            {
+              "site": 1077364729,
+              "text": "call\t0x40375492,[],4",
+              "hex": "cd990c0004"
+            },
+            {
+              "site": 1077364826,
+              "text": "call\t0x40360515,[d2,a2],12",
+              "hex": "ddbbbcfeffa00c"
+            },
+            {
+              "site": 1077364852,
+              "text": "call\t0x40363122,[d2],8",
+              "hex": "ddaee8feff8008"
+            },
+            {
+              "site": 1077364878,
+              "text": "call\t0x7bdf13e9,[d2,d3,a2,a3],24",
+              "hex": "dd5bcba73bf018"
+            },
+            {
+              "site": 1077364957,
+              "text": "call\t0x403734c6,[],4",
+              "hex": "cde9eb0004"
+            }
+          ],
+          "normalized_logic_sha256": "77424a1f15c6f5fd5a77c14466b3fae6983dc2281a706ee7bcb1e4c3c4fae100"
+        }
+      ],
+      "model_address_bindings": {
+        "address:0x702fe74e": 1881447838,
+        "address:0xffff0000": 4294901760,
+        "address:0x702ff4a6": 1881451254,
+        "address:0x702ff4a4": 1881451252,
+        "address:0x702ffa8c": 1881452772,
+        "code:0x40363289": 1077282172,
+        "address:0x702ff586": 1881451478,
+        "code:0x403630a1": 1077281684,
+        "address:0x702ff588": 1881451480,
+        "address:0x702ff4ac": 1881451260,
+        "code:0x40362ee2": 1077281237,
+        "address:0x14008": 86024,
+        "address:0x702ff360": 1881450928,
+        "address:0x702ffb08": 1881452896,
+        "address:0x702ff364": 1881450932,
+        "address:0x702ffb0c": 1881452900,
+        "address:0x702fe75c": 1881447852,
+        "address:0xb1485c00": 2972143872,
+        "address:0x702ffb10": 1881452904,
+        "code:0x403663e4": 1077294807,
+        "address:0xfffffff": 268435455,
+        "address:0xb0000000": 2952790016,
+        "address:0x4037851f": 1077367981,
+        "address:0x702fe75a": 1881447850,
+        "code:0x40365e66": 1077293401,
+        "address:0x702ff837": 1881452167,
+        "code:0x4036990d": 1077308416,
+        "address:0x14009": 86025,
+        "code:0x7bd4e4ea": 2077527539,
+        "address:0x40378597": 1077368101,
+        "address:0x702ffb04": 1881452892,
+        "code:0x40378504": 1077367954,
+        "address:0x1400a": 86026,
+        "address:0x702fe8e0": 1881448240,
+        "address:0x14011": 86033,
+        "address:0x702fe964": 1881448372,
+        "code:0x40363222": 1077282069,
+        "address:0x702ff4e2": 1881451314,
+        "address:0x7bfb0338": 1879103596,
+        "code:0x40365e2f": 1077293346,
+        "address:0x70a841b6": 1888621666,
+        "address:0x70a841b4": 1888621664,
+        "code:0x7be013c5": 2078217193,
+        "address:0x702ff4d8": 1881451304,
+        "address:0x1e005": 126981,
+        "address:0x702ff4b0": 1881451264,
+        "code:0x403761d9": 1077359814
+      },
+      "worker_event2_status_call": {
+        "at": 1077362547,
+        "target": 1077364302,
+        "frame": 24
+      },
+      "queue_header_variants": {
+        "18": 19,
+        "20": 21,
+        "28": 29,
+        "38": 39
+      },
+      "formatter83_class": 1,
+      "formatter83_target": 1077323123,
+      "main_consumer83_present": false,
+      "main_consumer_table": 1077899360,
+      "main_consumer_table_sha256": "f3634b52f960f66a7efdc5850edc7a0cc4dc7829f593443ecbba35b3d058b007",
+      "formatter_table": 1079491932,
+      "formatter_table_sha256": "db7703234bc4871d3d4bf55976d81c8533d4a179c2f4e165cebb71908a26961d"
+    },
+    {
+      "model": "GM1S",
+      "main_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+      "functions": [
+        {
+          "name": "status_event",
+          "entry": 1077319237,
+          "end_exclusive": 1077319943,
+          "instructions": 182,
+          "original_sha256": "59d5c532ad0b02fd540b18937a6a30a3cdde526f6d7258773872e7fc95c58145",
+          "research_C": "gm1s_usb_status_event",
+          "calls": [
+            {
+              "site": 1077319301,
+              "text": "call\t0x40355214,[],4",
+              "hex": "dd8fbbfeff0004"
+            },
+            {
+              "site": 1077319321,
+              "text": "call\t0x4035502c,[],4",
+              "hex": "dd93b9feff0004"
+            },
+            {
+              "site": 1077319358,
+              "text": "call\t0x40354e6d,[d2,d3],20",
+              "hex": "ddafb7feffc014"
+            },
+            {
+              "site": 1077319457,
+              "text": "call\t0x4035836f,[],0",
+              "hex": "dd4eecfeff0000"
+            },
+            {
+              "site": 1077319519,
+              "text": "call\t0x40357df1,[],0",
+              "hex": "dd92e6feff0000"
+            },
+            {
+              "site": 1077319534,
+              "text": "call\t0x4035b898,[d2,d3,a2,a3],100",
+              "hex": "dd2a21fffff064"
+            },
+            {
+              "site": 1077319559,
+              "text": "call\t0x7bd4d0c2,[d2,d3,a2,a3],56",
+              "hex": "dd3b399e3bf038"
+            },
+            {
+              "site": 1077319626,
+              "text": "call\t0x4035836f,[],0",
+              "hex": "dda5ebfeff0000"
+            },
+            {
+              "site": 1077319664,
+              "text": "call\t0x4036a48f,[],4",
+              "hex": "cd9f0c0004"
+            },
+            {
+              "site": 1077319761,
+              "text": "call\t0x403551ad,[d2,a2],12",
+              "hex": "dd5cb9feffa00c"
+            },
+            {
+              "site": 1077319787,
+              "text": "call\t0x40357dba,[d2],8",
+              "hex": "dd4fe5feff8008"
+            },
+            {
+              "site": 1077319813,
+              "text": "call\t0x7bdf783d,[d2,d3,a2,a3],24",
+              "hex": "ddb8dfa83bf018"
+            },
+            {
+              "site": 1077319892,
+              "text": "call\t0x40368164,[],4",
+              "hex": "cd90e80004"
+            }
+          ],
+          "normalized_logic_sha256": "77424a1f15c6f5fd5a77c14466b3fae6983dc2281a706ee7bcb1e4c3c4fae100"
+        }
+      ],
+      "model_address_bindings": {
+        "address:0x702fe74e": 1882116730,
+        "address:0xffff0000": 4294901760,
+        "address:0x702ff4a6": 1882120146,
+        "address:0x702ff4a4": 1882120144,
+        "address:0x702ffa8c": 1882121656,
+        "code:0x40363289": 1077236244,
+        "address:0x702ff586": 1882120370,
+        "code:0x403630a1": 1077235756,
+        "address:0x702ff588": 1882120372,
+        "address:0x702ff4ac": 1882120152,
+        "code:0x40362ee2": 1077235309,
+        "address:0x14008": 81928,
+        "address:0x702ff360": 1882119820,
+        "address:0x702ffb08": 1882121780,
+        "address:0x702ff364": 1882119824,
+        "address:0x702ffb0c": 1882121784,
+        "address:0x702fe75c": 1882116744,
+        "address:0xb1485c00": 2974309376,
+        "address:0x702ffb10": 1882121788,
+        "code:0x403663e4": 1077248879,
+        "address:0xfffffff": 268435455,
+        "address:0xb0000000": 2952790016,
+        "address:0x4037851f": 1077322922,
+        "address:0x702fe75a": 1882116742,
+        "code:0x40365e66": 1077247473,
+        "address:0x702ff837": 1882121059,
+        "code:0x4036990d": 1077262488,
+        "address:0x14009": 81929,
+        "code:0x7bd4e4ea": 2077544642,
+        "address:0x40378597": 1077323042,
+        "address:0x702ffb04": 1882121776,
+        "code:0x40378504": 1077322895,
+        "address:0x1400a": 81930,
+        "address:0x702fe8e0": 1882117132,
+        "address:0x14011": 81937,
+        "address:0x702fe964": 1882117264,
+        "code:0x40363222": 1077236141,
+        "address:0x702ff4e2": 1882120206,
+        "address:0x7bfb0338": 2080047928,
+        "code:0x40365e2f": 1077247418,
+        "address:0x70a841b6": 1889968158,
+        "address:0x70a841b4": 1889968156,
+        "code:0x7be013c5": 2078242877,
+        "address:0x702ff4d8": 1882120196,
+        "address:0x1e005": 122885,
+        "address:0x702ff4b0": 1882120156,
+        "code:0x403761d9": 1077313892
+      },
+      "worker_event2_status_call": {
+        "at": 1077317482,
+        "target": 1077319237,
+        "frame": 24
+      },
+      "queue_header_variants": {},
+      "formatter83_class": 1,
+      "formatter83_target": 1077277195,
+      "main_consumer83_present": false,
+      "main_consumer_table": 1078455832,
+      "main_consumer_table_sha256": "b59790564dd12d1f27aa7bf9e6408640107a712cd7f2b35e2c2c5d288e11568d",
+      "formatter_table": 1080052776,
+      "formatter_table_sha256": "dd93390b464d63f8352652402ade3f83e68c6572c4e8e6bf88e0e149bd4a7e6d"
+    }
+  ],
+  "complete_model_function_bodies": 3,
+  "distinct_reviewed_GM5_C_functions": 1,
+  "emitted_model_C_functions": 3,
+  "original_instructions": 546,
+  "research_C": {
+    "path": "research/decompiled/gm_native_usb_status.c",
+    "sha256": "08aab7aeb6e318ce313911d4e16e468aa23747a3f6cd08fd408890af28b48fb6",
+    "model_views": [
+      {
+        "model": "GM5",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-status-source-20261204-4/gm5-usb-status.c",
+        "sha256": "08aab7aeb6e318ce313911d4e16e468aa23747a3f6cd08fd408890af28b48fb6",
+        "functions": 1,
+        "compile_command": [
+          "clang",
+          "-std=c11",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fsyntax-only",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-status-source-20261204-4/gm5-usb-status.c"
+        ],
+        "syntax_compilation_only": true
+      },
+      {
+        "model": "GM1",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-status-source-20261204-4/gm1-usb-status.c",
+        "sha256": "51eeaa2408b6ef1891c8acad8640a240ad6dfcb22541f91c16d3da01187c0e44",
+        "functions": 1,
+        "compile_command": [
+          "clang",
+          "-std=c11",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fsyntax-only",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-status-source-20261204-4/gm1-usb-status.c"
+        ],
+        "syntax_compilation_only": true
+      },
+      {
+        "model": "GM1S",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-status-source-20261204-4/gm1s-usb-status.c",
+        "sha256": "5ee02160f8156884cde2211327d6292333fd566ea34822af04676edd5b675df6",
+        "functions": 1,
+        "compile_command": [
+          "clang",
+          "-std=c11",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fsyntax-only",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-status-source-20261204-4/gm1s-usb-status.c"
+        ],
+        "syntax_compilation_only": true
+      }
+    ],
+    "syntax_compilation_only": true,
+    "execution_equivalence_proven": false
+  },
+  "status_phases_with_explicit_completion_actions": [
+    6,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17
+  ],
+  "high_only_status_does_not_enter_classifier": true,
+  "phase_reloaded_after_transfer_kind_cleanup": true,
+  "pending_callbacks_borrow_existing_payload": true,
+  "queue_post_results_not_used_to_gate_phase_restoration": true,
+  "formatter83_does_not_prove_preparation_for_reply_marker84": true,
+  "static_only": true,
+  "tests_run": false,
+  "native_or_C_execution": false,
+  "camera_contacted": false,
+  "physical_flash_completion": false,
+  "physical_USB_delivery": false,
+  "unresolved": [
+    "controller IRQ/status production and scheduler delivery",
+    "valid retained-message preparation before5b",
+    "controller callback effects and final wire completion"
+  ],
+  "source_sha256": "a29e5dccb57154592d92bb7a4b28009cb7205ad0222c2da3019fdff8e2253558",
+  "decoder_sha256": "5c32f2795ae86e4c56c45a0e540a8fab9208464f37d0c43669a3eb260abbfbde"
+}

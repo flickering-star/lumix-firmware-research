@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "original_peer_components": {
+    "apu_boot": "7e483ed6772e5c27f1c814af33c35f4d912a1f56851cdf9b593b33ea57082263",
+    "apu_inst": "1621dc473b3f4f86f565d22281d349df9eb5e702074e99f7fe976effecae5076"
+  },
+  "publisher": {
+    "record_offset": "0x12d4",
+    "CIE_offset": "0xf88",
+    "entry": "0x13e22988",
+    "bytes": 1357,
+    "original_function_sha256": "2ec577e2e4fd909e6a9ec04fe918c82296ef4531a0752b315c154960807e7f3f",
+    "entry_bytes": "362101"
+  },
+  "original_decoder_input_sha256": "200513ab31e1432fca0634ca4f3b4ae07d070e85ea639d6c0e390b67eaf3a127",
+  "static_loop_bounds": [
+    {
+      "instruction": 333588887,
+      "begin": 333588890,
+      "end": 333588894,
+      "count": 4
+    },
+    {
+      "instruction": 333588981,
+      "begin": 333588984,
+      "end": 333588988,
+      "count": 256
+    },
+    {
+      "instruction": 333589041,
+      "original_begin": 333589044,
+      "original_end": 333589068,
+      "relocated_begin": 333589068,
+      "relocated_end": 333589376,
+      "count": 3
+    }
+  ],
+  "header_pointer_producer": {
+    "record_offset": "0x137c",
+    "CIE_offset": "0xf88",
+    "entry": "0x13e22ed8",
+    "bytes": 340,
+    "original_function_sha256": "215c99aa171ca17f6e843fcc0561a2d92c4ca117d0b33013d3f48a64800464f8",
+    "entry_bytes": "364100"
+  },
+  "header_size_words": {
+    "header_bytes": 108,
+    "ARM_primary_context_bytes": 1836,
+    "ARM_secondary_context_bytes": 2232
+  },
+  "generic_fixed_end_CFG_not_used_for_relocated_loop": true,
+  "pointer_entries": 256,
+  "nondefault_entries": 182,
+  "component_publications_per_iteration": 22,
+  "suffix_publications": 116,
+  "C_native_memory_publication_function_reconstructions": 1,
+  "C_source_sha256": "ea3ef5148420a0206b97c71dd378f1f476d623c3e07e62711fcc3d41c5d17c16",
+  "C_object_sha256": "993665fab3f4ad6779c15316505ada9a0891545f6330cc363416d9e1e025941d",
+  "compiler_command": [
+    "clang",
+    "--target=armv7a-none-eabi",
+    "-mcpu=cortex-a7",
+    "-mthumb",
+    "-std=c11",
+    "-Oz",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-c",
+    "/Volumes/X9 Pro/lumix-firmware-research/private/gx9-is-selector-table-20261130-2/gx9_peer_selector_publication.c",
+    "-o",
+    "/Volumes/X9 Pro/lumix-firmware-research/private/gx9-is-selector-table-20261130-2/selector-publication.ARM32-syntax-only.o"
+  ],
+  "ARM32_syntax_layout_only": true,
+  "peer_object_loadable": false,
+  "native_C_execution_parity_verified": false,
+  "selector_map_sha256": "a7e0107fbc0c2a131aeeddb957b705339ef6eacc9ba94593681ced8f8236af4c",
+  "ordered_publications_sha256": "69f5173f9d7fcd1153ea91c312e7916e53471650d60d987292884c0205638cf0",
+  "source_sha256": "5fdab49a5e35fba4951dbdea47c67af5184687aa9b1c73b4995c5ae095f7e280",
+  "runtime_pointer_values_supplied": false,
+  "physical_sensor_identity_axes_units_or_timing_proven": false,
+  "tests_run": false,
+  "emulator_or_native_execution_run": false,
+  "camera_contacted": false,
+  "firmware_or_delivered_candidates_changed": false,
+  "published": false,
+  "inventory_receipt": "private/gx9-is-selector-table-20261130-2/report.json",
+  "inventory_receipt_sha256": "3cda9ba2959531a427c7a06473933158531fa7269b5a1c9d1dcffc332965bfca",
+  "source_pins": [
+    {
+      "path": "tools/gx9_is_selector_table_inventory.py",
+      "sha256": "5fdab49a5e35fba4951dbdea47c67af5184687aa9b1c73b4995c5ae095f7e280"
+    },
+    {
+      "path": "research/decompiled/gx9_peer_selector_publication.c",
+      "sha256": "ea3ef5148420a0206b97c71dd378f1f476d623c3e07e62711fcc3d41c5d17c16"
+    },
+    {
+      "path": "research/protocols/gx9-v15-selector-table.json",
+      "sha256": "a7e0107fbc0c2a131aeeddb957b705339ef6eacc9ba94593681ced8f8236af4c"
+    },
+    {
+      "path": "docs/gx9-is-selector-table.md",
+      "sha256": "be37401372430a8b2bef23c9718e658b8b68dd52417598578ccacd15950fd5c8"
+    },
+    {
+      "path": "docs/lumix-dualis2-protocol.md",
+      "sha256": "5059ffb8c283ac183fbb51f1744e7e7b66942f0d9acb0511ddd7c80afd81e2a0"
+    },
+    {
+      "path": "research/protocols/lumix-dualis2.json",
+      "sha256": "3bb620b5da41a1cc1e89546b376bcb85156bce0e8e4222b32daca7c3e8ff8f37"
+    }
+  ],
+  "public_C_source": "research/decompiled/gx9_peer_selector_publication.c",
+  "public_selector_map": "research/protocols/gx9-v15-selector-table.json",
+  "selected_input_reader": {
+    "record_offset": "0x125c",
+    "CIE_offset": "0xf88",
+    "entry": "0xffe1bb4",
+    "bytes": 601,
+    "original_function_sha256": "7b5e3a68a73c0e577af6a8c20b8109f264a14e1eb453d735f9513ee6aa3b06c2",
+    "entry_bytes": "360101"
+  },
+  "selected_input_integer_multiply": "low32 MULL, physical gain units unresolved",
+  "command_history_pointer": {
+    "slot": "0x0ffc6ce0",
+    "native_value": "0x0ffc5ca8",
+    "peer14_offset": "0x390",
+    "source_store": "0x13e22f97"
+  },
+  "input_reader_graph_sha256": "5b7bb7f3c57395926beced52fa0924b000a41793e89a89c8f236336cc969f112",
+  "startup_publisher_graph_sha256": "c1c9464cbe39c4293690bf4dc6fd30449758900eb47d880bbbb175646ed66a4b",
+  "new_USB_command_coverage": false,
+  "previous_publication_receipt": "private/gx9-is-selector-publication-20261130-1/report.json",
+  "previous_publication_receipt_sha256": "338a2d2d457f3fb33a849eb2f9d4ead74e250faf6c6c876d8169c54132685f21",
+  "private_receipt": "private/gx9-is-selector-publication-20261130-2/report.json",
+  "private_receipt_sha256": "6aeea28e7162d8dd832fee45bcc23ceea94899c22e8c5d1b64ef0fe44796e07b"
+}

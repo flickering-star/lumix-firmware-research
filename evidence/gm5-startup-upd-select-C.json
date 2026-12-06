@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "scope": "Compare reviewed C with bounded native post-query startup fragments.\n\nNo filesystem success, update acceptance or whole wrapper execution is claimed.\nThe declared query return is an explicit API-result input at a reviewed boundary.\nNo camera, SD card, update payload or flash programmer is accessed.\n",
+  "cases": [
+    {
+      "name": "extended",
+      "extended_query_input": 1,
+      "normal_query_input": 1,
+      "stop": "before_update_job",
+      "steps": 127,
+      "request": "400005700300000001010000000000000000000000000000",
+      "c_matches_native": true,
+      "native_report_sha256": "fb3e1d9a34220d65fad6ebb7239cc579b40acbc2739794a42fc4b8d348443d0f"
+    },
+    {
+      "name": "normal",
+      "extended_query_input": 0,
+      "normal_query_input": 1,
+      "stop": "before_update_job",
+      "steps": 126,
+      "request": "000005700200000001010000000000000000000000000000",
+      "c_matches_native": true,
+      "native_report_sha256": "19601d63a9431f37f9c870fc01563fb217090d4835359d9177f6d801ab7be1c0"
+    },
+    {
+      "name": "missing",
+      "extended_query_input": 0,
+      "normal_query_input": 0,
+      "stop": "no_file_cleanup",
+      "steps": 3,
+      "request": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+      "c_matches_native": true,
+      "native_report_sha256": "a688f089f4a2f9bda9c3ff478784c0603800c0392a3700c1ef808015483ee8ff"
+    }
+  ],
+  "native_steps": 256,
+  "compile_command": [
+    "clang",
+    "-arch",
+    "x86_64",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-dynamiclib",
+    "research/decompiled/gm5_startup_upd_select.c",
+    "-o",
+    "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-startup-upd-select-C-2/selector.dylib"
+  ],
+  "c_source_sha256": "14300a633e747bbdc614dd26e92b0cff1e88afd313597e6ff511dd21099a2a41",
+  "c_header_sha256": "31e2b36da8dc270999740c798073d0b61a6df892621d6a44330959deb62b3372",
+  "driver_sha256": "d6fdcaaa169feb32ea9183803c69722af59e6e8cac427ad3839e7803abf16dbf",
+  "whole_startup_wrapper_translated": false,
+  "native_directory_query_executed": false,
+  "camera_contacted": false,
+  "private_run": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-startup-upd-select-C-2",
+  "scope_limits": [
+    "Three explicit post-query result controls, not native filesystem results or a complete startup wrapper.",
+    "Only the selector/request fragment was translated to C; signature and programming implementation remains separate.",
+    "First run returned cleanly at its native boundary but host guard check lacked a saved lower-guard dump; second run adds that dump. No fault state was resumed."
+  ]
+}

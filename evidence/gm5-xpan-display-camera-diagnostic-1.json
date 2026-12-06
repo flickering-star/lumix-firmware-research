@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "scope": "Interpretation of the authorized ten-page GM5 diagnostic; the live-view stage label was a requested stage, not a screen observed by the owner.",
+  "raw_report_sha256": "80b0a975132488ef8cf85f806c3231cd12e4e09ebb57429ee2f3fcd6886d6c0c",
+  "model": "DMC-GM5",
+  "internal_revision_fields": [
+    "0x111",
+    "0x111"
+  ],
+  "sampled_code_pages_match": {
+    "0x4015d400": true,
+    "0x4031a400": true,
+    "0x40798400": true
+  },
+  "sampled_code_matches_do_not_identify_entire_firmware": true,
+  "selected_size_ID": "0510",
+  "selected_aspect": "0500",
+  "zero_pages": [
+    "7004dc00",
+    "7003a400",
+    "7019cc00",
+    "702d9400"
+  ],
+  "camera_memory_write_commands": 0,
+  "flash_write_commands": 0,
+  "physical_geometry_fixed": false,
+  "owner_confirms_live_view_visible": true,
+  "captures": [
+    {
+      "name": "gm5-xpan-camera-display-20261126-1",
+      "report_sha256": "80b0a975132488ef8cf85f806c3231cd12e4e09ebb57429ee2f3fcd6886d6c0c"
+    },
+    {
+      "name": "gm5-xpan-camera-display-20261126-2",
+      "report_sha256": "caf4926b290ace0fee5ccdb4ed3f9ef45e74df734e9b9a2b81045e1ac2c62d0a"
+    },
+    {
+      "name": "gm5-xpan-camera-display-20261126-3",
+      "report_sha256": "334616d8260cc282e45675fb5cac85d4578fd4f766c91c316c2a842f2291a06c"
+    },
+    {
+      "name": "gm5-xpan-camera-display-20261126-job-1",
+      "report_sha256": "04318e7f0d580f06eb61ffe2c6f04268af3cbc08d3ae5d4c48b805137698bf44"
+    }
+  ],
+  "total_page_reads": 32,
+  "total_page_bytes": 32768,
+  "observed_UI_viewport": {
+    "horizontal": [
+      4,
+      356
+    ],
+    "vertical": [
+      4,
+      236
+    ],
+    "note": "Native GUI viewport values; not assumed to be the photographic image viewport."
+  },
+  "capture_shadow_aspect_word": "0000",
+  "requested_aspect_cache": "0500",
+  "interpretation": "The sampled adapters are installed and UI selection is0500. Descriptor blocks used by earlier offline checks are zero while live view is visible. Their use for active live view was an unsupported assumption; actual live-view/Playback producers remain under investigation.",
+  "quick_menu_stage_pending_owner_action": true
+}

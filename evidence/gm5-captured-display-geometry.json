@@ -1,0 +1,358 @@
+{
+  "schema": 1,
+  "date": "2026-11-27",
+  "scope": "Captured GM5 display objects, original fit/query/callback, exact captured source transport and reviewed fit C; no physical pixel/boot repair claim",
+  "captured_profiles": {
+    "count": 6,
+    "source_evidence": "evidence/gm5-eir-live-context.json",
+    "wrapper": "0x703b7220",
+    "device": "0x70406ab4",
+    "device_info_query": "0x7bd878d6",
+    "dynamic_override_enabled": false,
+    "device_ratio": [
+      16,
+      9
+    ],
+    "device_size": [
+      640,
+      480
+    ],
+    "stored_image_ratio": [
+      4,
+      3
+    ],
+    "stored_window": [
+      80,
+      0,
+      480,
+      480
+    ],
+    "owner_reported_live_view": true,
+    "LCD_scene_independently_verified": false,
+    "all_reached_input_fields_agree": true,
+    "differing_unread_fields": [
+      "wrapper+4 refcount",
+      "device+40 source pointer",
+      "device+48 source pointer"
+    ],
+    "captures": [
+      {
+        "path": "captures/gm5-photo-controller-aSz9TyfF/result",
+        "events_sha256": "547539b4cba1970edd54a1fd82a3e1935d8c93ba6cfb419cbf3f8e1f6affe84f"
+      },
+      {
+        "path": "captures/gm5-photo-controller-L0IMb5Kn/result",
+        "events_sha256": "af0ecd2b3e65c83da0b331bfcfa97b2fc26842c3bb4e1536b376e021c9674fd4"
+      },
+      {
+        "path": "captures/gm5-photo-controller-uI3WoWSE/result",
+        "events_sha256": "55f8ef870767f7bbc6f7855830b3447403241a8a9622acf5029a7867328cd3b9"
+      },
+      {
+        "path": "captures/gm5-photo-controller-m12MAY2E/result",
+        "events_sha256": "422353ff404831fadd406a936ba96d84496c1bed95b11ec029e473683a5b0d53"
+      },
+      {
+        "path": "captures/gm5-photo-controller-E5cR3zlG/result",
+        "events_sha256": "294c20b21df32746ac98abc2e60ea52e92dd2376fc82f8779bc25f6d59ed24f9"
+      },
+      {
+        "path": "captures/gm5-photo-controller-chvaYcer/result",
+        "events_sha256": "9aea99122152295d5fa596509bc5cab4a67168f30f612f287f61e702a20df2df"
+      }
+    ]
+  },
+  "native_fit": {
+    "entry": "0x7bd86ee8",
+    "leaf": "0x7bd875f2",
+    "original_ratio_callback": "0x7bd6828a",
+    "instructions": 2164,
+    "cases": [
+      {
+        "input_ratio": [
+          4,
+          3
+        ],
+        "native_window": [
+          80,
+          0,
+          480,
+          480
+        ]
+      },
+      {
+        "input_ratio": [
+          16,
+          9
+        ],
+        "native_window": [
+          0,
+          0,
+          640,
+          480
+        ]
+      },
+      {
+        "input_ratio": [
+          3,
+          2
+        ],
+        "native_window": [
+          50,
+          0,
+          540,
+          480
+        ]
+      },
+      {
+        "input_ratio": [
+          1,
+          1
+        ],
+        "native_window": [
+          140,
+          0,
+          360,
+          480
+        ]
+      },
+      {
+        "input_ratio": [
+          65,
+          24
+        ],
+        "native_window": [
+          0,
+          82,
+          640,
+          316
+        ]
+      },
+      {
+        "input_ratio": [
+          4160,
+          1536
+        ],
+        "native_window": [
+          0,
+          82,
+          640,
+          316
+        ]
+      },
+      {
+        "input_ratio": [
+          3120,
+          1152
+        ],
+        "native_window": [
+          0,
+          82,
+          640,
+          316
+        ]
+      },
+      {
+        "input_ratio": [
+          2080,
+          768
+        ],
+        "native_window": [
+          0,
+          82,
+          640,
+          316
+        ]
+      }
+    ],
+    "query_callback_fit_watch_counts": {
+      "original_fit": 8,
+      "native_device_query": 8,
+      "original_ratio_callback": 8,
+      "native_fit_math": 8
+    },
+    "stock_window_exactly_reproduced": true,
+    "captured_inputs_and_guards_unchanged": true,
+    "native_reruns_for_corrected_SP_validation": 0,
+    "interpretation": "640x480 coordinates with native16:9 aspect;65:24 fits640x316, not square-pixel geometry"
+  },
+  "camera_init_suffix": {
+    "initial_pc": "0x7bd674da",
+    "return_pc": "0x70008007",
+    "instructions": 17331,
+    "returned": true,
+    "device_ratio_and_size_unchanged": true,
+    "cold_boot": false
+  },
+  "captured_source": {
+    "input_bytes": 52,
+    "kind": 1,
+    "source_words": [
+      "0x70000000",
+      "0x70050000"
+    ],
+    "source_pitch_words": [
+      640,
+      640
+    ],
+    "source_dimensions": [
+      480,
+      480
+    ],
+    "source_origin": [
+      80,
+      0
+    ],
+    "entry": "0x7bd87ad9",
+    "original_caller_frame": 224,
+    "prefix_instructions": 1517,
+    "continuation_instructions": 3089,
+    "native_configuration_bytes": 144,
+    "native_configuration_bank": 8,
+    "native_configuration_format": 5,
+    "configuration_and_controller_window": [
+      480,
+      480,
+      112,
+      13,
+      13
+    ],
+    "flush_instructions": 1877,
+    "flush_halfword_writes": 164,
+    "image_window_registers": "0x9c016e34..3c",
+    "fixed_drawing_window_registers": "0x9c016c06..0e",
+    "fixed_drawing_window_zero_in_warm_fixture": true,
+    "input_source_settings_and_guards_unchanged": true,
+    "source_word_CPU_alias_or_pixel_encoding_proven": false
+  },
+  "explicit_transport_inputs": {
+    "retained_unmeasured_configuration": {
+      "0x9c01503a": "0x0000"
+    },
+    "flush_static_latch": {
+      "0x9c01502a": "0x1000"
+    },
+    "write_only_sinks": true,
+    "hardware_readiness_or_completion_supplied": false
+  },
+  "reviewed_C": {
+    "source": "research/decompiled/gm5_display_fit.c",
+    "original_instructions": 109,
+    "fixed_base_ratio": [
+      4096,
+      2304
+    ],
+    "retained_results_matched": 8,
+    "sanitizers": [
+      "address",
+      "undefined"
+    ],
+    "native_reruns": 0,
+    "all_dimensions_aliases_and_division_exceptions_verified": false
+  },
+  "receipts": [
+    {
+      "name": "gm5-camera-display-initialize-2/summary.json",
+      "sha256": "7e11418d5ac47a744825007aa38b2d21a5c12901454504b8a4383a4d6035bd14"
+    },
+    {
+      "name": "gm5-camera-display-initialize-2/native/report.json",
+      "sha256": "aaefd3f8ed3d95e347d37a5e8e2ccf7a72ae31d43e70f71fda3c61fe252a42f8"
+    },
+    {
+      "name": "gm5-captured-display-fit-3/summary.json",
+      "sha256": "36233b3b6e429fa3ea6eaa505fe50553dd05def282920f2d9f4e59e88a328a8b"
+    },
+    {
+      "name": "gm5-captured-display-fit-2/native/report.json",
+      "sha256": "39c92ff8b872e54a197d7670451111846077ce954a2c56ec8912aabea53a64bd"
+    },
+    {
+      "name": "gm5-captured-display-fit-2/native/scenario.json",
+      "sha256": "48f36e1df63a015bf46e5053f2e06b3c281c8db2f8c7540875993aeef38f2233"
+    },
+    {
+      "name": "gm5-captured-display-fit-2/native/rectangles.data",
+      "sha256": "0beb69e7c2bd7615459815319d71f2b4b51732e2062a8db5a3cc867dcddfca3e"
+    },
+    {
+      "name": "gm5-captured-display-fit-2/native/trace.jsonl",
+      "sha256": "dbef168a2511531c2cda83a66cab3855bc816deb4b70895543443551e66fd6fd"
+    },
+    {
+      "name": "gm5-captured-source-transport-1/summary.json",
+      "sha256": "c1b6f034aea31c5df2fb057d1159c158d4904b5a583aa9a1e745823745d2bee0"
+    },
+    {
+      "name": "gm5-captured-source-transport-1/source-prefix/report.json",
+      "sha256": "579a28fdba2ca46a5dbe8901bbd33ed2d07a9234b948996aa3dc95611223b0a9"
+    },
+    {
+      "name": "gm5-captured-source-transport-1/source-return/report.json",
+      "sha256": "2db36c23df4443c59e4d11488277ef716f74b35f7f8943950035b93e13fdab7b"
+    },
+    {
+      "name": "gm5-captured-source-transport-1/controller-flush/report.json",
+      "sha256": "d40f65b6838df4828f36f95976d22378faf6cd8cd1e2bceb9d7a0bb2dea15025"
+    },
+    {
+      "name": "gm5-captured-source-transport-1/controller-flush/register-writes.jsonl",
+      "sha256": "811b7f3560b71d96244bc9b24727a4904223f5e96687f193c849903d27e4a888"
+    },
+    {
+      "name": "gm5-display-fit-c-audit-1/summary.json",
+      "sha256": "734bb7d71a2db50771813034254509538d8a294b42d6b0ae024a5d3eeef1dfac"
+    },
+    {
+      "name": "gm5-captured-display-bridge-audit-1/summary.json",
+      "sha256": "fdd9716f0200b655b647194996078ae355efb4b77e3d25c6bd280eec2ca263bb"
+    }
+  ],
+  "sources": [
+    {
+      "path": "tools/gm5_camera_display_initialize.py",
+      "sha256": "1c9046a6e068a064834200ee03266377ba1757769d034e37d0aa32c089386a69"
+    },
+    {
+      "path": "tools/gm5_captured_display_fit.py",
+      "sha256": "d6fcf6c4125bd1f83249d82e7ea0c26465c34b8088052cf8f1063f44052d3769"
+    },
+    {
+      "path": "tools/gm5_captured_source_transport.py",
+      "sha256": "d0d62ee7e6ebabe66737b022ae72a6e2d68cba4cf307cc91e8b861367cd7900f"
+    },
+    {
+      "path": "tools/gm5_display_fit_c_audit.py",
+      "sha256": "ebc9312cd5af01a89bb105cce247dba48f5ce579023b9b0bddeb89795298aa45"
+    },
+    {
+      "path": "research/decompiled/gm5_display_fit.c",
+      "sha256": "9c2bf3ec44df5fa70c24e5bf81dd299218c24baf37f17b805adfe0f3e8bcb64b"
+    },
+    {
+      "path": "research/decompiled/gm5_display_fit.h",
+      "sha256": "c35c5de7b05fbf0b01bedf43684900a15bfe3b1684c5ee7fa32e430b947deb29"
+    },
+    {
+      "path": "research/decompiled/gm5_display_fit_control.c",
+      "sha256": "d6b996bc227d376b910e97028f23d082798d9252f09302c280dbf3ad079fba56"
+    },
+    {
+      "path": "tools/gm5_photo_snapshot.py",
+      "sha256": "6a365cd44c40c1d2c93047a7b870c6d5b392f482407a065f2b794119acc51495"
+    }
+  ],
+  "retained_transport_driver_snapshot": {
+    "name": "gm5-captured-source-transport-1/source.py",
+    "sha256": "ce2794ef5e7ad569794e48bab0483c0f49b9634df8d437194de9cad49761a0bb",
+    "later_driver_changes": "Enforce exact expected stage stop and recheck source bytes; existing outputs independently pass both checks without native reruns."
+  },
+  "physical_65_24_repair_verified": false,
+  "source_pixels_or_engine_completion_verified": false,
+  "full_firmware_C_complete": false,
+  "failed_23_candidate_withdrawn": true,
+  "firmware_package_created": false,
+  "startup_or_LUT_restore_modified": false,
+  "camera_contacted": false,
+  "USB_coverage_added": false
+}

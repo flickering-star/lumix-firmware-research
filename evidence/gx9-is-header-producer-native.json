@@ -1,0 +1,496 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T20:22:17.924820+00:00",
+  "scope": "Audit native fixed-header binding, descriptor frame and publication slices.\n\nReconstructs all saved output bytes and definedness masks from original\ninstructions, fixed literals and declared ABI inputs. Separate slices do not\nestablish the intervening controller operation or a paired startup handshake.\n",
+  "passed": true,
+  "model_cases": 19,
+  "native_instructions": 324,
+  "native_stores": 177,
+  "reconstructed_output_and_mask_bytes": 1644992,
+  "instruction_totals_by_stage": {
+    "fixed-header-binding": 12,
+    "descriptor-and-original-prologue": 110,
+    "separate-header-publication": 202
+  },
+  "original_instruction_checks": [
+    {
+      "version": "1.4",
+      "pc": "0x4138ee6",
+      "instruction": "ldr r1, [pc, #0x3dc]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x4138ee8",
+      "instruction": "ldr r0, [pc, #0x3d4]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x4138eea",
+      "instruction": "str r0, [r1, #0x38]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x413ab48",
+      "instruction": "mov.w sb, #1"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x413abb6",
+      "instruction": "str r0, [sp]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x413abbc",
+      "instruction": "strh.w r0, [sp, #4]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x413abc2",
+      "instruction": "str r0, [sp, #8]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x413abc6",
+      "instruction": "bl #0x40ddfc0"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x40ddfc0",
+      "instruction": "b.w #0x40e2380"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x40e2380",
+      "instruction": "push.w {r1, r2, r3, r4, r5, r6, r7, r8, sb, sl, fp, lr}"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x40e23a0",
+      "instruction": "str r0, [sp, #8]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x40e23b0",
+      "instruction": "str.w r8, [sl]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x413abce",
+      "instruction": "ldr r0, [r4, #0x38]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x413abd0",
+      "instruction": "blx #0x41b4cb4"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x413abd4",
+      "instruction": "bl #0x40e0746"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x413abda",
+      "instruction": "str r0, [r1]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x413abe0",
+      "instruction": "str r7, [r0]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x413abe4",
+      "instruction": "str.w r1, [r8, #8]"
+    },
+    {
+      "version": "1.4",
+      "clear_helper_instructions": [
+        {
+          "pc": "0x41b4cb4",
+          "instruction": "mov r2, #0"
+        },
+        {
+          "pc": "0x41b4cb8",
+          "instruction": "vpush {d0, d1, d2, d3}"
+        },
+        {
+          "pc": "0x41b4cbc",
+          "instruction": "subs r1, r1, #0x20"
+        },
+        {
+          "pc": "0x41b4cc0",
+          "instruction": "vdup.32 q0, r2"
+        },
+        {
+          "pc": "0x41b4cc4",
+          "instruction": "vdup.32 q1, r2"
+        },
+        {
+          "pc": "0x41b4cc8",
+          "instruction": "vstmiahs r0!, {d0, d1, d2, d3}"
+        },
+        {
+          "pc": "0x41b4ccc",
+          "instruction": "subshs r1, r1, #0x20"
+        },
+        {
+          "pc": "0x41b4cd0",
+          "instruction": "bhs #0x41b4cc8"
+        },
+        {
+          "pc": "0x41b4cd4",
+          "instruction": "lsls r1, r1, #0x1c"
+        },
+        {
+          "pc": "0x41b4cd8",
+          "instruction": "vstmiahs r0!, {d0, d1}"
+        },
+        {
+          "pc": "0x41b4cdc",
+          "instruction": "vstmiami r0!, {d0}"
+        },
+        {
+          "pc": "0x41b4ce0",
+          "instruction": "lsls r1, r1, #2"
+        },
+        {
+          "pc": "0x41b4ce4",
+          "instruction": "strhs r2, [r0], #4"
+        },
+        {
+          "pc": "0x41b4ce8",
+          "instruction": "vpopeq {d0, d1, d2, d3}"
+        },
+        {
+          "pc": "0x41b4cec",
+          "instruction": "bxeq lr"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "pc": "0x4138eea",
+      "instruction": "ldr r1, [pc, #0x3dc]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x4138eec",
+      "instruction": "ldr r0, [pc, #0x3d4]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x4138eee",
+      "instruction": "str r0, [r1, #0x38]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x413ab4c",
+      "instruction": "mov.w sb, #1"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x413abba",
+      "instruction": "str r0, [sp]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x413abc0",
+      "instruction": "strh.w r0, [sp, #4]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x413abc6",
+      "instruction": "str r0, [sp, #8]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x413abca",
+      "instruction": "bl #0x40ddfc0"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x40ddfc0",
+      "instruction": "b.w #0x40e2380"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x40e2380",
+      "instruction": "push.w {r1, r2, r3, r4, r5, r6, r7, r8, sb, sl, fp, lr}"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x40e23a0",
+      "instruction": "str r0, [sp, #8]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x40e23b0",
+      "instruction": "str.w r8, [sl]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x413abd2",
+      "instruction": "ldr r0, [r4, #0x38]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x413abd4",
+      "instruction": "blx #0x41b4cb8"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x413abd8",
+      "instruction": "bl #0x40e0746"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x413abde",
+      "instruction": "str r0, [r1]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x413abe4",
+      "instruction": "str r7, [r0]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x413abe8",
+      "instruction": "str.w r1, [r8, #8]"
+    },
+    {
+      "version": "1.5",
+      "clear_helper_instructions": [
+        {
+          "pc": "0x41b4cb8",
+          "instruction": "mov r2, #0"
+        },
+        {
+          "pc": "0x41b4cbc",
+          "instruction": "vpush {d0, d1, d2, d3}"
+        },
+        {
+          "pc": "0x41b4cc0",
+          "instruction": "subs r1, r1, #0x20"
+        },
+        {
+          "pc": "0x41b4cc4",
+          "instruction": "vdup.32 q0, r2"
+        },
+        {
+          "pc": "0x41b4cc8",
+          "instruction": "vdup.32 q1, r2"
+        },
+        {
+          "pc": "0x41b4ccc",
+          "instruction": "vstmiahs r0!, {d0, d1, d2, d3}"
+        },
+        {
+          "pc": "0x41b4cd0",
+          "instruction": "subshs r1, r1, #0x20"
+        },
+        {
+          "pc": "0x41b4cd4",
+          "instruction": "bhs #0x41b4ccc"
+        },
+        {
+          "pc": "0x41b4cd8",
+          "instruction": "lsls r1, r1, #0x1c"
+        },
+        {
+          "pc": "0x41b4cdc",
+          "instruction": "vstmiahs r0!, {d0, d1}"
+        },
+        {
+          "pc": "0x41b4ce0",
+          "instruction": "vstmiami r0!, {d0}"
+        },
+        {
+          "pc": "0x41b4ce4",
+          "instruction": "lsls r1, r1, #2"
+        },
+        {
+          "pc": "0x41b4ce8",
+          "instruction": "strhs r2, [r0], #4"
+        },
+        {
+          "pc": "0x41b4cec",
+          "instruction": "vpopeq {d0, d1, d2, d3}"
+        },
+        {
+          "pc": "0x41b4cf0",
+          "instruction": "bxeq lr"
+        }
+      ]
+    }
+  ],
+  "case_results": [
+    {
+      "version": "1.4",
+      "stage": "fixed-header-binding",
+      "poison": null,
+      "negative": null,
+      "terminal_pc": "0x4138eec",
+      "native_stores": 1
+    },
+    {
+      "version": "1.4",
+      "stage": "descriptor-and-original-prologue",
+      "poison": 165,
+      "negative": null,
+      "terminal_pc": "0x40e23b0",
+      "native_stores": 16
+    },
+    {
+      "version": "1.4",
+      "stage": "separate-header-publication",
+      "poison": 165,
+      "negative": null,
+      "terminal_pc": "0x413abe8",
+      "native_stores": 21
+    },
+    {
+      "version": "1.4",
+      "stage": "descriptor-and-original-prologue",
+      "poison": 60,
+      "negative": null,
+      "terminal_pc": "0x40e23b0",
+      "native_stores": 16
+    },
+    {
+      "version": "1.4",
+      "stage": "separate-header-publication",
+      "poison": 60,
+      "negative": null,
+      "terminal_pc": "0x413abe8",
+      "native_stores": 21
+    },
+    {
+      "version": "1.5",
+      "stage": "fixed-header-binding",
+      "poison": null,
+      "negative": null,
+      "terminal_pc": "0x4138ef0",
+      "native_stores": 1
+    },
+    {
+      "version": "1.5",
+      "stage": "fixed-header-binding",
+      "poison": null,
+      "negative": "missing-body",
+      "terminal_pc": "0x4138eee",
+      "native_stores": 0
+    },
+    {
+      "version": "1.5",
+      "stage": "fixed-header-binding",
+      "poison": null,
+      "negative": "readonly-body",
+      "terminal_pc": "0x4138eee",
+      "native_stores": 0
+    },
+    {
+      "version": "1.5",
+      "stage": "descriptor-and-original-prologue",
+      "poison": 165,
+      "negative": null,
+      "terminal_pc": "0x40e23b0",
+      "native_stores": 16
+    },
+    {
+      "version": "1.5",
+      "stage": "descriptor-and-original-prologue",
+      "poison": 165,
+      "negative": "missing-stack",
+      "terminal_pc": "0x413abba",
+      "native_stores": 0
+    },
+    {
+      "version": "1.5",
+      "stage": "descriptor-and-original-prologue",
+      "poison": 165,
+      "negative": "readonly-stack",
+      "terminal_pc": "0x413abba",
+      "native_stores": 0
+    },
+    {
+      "version": "1.5",
+      "stage": "separate-header-publication",
+      "poison": 165,
+      "negative": null,
+      "terminal_pc": "0x413abec",
+      "native_stores": 21
+    },
+    {
+      "version": "1.5",
+      "stage": "separate-header-publication",
+      "poison": 165,
+      "negative": "missing-header",
+      "terminal_pc": "0x41b4ccc",
+      "native_stores": 4
+    },
+    {
+      "version": "1.5",
+      "stage": "separate-header-publication",
+      "poison": 165,
+      "negative": "readonly-header",
+      "terminal_pc": "0x41b4ccc",
+      "native_stores": 4
+    },
+    {
+      "version": "1.5",
+      "stage": "separate-header-publication",
+      "poison": 165,
+      "negative": "readonly-shared",
+      "terminal_pc": "0x413abe4",
+      "native_stores": 19
+    },
+    {
+      "version": "1.5",
+      "stage": "separate-header-publication",
+      "poison": 165,
+      "negative": "undefined-header-pointer",
+      "terminal_pc": "0x413abd2",
+      "native_stores": 0
+    },
+    {
+      "version": "1.5",
+      "stage": "separate-header-publication",
+      "poison": 165,
+      "negative": "FP-disabled",
+      "terminal_pc": "0x41b4cbc",
+      "native_stores": 0
+    },
+    {
+      "version": "1.5",
+      "stage": "descriptor-and-original-prologue",
+      "poison": 60,
+      "negative": null,
+      "terminal_pc": "0x40e23b0",
+      "native_stores": 16
+    },
+    {
+      "version": "1.5",
+      "stage": "separate-header-publication",
+      "poison": 60,
+      "negative": null,
+      "terminal_pc": "0x413abec",
+      "native_stores": 21
+    }
+  ],
+  "source_pins": [
+    {
+      "path": "tools/gx9_is_header_producer_probe.py",
+      "sha256": "fab7412bf5be03b8cefd7baf48722e166cc2e04a0786f778e85ff2673871b760"
+    },
+    {
+      "path": "tools/gx9_is_header_producer_audit.py",
+      "sha256": "41091b9afe54eda0596025e6b0df89ad80280c3080f630cd1d2a32e1a13ed45e"
+    }
+  ],
+  "header_producer_summary_sha256": "00275d62b52c6c49cc4ce298811e08415705face7035a8c304d4a9923b2e4546",
+  "prior_native_bank_summary_sha256": "9eb1d0d51bedbbfc857b506dbc1f9cd54d0b3cd123e82efcf071290933b68e2e",
+  "complete_saved_bytes_and_masks_and_original_pointer_provenance_verified": true,
+  "controller_startup_or_paired_header_handshake_or_physical_DualIS2_verified": false,
+  "camera_contacted": false
+}

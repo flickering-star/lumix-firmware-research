@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "scope": "Static retained-GM5 startup UPD input route and shared signature policy",
+  "source_sha256": {
+    "main": "5364cde77a78a40fce270bf1c24642a9fbd2e6d7d3501bb38d8b806548a48d67",
+    "secondary": "d3953f29553723e7375c537f2cf8e673ade4924e6c0de161243cf106575a74e7"
+  },
+  "native_regions": [
+    {
+      "name": "startup-factory-dispatch",
+      "start": "0x4001d6c4",
+      "end_exclusive": "0x4001d75c",
+      "instructions": 40,
+      "native_sha256": "da3a83d05cd168b6fcf5b6d61a532c6e1bfd36d259065437250c24883598e5d7",
+      "disassembly_sha256": "aa1f5b1f6ad89d0e806da7e4496fac105d1346c2d1b1d14d40e7528035809b45"
+    },
+    {
+      "name": "factory-ahx-marker-selection",
+      "start": "0x401335f1",
+      "end_exclusive": "0x401336b1",
+      "instructions": 69,
+      "native_sha256": "7ffdab56f8bfd1289e1bb8bd4812daeb9eea007bb90e35d3607b0e68ea432dec",
+      "disassembly_sha256": "98b6fc7ea3e48c69d543761bf880c869f4c458b07de018cb201f52b962eb48a6"
+    },
+    {
+      "name": "normal-menu-update-bridge",
+      "start": "0x4023c141",
+      "end_exclusive": "0x4023c1b3",
+      "instructions": 45,
+      "native_sha256": "ace10c551c884cdb161c1678e6729c2aa3eb7bc21365e0e306844d2eb1913a66",
+      "disassembly_sha256": "24c4d9a518061031f46823d4c6e59d3bfb6af5d2906cfbce311b78123478a769"
+    },
+    {
+      "name": "startup-upd-wrapper",
+      "start": "0x7bda76c8",
+      "end_exclusive": "0x7bda78a5",
+      "instructions": 154,
+      "native_sha256": "0a08b0602ef54e89b63e3e6f4f82473e64d3dc5765c80e66c440fea2db456ee3",
+      "disassembly_sha256": "d200f17a5de6880f49781914d38a07da899b1a0c433c25f47dc96c5c188b4b88"
+    },
+    {
+      "name": "common-job-header-and-decoder",
+      "start": "0x7bd4fb93",
+      "end_exclusive": "0x7bd4fceb",
+      "instructions": 132,
+      "native_sha256": "ef2028ba06e100ffdb33ad6a423da42ee81164de855bf68e22793b8c02edd068",
+      "disassembly_sha256": "f166603b00d5706b2932f70b560eca30ac8258ce0a79751a19635caef4bd2078"
+    },
+    {
+      "name": "common-inner-signature-branch",
+      "start": "0x7bd4f14b",
+      "end_exclusive": "0x7bd4f1c9",
+      "instructions": 48,
+      "native_sha256": "ff6bb5fb55d138dafc9721d67f71ae42169d70539562e6d4ce95ae8637e30ceb",
+      "disassembly_sha256": "390a0396c36222a22008e36761afad57a8f930b5b3be3f197072e2b6d2f6638d"
+    },
+    {
+      "name": "common-model-version-policy",
+      "start": "0x7bd4fa1c",
+      "end_exclusive": "0x7bd4fad7",
+      "instructions": 81,
+      "native_sha256": "9f160d1a864e384b1d52746102f5fd8e466b7a250362e73f8bb90b132b563bb0",
+      "disassembly_sha256": "6aa50ca91c186daa137b2765e5bbe4b35ffad2a61b361859a27a96bd99771e8a"
+    },
+    {
+      "name": "marker-check-only",
+      "start": "0x402721b7",
+      "end_exclusive": "0x402721e0",
+      "instructions": 9,
+      "native_sha256": "b6cc394e57161e7821990569513fcee1d6205e0ddb2ec95eca5127e89942627c",
+      "disassembly_sha256": "c73a0f4af97806d9a2a29a79632fcc3562986d1b33c9bf78c704e084dbf72593"
+    }
+  ],
+  "checked_calls": [
+    {
+      "at": "0x4001d701",
+      "target": "0x7bda76c8"
+    },
+    {
+      "at": "0x4023c19a",
+      "target": "0x7bd4fb93"
+    },
+    {
+      "at": "0x7bda7812",
+      "target": "0x7bd4fb93"
+    },
+    {
+      "at": "0x7bd4fc66",
+      "target": "0x7bd4ed0e"
+    },
+    {
+      "at": "0x7bd4fcd1",
+      "target": "0x7bd4ee4e"
+    },
+    {
+      "at": "0x7bd4f1bb",
+      "target": "0x40273419"
+    }
+  ],
+  "startup_chain": [
+    "0x4001d6c4",
+    "0x40133485 (AHX job)",
+    "0x4001d701",
+    "0x7bda76c8 (only if the AHX job returns)"
+  ],
+  "input_names": [
+    "a:\\GM5.upd",
+    "a:\\GM5e.upd"
+  ],
+  "search_order": [
+    "a:\\GM5e.upd",
+    "a:\\GM5.upd"
+  ],
+  "job_selector_by_filename": {
+    "a:\\GM5e.upd": 3,
+    "a:\\GM5.upd": 2
+  },
+  "selectors_are_ahx_writer_modes": false,
+  "shared_normal_update_job": "0x7bd4fb93",
+  "outer_header_reader": "0x7bd4ed0e",
+  "full_decoder": "0x7bd4ee4e",
+  "signature_verifier_call": "0x7bd4f1bb -> 0x40273419",
+  "signature_policy": {
+    "runtime_byte": "0x70a68490",
+    "stock_value": 1,
+    "unsigned_allowance_context_offset": 112,
+    "job_allowance_set_at": "0x7bd4fc22..0x7bd4fc30",
+    "signed_marker_branch": "Nonzero inner marker retains ECDSA verification even if policy byte is zero.",
+    "unsigned_marker_branch": "Zero inner marker requires context+112 nonzero; otherwise returns80000065.",
+    "startup_filename_bypasses_signature": false
+  },
+  "filename_renaming_proves_acceptance": false,
+  "verified_firmware_bin_import": false,
+  "verified_firmware_bin_export": false,
+  "native_cpu_executed": false,
+  "camera_contacted": false,
+  "card_written": false,
+  "modified_firmware_created": false,
+  "limits": [
+    "The wrapper is a second startup INPUT route; it is not a firmware export.",
+    "The route follows the factory AHX job and is reached only if that job returns. A completed successful AHX programming/reset does not demonstrate this continuation.",
+    "Shared job entry proves reuse of the normal update implementation, not hardware acceptance of a renamed package.",
+    "Job selectors2/3 are not the AHX low-level writer modes0/1/2.",
+    "Static code only: no complete reset-to-UPD trace, filesystem query, signature verification execution or flash programming was performed by this audit.",
+    "No FIRMWARE.BIN or ROMDATA.BIN consumer/producer is identified."
+  ]
+}

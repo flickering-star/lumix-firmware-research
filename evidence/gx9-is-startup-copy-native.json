@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-25T00:15:40.852352+00:00",
+  "passed": true,
+  "cases": 13,
+  "case_counts": {
+    "complete_native_setup_copy": 8,
+    "unknown_clock_boundary": 1,
+    "missing_protected_inputs": 4
+  },
+  "completed_native_instruction_observations": 391344,
+  "terminal_faulting_load_store_observations": 4,
+  "original_loader_instructions": 2015,
+  "original_loader_stores": 442,
+  "native_stores_checked": 23715,
+  "native_instruction_copy_stores_checked": 22528,
+  "distinct_original_instruction_extents": 784,
+  "complete_output_and_provenance_bytes_checked": 2590480,
+  "native_clock_quotient_checked": 80,
+  "original_image_source_and_mode_guards_checked": true,
+  "declared_clock_fields_and_complete_copy_checked": true,
+  "full_unknown_bit_replay_after_clock_boundary": false,
+  "clock_persistence_or_device_or_peer_handshake_or_DualIS2_proven": false,
+  "model_summary_sha256": "383c907343f6bc0ce3950cb811426ebf98e4f93d358ca10c8aac4cff0d9d1ef0",
+  "native_core_sha256": "fe152614716165d73858b3616ba263e1bc0da47b1b5f050552f0d4156d1d92bd",
+  "source_pins": [
+    {
+      "path": "tools/gx9_is_startup_copy_audit.py",
+      "sha256": "5154dbaba2bdbb58621aedef9d3f82624828afcacf2fc1b5674335921996252e"
+    },
+    {
+      "path": "tools/gx9_is_startup_prefix_audit.py",
+      "sha256": "1118df9be2e93b66edf54ca7dee5ed836f1de6d3d512771c4716f3a62c693e9f"
+    }
+  ],
+  "camera_contacted": false,
+  "physical_operations": 0,
+  "model_source_pins": [
+    {
+      "path": "tools/gx9_is_startup_copy_probe.py",
+      "sha256": "07e457e1afc64140d8875c51fdac0244c71f873d4fcaa3c0fcee5d0eeff53dfb"
+    },
+    {
+      "path": "tools/gx9_is_startup_prefix_probe.py",
+      "sha256": "32fc15bd5a79bf2a35e370244b68d6f740905226800a158e80d12cd09957402d"
+    },
+    {
+      "path": "tools/gx9_is_lock_bank_probe.py",
+      "sha256": "679f4bca34e1a8ee92ae282f8cc0442c41e3d647b7ddf1874a73b2576f7e0ae1"
+    }
+  ],
+  "audit_report_sha256": "34b8de547516004819cfb19c0f5683325cb579635cd8f186a53f4be32658af95",
+  "clock_sources": {
+    "1.4": {
+      "component_sha256": "f9c397f1baaaba2ae0edbc6cf15dc87d8b0e6963bdca3db895516511efdb52f3",
+      "checked_original_instructions": [
+        {
+          "pc": 3378,
+          "instruction": "ldr r0, [pc, #0x250]"
+        },
+        {
+          "pc": 3380,
+          "instruction": "str r0, [r2, #8]"
+        },
+        {
+          "pc": 3390,
+          "instruction": "ldr.w r0, [r2, #0xa8]"
+        },
+        {
+          "pc": 3394,
+          "instruction": "lsls r0, r0, #0x19"
+        },
+        {
+          "pc": 3396,
+          "instruction": "bpl #0xd3e"
+        },
+        {
+          "pc": 3400,
+          "instruction": "bic r0, r0, #0xf00"
+        },
+        {
+          "pc": 3404,
+          "instruction": "str r0, [r2, #0x20]"
+        },
+        {
+          "pc": 3406,
+          "instruction": "mov.w r0, #0x20000"
+        },
+        {
+          "pc": 3410,
+          "instruction": "str r0, [r2]"
+        }
+      ],
+      "PLL_poll_executed": false,
+      "selected_clock_fields": {
+        "0x7c015000": {
+          "mask": "0x30000",
+          "value": "0x20000"
+        },
+        "0x7c015008": {
+          "mask": "0x3f3ff7",
+          "value": "0x10d00"
+        },
+        "0x7c015020": {
+          "mask": "0xf00",
+          "value": "0x0"
+        }
+      },
+      "hardware_latching_and_persistence_to_caller_verified": false
+    },
+    "1.5": {
+      "component_sha256": "f9c397f1baaaba2ae0edbc6cf15dc87d8b0e6963bdca3db895516511efdb52f3",
+      "checked_original_instructions": [
+        {
+          "pc": 3378,
+          "instruction": "ldr r0, [pc, #0x250]"
+        },
+        {
+          "pc": 3380,
+          "instruction": "str r0, [r2, #8]"
+        },
+        {
+          "pc": 3390,
+          "instruction": "ldr.w r0, [r2, #0xa8]"
+        },
+        {
+          "pc": 3394,
+          "instruction": "lsls r0, r0, #0x19"
+        },
+        {
+          "pc": 3396,
+          "instruction": "bpl #0xd3e"
+        },
+        {
+          "pc": 3400,
+          "instruction": "bic r0, r0, #0xf00"
+        },
+        {
+          "pc": 3404,
+          "instruction": "str r0, [r2, #0x20]"
+        },
+        {
+          "pc": 3406,
+          "instruction": "mov.w r0, #0x20000"
+        },
+        {
+          "pc": 3410,
+          "instruction": "str r0, [r2]"
+        }
+      ],
+      "PLL_poll_executed": false,
+      "selected_clock_fields": {
+        "0x7c015000": {
+          "mask": "0x30000",
+          "value": "0x20000"
+        },
+        "0x7c015008": {
+          "mask": "0x3f3ff7",
+          "value": "0x10d00"
+        },
+        "0x7c015020": {
+          "mask": "0xf00",
+          "value": "0x0"
+        }
+      },
+      "hardware_latching_and_persistence_to_caller_verified": false
+    }
+  },
+  "private_model_identifier": "gx9-is-startup-copy-model-2",
+  "instruction_copy": {
+    "native_source": "13e60000",
+    "native_destination": "7c1e0000",
+    "bytes": 11264,
+    "original_apu_inst_sha256": "1621dc473b3f4f86f565d22281d349df9eb5e702074e99f7fe976effecae5076",
+    "stores_per_complete_case": 2816
+  },
+  "explicit_hypotheses": [
+    "Selected clock fields are latched and persist from the earlier loader until this caller; not measured",
+    "Decoded apu_inst is staged at the original flash-read destination; the actual flash read is not executed",
+    "No concurrent ARM lock clients, declared ABI register values and stack extent"
+  ],
+  "limits": [
+    "No PLL-lock poll, actual clock-state measurement, device completion or processor-ROM recovery",
+    "Stops before peer handshake; a physical peer reset/release effect is not supplied",
+    "Earlier pre-clock knownness proof is universal for its scope; this entire continuation has native byte/data/argument audits, not a universal bit replay"
+  ],
+  "retained_prior": "Model1 omitted the native PLL low3 shift selector in the selected clock mask, changing the delay across witnesses. Retained; model2 adds those literal-derived bits and uses fresh CPUs."
+}

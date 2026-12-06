@@ -1,0 +1,141 @@
+{
+  "schema": 3,
+  "protocol_revision": 3,
+  "activity": "static protocol/source revision and existing-receipt review; no CPU/C execution",
+  "documentation": "docs/lumix-dualis2-protocol.md",
+  "machine_readable_map": "research/protocols/lumix-dualis2.json",
+  "source_pins": [
+    {
+      "path": "docs/lumix-dualis2-protocol.md",
+      "sha256": "5059ffb8c283ac183fbb51f1744e7e7b66942f0d9acb0511ddd7c80afd81e2a0"
+    },
+    {
+      "path": "docs/gx9-is-selector-table.md",
+      "sha256": "be37401372430a8b2bef23c9718e658b8b68dd52417598578ccacd15950fd5c8"
+    },
+    {
+      "path": "docs/lumix-is-input-routing.md",
+      "sha256": "6ca0b73ff9ce9383a94dcee1ed99141aae390b711a30be1cbd0c6206d265a010"
+    },
+    {
+      "path": "research/protocols/lumix-dualis2.json",
+      "sha256": "3bb620b5da41a1cc1e89546b376bcb85156bce0e8e4222b32daca7c3e8ff8f37"
+    },
+    {
+      "path": "research/protocols/gx9-v15-selector-table.json",
+      "sha256": "a7e0107fbc0c2a131aeeddb957b705339ef6eacc9ba94593681ced8f8236af4c"
+    },
+    {
+      "path": "research/decompiled/lumix_native_is_negotiation.c",
+      "sha256": "adc62549ac04d60ff5da0c3cad9248a25329f18f2c04431eea38719ac49e02ef"
+    },
+    {
+      "path": "research/decompiled/gx9_native_io_commands.c",
+      "sha256": "c3f34f804364644316c14f8f6526876ff4738924aba69856a7d56db3b386b5ac"
+    },
+    {
+      "path": "research/decompiled/gx9_peer_sample_mailbox.c",
+      "sha256": "cfa451b0eb22578031685b7b8b6b7a201f10ae5b7af49fff2f0e11a2d33b62f9"
+    },
+    {
+      "path": "research/decompiled/gx9_peer_mailbox_exchange.c",
+      "sha256": "b9a1d5b0dbdc2e8f981c8c70910c3516391a4e0725cea988e3727e733e5af1d4"
+    },
+    {
+      "path": "research/decompiled/gx9_peer_selector_publication.c",
+      "sha256": "ea3ef5148420a0206b97c71dd378f1f476d623c3e07e62711fcc3d41c5d17c16"
+    },
+    {
+      "path": "research/decompiled/gx9_native_input_routing.c",
+      "sha256": "25b74186d95c1f2b0509951ae8177250da615739b0f71c3ddef502de74f2d88c"
+    },
+    {
+      "path": "tools/gx9_is_selector_table_inventory.py",
+      "sha256": "5fdab49a5e35fba4951dbdea47c67af5184687aa9b1c73b4995c5ae095f7e280"
+    },
+    {
+      "path": "tools/gx9_is_input_routing_inventory.py",
+      "sha256": "c290ae7537035c3e254829219663e0813679335ab0900b4242a7cd1fb9e977d5"
+    },
+    {
+      "path": "tools/lumix_is_input_routing_reference.py",
+      "sha256": "0c7605d613dfabd8af548167c2e2363a95614d58a773b4a48bce83388b738905"
+    },
+    {
+      "path": "evidence/gx9-is-g9-native-reference.json",
+      "sha256": "b083678900a0dd8e6ac0f3d6a39fe8c88bbd7b31eb21dabacb5858bfc00cc295"
+    },
+    {
+      "path": "evidence/gx9-is-negotiation-native.json",
+      "sha256": "e727a87838ebd804f87f537d743877bf6f9cfd742db14aee6e9bab648d8c74f0"
+    },
+    {
+      "path": "evidence/gx9-is-control-native.json",
+      "sha256": "b23b8240ed0d372f772485fb39bb262360053bbbca62ba5778508e61818a243a"
+    },
+    {
+      "path": "evidence/gx9-is-initialization-native.json",
+      "sha256": "c7e1ab4d151a0b35f0dc5deb605225a613a1552a3f6e7e0c622f99120d6c9837"
+    },
+    {
+      "path": "evidence/gx9-is-feedback-native.json",
+      "sha256": "86f89fd7aa5e68a3b9f846a80cbdec2e7fc3b47d0ec008f242d5d048f61b168c"
+    },
+    {
+      "path": "evidence/gx9-is-mailbox-source-static.json",
+      "sha256": "ac3ae4d47f31cfc49374910043ce91a4de1af7216a4d83a59a20999ca70c70d1"
+    },
+    {
+      "path": "evidence/gx9-is-mailbox-exchange-static.json",
+      "sha256": "59827ae1b9b591d8b9c3556706c1eda3e53de6ce18f69daadb4738d584a066fb"
+    },
+    {
+      "path": "evidence/gx9-is-selector-table-static.json",
+      "sha256": "aa21fe9a498f0c59bf6b33c793080898c62a6cc9d327ee26f74092d02d03cb9a"
+    },
+    {
+      "path": "evidence/lumix-is-input-routing-reference.json",
+      "sha256": "e1917bf013c43303fda3fac3c706d1da0df463b815c5a68a23c45e7838c0b367"
+    },
+    {
+      "path": "evidence/gx9-is-peer-startup-static.json",
+      "sha256": "05d78959c06844bee0ddc80973c3872b701ab31bccfc081b13608c25367d8803"
+    },
+    {
+      "path": "evidence/gx9-is-runtime-flags-native.json",
+      "sha256": "225f8994680043c2c5ec44b24363cb0650c3a22b0e7cab91e54f20a412bd9860"
+    }
+  ],
+  "model_binding_profiles": 2,
+  "internal_encoder_binding_pairs": 18,
+  "directional_queues": 2,
+  "optional_pointer_entries": 256,
+  "optional_assigned_entries": 182,
+  "optional_default_entries": 74,
+  "context_alias_correction": {
+    "peer14": "ARM secondary/workspace+0x5208",
+    "peer18": "ARM primary/workspace+0x46cc"
+  },
+  "new_native_function_logic_reconstructions_this_revision": 3,
+  "reconstructions": [
+    "GX9 peer pointer-table publisher",
+    "GX9 ARM input-routing initializer",
+    "G9 ARM input-routing initializer"
+  ],
+  "routing_normalized_instruction_count": 34,
+  "retained_GX9_initializer_cases_inspected": 8,
+  "new_native_runs": 0,
+  "G9_peer_conversion_flag_interpretation_verified": false,
+  "native_C_execution_parity_verified": false,
+  "physical_sensor_axes_units_timing_or_DualIS2_completed": false,
+  "local_document_links_resolved": 55,
+  "previous_revision_receipt": "private/lumix-dualis2-protocol-20261130-2/report.json",
+  "tests_run": false,
+  "emulator_or_native_execution_run": false,
+  "camera_USB_or_SD_access": false,
+  "firmware_or_delivered_candidates_changed": false,
+  "new_USB_command_coverage": false,
+  "published": false,
+  "private_receipt": "private/lumix-dualis2-protocol-20261130-3/report.json",
+  "private_receipt_sha256": "cdea29523fc18234ee35c7b4c53d9c3a02a6b2bcafd1e9dd5ccde20275a4f949"
+}

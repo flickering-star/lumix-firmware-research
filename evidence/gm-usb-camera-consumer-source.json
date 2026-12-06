@@ -1,0 +1,2181 @@
+{
+  "schema": 1,
+  "passed": true,
+  "static_only": true,
+  "models": [
+    {
+      "model": "GM1",
+      "images": [
+        {
+          "address": 1073741824,
+          "sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe"
+        },
+        {
+          "address": 2076180480,
+          "sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968"
+        }
+      ],
+      "destination_queue": 39,
+      "receiver_task": 27,
+      "receiver_entry": 2077641175,
+      "receiver_descriptor": 2078451584,
+      "receive_API": 2076734271,
+      "receive_call": 2077641196,
+      "event_mapper": 2077641352,
+      "event_table": 2078401928,
+      "event_hash_capacity": 64,
+      "event_key": 8,
+      "event_selector": 268435465,
+      "event_branch": 2077641901,
+      "group_dispatcher": 2077643171,
+      "selector_dispatcher": 2077643314,
+      "selector_table": 2078402440,
+      "selector_count": 26,
+      "USB_event_consumer": 2077357840,
+      "USBMNT_signature": 2077838542,
+      "USBMNT_acceptor": 2077838392,
+      "USBMNT_mode_gate": 2077821935,
+      "mode_word": 1882394840,
+      "current_message_slot": 1882385460,
+      "pending_word": 1882385456,
+      "diagnostic_API": 2077653826,
+      "B0_worker": 2077838627,
+      "B0_generic_consumer": 2076921492,
+      "B0_pairs": [
+        {
+          "kind": 1,
+          "action": 1,
+          "constructor_payload_bytes": 12,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 1,
+          "action": 2,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 1,
+          "action": 3,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 1,
+          "action": 4,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 2,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 2,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 3,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 4,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 5,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 6,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 7,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 8,
+          "constructor_payload_bytes": 4,
+          "initial_phase": 4,
+          "generic_local_effect": false,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 3,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 3,
+          "action": 2,
+          "constructor_payload_bytes": 26,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 4,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 4,
+          "action": 2,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 5,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 5,
+          "action": 2,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 5,
+          "action": 5,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 2,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 3,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 4,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 5,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 6,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 7,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 8,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 9,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 1,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 14,
+          "generic_local_effect": false,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 7,
+          "action": 2,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 3,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 4,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 5,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 6,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 7,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 8,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 9,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 10,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 11,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 12,
+          "generic_local_effect": false,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 8,
+          "action": 1,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 2,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 3,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 4,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 5,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 6,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 7,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 8,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 9,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 10,
+          "constructor_payload_bytes": 7,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 11,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 12,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 13,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 1,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 2,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 3,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 4,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 5,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 6,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 7,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 8,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 9,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 10,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 11,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 12,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 13,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 14,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 15,
+          "constructor_payload_bytes": 15,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 16,
+          "constructor_payload_bytes": 8,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 17,
+          "constructor_payload_bytes": 4,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 18,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 19,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 20,
+          "constructor_payload_bytes": 6,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 21,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 22,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 23,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 24,
+          "constructor_payload_bytes": 7,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 25,
+          "constructor_payload_bytes": 12,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 26,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 32,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 10,
+          "action": 1,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 10,
+          "action": 2,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 10,
+          "action": 3,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 10,
+          "action": 4,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        }
+      ],
+      "generic_side_effect_pairs": 8,
+      "generic_echo_pairs": 72,
+      "special_pairs": 3,
+      "source_functions": 48,
+      "source_instruction_rows": 2030,
+      "manifest_sha256": "17c9c0510c8017972bdfd5efc85da7ca32aa353dfe595a3b1def054326bd3625",
+      "source_limits": "Original software routing/branches only. Queue object IDs differ from receiver task IDs. Acceptor stores the incoming pointer before mode/busy/opcode gates. OnlyB0 proceeds in this USBMNT branch. No allocations, hardware task initialization, actual message delivery, API completion or USB transmission executes."
+    },
+    {
+      "model": "GM5",
+      "images": [
+        {
+          "address": 1073741824,
+          "sha256": "c918553771018e171605ecb1f177a4d64bc94b221fe5304b8ff419f4509d208d"
+        },
+        {
+          "address": 2076180480,
+          "sha256": "d3953f29553723e7375c537f2cf8e673ade4924e6c0de161243cf106575a74e7"
+        }
+      ],
+      "destination_queue": 38,
+      "receiver_task": 26,
+      "receiver_entry": 2077661474,
+      "receiver_descriptor": 2078534912,
+      "receive_API": 2076739401,
+      "receive_call": 2077661495,
+      "event_mapper": 2077661623,
+      "event_table": 2078458000,
+      "event_hash_capacity": 128,
+      "event_key": 8,
+      "event_selector": 268435465,
+      "event_branch": 2077662181,
+      "group_dispatcher": 2077663508,
+      "selector_dispatcher": 2077663644,
+      "selector_table": 2078459024,
+      "selector_count": 25,
+      "USB_event_consumer": 2077359449,
+      "USBMNT_signature": 2077902104,
+      "USBMNT_acceptor": 2077901954,
+      "USBMNT_mode_gate": 2077884225,
+      "mode_word": 1883294408,
+      "current_message_slot": 1883285740,
+      "pending_word": 1883285736,
+      "diagnostic_API": 2077674774,
+      "B0_worker": 2077902189,
+      "B0_generic_consumer": 2076922769,
+      "B0_pairs": [
+        {
+          "kind": 1,
+          "action": 1,
+          "constructor_payload_bytes": 12,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 1,
+          "action": 2,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 1,
+          "action": 3,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 1,
+          "action": 4,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 2,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 2,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 3,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 4,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 5,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 6,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 7,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 8,
+          "constructor_payload_bytes": 4,
+          "initial_phase": 4,
+          "generic_local_effect": false,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 9,
+          "constructor_payload_bytes": 4,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 3,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 3,
+          "action": 2,
+          "constructor_payload_bytes": 26,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 4,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 4,
+          "action": 2,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 5,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 5,
+          "action": 2,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 5,
+          "action": 5,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 2,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 3,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 4,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 5,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 6,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 7,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 8,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 9,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 1,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 14,
+          "generic_local_effect": false,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 7,
+          "action": 2,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 3,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 4,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 5,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 6,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 7,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 8,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 9,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 10,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 11,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 12,
+          "generic_local_effect": false,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 8,
+          "action": 1,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 2,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 3,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 4,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 5,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 6,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 7,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 8,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 9,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 10,
+          "constructor_payload_bytes": 7,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 11,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 12,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 13,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 14,
+          "constructor_payload_bytes": 9,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 1,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 2,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 3,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 4,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 5,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 6,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 7,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 8,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 9,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 10,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 11,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 12,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 13,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 14,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 15,
+          "constructor_payload_bytes": 15,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 16,
+          "constructor_payload_bytes": 8,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 17,
+          "constructor_payload_bytes": 4,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 18,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 19,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 20,
+          "constructor_payload_bytes": 6,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 21,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 22,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 23,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 24,
+          "constructor_payload_bytes": 7,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 25,
+          "constructor_payload_bytes": 12,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 26,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 32,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 10,
+          "action": 1,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 10,
+          "action": 2,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 10,
+          "action": 3,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 10,
+          "action": 4,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        }
+      ],
+      "generic_side_effect_pairs": 8,
+      "generic_echo_pairs": 74,
+      "special_pairs": 3,
+      "source_functions": 46,
+      "source_instruction_rows": 1926,
+      "manifest_sha256": "9d2ce10ea4a875e2ce831b66167224a69553cccf2205d5c011bf5614ab4bd752",
+      "source_limits": "Original software routing/branches only. Queue object IDs differ from receiver task IDs. Acceptor stores the incoming pointer before mode/busy/opcode gates. OnlyB0 proceeds in this USBMNT branch. No allocations, hardware task initialization, actual message delivery, API completion or USB transmission executes."
+    },
+    {
+      "model": "GM1S",
+      "images": [
+        {
+          "address": 1073741824,
+          "sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db"
+        },
+        {
+          "address": 2076180480,
+          "sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4"
+        }
+      ],
+      "destination_queue": 38,
+      "receiver_task": 26,
+      "receiver_entry": 2077655735,
+      "receiver_descriptor": 2078493344,
+      "receive_API": 2076737692,
+      "receive_call": 2077655756,
+      "event_mapper": 2077655884,
+      "event_table": 2078417700,
+      "event_hash_capacity": 64,
+      "event_key": 8,
+      "event_selector": 268435465,
+      "event_branch": 2077656433,
+      "group_dispatcher": 2077657760,
+      "selector_dispatcher": 2077657896,
+      "selector_table": 2078418212,
+      "selector_count": 25,
+      "USB_event_consumer": 2077355823,
+      "USBMNT_signature": 2077862163,
+      "USBMNT_acceptor": 2077862013,
+      "USBMNT_mode_gate": 2077844311,
+      "mode_word": 1883219748,
+      "current_message_slot": 1883211080,
+      "pending_word": 1883211076,
+      "diagnostic_API": 2077668928,
+      "B0_worker": 2077862248,
+      "B0_generic_consumer": 2076921749,
+      "B0_pairs": [
+        {
+          "kind": 1,
+          "action": 1,
+          "constructor_payload_bytes": 12,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 1,
+          "action": 2,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 1,
+          "action": 3,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 1,
+          "action": 4,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 2,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 2,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 3,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 4,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 5,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 6,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 7,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": true,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 8,
+          "constructor_payload_bytes": 4,
+          "initial_phase": 4,
+          "generic_local_effect": false,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 2,
+          "action": 9,
+          "constructor_payload_bytes": 4,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 3,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 3,
+          "action": 2,
+          "constructor_payload_bytes": 26,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 4,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 4,
+          "action": 2,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 5,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 5,
+          "action": 2,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 5,
+          "action": 5,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 1,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 2,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 3,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 4,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 5,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 6,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 7,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 8,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 6,
+          "action": 9,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 1,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 14,
+          "generic_local_effect": false,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 7,
+          "action": 2,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 3,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 4,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 5,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 6,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 7,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 8,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 9,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 10,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 7,
+          "action": 11,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 12,
+          "generic_local_effect": false,
+          "generic_echo_only": false
+        },
+        {
+          "kind": 8,
+          "action": 1,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 2,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 3,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 4,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 5,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 6,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 7,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 8,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 9,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 10,
+          "constructor_payload_bytes": 7,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 11,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 12,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 13,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 8,
+          "action": 14,
+          "constructor_payload_bytes": 9,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 1,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 2,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 3,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 4,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 5,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 6,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 7,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 8,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 9,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 10,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 11,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 12,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 13,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 14,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 15,
+          "constructor_payload_bytes": 15,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 16,
+          "constructor_payload_bytes": 8,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 17,
+          "constructor_payload_bytes": 4,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 18,
+          "constructor_payload_bytes": 2,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 19,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 20,
+          "constructor_payload_bytes": 6,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 21,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 22,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 23,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 24,
+          "constructor_payload_bytes": 7,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 25,
+          "constructor_payload_bytes": 12,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 26,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 9,
+          "action": 32,
+          "constructor_payload_bytes": 5,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 10,
+          "action": 1,
+          "constructor_payload_bytes": 0,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 10,
+          "action": 2,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 10,
+          "action": 3,
+          "constructor_payload_bytes": 1,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        },
+        {
+          "kind": 10,
+          "action": 4,
+          "constructor_payload_bytes": 3,
+          "initial_phase": 16,
+          "generic_local_effect": false,
+          "generic_echo_only": true
+        }
+      ],
+      "generic_side_effect_pairs": 8,
+      "generic_echo_pairs": 74,
+      "special_pairs": 3,
+      "source_functions": 46,
+      "source_instruction_rows": 1922,
+      "manifest_sha256": "0a746373aa2672de209f3e99f9f723eab414f0e83cc639f55bd4597569d5491b",
+      "source_limits": "Original software routing/branches only. Queue object IDs differ from receiver task IDs. Acceptor stores the incoming pointer before mode/busy/opcode gates. OnlyB0 proceeds in this USBMNT branch. No allocations, hardware task initialization, actual message delivery, API completion or USB transmission executes."
+    }
+  ],
+  "source_sha256": "3dbb1e8ea3b5adc5b1da60213418b8e553508a4d211a79a7f59ffc4e4d740d21",
+  "parent_catalog_sha256": "e110c8b45ee9389a7c0039078241211eb02c81aa860b1b47330c78d60b6bb809",
+  "parent_pool_native_sha256": "1896ded9bed588ed6bb7999bfb6f7be94c7398aa774e3b0882c1ea7c25ac8729",
+  "camera_contacted": false,
+  "native_CPU_executed": false,
+  "scope": "Original receiver task/queue/event/USBMNT/B0 software mapping and private C-source collection. Physical effects, deferred completion and final wire remain distinct."
+}

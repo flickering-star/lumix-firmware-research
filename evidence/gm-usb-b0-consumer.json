@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "passed": true,
+  "models": [
+    {
+      "model": "GM1",
+      "native_cases": 682,
+      "observations": 22902,
+      "whole_native_page_bytes": 19554304,
+      "boundaries": {
+        "before_diagnostic_API": 347,
+        "acceptor_return": 175,
+        "worker_return_10": 158,
+        "before_action_API": 2
+      }
+    },
+    {
+      "model": "GM5",
+      "native_cases": 690,
+      "observations": 23256,
+      "whole_native_page_bytes": 22609920,
+      "boundaries": {
+        "before_diagnostic_API": 347,
+        "acceptor_return": 179,
+        "worker_return_10": 162,
+        "before_action_API": 2
+      }
+    },
+    {
+      "model": "GM1S",
+      "native_cases": 690,
+      "observations": 23256,
+      "whole_native_page_bytes": 22609920,
+      "boundaries": {
+        "before_diagnostic_API": 347,
+        "acceptor_return": 179,
+        "worker_return_10": 162,
+        "before_action_API": 2
+      }
+    }
+  ],
+  "native_cases": 2062,
+  "observations": 69414,
+  "compiled_C_executions": 4124,
+  "compiled_comparison_bytes": 129548288,
+  "optimization_levels": [
+    "-O0",
+    "-O2"
+  ],
+  "model_summary_sha256": "e96660e0ca508294b1fe753fe10a40e5a51183c270ac87d5545593bbdf4d129f",
+  "original_source_map_sha256": "d47368d9093132cbb9640647a6f0a0024401deba590b37cbc16f3729189b7caf",
+  "corrected_source_map_sha256": "4a15b9bbc6895a614b976259aeeb83ece1ce75263c939d86a920832f2036a4e2",
+  "reviewed_C_sha256": "2383051462c69237f01dfa2ac43f61c3028e4457bc087925858acad0ce6ec2dd",
+  "auditor_sha256": "867e1fa3a84e2d026a7ce56224ad955bbaf1f60ff0367cc8d3664dc97a374eba",
+  "cpu_sha256": "c5734de55b8cd666f6ddc6b69f6a0288a3a4ea02abae7af4ce2ee19793c245d8",
+  "native_CPU_rerun": false,
+  "camera_contacted": false,
+  "physical_flash_operations": 0,
+  "API_return_supplied": false,
+  "physical_completion_proven": false,
+  "scope": "Original USBMNT acceptance: all256 opcode bytes, mode/busy/null gates and accepted B0 selector pairs. Actual accepted pages feed generic phase16. Reviewed C matches both optimization levels; full pages, original instruction journals, parent handoffs and pre-action/log API operands agree. Three special workers, task initialization/delivery and final USB/persistence remain unexecuted. Corrected event-table capacities change only unexecuted source/C closure; all executed source bodies and native inputs are unchanged."
+}

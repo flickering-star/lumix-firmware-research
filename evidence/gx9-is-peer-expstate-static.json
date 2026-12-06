@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T16:20:24.615246+00:00",
+  "scope": "Independently re-decode GX9 peer inventory and certify specific interfaces.\n\nChecks actual original bytes with two unchanged source tables, then verifies\nexplicit interrupt-registration, loop-trigger and sample-mailbox operands.\nThis is static evidence, not a CPU execution, physical IRQ or sensor result.\n",
+  "passed": true,
+  "inventory_summary_sha256": "cf26c96392cf1bd34eebc0ea8f4c535a582dc6c557852b82cc2e501899764f53",
+  "original_peer_components": {
+    "apu_boot": "7e483ed6772e5c27f1c814af33c35f4d912a1f56851cdf9b593b33ea57082263",
+    "apu_inst": "1621dc473b3f4f86f565d22281d349df9eb5e702074e99f7fe976effecae5076"
+  },
+  "reviewed_FDEs": 170,
+  "reviewed_FDE_instructions": 9748,
+  "independently_agreeing_common_instructions": 9680,
+  "optional_table_rejects_retained": 65,
+  "supplemental_instructions": [
+    {
+      "pc": "0xffe1a9a",
+      "opcode": "clrb_expstate",
+      "operands": [
+        0
+      ],
+      "original_GNU_rejects": true
+    },
+    {
+      "pc": "0xffe1ba3",
+      "opcode": "setb_expstate",
+      "operands": [
+        0
+      ],
+      "original_GNU_rejects": true
+    },
+    {
+      "pc": "0x13e22eee",
+      "opcode": "wur.expstate",
+      "operands": [
+        5
+      ],
+      "original_GNU_rejects": true
+    }
+  ],
+  "additional_assembly_helpers": [
+    {
+      "start": "0x13e26da8",
+      "end_exclusive": "0x13e26df1",
+      "instructions": 27,
+      "original_sha256": "5f3ef8c5f06952ff01f76cf09e6712133e3132a00966269ef5be17ece8f7f623"
+    },
+    {
+      "start": "0x13e26df4",
+      "end_exclusive": "0x13e26e04",
+      "instructions": 7,
+      "original_sha256": "81e89951e31ed6ca90049d7f14e1d7e603b60f44b93160c6e7e2338866a7046a"
+    },
+    {
+      "start": "0x13e26e04",
+      "end_exclusive": "0x13e26e26",
+      "instructions": 13,
+      "original_sha256": "e1d161f15de540f3eb071f7da275fd35e8bf5c8eed70c7f537bcadfbb71e7133"
+    },
+    {
+      "start": "0x13e26e28",
+      "end_exclusive": "0x13e26e4d",
+      "instructions": 14,
+      "original_sha256": "c28347fa0d0a7a6c60c6586fb120a3afe758a833417ab6f03021856b8a9cbead"
+    }
+  ],
+  "specific_peer_operand_checks": 61,
+  "checked_ARM_instructions": 22,
+  "trigger": {
+    "registered_interrupt": 3,
+    "requested_enable_mask": "0x8",
+    "priority_table_byte": 1,
+    "callback": "0x0ffe2aac",
+    "callback_slot": "0x13e279d0",
+    "callback_argument": 3,
+    "flag": "0x0ffc001c",
+    "cycle": "0x0ffe2000",
+    "sample_handler": "0x0ffe1a94"
+  },
+  "sample_mailbox": {
+    "peer_data_start": "0x0ffc8fe0",
+    "ARM_corresponding_start": "0x7c1c8fe0",
+    "data_halfwords": 15,
+    "status_halfword": "0x0ffc8ffe",
+    "ready_mask": "0xff",
+    "checksum_mask": "0x7f",
+    "checksum": "(sum(data_halfwords)+(sum(data_halfwords)>>8))&0x7f",
+    "status_cleared_after_handling": true,
+    "data_copied_before_checksum_branch": true,
+    "checksum_error_flag": "0x0ffc00e4",
+    "error_signal_flag": "0x0ffc0010"
+  },
+  "ARM_error_consumer": {
+    "v14": "0x04138eee",
+    "v15": "0x04138ef2",
+    "shared_flag": "0x7c1c0010",
+    "condition": "flag == 1",
+    "register_update": "halfword[0x7f083008] |= 2",
+    "peripheral_side_effect_or_invocation_executed": false
+  },
+  "physical_IRQ_source_sample_units_and_mailbox_producer_verified": false,
+  "physical_alias_or_cache_coherence_verified": false,
+  "peer_CPU_or_full_startup_executed": false,
+  "Dual_IS_2_patch_or_physical_success": false,
+  "camera_contacted": false,
+  "source_pins": [
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gx9_is_peer_expstate_inventory.py",
+      "sha256": "476bd132a1d25c9f3dfdd9af3e67c33541512f9cc0fb52497462ee32d6e247eb"
+    },
+    {
+      "path": "tools/gx9_is_peer_control_inventory.py",
+      "sha256": "a3585be23797645d0ca52aed73f7496c869356ac961a11f43716ea0bc8394d89"
+    },
+    {
+      "path": "tools/gx9_is_peer_startup_audit.py",
+      "sha256": "d53835caf71319b196a54ebf5e393540c9e20c6c2974a0e3f041e08184171915"
+    },
+    {
+      "path": "tools/gx9_xtensa_expstate_decoder_build.py",
+      "sha256": "fc671aeadeff34d36c98acb7321429c442a4db238fff0718a491e75a52ec74ba"
+    },
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gx9_is_peer_expstate_audit.py",
+      "sha256": "9074e1a42fc45589cbec751754dc724119cc1bdff19897b08d5c725f54b4eab8"
+    }
+  ],
+  "decoder_manifests": [
+    {
+      "path": "work/toolchain/xtensa-gnu-decoder-3/build.json",
+      "sha256": "16dcaada42ec448e68161680ecbcfa0898297f9a016fffcbf83eaacc3e0997d7"
+    },
+    {
+      "path": "work/toolchain/xtensa-qemu-controller-decoder-4/build.json",
+      "sha256": "d4836981cd54aab0032d347e08f876007c5e2fa9f41e00281b8ea903ea284a22"
+    }
+  ],
+  "operand_checks_sha256": "a8c0386524b45aebbda64a7e232512e872539794de9797b50f2c15a8aaa73a69"
+}

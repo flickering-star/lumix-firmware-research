@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "test_completed_successfully": false,
+  "camera": "DMC-GM5",
+  "physical_test_performed": true,
+  "e2_commands_sent": 2,
+  "e2_requested_address": "0x40000000",
+  "e2_requested_bytes": 512,
+  "e2_data_bytes_received": 0,
+  "e2_status_received": false,
+  "e2_speed_proven": false,
+  "initial_memory_addressing_mode": 0,
+  "pre_e2_standard_memory_reads_succeeded": true,
+  "standard_first_1k_sha256": "b51dfb20cbb6696e2edbab762c50a82af33c5014d1132fe349e519a6126dcde5",
+  "post_e2_standard_prepare_out_times_out": true,
+  "camera_ram_settings_or_flash_writes": 0,
+  "bus_resets": 0,
+  "endpoint_clear_attempts": 1,
+  "endpoint_clear_result": "0xe00002d6 timeout",
+  "sdk_verified_error_codes": {
+    "0xe0004051": "kIOUSBTransactionTimeout, not a STALL",
+    "0xe000404f": "kIOUSBPipeStalled",
+    "0xe00002d6": "kIOReturnTimeout"
+  },
+  "summary_metadata_correction": "Initial inherited markers_match flag was not set by GM5 read_sample and its false value is not an identity mismatch; USB product/interface and18 actual standard frames validated.",
+  "next_action": "Physical power-cycle/reconnect is needed if ordinary USB remains unresponsive. Do not resend E2 or increase the transfer size until its transport/entry condition is resolved.",
+  "goal_status": "paused at owner request",
+  "trials": [
+    {
+      "attempt": 1,
+      "private_directory": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-e2-live-read-20261126-1",
+      "fresh_connection": false,
+      "mode": 0,
+      "cbw_hex": "555342430100324500020000800010e2004000000000000000010000000000",
+      "summary_sha256": "7167b0a4dbaeb90533d7ecb7b93c4a3a91b3db0d89c592380498fd6b2e075cff",
+      "events_sha256": "0001aaa3ac97d6b60a00ec9dadf67721b6ab8bce5dfaf48c7966bab0263aa388",
+      "data_bytes_validated": 0,
+      "status_received": false,
+      "post_CBW_service_prepare_IN": true,
+      "failure": "kIOUSBTransactionTimeout 0xe0004051"
+    },
+    {
+      "attempt": 2,
+      "private_directory": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-e2-live-read-20261126-2",
+      "fresh_connection": true,
+      "mode": 0,
+      "cbw_hex": "555342430100324500020000800010e2004000000000000000010000000000",
+      "summary_sha256": "7d00007c80cc818fa04afdecae77c5a468fe1cba93a3a3f2cb393fd7ce287f42",
+      "events_sha256": "23d2f93258cfc457c3ce9a16b59b8c77c08ebb9779615fcfa5a09c37c7b46843",
+      "data_bytes_validated": 0,
+      "status_received": false,
+      "post_CBW_service_prepare_IN": false,
+      "failure": "kIOUSBTransactionTimeout 0xe0004051"
+    }
+  ],
+  "latest_standard_sanity": {
+    "exit_status": 1,
+    "directory": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-e2-live-sanity-20261126-2",
+    "events_sha256": "48d7e7c09dffc49eaf4164cb9d5ad629ae605339e64670cb4f4704fb89957413"
+  },
+  "fresh_connection_direct_read_also_timed_out": true,
+  "all_live_processes_terminal": true,
+  "build_inputs": {
+    "source": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/work/goal-20261125/gm5-e2-read-probe-5-source.c",
+    "source_sha256": "87b1509089fd0ab9096da13d1d18f080fd9d3cb346f337a1ddeaaae616cf0d4a",
+    "binary_sha256": "9d26acd378986cd4553085ad1213c7dfebde140a94d988e2c5a277ad41d6d3fe"
+  }
+}

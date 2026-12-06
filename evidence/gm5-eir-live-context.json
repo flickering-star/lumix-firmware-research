@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-07T16:13:07.985418+00:00",
+  "owner_clarification": "Styles were selected/highlighted in the selector without MENU/SET confirmation; earlier captures must not be assumed to represent confirmed normal live view.",
+  "original_captures": [
+    {
+      "path": "captures/gm5-photo-standard-1k3oYKjB/result",
+      "context": "unconfirmed selector preview",
+      "raw_receipt_preserved": true
+    },
+    {
+      "path": "captures/gm5-photo-standard-repeat-5oWq7voS/result",
+      "context": "unconfirmed selector preview",
+      "raw_receipt_preserved": true
+    },
+    {
+      "path": "captures/gm5-photo-monochrome-cAhgKvYP/result",
+      "context": "unconfirmed selector preview",
+      "raw_receipt_preserved": true
+    },
+    {
+      "path": "captures/gm5-photo-monochrome-repeat-XLn6jlQv/result",
+      "context": "unconfirmed selector preview",
+      "raw_receipt_preserved": true
+    },
+    {
+      "path": "captures/gm5-photo-style-H5cmhqo9/result",
+      "context": "unconfirmed selector preview",
+      "raw_receipt_preserved": true
+    },
+    {
+      "path": "captures/gm5-photo-style-45w8enZz/result",
+      "context": "unconfirmed selector preview",
+      "raw_receipt_preserved": true
+    }
+  ],
+  "still_supported": [
+    "Retained USB packets and RAM bytes; stability of selected/effective UI stamps during each bounded read.",
+    "Owner observed black-and-white selector preview in S mode.",
+    "Offline native arithmetic, editor events, virtual storage/reload and exact descriptor-field reconstruction for the captured context."
+  ],
+  "withdrawn_inference": "Earlier cross-style RAM differences do not establish a confirmed normal-live-view or JPEG processing path.",
+  "replacement_captures": [
+    {
+      "path": "captures/gm5-photo-processing-ZSYncIG8/result",
+      "style": "Standard",
+      "owner_reported_menu_set_confirmation": true,
+      "owner_reported_exit_to_normal_live_view": true,
+      "confirmation_independently_proved_by_reader": false
+    },
+    {
+      "path": "captures/gm5-photo-processing-jHauedKx/result",
+      "style": "Standard",
+      "owner_reported_menu_set_confirmation": true,
+      "owner_reported_exit_to_normal_live_view": true,
+      "confirmation_independently_proved_by_reader": false
+    },
+    {
+      "path": "captures/gm5-photo-processing-KqvfrWrT/result",
+      "style": "Monochrome",
+      "owner_reported_menu_set_confirmation": true,
+      "owner_reported_exit_to_normal_live_view": true,
+      "confirmation_independently_proved_by_reader": false
+    },
+    {
+      "path": "captures/gm5-photo-processing-AVfiAa4z/result",
+      "style": "Monochrome",
+      "owner_reported_menu_set_confirmation": true,
+      "owner_reported_exit_to_normal_live_view": true,
+      "confirmation_independently_proved_by_reader": false
+    },
+    {
+      "path": "captures/gm5-photo-processing-ev1vkUNm/result",
+      "style": "Standard",
+      "owner_reported_menu_set_confirmation": true,
+      "owner_reported_exit_to_normal_live_view": true,
+      "confirmation_independently_proved_by_reader": false
+    },
+    {
+      "path": "captures/gm5-photo-processing-kmnLv3LY/result",
+      "style": "Standard",
+      "owner_reported_menu_set_confirmation": true,
+      "owner_reported_exit_to_normal_live_view": true,
+      "confirmation_independently_proved_by_reader": false
+    }
+  ],
+  "hardware_access": "All camera operations this phase are fixed-profile reads; no host RAM/settings/flash writes or physical MMIO reads.",
+  "confirmed_comparison": "work/gm5-photo-confirmed-comparison-2/comparison.json",
+  "confirmed_comparison_complete": true,
+  "confirmed_findings": {
+    "driver_initial_stable": 2,
+    "driver_volatile_excluded": 132,
+    "processing_metadata_reversals": [
+      "0x7040bd82",
+      "0x7040bdc6",
+      "0x7040bdcc"
+    ],
+    "extended_initial_stable": 34,
+    "extended_volatile_excluded": 3792,
+    "extended_final_reversals": [
+      "0x7033df64"
+    ],
+    "physical_rgb_matrix_identified": false,
+    "caveat": "70a91708is software hysteresis countdown, not color coefficient;7033df64falls inside statistics/work tables. Neither reversal is established as color-processing control."
+  },
+  "confirmed_native_curve_reports": [
+    "work/gm5-photo-native-confirmed-curve-descriptors-1/summary.json",
+    "work/gm5-eir-native-confirmed-curve-policy-1/summary.json"
+  ],
+  "controller_profile": {
+    "name": "controller-objects-v1",
+    "ordinary_ram_bytes": 83968,
+    "total_block_bytes_per_capture": 87040,
+    "standard_captures": [
+      {
+        "path": "captures/gm5-photo-controller-aSz9TyfF/result",
+        "style": "Standard",
+        "owner_reported_menu_set_confirmation": true,
+        "owner_reported_exit_to_normal_live_view": true,
+        "confirmation_independently_proved_by_reader": false
+      },
+      {
+        "path": "captures/gm5-photo-controller-L0IMb5Kn/result",
+        "style": "Standard",
+        "owner_reported_menu_set_confirmation": true,
+        "owner_reported_exit_to_normal_live_view": true,
+        "confirmation_independently_proved_by_reader": false
+      }
+    ],
+    "failed_preinterface_attempt": {
+      "path": "captures/gm5-photo-controller-PCRdcrM4/result",
+      "requests_attempted": 0
+    },
+    "series_complete": true,
+    "confirmed_series": [
+      {
+        "path": "captures/gm5-photo-controller-aSz9TyfF/result",
+        "style": "Standard",
+        "owner_reported_menu_set_confirmation": true,
+        "owner_reported_exit_to_normal_live_view": true,
+        "confirmation_independently_proved_by_reader": false
+      },
+      {
+        "path": "captures/gm5-photo-controller-L0IMb5Kn/result",
+        "style": "Standard",
+        "owner_reported_menu_set_confirmation": true,
+        "owner_reported_exit_to_normal_live_view": true,
+        "confirmation_independently_proved_by_reader": false
+      },
+      {
+        "path": "captures/gm5-photo-controller-uI3WoWSE/result",
+        "style": "Monochrome",
+        "owner_reported_menu_set_confirmation": true,
+        "owner_reported_exit_to_normal_live_view": true,
+        "confirmation_independently_proved_by_reader": false
+      },
+      {
+        "path": "captures/gm5-photo-controller-m12MAY2E/result",
+        "style": "Monochrome",
+        "owner_reported_menu_set_confirmation": true,
+        "owner_reported_exit_to_normal_live_view": true,
+        "confirmation_independently_proved_by_reader": false
+      },
+      {
+        "path": "captures/gm5-photo-controller-E5cR3zlG/result",
+        "style": "Standard",
+        "owner_reported_menu_set_confirmation": true,
+        "owner_reported_exit_to_normal_live_view": true,
+        "confirmation_independently_proved_by_reader": false
+      },
+      {
+        "path": "captures/gm5-photo-controller-chvaYcer/result",
+        "style": "Standard",
+        "owner_reported_menu_set_confirmation": true,
+        "owner_reported_exit_to_normal_live_view": true,
+        "confirmation_independently_proved_by_reader": false
+      }
+    ],
+    "comparison": "work/gm5-photo-controller-comparison-1/comparison.json",
+    "native_classification": "work/gm5-photo-controller-native-classification-1/summary.json",
+    "graphics_initial_stable_halfwords": 79,
+    "graphics_volatile_excluded": 252,
+    "graphics_reversals": 22,
+    "event_records_with_three_reversing_halfwords_each": 5,
+    "buffer_pointer_reversals": 4,
+    "remaining_unidentified_small_slot_fields": 3,
+    "rgb_matrix_identified": false
+  },
+  "graphics_parameter_experiment": {
+    "owner_plan": "Test the matrix-bank hypothesis through temporary camera parameters before preparing EIR firmware.",
+    "host_writes_performed": false,
+    "profiles": [
+      "graphics-parameters-v1",
+      "graphics-payloads-v1"
+    ],
+    "pre_capture_standard": [
+      "captures/gm5-photo-graphics-pB9j9aUY/result",
+      "captures/gm5-photo-graphics-oYK8QAhP/result"
+    ],
+    "owner_observation": "Unplugged USB without switching off, took one JPEG in confirmed Standard, then reconnected service USB.",
+    "post_capture_standard": [
+      "captures/gm5-photo-graphics-qjUV7U68/result",
+      "captures/gm5-photo-graphics-NWUlWTdk/result"
+    ],
+    "post_capture_payloads": [
+      "captures/gm5-photo-graphics-payload-XAoZeART/result",
+      "captures/gm5-photo-graphics-payload-Jf7KYw0L/result"
+    ],
+    "findings": [
+      "Before the photo, all16roots had unused handles and null source/control pointers; allthree16-slot input pools were zero.",
+      "After the photo, roots0and1retained source/control pointers and two populated jobs; their completion handles were already released.",
+      "The first two driver-context bank pointers+260and+264are zero. The populated second context has mode6."
+    ],
+    "reports": [
+      "work/gm5-graphics-parameter-observations-1/summary.json",
+      "work/gm5-graphics-postcapture-observations-2/summary.json",
+      "work/gm5-captured-graphics-context-probe-1/summary.json",
+      "work/gm5-captured-graphics-worker-probe-1/summary.json"
+    ],
+    "limits": "Sequential readbacks do not prove hardware activity or rendered pixel effects. No matrix coefficients have been changed."
+  },
+  "diagnostic_log_capture": {
+    "profile": "diagnostic-logs-v1",
+    "snapshots": [
+      "captures/gm5-diagnostic-logs-6boYpD0N/result",
+      "captures/gm5-diagnostic-logs-TMHivpzb/result",
+      "captures/gm5-diagnostic-logs-97f8aMNv/result"
+    ],
+    "stream": "captures/gm5-diagnostic-stream-TQvzyBfe/result",
+    "owner_photo_while_usb_connected": true,
+    "owner_confirmation_marker": "work/gm5-diagnostic-stream-owner-events-1.jsonl",
+    "exact_shutter_timestamp_known": false,
+    "completed": true,
+    "polls": 927,
+    "records": 6878,
+    "detected_gaps": 0,
+    "wire_proof": "work/gm5-diagnostic-stream-wire-proof-1/summary.json",
+    "lossless_guarantee": false
+  },
+  "graphics_color_series": {
+    "captures": [
+      "captures/gm5-photo-graphics-color-wWHnDsXY/result",
+      "captures/gm5-photo-graphics-color-CV8qlUk2/result",
+      "captures/gm5-photo-graphics-color-RKDSCidF/result",
+      "captures/gm5-photo-graphics-color-ooZhDszk/result",
+      "captures/gm5-photo-graphics-color-bdyxG4nq/result",
+      "captures/gm5-photo-graphics-color-GJ4s2xEC/result"
+    ],
+    "styles": [
+      0,
+      0,
+      3,
+      3,
+      0,
+      0
+    ],
+    "owner_confirmed_style_and_photos": true,
+    "report": "work/gm5-graphics-color-record-comparison-1/comparison.json",
+    "stable_reversals": 0,
+    "limit": "First Standard roots unused; Monochrome roots0/1 record31; return Standard roots2/3 record30 outside captured tuning window. No color-transform inference."
+  }
+}

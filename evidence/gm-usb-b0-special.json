@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "passed": true,
+  "models": [
+    {
+      "model": "GM1",
+      "native_cases": 146,
+      "observations": 10544,
+      "whole_output_bytes": 6479872,
+      "boundaries": {
+        "worker_return_10": 28,
+        "ordinary_queue_API": 56,
+        "interrupt_queue_API": 56,
+        "before_diagnostic_API": 6
+      }
+    },
+    {
+      "model": "GM5",
+      "native_cases": 146,
+      "observations": 10544,
+      "whole_output_bytes": 7077888,
+      "boundaries": {
+        "worker_return_10": 28,
+        "ordinary_queue_API": 56,
+        "interrupt_queue_API": 56,
+        "before_diagnostic_API": 6
+      }
+    },
+    {
+      "model": "GM1S",
+      "native_cases": 146,
+      "observations": 10544,
+      "whole_output_bytes": 7077888,
+      "boundaries": {
+        "worker_return_10": 28,
+        "ordinary_queue_API": 56,
+        "interrupt_queue_API": 56,
+        "before_diagnostic_API": 6
+      }
+    }
+  ],
+  "native_cases": 438,
+  "observations": 31632,
+  "compiled_C_executions": 876,
+  "compiled_comparison_bytes": 41271296,
+  "model_summary_sha256": "ff28037fa744b837003e5747e0d183458984a7be1afef888de6b05adcc4f6843",
+  "source_map_sha256": "2813b54a8c959ceaadbf4b11bbba08a9bcbaf950a606d0c66ce49b722149d979",
+  "parent_native_sha256": "e96660e0ca508294b1fe753fe10a40e5a51183c270ac87d5545593bbdf4d129f",
+  "reviewed_C_sha256": "72e86c744a25464db3fa351adb4f894d8c8e7d42ad1c53c5235c2f211b255868",
+  "adapter_C_sha256": "2383051462c69237f01dfa2ac43f61c3028e4457bc087925858acad0ce6ec2dd",
+  "auditor_sha256": "6dc7181101911d200e3d17465f2ddb6a7fd2ed01043858de938897810d82c4e3",
+  "cpu_sha256": "c5734de55b8cd666f6ddc6b69f6a0288a3a4ea02abae7af4ce2ee19793c245d8",
+  "native_CPU_rerun": false,
+  "camera_contacted": false,
+  "physical_flash_operations": 0,
+  "API_return_supplied": false,
+  "queue_API_executed": false,
+  "scope": "All three B0 special worker routes, local RAM setter/query effects, declared reply bytes/count and completion event construction verified against reviewed C at-O0/-O2. Four declared ring/context controls per completed worker reach original ordinary/interrupt queue API entries with actual pointers and restored IE. No queue post return/delivery, actual IRQ, hardware operation, persistent write or physical USB transmission."
+}

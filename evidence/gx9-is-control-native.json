@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "checked_date": "2026-11-17",
+  "status": "unchanged-native-weight-and-packet-proven-physical-upgrade-unproven",
+  "native_receipt": "gx9-is-control-native-4/summary.json",
+  "native_receipt_sha256": "3b8e4e97aa765ef8bd21d1590f4ab4f4ff828b49286ebb44f8c94bac113753a2",
+  "source_pins": [
+    {
+      "path": "tools/gx9_is_control_probe.py",
+      "sha256": "c1e3223eaec35b7c81f184a7e4616954cad4a3d8033392efcab203291f42770f"
+    },
+    {
+      "path": "research/gx9_is_call_fixture.S",
+      "sha256": "4c20d92cc5aa136b11986cfbc8c58428e19ff5d5871d2267c9e1761e442fb6a5"
+    },
+    {
+      "path": "tools/gx9_is_negotiation_probe.py",
+      "sha256": "77d3b1b6f9d5665964a73fa032b59623d8d90b986b99826a85c1bd29c36f965e"
+    },
+    {
+      "path": "tools/gx9_linux_command_verify.py",
+      "sha256": "405de037df2cf6da9ef0ce894e9f1fc70f298dd551957915e411eaad80f60564"
+    }
+  ],
+  "native_stages": 308,
+  "native_instructions": 50474,
+  "group_counts": {
+    "packet_cases": 128,
+    "weight_cases": 136,
+    "setter_cases": 32,
+    "negative_controls": 12
+  },
+  "profiles": {
+    "1.4": {
+      "packet": 68686158,
+      "weight": 68952736,
+      "low": 68702770,
+      "flags": 68702824
+    },
+    "1.5": {
+      "packet": 68686162,
+      "weight": 68952740,
+      "low": 68702774,
+      "flags": 68702828
+    }
+  },
+  "example": {
+    "supplied_mode": 6,
+    "supplied_submode": 2,
+    "supplied_unsigned_pair": [
+      1000,
+      3000
+    ],
+    "lens_weight_byte": 150,
+    "packed_word": "8096",
+    "body_coefficient": 0.25,
+    "body_Q20": 262144,
+    "command": "6010",
+    "payload_bytes": 14
+  },
+  "original_RAM_continuous_between_weight_and_control": true,
+  "original_complete_program_and_ROM_unchanged": true,
+  "authored_caller_confined_to_emulation": true,
+  "source_snapshot_paths_corrected": true,
+  "audit_receipt": "gx9-is-control-mode-audit-2/summary.json",
+  "audit_sha256": "8a8044142998fd98ebfbfcb53ccaec72c73a931101916b9e0820438d364d11c3",
+  "physical_input_units_proven": false,
+  "processing_mode_production_proven": false,
+  "controller_context_production_proven": false,
+  "physical_Dual_IS_2_proven": false,
+  "camera_contacted": false,
+  "firmware_update_package_produced": false,
+  "published": false
+}

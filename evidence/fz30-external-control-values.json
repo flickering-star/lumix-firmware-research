@@ -1,0 +1,285 @@
+{
+  "schema": 1,
+  "passed": true,
+  "model": "DMC-FZ30",
+  "kind": "Static configured preset values to original host packet builders",
+  "input_sha256": {
+    "executable": "5a5852ebb7f9455f61566634baf1861cec65d4b235032117c3612a93da63da70",
+    "configuration": "02e7e2c1057db90e906535b351007be79fbf15bc152d9bf8043f690090a44737",
+    "system": "d3c051fab8c135e67e88223550ee241155d60a171ed6bcc8ba9052213d905892",
+    "parent": "36c521ad1921c7fe5f02576ccde99c4b9c93225a5c99410fd865e3fea557e57c"
+  },
+  "source_sha256": "85de2745736e0a9627fdd6d8e2aed635634d4deabf84f4e553f02c3cfc1a68c4",
+  "controls": [
+    {
+      "section": "IRIS",
+      "opcode": 64,
+      "argument_bytes": 1,
+      "native_value_array": 4978908,
+      "native_count_address": 4978904,
+      "configuration_rows": [
+        {
+          "value": 0,
+          "label": "Auto"
+        },
+        {
+          "value": 1,
+          "label": "Preset"
+        },
+        {
+          "value": 2,
+          "label": "F2"
+        },
+        {
+          "value": 3,
+          "label": "F4"
+        },
+        {
+          "value": 4,
+          "label": "F8"
+        },
+        {
+          "value": 5,
+          "label": "Close"
+        }
+      ],
+      "ui_table_read": 4202681,
+      "helper": 4248944
+    },
+    {
+      "section": "SHUTTER",
+      "opcode": 50,
+      "argument_bytes": 1,
+      "native_value_array": 4979072,
+      "native_count_address": 4979068,
+      "configuration_rows": [
+        {
+          "value": 0,
+          "label": "Normal"
+        },
+        {
+          "value": 1,
+          "label": "Preset1"
+        },
+        {
+          "value": 2,
+          "label": "Preset2"
+        },
+        {
+          "value": 3,
+          "label": "Preset3"
+        }
+      ],
+      "ui_table_read": 4202753,
+      "helper": 4248992
+    },
+    {
+      "section": "WHITE",
+      "opcode": 51,
+      "argument_bytes": 1,
+      "native_value_array": 4979236,
+      "native_count_address": 4979232,
+      "configuration_rows": [
+        {
+          "value": 0,
+          "label": "Normal"
+        },
+        {
+          "value": 1,
+          "label": "Preset1"
+        },
+        {
+          "value": 2,
+          "label": "Preset2"
+        }
+      ],
+      "ui_table_read": 4202825,
+      "helper": 4249040
+    }
+  ],
+  "mapped_preset_values": 13,
+  "checked_instruction_sites": [
+    {
+      "address": 4237580,
+      "bytes": 5,
+      "sha256": "ac0c56a801161b4956db2624d6b1915951080cb6f5f2eea831f2599dcf93fe68"
+    },
+    {
+      "address": 4237634,
+      "bytes": 5,
+      "sha256": "e78562dc15b1ca1e1d3f538f0348da0ce60cfa36c38f0ffca883dd4f9929bbc9"
+    },
+    {
+      "address": 4237648,
+      "bytes": 5,
+      "sha256": "45b1dbe68d3ae2f0590cbdd56299312abe4a8e05f360deb76add1451ee3c95f8"
+    },
+    {
+      "address": 4237687,
+      "bytes": 5,
+      "sha256": "313d1f9c6d27026215b7f02ec47df98bbd5f379b617d489ca6cdd6364d5d4f14"
+    },
+    {
+      "address": 4239448,
+      "bytes": 5,
+      "sha256": "417f17b403798ddf55857a15f19da5ab8afda09c71217fa60a979139be247e23"
+    },
+    {
+      "address": 4239784,
+      "bytes": 7,
+      "sha256": "047e92479bc18d7f0821640d8968e0a0db4b22e4199249b2555e33b597a4c495"
+    },
+    {
+      "address": 4239916,
+      "bytes": 2,
+      "sha256": "ed32d7788f90c5945e4ff8bbbec974bfdff3949948304fb2a7e07f7eecb33376"
+    },
+    {
+      "address": 4239763,
+      "bytes": 5,
+      "sha256": "ba9c4de79549de4972a118cf9c28da9799c28772569d5cd01bdb83fb1529198f"
+    },
+    {
+      "address": 4202681,
+      "bytes": 7,
+      "sha256": "9274265946cf8e11f0a007be2072e00ad899cd1f9b3e843120e38605d333c928"
+    },
+    {
+      "address": 4248958,
+      "bytes": 7,
+      "sha256": "a98ed7b81e9a1015bc95f2eb27964f33e4e700b444454396c6c74e492c78ad43"
+    },
+    {
+      "address": 4248970,
+      "bytes": 4,
+      "sha256": "b05fbd6dc6d45f6eba0170bcc6e8cf80060dfd916fca17e6998f9df844612e4f"
+    },
+    {
+      "address": 4240122,
+      "bytes": 5,
+      "sha256": "7654e66ac7e7fd0aa2177b4499066cc4739039cd44fb3275dc91a5c3ee979910"
+    },
+    {
+      "address": 4240458,
+      "bytes": 10,
+      "sha256": "bc31243b6addeaa2794213e90747a241b3bc6f4a5f809fcb7677385dab0bf03f"
+    },
+    {
+      "address": 4240596,
+      "bytes": 2,
+      "sha256": "ed32d7788f90c5945e4ff8bbbec974bfdff3949948304fb2a7e07f7eecb33376"
+    },
+    {
+      "address": 4240437,
+      "bytes": 5,
+      "sha256": "15252fb5fa1dbc82a5cded425c73134126da5a1f3f1b604a4a2c41acf998644b"
+    },
+    {
+      "address": 4202753,
+      "bytes": 7,
+      "sha256": "3fa5319014566042c32de98077af4c9c350b8e553332390cee0541302e063c9b"
+    },
+    {
+      "address": 4249006,
+      "bytes": 7,
+      "sha256": "a98ed7b81e9a1015bc95f2eb27964f33e4e700b444454396c6c74e492c78ad43"
+    },
+    {
+      "address": 4249018,
+      "bytes": 4,
+      "sha256": "e8fa5bf0c7afa3f303b60f5fd9d620d7aeadddb57f447c4f7bcf4c65a3f73cf8"
+    },
+    {
+      "address": 4240805,
+      "bytes": 5,
+      "sha256": "d49e91c2afe5378867409d0e127f98421d53932e41f9833b4f1e905525f0a299"
+    },
+    {
+      "address": 4241141,
+      "bytes": 7,
+      "sha256": "eefae971509461b54fca4942223f76e722625f16491b8446e31c7154c153212f"
+    },
+    {
+      "address": 4241273,
+      "bytes": 2,
+      "sha256": "ed32d7788f90c5945e4ff8bbbec974bfdff3949948304fb2a7e07f7eecb33376"
+    },
+    {
+      "address": 4241120,
+      "bytes": 5,
+      "sha256": "dbd6843961cec825082bc76c9d97faee602c9ace9bdf493a49f761b30e7fe362"
+    },
+    {
+      "address": 4202825,
+      "bytes": 7,
+      "sha256": "00063033eb209262321cab7830f475ba99fffcbdb6537ca6c11848ea598ecaa7"
+    },
+    {
+      "address": 4249054,
+      "bytes": 7,
+      "sha256": "a98ed7b81e9a1015bc95f2eb27964f33e4e700b444454396c6c74e492c78ad43"
+    },
+    {
+      "address": 4249066,
+      "bytes": 4,
+      "sha256": "e5f0bfa1041b40aa200761ffcac560301fc381bf8b7fde7b3b33ee7acb92a0f0"
+    }
+  ],
+  "checked_call_links": [
+    {
+      "site": 4237692,
+      "target": 4921800
+    },
+    {
+      "site": 4237837,
+      "target": 4883444
+    },
+    {
+      "site": 4239908,
+      "target": 4342456
+    },
+    {
+      "site": 4202695,
+      "target": 4248944
+    },
+    {
+      "site": 4248974,
+      "target": 4247240
+    },
+    {
+      "site": 4240585,
+      "target": 4342456
+    },
+    {
+      "site": 4202767,
+      "target": 4248992
+    },
+    {
+      "site": 4249022,
+      "target": 4247240
+    },
+    {
+      "site": 4241265,
+      "target": 4342456
+    },
+    {
+      "site": 4202839,
+      "target": 4249040
+    },
+    {
+      "site": 4249070,
+      "target": 4247240
+    }
+  ],
+  "loader_path_suffix": "\\Each\\<model handle>.txt",
+  "supplied_handle": "FZ30",
+  "transport_class": 8,
+  "send_wrapper": 4247240,
+  "frame_builder": 4245220,
+  "bounded_static_interpretation": true,
+  "full_configuration_startup_execution_proven": false,
+  "Windows_program_or_driver_executed": false,
+  "camera_contacted": false,
+  "GM1_GM5_parameter_or_physical_semantics_verified": false,
+  "labels_are_original_host_UI_names_not_measured_hardware_values": true
+}

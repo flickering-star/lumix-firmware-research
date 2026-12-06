@@ -1,0 +1,274 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T14:17:17.646924+00:00",
+  "scope": "Locate original GX9 startup guard constants in its peer boot component.\n\nMatching literal values are a static lead, not proof of their peer consumers,\nCPU instruction set, successful readiness exchange or compatible correction.\nNo target instructions, devices or firmware writes are performed.\n",
+  "source_sha256": "08756bb36a2595a8166d482fe726ad61259ed8e10684389072e6330c76e85fb2",
+  "models": [
+    {
+      "version": "1.4",
+      "program_sha256": "1ea24a84e5bbc1fa24beef59628a8c0fc13d8de042efbe187730031dc4f263d5",
+      "apu_boot_sha256": "7e483ed6772e5c27f1c814af33c35f4d912a1f56851cdf9b593b33ea57082263",
+      "apu_inst_sha256": "1621dc473b3f4f86f565d22281d349df9eb5e702074e99f7fe976effecae5076",
+      "checked_original_guard_instructions": [
+        {
+          "address": "0x413abee",
+          "sha256": "5297ed3b810cb00bab91ef090067f6caca58a07d13a103bc623438bc9d02a130",
+          "instruction": "ldrh.w r1, [r1, #0x68]"
+        },
+        {
+          "address": "0x413abf2",
+          "sha256": "77840acc585c8efb223e49b0211edfc5453bd03dd73d5532bb2be3fbf9b0ec08",
+          "instruction": "movw r8, #0x1234"
+        },
+        {
+          "address": "0x413ac1a",
+          "sha256": "dab28cff550a431f58ce16440bfa196a4ec28cbea4a4a135cc520972e1110f78",
+          "instruction": "ldr.w r2, [r0, #0x130]"
+        },
+        {
+          "address": "0x413ac22",
+          "sha256": "768898258dd9295d5a279ecf8453dfd96f523fb06f65ae81b828744c0bee82eb",
+          "instruction": "movw r1, #0x31d8"
+        },
+        {
+          "address": "0x413ac26",
+          "sha256": "f00bfb7866e996ab3311caf51c3d253a9c2bf19e6ade16972cb994b35894d073",
+          "instruction": "movw r2, #0x5678"
+        },
+        {
+          "address": "0x413ac34",
+          "sha256": "7434222957ff6e6dbe9eeada29882c338783a2d0f870e61625f4870bf9d58e3b",
+          "instruction": "ldr r3, [r1, #0x38]"
+        },
+        {
+          "address": "0x413ac36",
+          "sha256": "f843d33a72f8c54e65dd66ba575a54172c294349266648af1cb92c82d9f7abc2",
+          "instruction": "sub.w r5, r3, #0x9000"
+        },
+        {
+          "address": "0x413ac3a",
+          "sha256": "b22af69e9e172041c1ab04659bef6ea3e40c111606c53bdc2c735e6f8df92404",
+          "instruction": "subs r5, #0x12"
+        },
+        {
+          "address": "0x413ac3e",
+          "sha256": "b9ed6c48141b793ec93522e73829c004c1fd7c23cfde3b129343984de71d7b52",
+          "instruction": "ldr.w r1, [r1, #0x2c0]"
+        },
+        {
+          "address": "0x413ac42",
+          "sha256": "0f9baf7ac9bb88e6b5fa72ba7c2e367b40a189dc61cef5e9e761a30252aab0a0",
+          "instruction": "sub.w r3, r1, #0x3400"
+        },
+        {
+          "address": "0x413ac46",
+          "sha256": "57523043058f78886322f024c8ac32dda342c0140368a403dbc450b35ea0cd74",
+          "instruction": "subs r3, #0x56"
+        },
+        {
+          "address": "0x413ac4a",
+          "sha256": "bb5e281b97ff65cc6d573e78d64d101112b5ef0cdee11a0f37f66fa7fdaa034c",
+          "instruction": "movw r1, #0x4474"
+        },
+        {
+          "address": "0x413ac50",
+          "sha256": "683a50451fc477fc5e002e62d4b42f4e9368fd02cad1f087a4aa89d96aa54aed",
+          "instruction": "sub.w r3, r1, #0x7800"
+        },
+        {
+          "address": "0x413ac54",
+          "sha256": "925886e7c62f50ac57b752431e3e2175446562c5cac3d86d6545f1047d5bf04f",
+          "instruction": "subs r3, #0x90"
+        },
+        {
+          "address": "0x413ac58",
+          "sha256": "5cc27370bfba1c21953d9e923c31b8e9df891bcb616946f33f405367299a1b0f",
+          "instruction": "movw r1, #0x5c60"
+        }
+      ],
+      "literal_matches": [
+        {
+          "value": "0x1234",
+          "apu_boot_file_offset": "0x1ff8",
+          "candidate_address_if_base_0ffc0000": "0xffc1ff8"
+        },
+        {
+          "value": "0x5678",
+          "apu_boot_file_offset": "0x1ff0",
+          "candidate_address_if_base_0ffc0000": "0xffc1ff0"
+        },
+        {
+          "value": "0x9012",
+          "apu_boot_file_offset": "0x2010",
+          "candidate_address_if_base_0ffc0000": "0xffc2010"
+        },
+        {
+          "value": "0x3456",
+          "apu_boot_file_offset": "0x200c",
+          "candidate_address_if_base_0ffc0000": "0xffc200c"
+        },
+        {
+          "value": "0x7890",
+          "apu_boot_file_offset": "0x2008",
+          "candidate_address_if_base_0ffc0000": "0xffc2008"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "program_sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
+      "apu_boot_sha256": "7e483ed6772e5c27f1c814af33c35f4d912a1f56851cdf9b593b33ea57082263",
+      "apu_inst_sha256": "1621dc473b3f4f86f565d22281d349df9eb5e702074e99f7fe976effecae5076",
+      "checked_original_guard_instructions": [
+        {
+          "address": "0x413abf2",
+          "sha256": "5297ed3b810cb00bab91ef090067f6caca58a07d13a103bc623438bc9d02a130",
+          "instruction": "ldrh.w r1, [r1, #0x68]"
+        },
+        {
+          "address": "0x413abf6",
+          "sha256": "77840acc585c8efb223e49b0211edfc5453bd03dd73d5532bb2be3fbf9b0ec08",
+          "instruction": "movw r8, #0x1234"
+        },
+        {
+          "address": "0x413ac1e",
+          "sha256": "dab28cff550a431f58ce16440bfa196a4ec28cbea4a4a135cc520972e1110f78",
+          "instruction": "ldr.w r2, [r0, #0x130]"
+        },
+        {
+          "address": "0x413ac26",
+          "sha256": "768898258dd9295d5a279ecf8453dfd96f523fb06f65ae81b828744c0bee82eb",
+          "instruction": "movw r1, #0x31d8"
+        },
+        {
+          "address": "0x413ac2a",
+          "sha256": "f00bfb7866e996ab3311caf51c3d253a9c2bf19e6ade16972cb994b35894d073",
+          "instruction": "movw r2, #0x5678"
+        },
+        {
+          "address": "0x413ac38",
+          "sha256": "7434222957ff6e6dbe9eeada29882c338783a2d0f870e61625f4870bf9d58e3b",
+          "instruction": "ldr r3, [r1, #0x38]"
+        },
+        {
+          "address": "0x413ac3a",
+          "sha256": "f843d33a72f8c54e65dd66ba575a54172c294349266648af1cb92c82d9f7abc2",
+          "instruction": "sub.w r5, r3, #0x9000"
+        },
+        {
+          "address": "0x413ac3e",
+          "sha256": "b22af69e9e172041c1ab04659bef6ea3e40c111606c53bdc2c735e6f8df92404",
+          "instruction": "subs r5, #0x12"
+        },
+        {
+          "address": "0x413ac42",
+          "sha256": "b9ed6c48141b793ec93522e73829c004c1fd7c23cfde3b129343984de71d7b52",
+          "instruction": "ldr.w r1, [r1, #0x2c0]"
+        },
+        {
+          "address": "0x413ac46",
+          "sha256": "0f9baf7ac9bb88e6b5fa72ba7c2e367b40a189dc61cef5e9e761a30252aab0a0",
+          "instruction": "sub.w r3, r1, #0x3400"
+        },
+        {
+          "address": "0x413ac4a",
+          "sha256": "57523043058f78886322f024c8ac32dda342c0140368a403dbc450b35ea0cd74",
+          "instruction": "subs r3, #0x56"
+        },
+        {
+          "address": "0x413ac4e",
+          "sha256": "bb5e281b97ff65cc6d573e78d64d101112b5ef0cdee11a0f37f66fa7fdaa034c",
+          "instruction": "movw r1, #0x4474"
+        },
+        {
+          "address": "0x413ac54",
+          "sha256": "683a50451fc477fc5e002e62d4b42f4e9368fd02cad1f087a4aa89d96aa54aed",
+          "instruction": "sub.w r3, r1, #0x7800"
+        },
+        {
+          "address": "0x413ac58",
+          "sha256": "925886e7c62f50ac57b752431e3e2175446562c5cac3d86d6545f1047d5bf04f",
+          "instruction": "subs r3, #0x90"
+        },
+        {
+          "address": "0x413ac5c",
+          "sha256": "5cc27370bfba1c21953d9e923c31b8e9df891bcb616946f33f405367299a1b0f",
+          "instruction": "movw r1, #0x5c60"
+        }
+      ],
+      "literal_matches": [
+        {
+          "value": "0x1234",
+          "apu_boot_file_offset": "0x1ff8",
+          "candidate_address_if_base_0ffc0000": "0xffc1ff8"
+        },
+        {
+          "value": "0x5678",
+          "apu_boot_file_offset": "0x1ff0",
+          "candidate_address_if_base_0ffc0000": "0xffc1ff0"
+        },
+        {
+          "value": "0x9012",
+          "apu_boot_file_offset": "0x2010",
+          "candidate_address_if_base_0ffc0000": "0xffc2010"
+        },
+        {
+          "value": "0x3456",
+          "apu_boot_file_offset": "0x200c",
+          "candidate_address_if_base_0ffc0000": "0xffc200c"
+        },
+        {
+          "value": "0x7890",
+          "apu_boot_file_offset": "0x2008",
+          "candidate_address_if_base_0ffc0000": "0xffc2008"
+        }
+      ]
+    }
+  ],
+  "all_static_checks_passed": true,
+  "checked_original_instructions": 30,
+  "unique_matching_literals_per_release": 5,
+  "expected_guard_fields": [
+    {
+      "object": "header",
+      "offset": "0x68",
+      "value": "0x1234"
+    },
+    {
+      "object": "workspace",
+      "offset": "0x130",
+      "value": "0x1234"
+    },
+    {
+      "object": "workspace",
+      "offset": "0x31d8",
+      "value": "0x5678"
+    },
+    {
+      "object": "workspace",
+      "offset": "0x4038",
+      "value": "0x9012"
+    },
+    {
+      "object": "workspace",
+      "offset": "0x42c0",
+      "value": "0x3456"
+    },
+    {
+      "object": "workspace",
+      "offset": "0x4474",
+      "value": "0x7890"
+    },
+    {
+      "object": "workspace",
+      "offset": "0x5c60",
+      "value": "0x5678"
+    }
+  ],
+  "native_or_peer_execution_performed": false,
+  "peer_literal_consumers_identified": false,
+  "peer_CPU_or_address_mapping_proven": false,
+  "peer_handshake_or_Dual_IS_2_compatibility_proven": false,
+  "firmware_memory_settings_or_keys_included": false,
+  "camera_contacted": false
+}

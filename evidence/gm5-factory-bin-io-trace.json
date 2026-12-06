@@ -1,0 +1,2185 @@
+{
+  "schema": 1,
+  "scope": "Continued GM5 FIRMWARE.BIN consumer tracing; no identified loader or trigger",
+  "static_io_analysis": {
+    "report": {
+      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/factory-bin-address-trace-1/io-trace-4.json",
+      "bytes": 174421,
+      "sha256": "02fab405a71ff0c3b66a720b5e4ff0e936c887ddedb360f8d838b8a1c9074b59"
+    },
+    "driver": {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gm5_factory_bin_io_trace.py",
+      "bytes": 13212,
+      "sha256": "c13158aaf13b44b00382bf834cde620a6e7a3c4c17179876cfcd885d1778ffd7"
+    },
+    "source_images": {
+      "retained-main-with-region-change": {
+        "path": "work/gm5-region-package-2/expected-region-main.bin",
+        "sha256": "5364cde77a78a40fce270bf1c24642a9fbd2e6d7d3501bb38d8b806548a48d67"
+      },
+      "retained-secondary-0111": {
+        "path": "work/gm5-emulator-installed-initializers-final/private-inputs/installed-program2.bin",
+        "sha256": "d3953f29553723e7375c537f2cf8e673ade4924e6c0de161243cf106575a74e7"
+      }
+    },
+    "source_checked_instruction_rows": 1656773,
+    "file_entry_calls": [
+      {
+        "at": "0x400b5d0d",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x400b8053",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1",
+          "d1": "0x4"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x400b8142",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x400babcb",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x400bac3d",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x400bad69",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x400bada4",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x400bae2e",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x400bae84",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x400baf09",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x400baf48",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x400bb0f8",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1",
+          "d1": "0x0"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x400bb14d",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x4"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x401335f9",
+        "target": "0x402721b7",
+        "kind": "marker-presence-reader",
+        "constants": {},
+        "filename_argument": "fixed inside callee",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4013361d",
+        "target": "0x40239f93",
+        "kind": "ahx-reader",
+        "constants": {
+          "a0": "0x403a4de4",
+          "a1": "0xb3200000",
+          "d0": "0x0",
+          "d1": "0x703014ec",
+          "d2": "0x0"
+        },
+        "filename_argument": "A0",
+        "filename_pointer": "0x403a4de4",
+        "filename_literal": {
+          "address": "0x403a4de4",
+          "encoding": "ascii",
+          "text": "A:\\GM5.AHX"
+        },
+        "a0_string": {
+          "address": "0x403a4de4",
+          "encoding": "ascii",
+          "text": "A:\\GM5.AHX"
+        },
+        "a1_string": null
+      },
+      {
+        "at": "0x40133644",
+        "target": "0x40239f93",
+        "kind": "ahx-reader",
+        "constants": {
+          "a0": "0x403a4def",
+          "a1": "0xb3200000",
+          "d0": "0x0",
+          "d1": "0x703014ec"
+        },
+        "filename_argument": "A0",
+        "filename_pointer": "0x403a4def",
+        "filename_literal": {
+          "address": "0x403a4def",
+          "encoding": "ascii",
+          "text": "A:\\GM5E.AHX"
+        },
+        "a0_string": {
+          "address": "0x403a4def",
+          "encoding": "ascii",
+          "text": "A:\\GM5E.AHX"
+        },
+        "a1_string": null
+      },
+      {
+        "at": "0x401477c9",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40147873",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4019c5cb",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2",
+          "d2": "0x0"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": "0x40457f54",
+        "filename_literal": {
+          "address": "0x40457f54",
+          "encoding": "ascii",
+          "text": "\\PRIVATE\\PANA_GRP\\PAVC\\LUMIX\\PROC_MNG\\ALI_TEMP.DAT"
+        },
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4019c69a",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "a2": "0x701475f0",
+          "d0": "0x2",
+          "d1": "0x1"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": "0x40457f54",
+        "filename_literal": {
+          "address": "0x40457f54",
+          "encoding": "ascii",
+          "text": "\\PRIVATE\\PANA_GRP\\PAVC\\LUMIX\\PROC_MNG\\ALI_TEMP.DAT"
+        },
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4019d101",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x401b8882",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2",
+          "d2": "0x0"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x401e1db4",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x1"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": "0x701a2c8c",
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x401e2065",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x401e20fa",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x401e22af",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d3": "0x5b"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x401e25ec",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x401e26a2",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "a1": "0x701a2d18",
+          "a2": "0x701a2d18",
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x401e26dd",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40236310",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {},
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4023745c",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1",
+          "d1": "0x1"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x402374d9",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40239894",
+        "target": "0x402362b2",
+        "kind": "stdio-open",
+        "constants": {
+          "a1": "0x40497b58"
+        },
+        "filename_argument": "A0",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": {
+          "address": "0x40497b58",
+          "encoding": "ascii",
+          "text": "rb"
+        }
+      },
+      {
+        "at": "0x40239c3b",
+        "target": "0x402362b2",
+        "kind": "stdio-open",
+        "constants": {
+          "a1": "0x40497b58"
+        },
+        "filename_argument": "A0",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": {
+          "address": "0x40497b58",
+          "encoding": "ascii",
+          "text": "rb"
+        }
+      },
+      {
+        "at": "0x40239d81",
+        "target": "0x402362b2",
+        "kind": "stdio-open",
+        "constants": {
+          "a1": "0x40497b58",
+          "a2": "0x0"
+        },
+        "filename_argument": "A0",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": {
+          "address": "0x40497b58",
+          "encoding": "ascii",
+          "text": "rb"
+        }
+      },
+      {
+        "at": "0x40239e74",
+        "target": "0x402362b2",
+        "kind": "stdio-open",
+        "constants": {
+          "a1": "0x40497b58"
+        },
+        "filename_argument": "A0",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": {
+          "address": "0x40497b58",
+          "encoding": "ascii",
+          "text": "rb"
+        }
+      },
+      {
+        "at": "0x40239fa9",
+        "target": "0x402362b2",
+        "kind": "stdio-open",
+        "constants": {
+          "a1": "0x40497b58",
+          "d0": "0x0"
+        },
+        "filename_argument": "A0",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": {
+          "address": "0x40497b58",
+          "encoding": "ascii",
+          "text": "rb"
+        }
+      },
+      {
+        "at": "0x4023a775",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4023a87d",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1",
+          "d1": "0x1"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4023bc8b",
+        "target": "0x40239889",
+        "kind": "update-header-reader",
+        "constants": {
+          "a1": "0x703014ec"
+        },
+        "filename_argument": "A0",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4023bcd2",
+        "target": "0x40239c30",
+        "kind": "alternate-update-header-reader",
+        "constants": {
+          "a1": "0x703014ec",
+          "a2": "0x701f9758"
+        },
+        "filename_argument": "A0",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4023be12",
+        "target": "0x40239d73",
+        "kind": "binary-range-reader",
+        "constants": {
+          "a1": "0xb3200000",
+          "a2": "0xb3200000",
+          "d2": "0x4023c1b3"
+        },
+        "filename_argument": "A0",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4023be34",
+        "target": "0x40239e4f",
+        "kind": "record-file-reader",
+        "constants": {
+          "a1": "0xb3200000",
+          "a2": "0xb3200000",
+          "d1": "0x703014ec"
+        },
+        "filename_argument": "A0",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4023bed5",
+        "target": "0x40239e4f",
+        "kind": "record-file-reader",
+        "constants": {
+          "d1": "0x703014ec"
+        },
+        "filename_argument": "A0",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40250a99",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40251b06",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "a1": "0x70216eec",
+          "d0": "0x1",
+          "d1": "0x0"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40252152",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x402523cd",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1",
+          "d1": "0x0"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4025288d",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x402529ed",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": "0x404c4dd7",
+        "filename_literal": {
+          "address": "0x404c4dd7",
+          "encoding": "ascii",
+          "text": "\\PRIVATE\\PANA_GRP\\PAVC\\LUMIX\\PROC_MNG\\GOT_RSLT.DAT"
+        },
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4025af9a",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4025b0b5",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4025b1f5",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4025b332",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4025b570",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4025b751",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4025b8a1",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x402618a7",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40265380",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2",
+          "d3": "0x0"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x402678c9",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40270bad",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x1"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40270c1a",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d1": "0x2",
+          "d2": "0x0"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x402721c3",
+        "target": "0x402362b2",
+        "kind": "stdio-open",
+        "constants": {
+          "a0": "0x404c81c8",
+          "a1": "0x404c81d8"
+        },
+        "filename_argument": "A0",
+        "filename_pointer": "0x404c81c8",
+        "filename_literal": {
+          "address": "0x404c81c8",
+          "encoding": "ascii",
+          "text": "A:\\ESFFFFFF.BIN"
+        },
+        "a0_string": {
+          "address": "0x404c81c8",
+          "encoding": "ascii",
+          "text": "A:\\ESFFFFFF.BIN"
+        },
+        "a1_string": {
+          "address": "0x404c81d8",
+          "encoding": "ascii",
+          "text": "rb"
+        }
+      },
+      {
+        "at": "0x402754ec",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {},
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4032fea0",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2",
+          "d2": "0x0"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40335432",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40335455",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1",
+          "d1": "0x1"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x4033547a",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40335494",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40335fa3",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "a1": "0x702e3dd0",
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x403515ad",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1",
+          "d1": "0x1"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": "0x4061a7ca",
+        "filename_literal": {
+          "address": "0x4061a7ca",
+          "encoding": "ascii",
+          "text": "\\PRIVATE\\MODELINF\\MODELINF.DAT"
+        },
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40376aa3",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1",
+          "d1": "0x1"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x40376ae4",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1",
+          "d1": "0x1"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6594a",
+        "target": "0x7bc7e258",
+        "kind": "filesystem-open-error-wrapper",
+        "constants": {
+          "d2": "0x0"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc69208",
+        "target": "0x7bc7e258",
+        "kind": "filesystem-open-error-wrapper",
+        "constants": {},
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc692e3",
+        "target": "0x7bc7e258",
+        "kind": "filesystem-open-error-wrapper",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": "0x7be14684",
+        "filename_literal": {
+          "address": "0x7be14684",
+          "encoding": "ascii",
+          "text": "\\restore.bin"
+        },
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc69353",
+        "target": "0x7bc7e258",
+        "kind": "filesystem-open-error-wrapper",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x3"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": "0x7be14684",
+        "filename_literal": {
+          "address": "0x7be14684",
+          "encoding": "ascii",
+          "text": "\\restore.bin"
+        },
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6a77b",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6a7f0",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6a85e",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6a8e3",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6a958",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6aa0b",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6b432",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6b4c4",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6b542",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6b5b0",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6b656",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6b6c1",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6b71f",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6b7c0",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6b82e",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6b8a6",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6f50f",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2",
+          "d2": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6f575",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2",
+          "d2": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6f5f2",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6f634",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6f6c4",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc6f6e2",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x4"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc7041c",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x1",
+          "d1": "0x1"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc73439",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc73454",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc741c3",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc7421a",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc74282",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc7429e",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc744ca",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x2",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc763c2",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {
+          "d0": "0x0",
+          "d1": "0x2"
+        },
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      },
+      {
+        "at": "0x7bc7e262",
+        "target": "0x7bdbf34d",
+        "kind": "filesystem-open-client",
+        "constants": {},
+        "filename_argument": "caller-SP+4",
+        "filename_pointer": null,
+        "filename_literal": null,
+        "a0_string": null,
+        "a1_string": null
+      }
+    ],
+    "simple_computed_filename_candidates": [],
+    "standard_memcpy_calls": 886,
+    "resolved_memcpy_source_and_size": 178,
+    "known_copy_intersections": [],
+    "limits": [
+      "Only existing listed instructions are covered; this is not complete code discovery.",
+      "Constant evaluation follows supported straight-line operations only, resetting at branch targets/gaps and invalidating volatile call outputs.",
+      "Only exact straight-line word stores/loads at SP offsets are tracked. Stack aliases, RAM values, unknown arithmetic, path conditions and interprocedural returns are not solved.",
+      "The retained region-modified main is explicitly pinned; no claim that the whole image is stock.",
+      "An open call with a dynamic path remains unresolved; no trigger or FIRMWARE.BIN contract follows from its existence.",
+      "Bulk-copy checking covers the identified memcpy entry and supported constants, not all inlined copies or runtime source values."
+    ]
+  },
+  "stdio_open_manual_classification": [
+    {
+      "call": "0x40239894",
+      "caller": "0x40239889",
+      "origin": "Catalog-selected update file; filename from caller"
+    },
+    {
+      "call": "0x40239c3b",
+      "caller": "0x40239c30",
+      "origin": "Catalog-selected alternate update file; filename from caller"
+    },
+    {
+      "call": "0x40239d81",
+      "caller": "0x40239d73",
+      "origin": "Binary range reader; catalog filename from caller"
+    },
+    {
+      "call": "0x40239e74",
+      "caller": "0x40239e4f",
+      "origin": "Record reader; catalog filename from caller"
+    },
+    {
+      "call": "0x40239fa9",
+      "caller": "0x40239f93",
+      "origin": "Factory AHX reader; GM5.AHX or GM5E.AHX from factory job"
+    },
+    {
+      "call": "0x402721c3",
+      "caller": "0x402721b7",
+      "origin": "A:\\ESFFFFFF.BIN presence marker; no payload read by this caller"
+    }
+  ],
+  "catalog_filename_trace": {
+    "entry": "0x402377f4",
+    "selector_dispatch": "0x40190927",
+    "dispatch_table": "0x403d0428",
+    "provider": "0x400b7bff",
+    "extension_builder": "0x401dccc8",
+    "mask_builder": "0x401dcdbb",
+    "native_regions_identical_to_official_main": [
+      {
+        "name": "extension-builder",
+        "first": "0x401dccc8",
+        "end_exclusive": "0x401dcdbb",
+        "instructions": 74,
+        "sha256": "1f29e708e7d2f22730a324ad830f1556853fad37d765ffad01477740821d70bc"
+      },
+      {
+        "name": "mask-builder-and-query-callers",
+        "first": "0x401dcdbb",
+        "end_exclusive": "0x401dd007",
+        "instructions": 220,
+        "sha256": "a4e99558921ce75b9bcdec93b92a256e21ce6b480ebb0058dbf697e4f812a002"
+      },
+      {
+        "name": "catalog-kind-to-extension-selector",
+        "first": "0x40190927",
+        "end_exclusive": "0x401909b0",
+        "instructions": 56,
+        "sha256": "0dd4a60f2abde54fa7080d571e9d9e08670f5389e59563803240433f4a03f29a"
+      }
+    ],
+    "native_cases": [
+      {
+        "selector": "0x1",
+        "extension": "ROM",
+        "native_masks": [
+          "GM5__???.ROM"
+        ],
+        "firmware_bin_matches_host_glob": false,
+        "stages": [
+          {
+            "stage": "extension",
+            "stop": "returned",
+            "steps": 56,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-001-extension/report.json",
+              "bytes": 3040,
+              "sha256": "2233d6e8de4496599f250ac7f7472a795593d112840fae6beef293a3593f267d"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-001-extension/scenario.json",
+              "bytes": 1523886,
+              "sha256": "a56beef94f7a2702be0e3f3acb6d3072d121336b8ace78ac9515a4eda053f763"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-001-extension/trace.jsonl",
+              "bytes": 93,
+              "sha256": "95d798ba5ffe0b5f527462adb47e0ddd2ff723cbca3136eb23f36bdf856cdba6"
+            }
+          },
+          {
+            "stage": "mask",
+            "stop": "query_default",
+            "steps": 1734,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-001-mask/report.json",
+              "bytes": 3749,
+              "sha256": "31b4e4018b708280b153d9e9dbfb52496b9c066d59c9be3bcc3264abda22ada3"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-001-mask/scenario.json",
+              "bytes": 1526281,
+              "sha256": "534c252fafe0a54bef5cd4ef19d9376ee208e99e3dce420964eb1f429bbe7617"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-001-mask/trace.jsonl",
+              "bytes": 1716,
+              "sha256": "c285aace6aa4366beed2efd3c45ec6a07127420a7b276f38d0cd9164efc352e3"
+            }
+          }
+        ],
+        "mask_stack": {
+          "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-001-mask/mask-stack.data",
+          "bytes": 512,
+          "sha256": "00c9f9747d6f3afb2b4c14aabcd6946cf1377f0f63a791d37348aef9927e43a0"
+        }
+      },
+      {
+        "selector": "0x2",
+        "extension": "FRM",
+        "native_masks": [
+          "GM5__???.FRM"
+        ],
+        "firmware_bin_matches_host_glob": false,
+        "stages": [
+          {
+            "stage": "extension",
+            "stop": "returned",
+            "steps": 54,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-002-extension/report.json",
+              "bytes": 3040,
+              "sha256": "c7dead195298b65a3f007e2689c702d45422c21b663da4247da35ad7c627bbab"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-002-extension/scenario.json",
+              "bytes": 1523886,
+              "sha256": "f52b4987c461a426ee0a68b3b727ca738f09f4c8ff37590d0107584c46d10ef8"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-002-extension/trace.jsonl",
+              "bytes": 93,
+              "sha256": "95d798ba5ffe0b5f527462adb47e0ddd2ff723cbca3136eb23f36bdf856cdba6"
+            }
+          },
+          {
+            "stage": "mask",
+            "stop": "query_default",
+            "steps": 1734,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-002-mask/report.json",
+              "bytes": 3750,
+              "sha256": "f31c723a0b174d266194a648a1777d4ab31f641f8bfdd557eabf3bdcd6028e94"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-002-mask/scenario.json",
+              "bytes": 1526281,
+              "sha256": "c940ffadf9259c427949d9af8798200fba939ab10eeefd32e6448bf1b105928e"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-002-mask/trace.jsonl",
+              "bytes": 1716,
+              "sha256": "c285aace6aa4366beed2efd3c45ec6a07127420a7b276f38d0cd9164efc352e3"
+            }
+          }
+        ],
+        "mask_stack": {
+          "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-002-mask/mask-stack.data",
+          "bytes": 512,
+          "sha256": "db5e7ba629bc5b68331212054a325ca998c3005825ba32d6c3695c30af1b48df"
+        }
+      },
+      {
+        "selector": "0x4",
+        "extension": "BIN",
+        "native_masks": [
+          "ES??????.BIN",
+          "OL??????.BIN",
+          "SL??????.BIN"
+        ],
+        "firmware_bin_matches_host_glob": false,
+        "stages": [
+          {
+            "stage": "extension",
+            "stop": "returned",
+            "steps": 44,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-004-extension/report.json",
+              "bytes": 3040,
+              "sha256": "94ca17abcdaee3afc35cfeae4be249466b42d20ff8f65513e3eaf665e5ff35a6"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-004-extension/scenario.json",
+              "bytes": 1523886,
+              "sha256": "04c4e8f3f8085a8e88e45a0be582561332110de9c3b797fb31cc62d440f52080"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-004-extension/trace.jsonl",
+              "bytes": 93,
+              "sha256": "95d798ba5ffe0b5f527462adb47e0ddd2ff723cbca3136eb23f36bdf856cdba6"
+            }
+          },
+          {
+            "stage": "mask",
+            "stop": "query_three",
+            "steps": 6558,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-004-mask/report.json",
+              "bytes": 3748,
+              "sha256": "a5043478206d9c7145b18fab2dc2c0a0ecd33a02a915ca0429abec6fb44d507c"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-004-mask/scenario.json",
+              "bytes": 1526281,
+              "sha256": "a89e42066c6d1b3a4987de47898b10972a8983df65d9c2695d94cb5e1f344690"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-004-mask/trace.jsonl",
+              "bytes": 6324,
+              "sha256": "1eb8a2cacfebb4b5e94a44208b429a87a99d0d77b6e5145e0f75de770fb61858"
+            }
+          }
+        ],
+        "mask_stack": {
+          "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-004-mask/mask-stack.data",
+          "bytes": 512,
+          "sha256": "87f8b33d6e2715a5726dab1c11ca6b8773c884af83a7082ac35aa58c70c97f18"
+        }
+      },
+      {
+        "selector": "0x10",
+        "extension": "BIN",
+        "native_masks": [
+          "GM5__V??.BIN"
+        ],
+        "firmware_bin_matches_host_glob": false,
+        "stages": [
+          {
+            "stage": "extension",
+            "stop": "returned",
+            "steps": 58,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-010-extension/report.json",
+              "bytes": 3040,
+              "sha256": "9066989024e2872c833d14ef61bfa4c684f2b2503c4501452c4223030625e08d"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-010-extension/scenario.json",
+              "bytes": 1523886,
+              "sha256": "a11a0ff1dc76e556422e525425371b7e53d16c9aff5d1a266b0aa2876246d35e"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-010-extension/trace.jsonl",
+              "bytes": 93,
+              "sha256": "95d798ba5ffe0b5f527462adb47e0ddd2ff723cbca3136eb23f36bdf856cdba6"
+            }
+          },
+          {
+            "stage": "mask",
+            "stop": "query_version",
+            "steps": 1731,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-010-mask/report.json",
+              "bytes": 3750,
+              "sha256": "2ab5b83cdf63f6d9af3cf2700110067726320b4759ad3c38cfe8e66b17e31026"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-010-mask/scenario.json",
+              "bytes": 1526282,
+              "sha256": "3393be9c3fccea2328bbd93ddf0df331a25814ad2958da3eb2fde21d080bf2ec"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-010-mask/trace.jsonl",
+              "bytes": 1716,
+              "sha256": "9b50eab91fc1f6261fe2e9aa08183921360652af9cb8e0a6ff539aa1900e9267"
+            }
+          }
+        ],
+        "mask_stack": {
+          "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-010-mask/mask-stack.data",
+          "bytes": 512,
+          "sha256": "64897e760f60cc5af57dbb005fa85a96532678ea0b7334a4fca6d3aeb4e55857"
+        }
+      },
+      {
+        "selector": "0x20",
+        "extension": "EXE",
+        "native_masks": [
+          "GM5__V??.EXE",
+          "GM5__V??.ZIP"
+        ],
+        "firmware_bin_matches_host_glob": false,
+        "stages": [
+          {
+            "stage": "extension",
+            "stop": "returned",
+            "steps": 91,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-020-extension/report.json",
+              "bytes": 3040,
+              "sha256": "5f1f390c6e3d3d5538d44993ebee008310f0bc947813c3a735ee370d848f90a3"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-020-extension/scenario.json",
+              "bytes": 1523886,
+              "sha256": "aeeacd75b2f616cba655d9857ba92de87c91b9cd0f5443969039160579b0abdf"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-020-extension/trace.jsonl",
+              "bytes": 93,
+              "sha256": "95d798ba5ffe0b5f527462adb47e0ddd2ff723cbca3136eb23f36bdf856cdba6"
+            }
+          },
+          {
+            "stage": "mask",
+            "stop": "query_exe",
+            "steps": 3432,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-020-mask/report.json",
+              "bytes": 3746,
+              "sha256": "a5cce8fdc09bfaa8bc1ac4e77ab32f3aeab822a863c5e0c06c84b5068c1a7979"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-020-mask/scenario.json",
+              "bytes": 1526282,
+              "sha256": "91935f8e6c5cbd3080f1b116016e6251c4d0d093bf36f4f2338a2dd9ae12e89a"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-020-mask/trace.jsonl",
+              "bytes": 3348,
+              "sha256": "fd6d58095d55611a43406fde4413702bddfc8b991e483b882cf5bb0ac537b05c"
+            }
+          }
+        ],
+        "mask_stack": {
+          "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-020-mask/mask-stack.data",
+          "bytes": 512,
+          "sha256": "4dfbc167caa669e637a813ca81e650ebdd50a54e39e24105953e06b2fc3aa253"
+        }
+      },
+      {
+        "selector": "0x40",
+        "extension": "LIN",
+        "native_masks": [
+          "????????.LIN"
+        ],
+        "firmware_bin_matches_host_glob": false,
+        "stages": [
+          {
+            "stage": "extension",
+            "stop": "returned",
+            "steps": 46,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-040-extension/report.json",
+              "bytes": 3040,
+              "sha256": "1361a2a9dc44d0e15b058eb7ca2a46f7eebe5c3bbdf222577ccf59f5a19c9055"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-040-extension/scenario.json",
+              "bytes": 1523886,
+              "sha256": "d07d58463ee3bb0e056d4a33e72bae96c7a6cefdc26f512cad3b76717db5eeb8"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-040-extension/trace.jsonl",
+              "bytes": 93,
+              "sha256": "95d798ba5ffe0b5f527462adb47e0ddd2ff723cbca3136eb23f36bdf856cdba6"
+            }
+          },
+          {
+            "stage": "mask",
+            "stop": "query_eight",
+            "steps": 1234,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-040-mask/report.json",
+              "bytes": 3748,
+              "sha256": "ae90849c0ef5db0f1cc79f543ebf04a65db4a31cd2725fbb5ad9e25ebce32915"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-040-mask/scenario.json",
+              "bytes": 1526282,
+              "sha256": "6ed44757457736cc1806e703ba0332822440389758aea70491c5f9c1efe170a3"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-040-mask/trace.jsonl",
+              "bytes": 1236,
+              "sha256": "a0143556556f90b9a81ac3ff556da2f20661f38c3ea87e7ed888c2f190305ec7"
+            }
+          }
+        ],
+        "mask_stack": {
+          "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-040-mask/mask-stack.data",
+          "bytes": 512,
+          "sha256": "b3341d192d2fbf88a4f051511671001741e0ad22c0857798cc5e1c67e1a18349"
+        }
+      },
+      {
+        "selector": "0x80",
+        "extension": "EBN",
+        "native_masks": [
+          "????????.EBN"
+        ],
+        "firmware_bin_matches_host_glob": false,
+        "stages": [
+          {
+            "stage": "extension",
+            "stop": "returned",
+            "steps": 50,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-080-extension/report.json",
+              "bytes": 3040,
+              "sha256": "0c10ec83267cbbec2614cee93fae38ef3e20a7e5b3904c5ae5c16ec94aadf412"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-080-extension/scenario.json",
+              "bytes": 1523886,
+              "sha256": "970fff6719b157c9aa4272b981d27defc17ead03d66ef06a20139f9a5922d167"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-080-extension/trace.jsonl",
+              "bytes": 93,
+              "sha256": "95d798ba5ffe0b5f527462adb47e0ddd2ff723cbca3136eb23f36bdf856cdba6"
+            }
+          },
+          {
+            "stage": "mask",
+            "stop": "query_eight",
+            "steps": 1238,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-080-mask/report.json",
+              "bytes": 3747,
+              "sha256": "a2e25469ebe47afaed070f039e9a409a4726a04178b4e9855d132b3dba6c854c"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-080-mask/scenario.json",
+              "bytes": 1526283,
+              "sha256": "eb71dba55b8fd6839e57393dcb8a231937e4ebe75df9a90f59580356303d3e82"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-080-mask/trace.jsonl",
+              "bytes": 1236,
+              "sha256": "f8c2f8736320ddf9b1340c61153a63d9e215e23b15f1799f4592e8a606e6ee72"
+            }
+          }
+        ],
+        "mask_stack": {
+          "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-080-mask/mask-stack.data",
+          "bytes": 512,
+          "sha256": "8f3cd4e618884cb5816e7950f32faeacaa4d68148c25873e172a3edeca08264d"
+        }
+      },
+      {
+        "selector": "0x100",
+        "extension": "STB",
+        "native_masks": [
+          "????????.STB"
+        ],
+        "firmware_bin_matches_host_glob": false,
+        "stages": [
+          {
+            "stage": "extension",
+            "stop": "returned",
+            "steps": 52,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-100-extension/report.json",
+              "bytes": 3040,
+              "sha256": "5056a957a826944adb9d1f188f1a09ebd4e7782e9aab92051249e65cdfd7fd27"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-100-extension/scenario.json",
+              "bytes": 1523886,
+              "sha256": "928c588c9229a7161d51149d6307c947c9659ea6b5e8208049ed41131dbc5623"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-100-extension/trace.jsonl",
+              "bytes": 93,
+              "sha256": "95d798ba5ffe0b5f527462adb47e0ddd2ff723cbca3136eb23f36bdf856cdba6"
+            }
+          },
+          {
+            "stage": "mask",
+            "stop": "query_eight",
+            "steps": 1242,
+            "report": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-100-mask/report.json",
+              "bytes": 3748,
+              "sha256": "9cb0120fc79afa2e4cfbee52c7af7fa2fb69d2645ed4f48e025811b30c0932b0"
+            },
+            "scenario": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-100-mask/scenario.json",
+              "bytes": 1526283,
+              "sha256": "79bc98980baeaf20c6ab14c3f3b41ef9ea25d57e80f0ef2288b4f9362bd406a5"
+            },
+            "trace": {
+              "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-100-mask/trace.jsonl",
+              "bytes": 1236,
+              "sha256": "211ab4a1970093c73f2ba0dbf6ec84aee5bb87cbd67c1551e2c35b031a3b9244"
+            }
+          }
+        ],
+        "mask_stack": {
+          "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/selector-100-mask/mask-stack.data",
+          "bytes": 512,
+          "sha256": "5c3d5f964bea9ef2428909566a5e11b846b0866bb445e569e3c17f4fe7d0a8c7"
+        }
+      }
+    ],
+    "native_steps": 19354,
+    "model_prefix_source": {
+      "backup_sha256": "c51dca467a8bd24c0be75915acb54692f9213a7d7b9896c5e50a010d830a35ca",
+      "nor_offset": "0x1fe9f30",
+      "text": "GM5__"
+    },
+    "driver": {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gm5_update_filename_masks.py",
+      "bytes": 8416,
+      "sha256": "1e1443a844200d34e9361e72f80da31cc0ba9fcf3a129a52f4ede73440ed7b89"
+    },
+    "summary": {
+      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-3/summary.json",
+      "bytes": 68010,
+      "sha256": "8aac77b51055cb3bddce2716e0f62130b3ac736409a8ada20c2fa135ee3137c5"
+    },
+    "card_test_executed": false,
+    "native_directory_query_executed": false,
+    "file_payload_loaded": false,
+    "limits": [
+      "Type8 metadata-dependent FRM branch is statically inspected but not executed here.",
+      "Pure native extension/mask generation only; no ready/card result is supplied or claimed.",
+      "FIRMWARE.BIN comparison uses host glob semantics, not a native directory traversal.",
+      "This does not exclude a separate callable factory loader or establish its trigger."
+    ]
+  },
+  "probe_provenance": {
+    "first_attempt": "Initial model-prefix precondition was corrected before output/CPU entry; first mask stop labels were rejected by the host before CPU entry.",
+    "retained_missing_scratch_fault": {
+      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-update-filename-masks-2/selector-001-mask/report.json",
+      "bytes": 3781,
+      "sha256": "610af34d2089778677ac8013beba364c66889da1d02b7ba37632ec3e80b63baf"
+    },
+    "fault_steps": 54,
+    "missing_storage": "0x98e35f00..0x98e35f38",
+    "correction": "Mapped only the original formatter RAM scratch; native7bc77cac populates it from ROM descriptors. Fresh prefixes were executed; the fault state was not resumed.",
+    "fault_snapshot_resumed": false
+  },
+  "verified_firmware_bin_consumer": false,
+  "activation_condition_established": false,
+  "native_cpu_execution_performed": true,
+  "camera_contacted": false,
+  "card_written": false,
+  "modified_firmware_created": false,
+  "usb_protocol_coverage_added": false
+}

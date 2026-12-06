@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-25T00:25:27.832177+00:00",
+  "passed": true,
+  "comparisons": 5184,
+  "loop_controls": 8,
+  "negative_controls": 16,
+  "original_QEMU_translator_sha256": "7e3f732bb6a229a1ae90060891f45bb98cdf2da737b2f5b67e18e9bc96fe9aee",
+  "original_QEMU_source_sha256": "001d3c3fbf207839a8d4a206d922e931a5dab1c8b9ad0fb6341b85a3596bbf05",
+  "host_adapter_sha256": "aaf0017865382d53dc0513aa6a8a140cf14760bd05f9b53d095f6cc0dad060e9",
+  "library_sha256": "041470ee3cb5e05b656cc1ce76b982aee61dc7dacdbfd9e32f2697fdc2c67226",
+  "original_peer_instruction": {
+    "pc": "0x13e2720e",
+    "bytes_sha256": "609bba6f575ca40f4fdab235a6547dcf894d3f1ba71a215e9fbf4024bc9bb417",
+    "target": "0x13e27220"
+  },
+  "sources": [
+    {
+      "path": "tools/gx9_xtensa_boolean_branches.py",
+      "sha256": "76d29a4e6c4abc26bf982d3f062b797cae44fc30e808a316f4fcc98b69088f43"
+    },
+    {
+      "path": "tools/gx9_xtensa_bnone_reference.py",
+      "sha256": "6a8e7c92d507a67b807ce147c925782b346100b8c96bef5abec2634660404d6b"
+    }
+  ],
+  "original_prior_CPU_or_firmware_changed": false,
+  "physical_core_configuration_proven": false,
+  "camera_contacted": false,
+  "reference_summary_sha256": "a7da630373b9c09f599190c583ab51bca1e4bf118205d4f1a14367d9e963d21c",
+  "scope": "Optional original BNone instruction semantics checked against unchanged QEMU translate_bany with EQ condition; no firmware functions or physical device behavior replaced",
+  "original_reference": "QEMU v9.2.0 target/xtensa/translate.c",
+  "physical_and_semantic_limits": [
+    "Original interpreter and all prior cache/vector/spill models are unchanged",
+    "Directed instruction/window-state controls are not a physical Xtensa configuration measurement",
+    "Paired native-copy surveys are not independently audited yet"
+  ]
+}

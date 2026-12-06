@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "date": "2026-11-30",
+  "model": "DMC-GM5",
+  "owner_requirement": {
+    "PRESET_columns": 5,
+    "CUSTOM_columns": 4
+  },
+  "owner_tested_predecessor_sha256": "929715bbc81271da6e4ca420fa26b055f863cc7863b422d38a170aff39191fd0",
+  "native_picture_size_category": 2,
+  "previous_wrong_width_category": 17,
+  "category17_native_title_resource": 286,
+  "category17_title_language0": "\u30d5\u30a3\u30eb\u30e0\u30e2\u30fc\u30c9",
+  "source_fixtures_supplied_category17": true,
+  "old_preview_proves_physical_menu": false,
+  "native_UI_ranges_unchanged": [
+    {
+      "name": "separate_popup_controller",
+      "start": 1074764649,
+      "end_exclusive": 1074765439,
+      "sha256": "1335b87d3f3915d7a4de47732e652aa7579fd3c192a244f2bfd30d4587e6427a"
+    },
+    {
+      "name": "generic_popup_bounds",
+      "start": 1076557828,
+      "end_exclusive": 1076559740,
+      "sha256": "580637412de1880b6f734ba582b851aa78b1428d2509f233e8e0657662ca8c2e"
+    },
+    {
+      "name": "separate_four_header_painter",
+      "start": 1076567235,
+      "end_exclusive": 1076568753,
+      "sha256": "bb2a31936d5c49676cf9deb51d24bef3528316f6a6c5f52c2ee84fcd59079fb6"
+    }
+  ],
+  "component_receipt": {
+    "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-preset-size-category-20261130-2/build.json",
+    "sha256": "1f770feb41840f3baa56674b3b8d9e505dc9b6c9243a63f280c7c71e2baf0341"
+  },
+  "package_receipt": {
+    "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-preset-camera-test-20261130-2/package.json",
+    "sha256": "f2763078ed1ba81c7eb30d7e3042659a90be4a2d1e699d665e77ac268afa6a61"
+  },
+  "candidate_sha256": "deecb4180fd69862da5a91d0d4a220e34d0ca301697c879cf76f276dba2b5f83",
+  "rollback_sha256": "3ba90798135dda9df1df623264f56ad853b13a071c0628035b512b06d9fc57aa",
+  "handoff": "/Users/USERNAME/Documents/firmware/test-builds/65-24-2026-11-30-gm5-preset-five-columns",
+  "C_inventory": {
+    "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-native-size-selection-C-20261130-1/report.json",
+    "sha256": "78f83e3e29a0789bf06e0cfcf3c6c417f3e06de6588667531f732f85efaea178"
+  },
+  "sources": [
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gm5_xpan_preset_grid_fix.py",
+      "sha256": "0f2001757a71ee6816fb983453d336f3b94bfc4c8bd08c287676dc57be474e7a"
+    },
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/research/gm5_xpan_preset_resources.S",
+      "sha256": "1461b54887e2ff015eef049eb2928f0df23c0da93ce53bbaefc4df5de9831f9d"
+    },
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/research/gm5_xpan_size_aspect_commit.S",
+      "sha256": "a1f4acc4e9ae9106a111b11f5e250b744479ee116221366fc79a8fb45eb36e0a"
+    },
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/research/gm5_xpan_selected_raw_ratio.S",
+      "sha256": "c781f3ba5434bfca7c31aaec755c75edb25c90bdf9cf496db4916e201cbe1e5f"
+    },
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/research/decompiled/gm5_native_size_selection.c",
+      "sha256": "f44f4969df5908bc4c51b0ed59cb8dda73e092c6cf7949f7be14360595575d38"
+    },
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gm5_native_size_selection_inventory.py",
+      "sha256": "a26e47ab0dbcf8d48e2fcfc24cc06605e0d892a0ad700a017e49580b673e0606"
+    },
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gm5_xpan_bounds_candidate.py",
+      "sha256": "d043c7625d5e5a00f1049aec82f201302ed648b5e9279885e4258358314dd459"
+    },
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/docs/gm5-xpan-preset-size-grid-correction.md",
+      "sha256": "827cd1872bea3537f9cc89fd41686454fd57193ac66bf5a1bd29bdb3ce31174b"
+    }
+  ],
+  "tests_run": false,
+  "emulator_or_native_C_execution": false,
+  "camera_contacted": false,
+  "published": false,
+  "physical_display_and_selection_confirmed": false,
+  "owner_report_2026_11_30": {
+    "candidate_confirmed": true,
+    "startup_boot_loop": true,
+    "with_SD": true,
+    "without_SD": true,
+    "root_cause_isolated": false,
+    "withdrawn": true,
+    "owner_handling_recovery": true
+  }
+}

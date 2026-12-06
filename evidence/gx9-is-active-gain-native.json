@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "scope": "Complete bounded original parser/mode20-submode1 application calls with explicit unmeasured scalar/cache inputs",
+  "passed": true,
+  "native_stages": 12,
+  "native_instructions": 16664,
+  "returned_parser_application_calls": 8,
+  "missing_input_controls": 4,
+  "summary_sha256": "fadb41954b06d1e3c8e5348b9fadc781e48a5147b16f83fa1db3dc47a692046e",
+  "source_pins": [
+    {
+      "path": "tools/gx9_is_active_gain_probe.py",
+      "sha256": "2b0845be2bf3d4146573c3e773759acb76e1414097d6546c4dd43b8b70c122c6"
+    },
+    {
+      "path": "tools/gx9_is_active_body_probe.py",
+      "sha256": "ed57042596860bea1a6b4475fc17197d43c8e309f845db8cea5427db446ed1b4"
+    },
+    {
+      "path": "tools/gx9_is_body_setup_probe.py",
+      "sha256": "ae9778bb394a1d66444ac676ce325c47418dd2ac0b23ff4602877984ff064ea3"
+    },
+    {
+      "path": "tools/gx9_is_feedback_probe.py",
+      "sha256": "74c299931b9d3417e9d17bcf3810f90ed4ad1bdf7b17fd74577835b87556f1bc"
+    },
+    {
+      "path": "tools/gx9_is_negotiation_probe.py",
+      "sha256": "77d3b1b6f9d5665964a73fa032b59623d8d90b986b99826a85c1bd29c36f965e"
+    },
+    {
+      "path": "research/gx9_is_active_fixture.S",
+      "sha256": "e64e14d7e47e58aad316272e95d57727998d02c69d4184bd9af74a1e58afd1bd"
+    }
+  ],
+  "backend_manifest_sha256": "1fb9f58f9d132fc590c298867e03c37b0d321d51bb264b10293f9e80145e6312",
+  "loaded_library_sha256": "fe152614716165d73858b3616ba263e1bc0da47b1b5f050552f0d4156d1d92bd",
+  "copy_proof_sha256": "0ea948f30d90d9121c551158cbde0829440ba0805c445dd59276f23d432decfb",
+  "run_and_single_step_results_identical": true,
+  "observations": [
+    {
+      "version": "1.4",
+      "pattern": "ramp",
+      "execution_mode": "run",
+      "native_instructions": 1648,
+      "status": "returned",
+      "checked_gain_publications": 9,
+      "faults": []
+    },
+    {
+      "version": "1.4",
+      "pattern": "ramp",
+      "execution_mode": "step",
+      "native_instructions": 1648,
+      "status": "returned",
+      "checked_gain_publications": 9,
+      "faults": []
+    },
+    {
+      "version": "1.4",
+      "pattern": "other_ramp",
+      "execution_mode": "run",
+      "native_instructions": 1648,
+      "status": "returned",
+      "checked_gain_publications": 9,
+      "faults": []
+    },
+    {
+      "version": "1.4",
+      "pattern": "other_ramp",
+      "execution_mode": "step",
+      "native_instructions": 1648,
+      "status": "returned",
+      "checked_gain_publications": 9,
+      "faults": []
+    },
+    {
+      "version": "1.4",
+      "pattern": "absent",
+      "execution_mode": "run",
+      "native_instructions": 870,
+      "status": "native_boundary",
+      "checked_gain_publications": 0,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5f9ba88",
+          "bytes": 4,
+          "pc": "0x413c578"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "pattern": "absent",
+      "execution_mode": "step",
+      "native_instructions": 870,
+      "status": "native_boundary",
+      "checked_gain_publications": 0,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5f9ba88",
+          "bytes": 4,
+          "pc": "0x413c578"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "pattern": "ramp",
+      "execution_mode": "run",
+      "native_instructions": 1648,
+      "status": "returned",
+      "checked_gain_publications": 9,
+      "faults": []
+    },
+    {
+      "version": "1.5",
+      "pattern": "ramp",
+      "execution_mode": "step",
+      "native_instructions": 1648,
+      "status": "returned",
+      "checked_gain_publications": 9,
+      "faults": []
+    },
+    {
+      "version": "1.5",
+      "pattern": "other_ramp",
+      "execution_mode": "run",
+      "native_instructions": 1648,
+      "status": "returned",
+      "checked_gain_publications": 9,
+      "faults": []
+    },
+    {
+      "version": "1.5",
+      "pattern": "other_ramp",
+      "execution_mode": "step",
+      "native_instructions": 1648,
+      "status": "returned",
+      "checked_gain_publications": 9,
+      "faults": []
+    },
+    {
+      "version": "1.5",
+      "pattern": "absent",
+      "execution_mode": "run",
+      "native_instructions": 870,
+      "status": "native_boundary",
+      "checked_gain_publications": 0,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5f9ba88",
+          "bytes": 4,
+          "pc": "0x413c57c"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "pattern": "absent",
+      "execution_mode": "step",
+      "native_instructions": 870,
+      "status": "native_boundary",
+      "checked_gain_publications": 0,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x5f9ba88",
+          "bytes": 4,
+          "pc": "0x413c57c"
+        }
+      ]
+    }
+  ],
+  "all_nine_gain_publications_and_three_reset_control_words_verified": true,
+  "stock_processing_mode": 4,
+  "mode_getter_executed": false,
+  "calibration_producer_executed": false,
+  "complete_controller_startup_proven": false,
+  "physical_Dual_IS_2_support_proven": false,
+  "flashable_Dual_IS_2_patch_produced": false,
+  "firmware_memory_settings_or_keys_included": false,
+  "camera_contacted": false,
+  "preserved_native_caller_artifacts": [
+    {
+      "name": "1.4-active-gain-body.data",
+      "bytes": 56,
+      "sha256": "965ec62a69da0d341a92eb8eda3d4b2b04fd47446b5125143a77fc21c73b1f36"
+    },
+    {
+      "name": "1.4-active-gain-body.o",
+      "bytes": 480,
+      "sha256": "0fe3c8c2ba07cc8fda50b17068b3e51342772a487d07d4268b3280d6278ff63e"
+    },
+    {
+      "name": "1.4-gain-copy-body.data",
+      "bytes": 36,
+      "sha256": "f210bcaae9a4748f3149bde6e92c7e16879a11f58dfd0471c34bc8449e663cfe"
+    },
+    {
+      "name": "1.4-gain-copy-body.o",
+      "bytes": 460,
+      "sha256": "e4afdd49df5f6e6cd4b4aad38727a7aa8a35e95a0e0899e55d51b06d2c4a585c"
+    },
+    {
+      "name": "1.5-active-gain-body.data",
+      "bytes": 56,
+      "sha256": "3bb45606a4509993e7d6219f2fac74eeb471c3c4ea84f04cbef5dc7ddc869b1c"
+    },
+    {
+      "name": "1.5-active-gain-body.o",
+      "bytes": 480,
+      "sha256": "df4c344ed119551e349efacb07aa2880743966d7590057fb71ae30845d04bc6b"
+    },
+    {
+      "name": "1.5-gain-copy-body.data",
+      "bytes": 36,
+      "sha256": "3c96c48303bcfd0268ba5e186d9d8130ab25f02b8b36d8ac9c3e921803f5254b"
+    },
+    {
+      "name": "1.5-gain-copy-body.o",
+      "bytes": 460,
+      "sha256": "9ea677344aad113688476281c703173f83aa7d636e2b2dd67125a3346496c7ba"
+    }
+  ],
+  "all_emulated_caller_bytes_equal_preserved_compiled_artifacts": true
+}

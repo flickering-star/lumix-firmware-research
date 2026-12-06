@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "activity": "Pin GX9's bidirectional internal mailbox/queues and corrected context names.\n\nOriginal-byte/static graph inspection and research C compilation only. No\ntests, CPU/firmware execution, bus interpreter, supplied hardware completion,\ncamera access or candidate modification. This is not the service USB protocol.\n",
+  "original_program_sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
+  "original_peer_components": {
+    "apu_boot": "7e483ed6772e5c27f1c814af33c35f4d912a1f56851cdf9b593b33ea57082263",
+    "apu_inst": "1621dc473b3f4f86f565d22281d349df9eb5e702074e99f7fe976effecae5076"
+  },
+  "audited_peer_decode_sha256": "200513ab31e1432fca0634ca4f3b4ae07d070e85ea639d6c0e390b67eaf3a127",
+  "peer_FDEs": [
+    {
+      "frame": {
+        "record_offset": "0x11fc",
+        "CIE_offset": "0xf88",
+        "entry": "0xffe1854",
+        "bytes": 74,
+        "original_function_sha256": "8673c07434a7a4c61c74b847f861c1d629c4f5e9f9c947243f895d362e67e5f0",
+        "entry_bytes": "364100"
+      },
+      "instructions": 28
+    },
+    {
+      "frame": {
+        "record_offset": "0x122c",
+        "CIE_offset": "0xf88",
+        "entry": "0xffe18f4",
+        "bytes": 414,
+        "original_function_sha256": "8392b9c6f3fc76ab62f11a57889dae6dd253df2ff99d77f59922bfe05953df89",
+        "entry_bytes": "368100"
+      },
+      "instructions": 154
+    },
+    {
+      "frame": {
+        "record_offset": "0x12bc",
+        "CIE_offset": "0xf88",
+        "entry": "0x13e22930",
+        "bytes": 86,
+        "original_function_sha256": "ef7f7ab8836023a23a080ed58f0bc58ba2ed57bd7520ee99fd8ec930bd4a98a1",
+        "entry_bytes": "364100"
+      },
+      "instructions": 32
+    },
+    {
+      "frame": {
+        "record_offset": "0x137c",
+        "CIE_offset": "0xf88",
+        "entry": "0x13e22ed8",
+        "bytes": 340,
+        "original_function_sha256": "215c99aa171ca17f6e843fcc0561a2d92c4ca117d0b33013d3f48a64800464f8",
+        "entry_bytes": "364100"
+      },
+      "instructions": 126
+    },
+    {
+      "frame": {
+        "record_offset": "0x128c",
+        "CIE_offset": "0xf88",
+        "entry": "0xffe2000",
+        "bytes": 2325,
+        "original_function_sha256": "47578d5adee6fbd4e0bf940d0903a103968b3c4a97dab5d1d4b47048032ab0b5",
+        "entry_bytes": "368102"
+      },
+      "instructions": 869
+    }
+  ],
+  "ARM_queue_functions": [
+    {
+      "entry": "0x413b242",
+      "instructions": 49
+    },
+    {
+      "entry": "0x413b6ea",
+      "instructions": 53
+    }
+  ],
+  "peer_graphs_sha256": "14a2bf885259e5b756f9f99c6278aa20d8d7d2f26e3f1eef09ec6792a9a16eea",
+  "ARM_graphs_sha256": "210bb36ad9bcf81d795ae2b6d5fa0bfe200b5d2b9dbe5fd7fd34fc7c20539e98",
+  "context_correction": {
+    "peer14": "ARM secondary/workspace+0x5208",
+    "peer18": "ARM primary/workspace+0x46cc"
+  },
+  "rings": {
+    "ARM_to_peer": {
+      "peer_base": 268195080,
+      "writer": 268195592,
+      "reader": 268196116,
+      "ARM_push": 68399682,
+      "peer_pop": 268310612
+    },
+    "peer_to_ARM": {
+      "peer_base": 268195600,
+      "writer": 268196112,
+      "reader": 268195596,
+      "peer_push": 268310688,
+      "ARM_pop": 68400874
+    }
+  },
+  "transmit_mailbox_peer": 268210112,
+  "transmit_mailbox_ARM": 2082246592,
+  "transmit_checksum": "sum(u16(words0..14)) & 0xffff",
+  "receive_checksum": "(sum(u16(words0..14))+(sum(u16(words0..14))>>8)) & 0x7f",
+  "incoming_error_reuses_cached_outgoing_quartet": true,
+  "whole_outgoing_frame_retransmitted_unchanged": false,
+  "cycle_clears_checksum_error_flag_before_return": true,
+  "optional_words_modes": {
+    "mode2": "four32bit values, high16 then low16",
+    "other_nonzero": "eight shifted16bit values",
+    "zero": "retains previous outgoing words7..14"
+  },
+  "new_C_native_function_logic_reconstructions": 5,
+  "C_source": "research/decompiled/gx9_peer_mailbox_exchange.c",
+  "C_source_sha256": "b9a1d5b0dbdc2e8f981c8c70910c3516391a4e0725cea988e3727e733e5af1d4",
+  "compiler_command": [
+    "clang",
+    "--target=armv7a-none-eabi",
+    "-mcpu=cortex-a7",
+    "-mthumb",
+    "-mfloat-abi=soft",
+    "-std=c11",
+    "-Oz",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-c",
+    "research/decompiled/gx9_peer_mailbox_exchange.c",
+    "-o",
+    "/Volumes/X9 Pro/lumix-firmware-research/private/gx9-is-mailbox-exchange-20261130-1/gx9-peer-mailbox-exchange.ARM32-syntax-only.o"
+  ],
+  "C_object_sha256": "e7c3a343136021388bd3c62f6162bca0bbbc99b0221c0f0f8f6be85a130959b7",
+  "ARM32_syntax_layout_control_only": true,
+  "peer_object_loadable": false,
+  "native_C_execution_parity_verified": false,
+  "source_pins": [
+    {
+      "path": "tools/gx9_is_mailbox_exchange_inventory.py",
+      "sha256": "707d5cc3edeac9d6ca6f0bb2ef38965b5bade29d4b9fd74e7c9cbe92a8796143"
+    },
+    {
+      "path": "research/decompiled/gx9_peer_mailbox_exchange.c",
+      "sha256": "b9a1d5b0dbdc2e8f981c8c70910c3516391a4e0725cea988e3727e733e5af1d4"
+    },
+    {
+      "path": "research/decompiled/gx9_peer_sample_mailbox.c",
+      "sha256": "cfa451b0eb22578031685b7b8b6b7a201f10ae5b7af49fff2f0e11a2d33b62f9"
+    },
+    {
+      "path": "docs/gx9-is-mailbox-exchange.md",
+      "sha256": "f0deb3b0e38b61343d7df04bc73bd5c66758b3d22cf38819eaeae236030511f1"
+    },
+    {
+      "path": "docs/lumix-dualis2-protocol.md",
+      "sha256": "8d0ec37da84deb09bcecba05a4b931e639af47580377290cf8aac005ba1c57da"
+    },
+    {
+      "path": "research/protocols/lumix-dualis2.json",
+      "sha256": "a1fde3b99e9610504a241e87dece771f5a4685deea134bdb5f7da201f04a34f3"
+    }
+  ],
+  "sensor_identity_axes_units_and_timing_proven": false,
+  "lens_electrical_ACK_proven": false,
+  "new_USB_command_coverage": false,
+  "tests_run": false,
+  "emulator_or_native_execution_run": false,
+  "camera_contacted": false,
+  "firmware_or_delivered_candidates_changed": false,
+  "published": false,
+  "private_receipt": "private/gx9-is-mailbox-exchange-20261130-1/report.json",
+  "private_receipt_sha256": "873f17629151dc16281f4aa44009879b7d147511f7aa7820125a3c762554e56a"
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-25T00:03:10.834972+00:00",
+  "passed": true,
+  "cases": 14,
+  "case_counts": {
+    "witnessed_prefixes": 8,
+    "missing_or_protected_inputs": 6
+  },
+  "completed_native_ARM_instructions": 74635,
+  "terminal_faulting_instruction_observations": 6,
+  "original_loader_instructions_checked": 2170,
+  "loader_stores_checked": 476,
+  "native_prefix_stores_checked": 662,
+  "defined_control_transfers_checked": 5727,
+  "distinct_original_instruction_extents": 336,
+  "complete_output_and_provenance_bytes_checked": 476856,
+  "logical_known_bit_controls": 1154,
+  "model_summary_sha256": "4eb4842e83dee2c516e64187fe71729fb0aca9fe589d41a68254cd42fc9c922f",
+  "original_knownness_oracle_sha256": "77aa3e282a5621ea6b2c55615c7c7cb7944fdac18e7c6d3455ad98eba61c02c9",
+  "adapted_oracle_sha256": "4b62bad8e227b89cbc03e3ddc0b541cd61de2ba651d7542423ac02b96482ff25",
+  "adaptation_diff_sha256": "dcaa0a5b9d023451305896e73ebe941e760182a1e6fcc98b29adc151e1e3f943",
+  "source_pins": [
+    {
+      "path": "tools/gx9_is_startup_prefix_audit.py",
+      "sha256": "1118df9be2e93b66edf54ca7dee5ed836f1de6d3d512771c4716f3a62c693e9f"
+    },
+    {
+      "path": "tools/gx9_arm_startup_knownness.py",
+      "sha256": "f244951fa3f84ce4bbec9d073ce978c84a76a3697d82fa28aba78a431e694ba4"
+    },
+    {
+      "path": "tools/gx9_arm_bus_definedness.py",
+      "sha256": "77aa3e282a5621ea6b2c55615c7c7cb7944fdac18e7c6d3455ad98eba61c02c9"
+    }
+  ],
+  "native_core_sha256": "fe152614716165d73858b3616ba263e1bc0da47b1b5f050552f0d4156d1d92bd",
+  "unknown_device_reads_per_complete_prefix": 7,
+  "genuine_original_descriptor_and_caller_frame": true,
+  "no_unknown_bits_used_in_executed_addresses_or_branches": true,
+  "first_unexecuted_input_sensitive_test": {
+    "pc": "040e51a8",
+    "register": "7c015000",
+    "mask": "00030000"
+  },
+  "hardware_setup_or_full_handshake_or_DualIS2_proven": false,
+  "camera_contacted": false,
+  "physical_operations": 0,
+  "model_source_pins": [
+    {
+      "path": "tools/gx9_is_startup_prefix_probe.py",
+      "sha256": "32fc15bd5a79bf2a35e370244b68d6f740905226800a158e80d12cd09957402d"
+    },
+    {
+      "path": "tools/gx9_is_lock_bank_probe.py",
+      "sha256": "679f4bca34e1a8ee92ae282f8cc0442c41e3d647b7ddf1874a73b2576f7e0ae1"
+    }
+  ],
+  "audit_report_sha256": "05ffb08ed72501317dce4436d08e8570fec8bccba4fbf0af1401e8c85ccab1b3",
+  "instruction_scope": "One continuous original caller/configuration prefix per case, plus separately executed native loader lock initializer; no peer or controller completion",
+  "private_model_identifier": "gx9-is-startup-prefix-model-2",
+  "original_descriptor": {
+    "copy_source": "13e60000",
+    "copy_bytes": "2c00",
+    "boot_address": "13e20400",
+    "padding_bytes6_7": "unwritten and unknown"
+  },
+  "original_saved_frame": {
+    "prologue": "040e2380",
+    "bytes": 48,
+    "saved_word_at_SP_plus8": "000000c8",
+    "saved_return": "0413abca/0413abce"
+  },
+  "device_dependency": {
+    "configuration_address": "7c150298",
+    "known_written_mask": "00080000",
+    "known_written_value": "00000000",
+    "independent_uninterpreted_read_addresses": [
+      "7c150298",
+      "7c150298",
+      "10000000",
+      "7c14077c",
+      "7c015000",
+      "7c015008",
+      "7c015020"
+    ]
+  },
+  "limits": [
+    "All device reads are independent unknown words; witness patterns are not measured values or acknowledgements",
+    "First test of clock mode bits16/17 is intentionally unexecuted because it needs genuine configuration input",
+    "Write-only capture has no peripheral behavior; no complete hardware setup or paired/header handshake",
+    "Original ABI registers, stack extent and the absence of concurrent lock users remain explicit scoped inputs"
+  ],
+  "retained_prior_model": "Model1 same native prefixes, retained with misnamed final bus-mask metadata; model2 fixes only initial-mask metadata before fresh execution"
+}

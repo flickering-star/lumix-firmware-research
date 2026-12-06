@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "date": "2026-11-26",
+  "GM1": {
+    "internal_revision": "0111",
+    "owner_report": "app tested on gm1 111, it works",
+    "app_working_confirmed": true,
+    "specific_app_OS_and_actions_not_enumerated": true
+  },
+  "GM5": {
+    "latest_delivered_candidate_sha256": "a0902c48aef932c690de0b139a8895e70e2c88a46712eb4554cadfb3c946bb4a",
+    "candidate_identity_basis": "Owner answered the question about the latest GM5 display-fit build; no file hash was read from the device.",
+    "owner_report": "Live view and playback still stretch; Quick Menu width is also wrong",
+    "live_view_geometry_fixed": false,
+    "playback_geometry_fixed": false,
+    "quick_menu_width_fixed": false,
+    "owner_capture_followup": "JPEG dimensions and post-shot preview are both correct",
+    "saved_JPEG_dimensions_correct": true,
+    "immediate_postshot_preview_correct": true,
+    "offline_controls_did_not_predict_physical_behavior": true,
+    "physical_success_claimed": false
+  },
+  "camera_contacted_by_agent": false
+}

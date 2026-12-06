@@ -1,0 +1,721 @@
+{
+  "schema": 1,
+  "passed": true,
+  "models": [
+    {
+      "model": "GM1",
+      "main_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+      "producer": 1077330074,
+      "allocation_API": 2078228872,
+      "retry_free_API": 2078236835,
+      "zero_API": 2076672498,
+      "string_copy_API": 2076672616,
+      "message": {
+        "bytes": 248,
+        "tag": "USBMNT",
+        "message_class": 0,
+        "opcode_source": 1881445082,
+        "argument_count": 0,
+        "argument0": 0,
+        "slot": 1881451260
+      },
+      "allocated_continuation": 1077330148,
+      "callback_event_source": 1888621648,
+      "initialized_callback_event": 37378,
+      "pending_callback": 1881451264,
+      "busy_byte": 1881451482,
+      "busy_value": 2,
+      "service_phase_word": 1881447840,
+      "service_phase_value": 4,
+      "broadcast": {
+        "entry": 1077281237,
+        "reason": 18,
+        "second_argument": "allocated message pointer",
+        "register": 1077281174,
+        "reset": 1077281211,
+        "table": 1881444692,
+        "slots": 2,
+        "slot_bytes": 8,
+        "enabled_flag": 0,
+        "available_for_registration_flag": 1,
+        "boundary": "Actual registered function pointers/delivery remain unjoined; reason18 is not the RTOS task number"
+      },
+      "downstream_separate_evidence": {
+        "USBMNT_opcodes": [
+          55,
+          61
+        ],
+        "consumer_branch": 1075944613,
+        "acknowledgement_API_before_request": 1075946000,
+        "request": 1075906864,
+        "action": 7,
+        "request_slice": 1075944622,
+        "retained_message_slot": null,
+        "settings_writers": [
+          1075842872,
+          1075843233
+        ],
+        "erase_API": 2077339824,
+        "program_API": 2077339926,
+        "boundary": "Existing independent USBMNT/deferred-save/NOR operand evidence, not continuous execution from E5 transfer"
+      },
+      "calls": [
+        {
+          "site": 1077330256,
+          "target": 1077281237
+        },
+        {
+          "site": 1077330095,
+          "target": 2078228872
+        },
+        {
+          "site": 1077330128,
+          "target": 2078228872
+        },
+        {
+          "site": 1077330118,
+          "target": 2078236835
+        },
+        {
+          "site": 1077330158,
+          "target": 2076672498
+        },
+        {
+          "site": 1077330172,
+          "target": 2076672616
+        },
+        {
+          "site": 1075944617,
+          "target": 1075946000
+        },
+        {
+          "site": 1075944624,
+          "target": 1075906864
+        }
+      ],
+      "checked_sites": [
+        {
+          "address": 1077330102,
+          "bytes": 4,
+          "sha256": "7ed2c998635325d8384700a174a783ed65f34975b6e4dbd9f570d7597d733655"
+        },
+        {
+          "address": 1077330106,
+          "bytes": 4,
+          "sha256": "9f63b69aebf98ff7f9d4fc0dcce5dce2dae67e045cc25c34b5583add0f24d40d"
+        },
+        {
+          "address": 1077330135,
+          "bytes": 5,
+          "sha256": "f3531f6863bd96213d8e92a81f28ff01d571e089e33c06e2ac93c43e7f360423"
+        },
+        {
+          "address": 1077330154,
+          "bytes": 4,
+          "sha256": "f54b57c76dc5d60924d64fb4be578009986b5c8b55a7115015dceadda00773ac"
+        },
+        {
+          "address": 1077330185,
+          "bytes": 10,
+          "sha256": "a1a5ffd77675903732a913a1c4eccbf6d001ba6015696717f82d5d423093244b"
+        },
+        {
+          "address": 1077330207,
+          "bytes": 2,
+          "sha256": "d404b24986b2963deb3378e98664bfe617910d92095df1f0bdb40d7c2d813e21"
+        },
+        {
+          "address": 1077330240,
+          "bytes": 2,
+          "sha256": "057cbbfb4f5936e7b5e66856bf25d1fb46a0413143c0e7528ba137d2c2d024d1"
+        },
+        {
+          "address": 1077330248,
+          "bytes": 2,
+          "sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef"
+        },
+        {
+          "address": 1077330263,
+          "bytes": 5,
+          "sha256": "e341b88ddeba43cc3568c6f8e8df302f23ba3cbcc625820b1d5dab51a69c516f"
+        },
+        {
+          "address": 1077330166,
+          "bytes": 2,
+          "sha256": "e7e20ec2b1ba8b4b6c78a80d2000add1e8ba8178e933edcb196602d9e9eba3a7"
+        },
+        {
+          "address": 1077330179,
+          "bytes": 2,
+          "sha256": "56e242083a6a9ff6cbebfec5ad71e1529b65f32d6f5212afdbfacde451c0cf6a"
+        },
+        {
+          "address": 1077330228,
+          "bytes": 2,
+          "sha256": "26d061ca99bdcdac686a586d97632ec6f0394c3d364fecb2b7353179a73d1a04"
+        },
+        {
+          "address": 1077330234,
+          "bytes": 2,
+          "sha256": "c3d62e2bfbdc62605a6216c60212b8242ffc538cd431469135762d389a0635cd"
+        },
+        {
+          "address": 1077330209,
+          "bytes": 2,
+          "sha256": "012e5640da3c953ffeee56a352c723245c72c34e8dcc9a73981bdca654214aa7"
+        },
+        {
+          "address": 1077330242,
+          "bytes": 2,
+          "sha256": "cc44455392bb0ede5d476bb498cbcb48d26c5aca7368b2b996b0a733d22edb38"
+        },
+        {
+          "address": 1077281249,
+          "bytes": 2,
+          "sha256": "f6aabf8673d49501e015b9d2f8becfecc01a9bb1b2fecae0b20ff6d520379fed"
+        },
+        {
+          "address": 1077281255,
+          "bytes": 6,
+          "sha256": "ffa79a9b76ea705760129186f5c66c4ae2f32639fce94489a43333bd47ca98b3"
+        },
+        {
+          "address": 1077281261,
+          "bytes": 9,
+          "sha256": "f7176d362c528a105d43a7243bf831bdc9ec8827d8c02251bb0cd9831cdc5a55"
+        },
+        {
+          "address": 1077281273,
+          "bytes": 7,
+          "sha256": "64b71987ab0d908b36ce3f64d9d70fda2fc6c9cc46f4e83f744b9158817b6286"
+        },
+        {
+          "address": 1077281179,
+          "bytes": 2,
+          "sha256": "e7e20ec2b1ba8b4b6c78a80d2000add1e8ba8178e933edcb196602d9e9eba3a7"
+        },
+        {
+          "address": 1077281215,
+          "bytes": 2,
+          "sha256": "ec6bfed40a9788a062d7d77ae72fb14f6b3d734bc7c4e63ade95e0189b1a92f6"
+        },
+        {
+          "address": 1077281186,
+          "bytes": 6,
+          "sha256": "df4e05eb0d59f07209e193ab51ab7e0341a78b1b73bfd6ee661d73cb93356048"
+        },
+        {
+          "address": 1077281192,
+          "bytes": 6,
+          "sha256": "6e231cf3c0142ab53eebd4862fb9a5a6f658ada0c360e6371adfa3549a39bd4e"
+        },
+        {
+          "address": 1075944622,
+          "bytes": 2,
+          "sha256": "1417a296c21274cec9c3d2c91ca16a5dff7840833de2a46b05c29e5de9900d9f"
+        }
+      ],
+      "static_regions": [
+        {
+          "name": "save-producer",
+          "start": 1077330074,
+          "end_exclusive": 1077330268,
+          "instructions": 49,
+          "sha256": "257c5220e7c51d2835f2f37813c3a1fe8584274589d2aaaf48bb7e2c0c0f9613"
+        },
+        {
+          "name": "callback-registry",
+          "start": 1077281174,
+          "end_exclusive": 1077281280,
+          "instructions": 54,
+          "sha256": "b8c0b100f6984cd7b9e7feecfc9a1930776ca931fd5186bed7c37f64cdd15660"
+        }
+      ]
+    },
+    {
+      "model": "GM5",
+      "main_sha256": "c918553771018e171605ecb1f177a4d64bc94b221fe5304b8ff419f4509d208d",
+      "producer": 1077341607,
+      "allocation_API": 2078294067,
+      "retry_free_API": 2078300946,
+      "zero_API": 2076676128,
+      "string_copy_API": 2076676246,
+      "message": {
+        "bytes": 248,
+        "tag": "USBMNT",
+        "message_class": 0,
+        "opcode_source": 1882184842,
+        "argument_count": 0,
+        "argument0": 0,
+        "slot": 1882191020
+      },
+      "allocated_continuation": 1077341681,
+      "callback_event_source": 1890075044,
+      "initialized_callback_event": 33282,
+      "pending_callback": 1882191024,
+      "busy_byte": 1882191242,
+      "busy_value": 2,
+      "service_phase_word": 1882187600,
+      "service_phase_value": 4,
+      "broadcast": {
+        "entry": 1077292770,
+        "reason": 18,
+        "second_argument": "allocated message pointer",
+        "register": 1077292707,
+        "reset": 1077292744,
+        "table": 1882184452,
+        "slots": 2,
+        "slot_bytes": 8,
+        "enabled_flag": 0,
+        "available_for_registration_flag": 1,
+        "boundary": "Actual registered function pointers/delivery remain unjoined; reason18 is not the RTOS task number"
+      },
+      "downstream_separate_evidence": {
+        "USBMNT_opcodes": [
+          55,
+          61
+        ],
+        "consumer_branch": 1075841005,
+        "acknowledgement_API_before_request": null,
+        "request": 1075794749,
+        "action": 7,
+        "request_slice": 1075841692,
+        "retained_message_slot": 1880788672,
+        "settings_writers": [
+          1075720694,
+          1075720724
+        ],
+        "erase_API": 2077341031,
+        "program_API": 2077341200,
+        "boundary": "Existing independent USBMNT/deferred-save/NOR operand evidence, not continuous execution from E5 transfer"
+      },
+      "calls": [
+        {
+          "site": 1077341789,
+          "target": 1077292770
+        },
+        {
+          "site": 1077341628,
+          "target": 2078294067
+        },
+        {
+          "site": 1077341661,
+          "target": 2078294067
+        },
+        {
+          "site": 1077341651,
+          "target": 2078300946
+        },
+        {
+          "site": 1077341691,
+          "target": 2076676128
+        },
+        {
+          "site": 1077341705,
+          "target": 2076676246
+        },
+        {
+          "site": 1075841006,
+          "target": 1075841692
+        },
+        {
+          "site": 1075841700,
+          "target": 1075794749
+        }
+      ],
+      "checked_sites": [
+        {
+          "address": 1077341635,
+          "bytes": 4,
+          "sha256": "7ed2c998635325d8384700a174a783ed65f34975b6e4dbd9f570d7597d733655"
+        },
+        {
+          "address": 1077341639,
+          "bytes": 4,
+          "sha256": "9f63b69aebf98ff7f9d4fc0dcce5dce2dae67e045cc25c34b5583add0f24d40d"
+        },
+        {
+          "address": 1077341668,
+          "bytes": 5,
+          "sha256": "f3531f6863bd96213d8e92a81f28ff01d571e089e33c06e2ac93c43e7f360423"
+        },
+        {
+          "address": 1077341687,
+          "bytes": 4,
+          "sha256": "f54b57c76dc5d60924d64fb4be578009986b5c8b55a7115015dceadda00773ac"
+        },
+        {
+          "address": 1077341718,
+          "bytes": 10,
+          "sha256": "a1a5ffd77675903732a913a1c4eccbf6d001ba6015696717f82d5d423093244b"
+        },
+        {
+          "address": 1077341740,
+          "bytes": 2,
+          "sha256": "d404b24986b2963deb3378e98664bfe617910d92095df1f0bdb40d7c2d813e21"
+        },
+        {
+          "address": 1077341773,
+          "bytes": 2,
+          "sha256": "057cbbfb4f5936e7b5e66856bf25d1fb46a0413143c0e7528ba137d2c2d024d1"
+        },
+        {
+          "address": 1077341781,
+          "bytes": 2,
+          "sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef"
+        },
+        {
+          "address": 1077341796,
+          "bytes": 5,
+          "sha256": "e341b88ddeba43cc3568c6f8e8df302f23ba3cbcc625820b1d5dab51a69c516f"
+        },
+        {
+          "address": 1077341699,
+          "bytes": 2,
+          "sha256": "e7e20ec2b1ba8b4b6c78a80d2000add1e8ba8178e933edcb196602d9e9eba3a7"
+        },
+        {
+          "address": 1077341712,
+          "bytes": 2,
+          "sha256": "56e242083a6a9ff6cbebfec5ad71e1529b65f32d6f5212afdbfacde451c0cf6a"
+        },
+        {
+          "address": 1077341761,
+          "bytes": 2,
+          "sha256": "26d061ca99bdcdac686a586d97632ec6f0394c3d364fecb2b7353179a73d1a04"
+        },
+        {
+          "address": 1077341767,
+          "bytes": 2,
+          "sha256": "c3d62e2bfbdc62605a6216c60212b8242ffc538cd431469135762d389a0635cd"
+        },
+        {
+          "address": 1077341742,
+          "bytes": 2,
+          "sha256": "012e5640da3c953ffeee56a352c723245c72c34e8dcc9a73981bdca654214aa7"
+        },
+        {
+          "address": 1077341775,
+          "bytes": 2,
+          "sha256": "cc44455392bb0ede5d476bb498cbcb48d26c5aca7368b2b996b0a733d22edb38"
+        },
+        {
+          "address": 1077292782,
+          "bytes": 2,
+          "sha256": "f6aabf8673d49501e015b9d2f8becfecc01a9bb1b2fecae0b20ff6d520379fed"
+        },
+        {
+          "address": 1077292788,
+          "bytes": 6,
+          "sha256": "ffa79a9b76ea705760129186f5c66c4ae2f32639fce94489a43333bd47ca98b3"
+        },
+        {
+          "address": 1077292794,
+          "bytes": 9,
+          "sha256": "f7176d362c528a105d43a7243bf831bdc9ec8827d8c02251bb0cd9831cdc5a55"
+        },
+        {
+          "address": 1077292806,
+          "bytes": 7,
+          "sha256": "64b71987ab0d908b36ce3f64d9d70fda2fc6c9cc46f4e83f744b9158817b6286"
+        },
+        {
+          "address": 1077292712,
+          "bytes": 2,
+          "sha256": "e7e20ec2b1ba8b4b6c78a80d2000add1e8ba8178e933edcb196602d9e9eba3a7"
+        },
+        {
+          "address": 1077292748,
+          "bytes": 2,
+          "sha256": "ec6bfed40a9788a062d7d77ae72fb14f6b3d734bc7c4e63ade95e0189b1a92f6"
+        },
+        {
+          "address": 1077292719,
+          "bytes": 6,
+          "sha256": "df4e05eb0d59f07209e193ab51ab7e0341a78b1b73bfd6ee661d73cb93356048"
+        },
+        {
+          "address": 1077292725,
+          "bytes": 6,
+          "sha256": "6e231cf3c0142ab53eebd4862fb9a5a6f658ada0c360e6371adfa3549a39bd4e"
+        },
+        {
+          "address": 1075841692,
+          "bytes": 2,
+          "sha256": "978c20c1f9497cd620e34ca8aa0d9b64f8c1e927ab16209224e99dca877a20f5"
+        },
+        {
+          "address": 1075841698,
+          "bytes": 2,
+          "sha256": "1417a296c21274cec9c3d2c91ca16a5dff7840833de2a46b05c29e5de9900d9f"
+        }
+      ],
+      "static_regions": [
+        {
+          "name": "save-producer",
+          "start": 1077341607,
+          "end_exclusive": 1077341801,
+          "instructions": 49,
+          "sha256": "50a7ecfbdd0294d9891919bfff0f15f92cc42f147ec2c6c67aeda287b9e8b9d2"
+        },
+        {
+          "name": "callback-registry",
+          "start": 1077292707,
+          "end_exclusive": 1077292813,
+          "instructions": 54,
+          "sha256": "80cb98ec12143d8270eb28d6c4a25293ee5298d668ced9b9ab5e7a3c78b3406e"
+        }
+      ]
+    },
+    {
+      "model": "GM1S",
+      "main_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+      "producer": 1077284146,
+      "allocation_API": 2078254251,
+      "retry_free_API": 2078261130,
+      "zero_API": 2076674401,
+      "string_copy_API": 2076674519,
+      "message": {
+        "bytes": 248,
+        "tag": "USBMNT",
+        "message_class": 0,
+        "opcode_source": 1882113974,
+        "argument_count": 0,
+        "argument0": 0,
+        "slot": 1882120152
+      },
+      "allocated_continuation": 1077284220,
+      "callback_event_source": 1889968140,
+      "initialized_callback_event": 33282,
+      "pending_callback": 1882120156,
+      "busy_byte": 1882120374,
+      "busy_value": 2,
+      "service_phase_word": 1882116732,
+      "service_phase_value": 4,
+      "broadcast": {
+        "entry": 1077235309,
+        "reason": 18,
+        "second_argument": "allocated message pointer",
+        "register": 1077235246,
+        "reset": 1077235283,
+        "table": 1882113584,
+        "slots": 2,
+        "slot_bytes": 8,
+        "enabled_flag": 0,
+        "available_for_registration_flag": 1,
+        "boundary": "Actual registered function pointers/delivery remain unjoined; reason18 is not the RTOS task number"
+      },
+      "downstream_separate_evidence": {
+        "USBMNT_opcodes": [
+          55,
+          61
+        ],
+        "consumer_branch": 1075832026,
+        "acknowledgement_API_before_request": null,
+        "request": 1075785623,
+        "action": 7,
+        "request_slice": 1075832713,
+        "retained_message_slot": 1880787516,
+        "settings_writers": [
+          1075711496,
+          1075711526
+        ],
+        "erase_API": 2077337405,
+        "program_API": 2077337574,
+        "boundary": "Existing independent USBMNT/deferred-save/NOR operand evidence, not continuous execution from E5 transfer"
+      },
+      "calls": [
+        {
+          "site": 1077284328,
+          "target": 1077235309
+        },
+        {
+          "site": 1077284167,
+          "target": 2078254251
+        },
+        {
+          "site": 1077284200,
+          "target": 2078254251
+        },
+        {
+          "site": 1077284190,
+          "target": 2078261130
+        },
+        {
+          "site": 1077284230,
+          "target": 2076674401
+        },
+        {
+          "site": 1077284244,
+          "target": 2076674519
+        },
+        {
+          "site": 1075832027,
+          "target": 1075832713
+        },
+        {
+          "site": 1075832721,
+          "target": 1075785623
+        }
+      ],
+      "checked_sites": [
+        {
+          "address": 1077284174,
+          "bytes": 4,
+          "sha256": "7ed2c998635325d8384700a174a783ed65f34975b6e4dbd9f570d7597d733655"
+        },
+        {
+          "address": 1077284178,
+          "bytes": 4,
+          "sha256": "9f63b69aebf98ff7f9d4fc0dcce5dce2dae67e045cc25c34b5583add0f24d40d"
+        },
+        {
+          "address": 1077284207,
+          "bytes": 5,
+          "sha256": "f3531f6863bd96213d8e92a81f28ff01d571e089e33c06e2ac93c43e7f360423"
+        },
+        {
+          "address": 1077284226,
+          "bytes": 4,
+          "sha256": "f54b57c76dc5d60924d64fb4be578009986b5c8b55a7115015dceadda00773ac"
+        },
+        {
+          "address": 1077284257,
+          "bytes": 10,
+          "sha256": "a1a5ffd77675903732a913a1c4eccbf6d001ba6015696717f82d5d423093244b"
+        },
+        {
+          "address": 1077284279,
+          "bytes": 2,
+          "sha256": "d404b24986b2963deb3378e98664bfe617910d92095df1f0bdb40d7c2d813e21"
+        },
+        {
+          "address": 1077284312,
+          "bytes": 2,
+          "sha256": "057cbbfb4f5936e7b5e66856bf25d1fb46a0413143c0e7528ba137d2c2d024d1"
+        },
+        {
+          "address": 1077284320,
+          "bytes": 2,
+          "sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef"
+        },
+        {
+          "address": 1077284335,
+          "bytes": 5,
+          "sha256": "e341b88ddeba43cc3568c6f8e8df302f23ba3cbcc625820b1d5dab51a69c516f"
+        },
+        {
+          "address": 1077284238,
+          "bytes": 2,
+          "sha256": "e7e20ec2b1ba8b4b6c78a80d2000add1e8ba8178e933edcb196602d9e9eba3a7"
+        },
+        {
+          "address": 1077284251,
+          "bytes": 2,
+          "sha256": "56e242083a6a9ff6cbebfec5ad71e1529b65f32d6f5212afdbfacde451c0cf6a"
+        },
+        {
+          "address": 1077284300,
+          "bytes": 2,
+          "sha256": "26d061ca99bdcdac686a586d97632ec6f0394c3d364fecb2b7353179a73d1a04"
+        },
+        {
+          "address": 1077284306,
+          "bytes": 2,
+          "sha256": "c3d62e2bfbdc62605a6216c60212b8242ffc538cd431469135762d389a0635cd"
+        },
+        {
+          "address": 1077284281,
+          "bytes": 2,
+          "sha256": "012e5640da3c953ffeee56a352c723245c72c34e8dcc9a73981bdca654214aa7"
+        },
+        {
+          "address": 1077284314,
+          "bytes": 2,
+          "sha256": "cc44455392bb0ede5d476bb498cbcb48d26c5aca7368b2b996b0a733d22edb38"
+        },
+        {
+          "address": 1077235321,
+          "bytes": 2,
+          "sha256": "f6aabf8673d49501e015b9d2f8becfecc01a9bb1b2fecae0b20ff6d520379fed"
+        },
+        {
+          "address": 1077235327,
+          "bytes": 6,
+          "sha256": "ffa79a9b76ea705760129186f5c66c4ae2f32639fce94489a43333bd47ca98b3"
+        },
+        {
+          "address": 1077235333,
+          "bytes": 9,
+          "sha256": "f7176d362c528a105d43a7243bf831bdc9ec8827d8c02251bb0cd9831cdc5a55"
+        },
+        {
+          "address": 1077235345,
+          "bytes": 7,
+          "sha256": "64b71987ab0d908b36ce3f64d9d70fda2fc6c9cc46f4e83f744b9158817b6286"
+        },
+        {
+          "address": 1077235251,
+          "bytes": 2,
+          "sha256": "e7e20ec2b1ba8b4b6c78a80d2000add1e8ba8178e933edcb196602d9e9eba3a7"
+        },
+        {
+          "address": 1077235287,
+          "bytes": 2,
+          "sha256": "ec6bfed40a9788a062d7d77ae72fb14f6b3d734bc7c4e63ade95e0189b1a92f6"
+        },
+        {
+          "address": 1077235258,
+          "bytes": 6,
+          "sha256": "df4e05eb0d59f07209e193ab51ab7e0341a78b1b73bfd6ee661d73cb93356048"
+        },
+        {
+          "address": 1077235264,
+          "bytes": 6,
+          "sha256": "6e231cf3c0142ab53eebd4862fb9a5a6f658ada0c360e6371adfa3549a39bd4e"
+        },
+        {
+          "address": 1075832713,
+          "bytes": 2,
+          "sha256": "978c20c1f9497cd620e34ca8aa0d9b64f8c1e927ab16209224e99dca877a20f5"
+        },
+        {
+          "address": 1075832719,
+          "bytes": 2,
+          "sha256": "1417a296c21274cec9c3d2c91ca16a5dff7840833de2a46b05c29e5de9900d9f"
+        }
+      ],
+      "static_regions": [
+        {
+          "name": "save-producer",
+          "start": 1077284146,
+          "end_exclusive": 1077284340,
+          "instructions": 49,
+          "sha256": "49944c8b9cefd0653dd40551af8fa95ce3090d6927cd69fc3beef3101e917121"
+        },
+        {
+          "name": "callback-registry",
+          "start": 1077235246,
+          "end_exclusive": 1077235352,
+          "instructions": 54,
+          "sha256": "b1f55658785fe407009f9bd3f1b922c3514af313ee69c190ade262136e452a78"
+        }
+      ]
+    }
+  ],
+  "checked_sites": 74,
+  "checked_CALL_links": 24,
+  "original_instructions": 309,
+  "source_sha256": "855c4d473771e87ffed8d5b722fd84ca1cb322b86f29d0d4b42838454dbc7f49",
+  "decoder_sha256": "5c32f2795ae86e4c56c45a0e540a8fab9208464f37d0c43669a3eb260abbfbde",
+  "parent_receipts_sha256": {
+    "completion": "d72ef108609439b3c2bbd2db9d55071ded8703907fb3c1684c57d26bb20f6c84",
+    "completion_audit": "440d762c954a19b6bfb5dbfec2cbf04ee729ac3226b253f7bc09d4d3592cb7ef",
+    "maintenance": "d510903c543fea13a3c6ca2a4581a066940c8744857f6eb5bc2762cce4979f12",
+    "persistence": "67ab8ea22d53da514688a399fffa7148193e80fc10cfba994485f69bb207d87e"
+  },
+  "camera_contacted": false,
+  "native_execution_in_this_mapper": false,
+  "physical_flash_operations": 0,
+  "scope": "Static save-message allocation/retry/construction, actual callback-broadcast registry and separate established save7/NOR links. Allocation, installed callback selection, delivery, transmitted status and persistence remain unproved."
+}

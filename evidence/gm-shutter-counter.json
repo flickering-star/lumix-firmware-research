@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "passed": true,
+  "models": [
+    {
+      "model": "GM1",
+      "main_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+      "secondary_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+      "label": 1078186447,
+      "display_load": 1076588853,
+      "formatter": 1076539171,
+      "value_bits": 32,
+      "RAM_field": 1879110456,
+      "user_RAM_base": 1879102772,
+      "offset_in_user_settings": 7684,
+      "increment": 2077771845,
+      "increment_semantics": "Unsigned32 saturating +1;ffffffff staysffffffff",
+      "selected_persistence": {
+        "user_source_bytes": 16384,
+        "bank_CPU_views": [
+          1106903040,
+          1107034112
+        ],
+        "bank_bus_views": [
+          2180644864,
+          2180775936
+        ],
+        "counter_offsets_in_32MiB_NOR": [
+          33168900,
+          33299972
+        ],
+        "scope": "Original/earlier audited source path, not new physical NOR programming"
+      },
+      "native_cases": 18,
+      "original_observations": 79
+    },
+    {
+      "model": "GM5",
+      "main_sha256": "c918553771018e171605ecb1f177a4d64bc94b221fe5304b8ff419f4509d208d",
+      "secondary_sha256": "d3953f29553723e7375c537f2cf8e673ade4924e6c0de161243cf106575a74e7",
+      "label": 1078819903,
+      "display_load": 1076519546,
+      "formatter": 1076457712,
+      "value_bits": 32,
+      "RAM_field": 2080054788,
+      "user_RAM_base": 2080047104,
+      "offset_in_user_settings": 7684,
+      "increment": 2077801642,
+      "increment_semantics": "Unsigned32 saturating +1;ffffffff staysffffffff",
+      "selected_persistence": {
+        "user_source_bytes": 18432,
+        "bank_CPU_views": [
+          1106903040,
+          1107034112
+        ],
+        "bank_bus_views": [
+          2180644864,
+          2180775936
+        ],
+        "counter_offsets_in_32MiB_NOR": [
+          33168900,
+          33299972
+        ],
+        "scope": "Original/earlier audited source path, not new physical NOR programming"
+      },
+      "native_cases": 18,
+      "original_observations": 79
+    },
+    {
+      "model": "GM1S",
+      "main_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+      "secondary_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+      "label": 1078755039,
+      "display_load": 1076480182,
+      "formatter": 1076449099,
+      "value_bits": 32,
+      "RAM_field": 2080054788,
+      "user_RAM_base": 2080047104,
+      "offset_in_user_settings": 7684,
+      "increment": 2077792960,
+      "increment_semantics": "Unsigned32 saturating +1;ffffffff staysffffffff",
+      "selected_persistence": {
+        "user_source_bytes": 18432,
+        "bank_CPU_views": [
+          1106903040,
+          1107034112
+        ],
+        "bank_bus_views": [
+          2180644864,
+          2180775936
+        ],
+        "counter_offsets_in_32MiB_NOR": [
+          33168900,
+          33299972
+        ],
+        "scope": "Original/earlier audited source path, not new physical NOR programming"
+      },
+      "native_cases": 18,
+      "original_observations": 79
+    }
+  ],
+  "native_cases": 54,
+  "original_observations": 237,
+  "output_bytes_checked": 221184,
+  "model_summary_sha256": "34f9b0559c387818ad34608a70f53a1a095f03bd90c240d8f59f4202e986027c",
+  "bank_summary_sha256": "8f472ac21efc6d6db869c751e24b0bd8ca2ec797bf403f00f1dba753ac501add",
+  "bank_audit_sha256": "f255c7949b4813cf8cdd90be71c1fb28a76fb5002d647e00e684589b7a3148d8",
+  "persistence_summary_sha256": "67ab8ea22d53da514688a399fffa7148193e80fc10cfba994485f69bb207d87e",
+  "source_sha256": "102235a6366e05d74231a39172e5c182de63337b6e247c0bdc9524d038b6c95c",
+  "cpu_sha256": "c5734de55b8cd666f6ddc6b69f6a0288a3a4ea02abae7af4ce2ee19793c245d8",
+  "ordinary_mutable_settings_field": true,
+  "camera_contacted": false,
+  "physical_flash_operations": 0,
+  "counter_reset_or_complete_restore_executed": false,
+  "entire_antirollback_or_redundant_copy_absence_proven": false,
+  "electronic_versus_mechanical_trigger_conditions_verified": false,
+  "counted_in_USB_catalog": false,
+  "conclusion": "Displayed SHTCNT is a conventional32-bit field in flash-backed user settings, not a hardware lifetime measurement in the reviewed read/increment path. Integrity/bank management still applies; successful physical rollback or absence of every other copy/check is not established."
+}

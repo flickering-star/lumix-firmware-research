@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "models": {
+    "GX9-1.5": {
+      "program_sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
+      "entry": "0x41394ce",
+      "body": "0x5ec4c28",
+      "workspace_pointer_offset": "0x44",
+      "component_sign_offset": "0x72",
+      "packed_ROM_address": "0x3f06c40",
+      "packed_ROM": "0x106",
+      "input_word_indices": [
+        1,
+        0,
+        2
+      ],
+      "published_conversion_flags": [
+        0,
+        0,
+        0
+      ],
+      "component_signs": [
+        1,
+        1,
+        -1
+      ],
+      "original_instructions": 35,
+      "canonical_instructions": 34,
+      "shared_POP_hops_folded": 1,
+      "complete_graph_sha256": "abb1e07bedd1e4c65cdc704b959763c2a2a7cc3797403d8a7221f3dfd6620f1e"
+    },
+    "G9-2.7": {
+      "program_sha256": "76e83497c7ae11d9b1e1fe56a3bf11be6931709667b454503e272d5e4f8dd324",
+      "entry": "0x63a5dfe",
+      "body": "0x81bdac0",
+      "workspace_pointer_offset": "0x48",
+      "component_sign_offset": "0x76",
+      "packed_ROM_address": "0x6126c40",
+      "packed_ROM": "0xc92",
+      "input_word_indices": [
+        0,
+        1,
+        2
+      ],
+      "published_conversion_flags": [
+        1,
+        1,
+        0
+      ],
+      "component_signs": [
+        -1,
+        1,
+        1
+      ],
+      "original_instructions": 34,
+      "canonical_instructions": 34,
+      "shared_POP_hops_folded": 0,
+      "complete_graph_sha256": "50758561b9c30332e88d433c3048dae253d4b4761da5ec3a3e24dda3c7d70049"
+    }
+  },
+  "complete_normalized_functions_match": true,
+  "canonical_instructions": 34,
+  "native_functions_reconstructed": 2,
+  "C_source": "research/decompiled/gx9_native_input_routing.c",
+  "C_source_sha256": "25b74186d95c1f2b0509951ae8177250da615739b0f71c3ddef502de74f2d88c",
+  "C_object_sha256": "12f13ceadecceeb3c1896680b5e5dde7266a0df3d3d3f8cf0eecf34958d66ad5",
+  "compiler_command": [
+    "clang",
+    "--target=armv7a-none-eabi",
+    "-mcpu=cortex-a7",
+    "-mthumb",
+    "-std=c11",
+    "-Oz",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-c",
+    "research/decompiled/gx9_native_input_routing.c",
+    "-o",
+    "/Volumes/X9 Pro/lumix-firmware-research/private/lumix-is-input-routing-reference-20261130-1/input-routing-shared.ARM32-syntax-only.o"
+  ],
+  "source_sha256": "0c7605d613dfabd8af548167c2e2363a95614d58a773b4a48bce83388b738905",
+  "G9_peer_conversion_flag_interpretation_verified": false,
+  "physical_sensor_axes_units_and_hardware_compatibility_proven": false,
+  "native_C_execution_parity_verified": false,
+  "tests_run": false,
+  "emulator_or_native_execution_run": false,
+  "camera_contacted": false,
+  "firmware_or_delivered_candidates_changed": false,
+  "published": false,
+  "reference_receipt": "private/lumix-is-input-routing-reference-20261130-1/report.json",
+  "reference_receipt_sha256": "c9844d4872cedb43ed468783bceadfca6adc6d18956a1617ab24dce0ec82ccdc",
+  "GX9_retained_output_inspection_receipt": "private/gx9-is-input-routing-20261130-1/report.json",
+  "GX9_retained_output_inspection_receipt_sha256": "c289196b84feace7e711b695890ae18b033e836e0bf9a01de8a4ba7dec3f2845",
+  "GX9_retained_native_observations_inspected": [
+    {
+      "version": "1.5",
+      "fill": 0,
+      "workspace_index": 0,
+      "historical_execution_mode": "run",
+      "input_word_indices": [
+        1,
+        0,
+        2
+      ],
+      "signed_conversion_flags": [
+        0,
+        0,
+        0
+      ],
+      "component_signs": [
+        1,
+        1,
+        -1
+      ],
+      "workspace_output_sha256": "f363d9486191a4c16efbb05c4c40b5d0fcd7fad6584fd4fe4f13c7116b9d0e4c",
+      "body_output_sha256": "256445afad23f002ca22723c90a64bb676fd65b3be367d597ec98e1e2678406e"
+    },
+    {
+      "version": "1.5",
+      "fill": 0,
+      "workspace_index": 0,
+      "historical_execution_mode": "step",
+      "input_word_indices": [
+        1,
+        0,
+        2
+      ],
+      "signed_conversion_flags": [
+        0,
+        0,
+        0
+      ],
+      "component_signs": [
+        1,
+        1,
+        -1
+      ],
+      "workspace_output_sha256": "f363d9486191a4c16efbb05c4c40b5d0fcd7fad6584fd4fe4f13c7116b9d0e4c",
+      "body_output_sha256": "256445afad23f002ca22723c90a64bb676fd65b3be367d597ec98e1e2678406e"
+    },
+    {
+      "version": "1.5",
+      "fill": 165,
+      "workspace_index": 0,
+      "historical_execution_mode": "run",
+      "input_word_indices": [
+        1,
+        0,
+        2
+      ],
+      "signed_conversion_flags": [
+        0,
+        0,
+        0
+      ],
+      "component_signs": [
+        1,
+        1,
+        -1
+      ],
+      "workspace_output_sha256": "c94844ab6e130d1e9fcc699e87ae1edf68bd4c9fc275759caeac996fa7486ba5",
+      "body_output_sha256": "256445afad23f002ca22723c90a64bb676fd65b3be367d597ec98e1e2678406e"
+    },
+    {
+      "version": "1.5",
+      "fill": 165,
+      "workspace_index": 0,
+      "historical_execution_mode": "step",
+      "input_word_indices": [
+        1,
+        0,
+        2
+      ],
+      "signed_conversion_flags": [
+        0,
+        0,
+        0
+      ],
+      "component_signs": [
+        1,
+        1,
+        -1
+      ],
+      "workspace_output_sha256": "c94844ab6e130d1e9fcc699e87ae1edf68bd4c9fc275759caeac996fa7486ba5",
+      "body_output_sha256": "256445afad23f002ca22723c90a64bb676fd65b3be367d597ec98e1e2678406e"
+    },
+    {
+      "version": "1.5",
+      "fill": 0,
+      "workspace_index": 1,
+      "historical_execution_mode": "run",
+      "input_word_indices": [
+        1,
+        0,
+        2
+      ],
+      "signed_conversion_flags": [
+        0,
+        0,
+        0
+      ],
+      "component_signs": [
+        1,
+        1,
+        -1
+      ],
+      "workspace_output_sha256": "e8cef91de4fc2d789ad733c01a60ecd98689c4d1530434a67b559291a70b5779",
+      "body_output_sha256": "256445afad23f002ca22723c90a64bb676fd65b3be367d597ec98e1e2678406e"
+    },
+    {
+      "version": "1.5",
+      "fill": 0,
+      "workspace_index": 1,
+      "historical_execution_mode": "step",
+      "input_word_indices": [
+        1,
+        0,
+        2
+      ],
+      "signed_conversion_flags": [
+        0,
+        0,
+        0
+      ],
+      "component_signs": [
+        1,
+        1,
+        -1
+      ],
+      "workspace_output_sha256": "e8cef91de4fc2d789ad733c01a60ecd98689c4d1530434a67b559291a70b5779",
+      "body_output_sha256": "256445afad23f002ca22723c90a64bb676fd65b3be367d597ec98e1e2678406e"
+    },
+    {
+      "version": "1.5",
+      "fill": 165,
+      "workspace_index": 1,
+      "historical_execution_mode": "run",
+      "input_word_indices": [
+        1,
+        0,
+        2
+      ],
+      "signed_conversion_flags": [
+        0,
+        0,
+        0
+      ],
+      "component_signs": [
+        1,
+        1,
+        -1
+      ],
+      "workspace_output_sha256": "195dd6505ff34f986b452e6c31e506445a14170d4019987b40c8cd21aa68d9ff",
+      "body_output_sha256": "256445afad23f002ca22723c90a64bb676fd65b3be367d597ec98e1e2678406e"
+    },
+    {
+      "version": "1.5",
+      "fill": 165,
+      "workspace_index": 1,
+      "historical_execution_mode": "step",
+      "input_word_indices": [
+        1,
+        0,
+        2
+      ],
+      "signed_conversion_flags": [
+        0,
+        0,
+        0
+      ],
+      "component_signs": [
+        1,
+        1,
+        -1
+      ],
+      "workspace_output_sha256": "195dd6505ff34f986b452e6c31e506445a14170d4019987b40c8cd21aa68d9ff",
+      "body_output_sha256": "256445afad23f002ca22723c90a64bb676fd65b3be367d597ec98e1e2678406e"
+    }
+  ],
+  "new_native_observations_run": 0,
+  "source_pins": [
+    {
+      "path": "research/decompiled/gx9_native_input_routing.c",
+      "sha256": "25b74186d95c1f2b0509951ae8177250da615739b0f71c3ddef502de74f2d88c"
+    },
+    {
+      "path": "tools/lumix_is_input_routing_reference.py",
+      "sha256": "0c7605d613dfabd8af548167c2e2363a95614d58a773b4a48bce83388b738905"
+    },
+    {
+      "path": "tools/gx9_is_input_routing_inventory.py",
+      "sha256": "c290ae7537035c3e254829219663e0813679335ab0900b4242a7cd1fb9e977d5"
+    },
+    {
+      "path": "docs/lumix-is-input-routing.md",
+      "sha256": "6ca0b73ff9ce9383a94dcee1ed99141aae390b711a30be1cbd0c6206d265a010"
+    },
+    {
+      "path": "research/protocols/lumix-dualis2.json",
+      "sha256": "3bb620b5da41a1cc1e89546b376bcb85156bce0e8e4222b32daca7c3e8ff8f37"
+    }
+  ],
+  "new_USB_command_coverage": false,
+  "private_receipt": "private/lumix-is-input-routing-publication-20261130-1/report.json",
+  "private_receipt_sha256": "7ca15780e7a15fbfccc831c4007938ae50687fa2553b655d9f92bcc9f263df14"
+}

@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T14:53:04.660034+00:00",
+  "passed": true,
+  "scope": "Cross-check original GX9 ARM/Xtensa startup interfaces without target execution.\n\nOriginal unwind records and independent GNU instruction decoding locate peer\nfunctions. Constant dependencies explain guard/header/context stores; they do\nnot execute either CPU, a cache operation, the waits or the physical controller.\nThe generic GNU configuration's unsupported encodings remain explicit limits.\n",
+  "peer_export_sha256": "1b43d0625f8522fd936d6f5b18ca3d9840c703bf77917184dd15c7f047be3642",
+  "GNU_decoder_manifest_sha256": "16dcaada42ec448e68161680ecbcfa0898297f9a016fffcbf83eaacc3e0997d7",
+  "original_peer_components_identical_between_versions": true,
+  "original_unwind_CIEs": 2,
+  "original_unwind_functions": 170,
+  "boot_functions": 140,
+  "external_instruction_functions": 30,
+  "independently_decoded_entry_instructions": 170,
+  "checked_ARM_startup_instructions": 44,
+  "exported_instruction_records": 179,
+  "complete_guard_publisher_instructions": 126,
+  "generic_GNU_configuration_boundaries": [
+    {
+      "address": "0x13e22eee",
+      "ghidra": "wur a5,PS",
+      "GNU_rejected": true
+    }
+  ],
+  "linear_window_decode_errors": [
+    {
+      "linear_window_decode_error": true,
+      "address": "0x13e20861"
+    }
+  ],
+  "software_ISA": "32-bit little-endian Xtensa with windowed calls; exact core configuration unresolved",
+  "peer_boot_code_base": "0x13e20400",
+  "peer_external_instruction_base": "0x0ffe0000",
+  "header_pointer_is_separate_ARM_published_object": true,
+  "header_workspace_offset": "0x710",
+  "guard_correspondence": [
+    {
+      "workspace_offset": "0x130",
+      "value": "0x1234",
+      "peer_address": "0xffc0840",
+      "ARM_address": "0x7c1c0840"
+    },
+    {
+      "workspace_offset": "0x31d8",
+      "value": "0x5678",
+      "peer_address": "0xffc38e8",
+      "ARM_address": "0x7c1c38e8"
+    },
+    {
+      "workspace_offset": "0x4038",
+      "value": "0x9012",
+      "peer_address": "0xffc4748",
+      "ARM_address": "0x7c1c4748"
+    },
+    {
+      "workspace_offset": "0x42c0",
+      "value": "0x3456",
+      "peer_address": "0xffc49d0",
+      "ARM_address": "0x7c1c49d0"
+    },
+    {
+      "workspace_offset": "0x4474",
+      "value": "0x7890",
+      "peer_address": "0xffc4b84",
+      "ARM_address": "0x7c1c4b84"
+    },
+    {
+      "workspace_offset": "0x5c60",
+      "value": "0x5678",
+      "peer_address": "0xffc6370",
+      "ARM_address": "0x7c1c6370"
+    }
+  ],
+  "context_correspondence": [
+    {
+      "name": "primary",
+      "workspace_offset": "0x46cc",
+      "peer_pointer": "0xffc4ddc",
+      "ARM_pointer": "0x7c1c4ddc"
+    },
+    {
+      "name": "secondary",
+      "workspace_offset": "0x5208",
+      "peer_pointer": "0xffc5918",
+      "ARM_pointer": "0x7c1c5918"
+    },
+    {
+      "name": "auxiliary_4df8",
+      "workspace_offset": "0x4df8",
+      "peer_pointer": "0xffc5508",
+      "ARM_pointer": "0x7c1c5508"
+    },
+    {
+      "name": "auxiliary_5000",
+      "workspace_offset": "0x5000",
+      "peer_pointer": "0xffc5710",
+      "ARM_pointer": "0x7c1c5710"
+    }
+  ],
+  "ARM_peer_shared_address_difference": "0x6c200000",
+  "SRAM_physical_aliasing_cache_timing_or_wait_completion_executed": false,
+  "store_relationships_are_static_and_conditional": true,
+  "unsupported_user_register_behavior_modeled": false,
+  "peer_execution_or_hardware_Dual_IS_2_proven": false,
+  "firmware_update_package_produced": false,
+  "camera_contacted": false,
+  "firmware_memory_settings_or_keys_included": false,
+  "auditor_source_sha256": "d53835caf71319b196a54ebf5e393540c9e20c6c2974a0e3f041e08184171915"
+}

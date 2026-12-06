@@ -29,6 +29,16 @@ remain under ignored `work/service-software/`. The
 No installer or extracted Windows program was run, no driver was installed, and
 no camera was contacted.
 
+### GF2 software reference
+
+Panasonic's GF2 service manual, [page 48 of this mirror](https://www.manualslib.com/manual/2482783/Panasonic-Lumix-Dmc-Gf2kpp.html?page=48),
+refers to adjustment software with its own included adjustment manual. It also
+describes backing up and rewriting VENUS FHD data when replacing the main board.
+This establishes a GF2 adjustment-software workflow, but does not identify the
+program as TATSUJIN or DIAS. No verified GF2 executable, included manual or driver
+package has been acquired. The FZ30 program and its bundled driver have not been
+shown compatible with GF2.
+
 ## Documentation narrows the backup's meaning
 
 `howto.pdf` pages 2–4 explicitly calls the connection **service mode / USB
@@ -82,6 +92,76 @@ The [GH2 service-sequence comparison](gh2-service-sequence.md) now traces the
 DLL's `preBulkWrite_CZ30` and `preBulkRead_CZ30` through the driver into vendor USB
 request zero, using index zero/one. GH2 has corresponding camera-side preparation
 branches after vendor mode is selected. No driver was installed or executed.
+
+## Additional mapped operations
+
+The [DIAS / TATSUJIN command map](tatsujin-command-map.md) now traces 19 named
+FZ30 UI operations, including outside control and status Get/Reset/Set. It
+verifies 110 compiler method records, 36 direct CALL links and 23 status-nibble
+masks. A new independent native audit establishes that GM1/GM5/GM1S `94/A0–A7`
+read the same RAM-shadow words as area `20`, indices `0110–0117`, through `35`;
+actual `34` writes are visible through both query paths.
+
+This strengthens a particular protocol correspondence without establishing
+complete FZ30-host compatibility. The older example LCD/EVF restore items in
+`howto.pdf` are absent from this FZ30 `submenu.txt`. The manuals still contain
+useful untraced workflows; they were not exhausted by the earlier backup work.
+
+Further [restore-workflow tracing](tatsujin-command-map.md#full-restore-and-initialization-file-workflow)
+now connects File03 and File04 to the same five8192byte CDB e5/3d transfers.
+Their dialog selectors differ, while both constructor patterns select full
+blocks. A compiled alternate branch handles11fixed adjustment words, but those
+two menu actions do not select it. The original host leaves two CDB bytes
+unspecified and discards its block worker's result; neither detail should be
+replaced with an invented canonical packet or successful completion.
+
+An independent4983case GM1/GM5/GM1S native bank-parser audit now verifies area,
+word-offset, byte-count, view and staging-capacity behavior before USB APIs.
+It exposes different model-specific read bases, including GM1 flash settings
+banks. This remains separate from an executed data phase or a compatible full
+settings restore, and does not establish whole-program bulk access.
+
+Two further native audits cover 2,208 special-write staging/state controls and
+1,089 completion-event/status controls. A separate static map follows the
+save-message constructor into its callback broadcaster. Another audited native
+continuation joins registration, the callback and actual event bytes through
+the task dispatcher to the save-request boundary. Allocations and queue delivery
+remain explicit gaps, along with persistent save, as recorded in the
+[updated camera-side map](lumix-usb-protocol-map.md#special-area-write-staging-and-state-flag).
+The old host's packet construction, camera-side RAM acceptance, constructed
+status and durable storage completion are separate pieces of evidence.
+
+The [backup generator](tatsujin-command-map.md#backup-generator-and-its-settings-text)
+is now traced through its five `e5/3e` reads and labeled text output. It represents
+40,960 settings bytes as hexadecimal words under Update and Adjust/Fix headings.
+Read-view byte `00` differs from the restore writer's `02`. The static mapper
+checks 46 sites and 33 CALL links; Windows and physical backup/restore remain
+unexecuted.
+
+The [restore-record map](tatsujin-command-map.md#restore-records-numeric-errors-and-incomplete-files)
+now checks the original form and its string/file/error helpers. It selects
+uppercase `H` records, discards five label characters and places 16 words per
+record by sequence rather than printed address. Comma characters are skipped
+without validation. EOF reaches the five-write workflow without checking that
+all 40 KiB was parsed; unfilled global-buffer contents are not cleared by this
+form. A separate independently audited execution of the original x86 numeric
+leaf covers all 65,793 zero/one/two-byte half-cells, including malformed input
+and NUL termination. Those are host numeric cases, outside the camera USB
+catalog. Full Windows file/exception behavior and physical restore remain open.
+
+The [memory editor](tatsujin-command-map.md#memory-editor-rom-view-buffer-writes-and-commit)
+is also traced through both read/write windows and ROM Write. Buffer and ROM
+reads select `35` and `38`; normal writes send a 16-bit settings word with `34`,
+while ROM Write separately requests `37`. The two writes do not establish an
+arbitrary firmware-programming operation or a separate ROM chip. This static
+map checks 13 compiler bindings, 48 instruction sites and 20 CALL links; editor
+runtime, newer-model compatibility and persistent completion remain untested.
+
+The [shutter-counter study](gm-shutter-counter.md) now binds the service-screen
+`SHTCNT` to a plain 32-bit user-settings field and its original saturating
+increment on GM1, GM5 and GM1S. Its bank is flash-backed. This is distinct from
+a hardware lifetime counter or proof of an untampered history; a physical
+rollback and absence of all secondary checks have not been demonstrated.
 
 ## What this enables next
 

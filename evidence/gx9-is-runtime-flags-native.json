@@ -1,0 +1,681 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T15:44:40.118069+00:00",
+  "passed": true,
+  "scope": "Audit native GX9 runtime flags and ARM parameter-bank publication.\n\nChecks retained native execution with complete output reconstruction, then\nindependently decodes the peer's bank reads and their runtime guard. The peer\ninstructions and shared-memory/cache behavior are not executed here.\n",
+  "native_summary_sha256": "7fbec796c19d1e7f372817fcaded93bdff3710471b547a7be5807147458e114b",
+  "native_stages": 32,
+  "complete_runtime_returns": 16,
+  "strict_negative_controls": 16,
+  "native_instructions": 458760,
+  "reconstructed_valid_native_writes": 46216,
+  "all_returned_output_bytes_reconstructed": true,
+  "exact_sources_native_core_callers_and_run_step_identity_verified": true,
+  "original_init_parameter_banks": [
+    {
+      "fill": 0,
+      "mode": "run",
+      "version": "1.4",
+      "old_index": 0,
+      "new_index": 1,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 0,
+      "mode": "step",
+      "version": "1.4",
+      "old_index": 0,
+      "new_index": 1,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 165,
+      "mode": "run",
+      "version": "1.4",
+      "old_index": 0,
+      "new_index": 1,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 165,
+      "mode": "step",
+      "version": "1.4",
+      "old_index": 0,
+      "new_index": 1,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 0,
+      "mode": "run",
+      "version": "1.4",
+      "old_index": 1,
+      "new_index": 0,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 0,
+      "mode": "step",
+      "version": "1.4",
+      "old_index": 1,
+      "new_index": 0,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 165,
+      "mode": "run",
+      "version": "1.4",
+      "old_index": 1,
+      "new_index": 0,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 165,
+      "mode": "step",
+      "version": "1.4",
+      "old_index": 1,
+      "new_index": 0,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 0,
+      "mode": "run",
+      "version": "1.5",
+      "old_index": 0,
+      "new_index": 1,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 0,
+      "mode": "step",
+      "version": "1.5",
+      "old_index": 0,
+      "new_index": 1,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 165,
+      "mode": "run",
+      "version": "1.5",
+      "old_index": 0,
+      "new_index": 1,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 165,
+      "mode": "step",
+      "version": "1.5",
+      "old_index": 0,
+      "new_index": 1,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 0,
+      "mode": "run",
+      "version": "1.5",
+      "old_index": 1,
+      "new_index": 0,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 0,
+      "mode": "step",
+      "version": "1.5",
+      "old_index": 1,
+      "new_index": 0,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 165,
+      "mode": "run",
+      "version": "1.5",
+      "old_index": 1,
+      "new_index": 0,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    },
+    {
+      "fill": 165,
+      "mode": "step",
+      "version": "1.5",
+      "old_index": 1,
+      "new_index": 0,
+      "parameter_value": 420000,
+      "integer_divisor": 210000,
+      "published_64bit_integer": 1340357031,
+      "both_words_written_before_index": true
+    }
+  ],
+  "runtime_primary_guard_is_native_output": true,
+  "mode_getter_executed": false,
+  "independently_decoded_peer_consumer": {
+    "trigger_flag": "0x0ffc001c",
+    "cycle": "0x0ffe2000",
+    "bank_consumer": "0x0ffe0760",
+    "bank_consumer_call": "0x0ffe27b0",
+    "runtime_gate": "primary_context+0x63c",
+    "index_address": "0x0ffc4b98",
+    "bank_address": "0x0ffc4b88+8*index",
+    "high_word_read": "0x0ffe0b86",
+    "low_word_read": "0x0ffe0b8b",
+    "checked_peer_instruction_operands": 15,
+    "peer_execution_performed": false
+  },
+  "peer_control_inventory_sha256": "bee7c4bab01769dd4ce3988abdd6199fefc2a37a9d3e26c257451d4c1d27e380",
+  "initial_binary_workspace_index_still_explicit_input": true,
+  "real_runtime_source_inputs_measured": false,
+  "real_peer_execution_shared_memory_cache_or_Dual_IS_2_proven": false,
+  "firmware_update_package_produced": false,
+  "firmware_memory_settings_or_keys_included": false,
+  "camera_contacted": false,
+  "auditor_source_sha256": "b03804b99945879d81613feb3b9509ed58ee09c5f18cdf31896db01e57b86223",
+  "cases": [
+    {
+      "version": "1.4",
+      "case": "source-0-kind-1",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13084,
+      "negative": false,
+      "source_enable": 0,
+      "setting_kind": 1,
+      "processing_flags": "0x1",
+      "native_primary_guard": 0,
+      "parameter_bank": {
+        "version": "1.4",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.4",
+      "case": "source-0-kind-1",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13084,
+      "negative": false,
+      "source_enable": 0,
+      "setting_kind": 1,
+      "processing_flags": "0x1",
+      "native_primary_guard": 0,
+      "parameter_bank": {
+        "version": "1.4",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.4",
+      "case": "source-0-kind-3",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13085,
+      "negative": false,
+      "source_enable": 0,
+      "setting_kind": 3,
+      "processing_flags": "0x20",
+      "native_primary_guard": 0,
+      "parameter_bank": {
+        "version": "1.4",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.4",
+      "case": "source-0-kind-3",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13085,
+      "negative": false,
+      "source_enable": 0,
+      "setting_kind": 3,
+      "processing_flags": "0x20",
+      "native_primary_guard": 0,
+      "parameter_bank": {
+        "version": "1.4",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.4",
+      "case": "source-1-kind-1",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 16730,
+      "negative": false,
+      "source_enable": 1,
+      "setting_kind": 1,
+      "processing_flags": "0x41",
+      "native_primary_guard": 1,
+      "parameter_bank": {
+        "version": "1.4",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.4",
+      "case": "source-1-kind-1",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 16730,
+      "negative": false,
+      "source_enable": 1,
+      "setting_kind": 1,
+      "processing_flags": "0x41",
+      "native_primary_guard": 1,
+      "parameter_bank": {
+        "version": "1.4",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.4",
+      "case": "source-1-kind-3",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 16731,
+      "negative": false,
+      "source_enable": 1,
+      "setting_kind": 3,
+      "processing_flags": "0x60",
+      "native_primary_guard": 1,
+      "parameter_bank": {
+        "version": "1.4",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.4",
+      "case": "source-1-kind-3",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 16731,
+      "negative": false,
+      "source_enable": 1,
+      "setting_kind": 3,
+      "processing_flags": "0x60",
+      "native_primary_guard": 1,
+      "parameter_bank": {
+        "version": "1.4",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.4",
+      "case": "missing-setting",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12755,
+      "negative": true
+    },
+    {
+      "version": "1.4",
+      "case": "missing-setting",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12755,
+      "negative": true
+    },
+    {
+      "version": "1.4",
+      "case": "missing-source",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12794,
+      "negative": true
+    },
+    {
+      "version": "1.4",
+      "case": "missing-source",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12794,
+      "negative": true
+    },
+    {
+      "version": "1.4",
+      "case": "missing-lens-ready",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 16708,
+      "negative": true
+    },
+    {
+      "version": "1.4",
+      "case": "missing-lens-ready",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 16708,
+      "negative": true
+    },
+    {
+      "version": "1.4",
+      "case": "readonly-enable-cache",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12803,
+      "negative": true
+    },
+    {
+      "version": "1.4",
+      "case": "readonly-enable-cache",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12803,
+      "negative": true
+    },
+    {
+      "version": "1.5",
+      "case": "source-0-kind-1",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13084,
+      "negative": false,
+      "source_enable": 0,
+      "setting_kind": 1,
+      "processing_flags": "0x1",
+      "native_primary_guard": 0,
+      "parameter_bank": {
+        "version": "1.5",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.5",
+      "case": "source-0-kind-1",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13084,
+      "negative": false,
+      "source_enable": 0,
+      "setting_kind": 1,
+      "processing_flags": "0x1",
+      "native_primary_guard": 0,
+      "parameter_bank": {
+        "version": "1.5",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.5",
+      "case": "source-0-kind-3",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13085,
+      "negative": false,
+      "source_enable": 0,
+      "setting_kind": 3,
+      "processing_flags": "0x20",
+      "native_primary_guard": 0,
+      "parameter_bank": {
+        "version": "1.5",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.5",
+      "case": "source-0-kind-3",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13085,
+      "negative": false,
+      "source_enable": 0,
+      "setting_kind": 3,
+      "processing_flags": "0x20",
+      "native_primary_guard": 0,
+      "parameter_bank": {
+        "version": "1.5",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.5",
+      "case": "source-1-kind-1",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 16730,
+      "negative": false,
+      "source_enable": 1,
+      "setting_kind": 1,
+      "processing_flags": "0x41",
+      "native_primary_guard": 1,
+      "parameter_bank": {
+        "version": "1.5",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.5",
+      "case": "source-1-kind-1",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 16730,
+      "negative": false,
+      "source_enable": 1,
+      "setting_kind": 1,
+      "processing_flags": "0x41",
+      "native_primary_guard": 1,
+      "parameter_bank": {
+        "version": "1.5",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.5",
+      "case": "source-1-kind-3",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 16731,
+      "negative": false,
+      "source_enable": 1,
+      "setting_kind": 3,
+      "processing_flags": "0x60",
+      "native_primary_guard": 1,
+      "parameter_bank": {
+        "version": "1.5",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.5",
+      "case": "source-1-kind-3",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 16731,
+      "negative": false,
+      "source_enable": 1,
+      "setting_kind": 3,
+      "processing_flags": "0x60",
+      "native_primary_guard": 1,
+      "parameter_bank": {
+        "version": "1.5",
+        "old_index": 0,
+        "new_index": 1,
+        "parameter_value": 420000,
+        "integer_divisor": 210000,
+        "published_64bit_integer": 1340357031,
+        "both_words_written_before_index": true
+      }
+    },
+    {
+      "version": "1.5",
+      "case": "missing-setting",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12755,
+      "negative": true
+    },
+    {
+      "version": "1.5",
+      "case": "missing-setting",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12755,
+      "negative": true
+    },
+    {
+      "version": "1.5",
+      "case": "missing-source",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12794,
+      "negative": true
+    },
+    {
+      "version": "1.5",
+      "case": "missing-source",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12794,
+      "negative": true
+    },
+    {
+      "version": "1.5",
+      "case": "missing-lens-ready",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 16708,
+      "negative": true
+    },
+    {
+      "version": "1.5",
+      "case": "missing-lens-ready",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 16708,
+      "negative": true
+    },
+    {
+      "version": "1.5",
+      "case": "readonly-enable-cache",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12803,
+      "negative": true
+    },
+    {
+      "version": "1.5",
+      "case": "readonly-enable-cache",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12803,
+      "negative": true
+    }
+  ]
+}

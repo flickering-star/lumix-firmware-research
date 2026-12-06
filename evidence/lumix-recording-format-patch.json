@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-17T18:57:27.783070+00:00",
+  "scope": "Model-specific format-duration arithmetic, publication and unsigned consumer comparison",
+  "models": {
+    "DMC-GM1": {
+      "entry": "7bd53193",
+      "format_range": [
+        40,
+        80
+      ],
+      "branch": "7bd53196"
+    },
+    "DMC-GM5": {
+      "entry": "7bd57a07",
+      "format_range": [
+        107,
+        359
+      ],
+      "branch": "7bd57a0a"
+    }
+  },
+  "original_branch": "c0",
+  "replacement_branch": "ca",
+  "original_base_constant": 1799,
+  "existing_fallback_constant": 47000,
+  "arithmetic_cases": 49536,
+  "arithmetic_native_instructions": 4729328,
+  "publication_cases": 144,
+  "consumer_comparisons": 528,
+  "consumer_native_stages": 672,
+  "consumer_native_instructions": 17190,
+  "maximum_encoded": 4230432000,
+  "encoded_values_fit_uint32": true,
+  "physical_recording_duration_or_muxer_not_verified": true,
+  "meaning_of_specific_mode_ids_not_physically_observed": true,
+  "compiled_c_transcription": "research/recording-policy/recording_duration.c",
+  "proofs": [
+    {
+      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/lumix-recording-format-native-1/summary.json",
+      "sha256": "62814b25c453b8aafdeb0b76775e61e77064fc4ca3d2f0fd0b2bdbc414ca70a5"
+    },
+    {
+      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/lumix-recording-consumer-native-1/summary.json",
+      "sha256": "cbb3e288a2407d9b0268ae8a59d19b72fd6f88181de8866e7e353b76bc9f365f"
+    },
+    {
+      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm1-lut-duration-format-build-2/build.json",
+      "sha256": "e151bd1dfec66a5f12f292987eb21eb038afddff387d4622ab3b71ba60c3afed"
+    },
+    {
+      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-lut-duration-format-build-2/build.json",
+      "sha256": "6c6af788820b20adeb4263bcce37b2038fbda11a9ce4e539df416ddb51dbdea6"
+    }
+  ],
+  "camera_contacted": false
+}

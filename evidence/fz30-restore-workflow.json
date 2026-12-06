@@ -1,0 +1,574 @@
+{
+  "schema": 1,
+  "passed": true,
+  "model": "DMC-FZ30",
+  "kind": "Static full restore and initialization-file host workflow",
+  "executable_sha256": "5a5852ebb7f9455f61566634baf1861cec65d4b235032117c3612a93da63da70",
+  "parent_sha256": "36c521ad1921c7fe5f02576ccde99c4b9c93225a5c99410fd865e3fea557e57c",
+  "menu_sha256": "c5ef12a04767d04c7295359ba73ad2650b82975444e584342efcfd711810d0d6",
+  "source_sha256": "b4daa979a661758b4645f4505a09e6bd12ec1a2efa5c9f2ba75d12b7323663ef",
+  "method_bindings": [
+    {
+      "name": "File01Click",
+      "address": 4218204,
+      "record_offset": 739764
+    },
+    {
+      "name": "File03Click",
+      "address": 4218428,
+      "record_offset": 739782
+    },
+    {
+      "name": "File04Click",
+      "address": 4218664,
+      "record_offset": 739800
+    },
+    {
+      "name": "FormActivate",
+      "address": 4258908,
+      "record_offset": 755662
+    }
+  ],
+  "checked_instruction_sites": [
+    {
+      "address": 4218456,
+      "bytes": 5,
+      "sha256": "755a42da5c73c958dfc47ed86b5eb3fd89cb29034baf1ef3c3a7c878ad199f5a"
+    },
+    {
+      "address": 4218538,
+      "bytes": 3,
+      "sha256": "3ca0931ac187248ab9e876aa4e0e1d25397559c9c6f985c499a2bdc61ee12c54"
+    },
+    {
+      "address": 4218692,
+      "bytes": 5,
+      "sha256": "22c15416a667e8d4df62081caa2f00ebadaceaf1dfeb00680ce359f182f143ee"
+    },
+    {
+      "address": 4218774,
+      "bytes": 3,
+      "sha256": "06cfc7e092ff412db800b606d7f0b43a32de60ca9853a18ec2f99ee17b8b50d6"
+    },
+    {
+      "address": 4258841,
+      "bytes": 6,
+      "sha256": "e1785072c7328ca9fa523187ebab93bc9f6d12aad6680ee980fe196792b1a5ab"
+    },
+    {
+      "address": 4258853,
+      "bytes": 6,
+      "sha256": "364474f19e9d26625bb7a6e97e30c185d23975e5a4a9fc0634221e78529b3a9b"
+    },
+    {
+      "address": 4258996,
+      "bytes": 6,
+      "sha256": "d38566ae742e75f50d3a458a2abc283db38474384a70fb3d4d6f3fd2b43ca2aa"
+    },
+    {
+      "address": 4259107,
+      "bytes": 7,
+      "sha256": "1cacf4e7511f6be4dc9ee4356f4c90b7c3dea2989284910ea7c9b3a18771356b"
+    },
+    {
+      "address": 4260935,
+      "bytes": 5,
+      "sha256": "a13cb99ccadf71e5d2aedddd090a02d48219a642d37f2d0607833f223cb0d84d"
+    },
+    {
+      "address": 4261894,
+      "bytes": 5,
+      "sha256": "07bc52b585269431514390b147268924ab8075dcdca0cd9413762d61a0b61450"
+    },
+    {
+      "address": 4261052,
+      "bytes": 4,
+      "sha256": "2dc68ba16039a65e68f470e4f0bf522872c049a24268b5e1e065ea1f67e18f82"
+    },
+    {
+      "address": 4261032,
+      "bytes": 4,
+      "sha256": "fca1dfe65d13fdf873b0e8fc34dd2d9888efa27836cfb10c9e094b2045b70007"
+    },
+    {
+      "address": 4261220,
+      "bytes": 7,
+      "sha256": "8f242b9f08dc91a41d8351241343a267ec4f00881be6e67035585b8df3dc2ad2"
+    },
+    {
+      "address": 4261200,
+      "bytes": 4,
+      "sha256": "fca1dfe65d13fdf873b0e8fc34dd2d9888efa27836cfb10c9e094b2045b70007"
+    },
+    {
+      "address": 4261391,
+      "bytes": 10,
+      "sha256": "0c7815d48be1a416f2fc794e25465bcd6fef98dbb36635d86e2933c68f597c6d"
+    },
+    {
+      "address": 4261371,
+      "bytes": 4,
+      "sha256": "fca1dfe65d13fdf873b0e8fc34dd2d9888efa27836cfb10c9e094b2045b70007"
+    },
+    {
+      "address": 4261565,
+      "bytes": 10,
+      "sha256": "8b2fa338b8a1dc455c6ce0a5afb87f9e01e76eff9c52c8b8eecacacf5ba1ff59"
+    },
+    {
+      "address": 4261545,
+      "bytes": 4,
+      "sha256": "fca1dfe65d13fdf873b0e8fc34dd2d9888efa27836cfb10c9e094b2045b70007"
+    },
+    {
+      "address": 4261739,
+      "bytes": 10,
+      "sha256": "8730a64f06d15b40edb83dcba5a32251e6bd84fc564a1f9f34685e75783c4e1e"
+    },
+    {
+      "address": 4261719,
+      "bytes": 4,
+      "sha256": "fca1dfe65d13fdf873b0e8fc34dd2d9888efa27836cfb10c9e094b2045b70007"
+    },
+    {
+      "address": 4251438,
+      "bytes": 4,
+      "sha256": "838bdbc715bbb3ac44fcfbc1c5f0a7dc6634fc1f43db944d8bd694a1d1c78437"
+    },
+    {
+      "address": 4251449,
+      "bytes": 7,
+      "sha256": "7793f876f4e5addb7ce3bd56924d470de551e76611baf62c53afff138a1b0586"
+    },
+    {
+      "address": 4251468,
+      "bytes": 4,
+      "sha256": "da2514b416ffbd145a1cb922a8d3580421e72faa78021da11a36513d4020351c"
+    },
+    {
+      "address": 4251495,
+      "bytes": 2,
+      "sha256": "ad485b05ab135da4522756186a5c4a5a3af84c7234c9e37c8abd1d19b9d04362"
+    },
+    {
+      "address": 4253002,
+      "bytes": 7,
+      "sha256": "973e95243fda4b7149fabb560ecb8f24fea5d49d4e8539b21dac01d2e872ade6"
+    },
+    {
+      "address": 4253011,
+      "bytes": 7,
+      "sha256": "49cd9e104db981b71d8c94deef070db39fa532228034eda99e5bdecd1b147a5e"
+    },
+    {
+      "address": 4253018,
+      "bytes": 5,
+      "sha256": "9621df65f0e77e4f442fa9be5f8fd31ad9fe2978cd23230f3ecd674cb5435d8e"
+    },
+    {
+      "address": 4253023,
+      "bytes": 4,
+      "sha256": "4a423191ab882918c153d2dca9ac3211009c71144731377b5c8889931027a0ca"
+    },
+    {
+      "address": 4253027,
+      "bytes": 8,
+      "sha256": "1776076557bb08126f01b2e8bc14732557d3c7a405ab0fea0adbb7d40350c491"
+    },
+    {
+      "address": 4253183,
+      "bytes": 2,
+      "sha256": "916abafbd184bdedb8f767406d244b4a1267bc8f2acf187c3960426733aba8c2"
+    },
+    {
+      "address": 4253198,
+      "bytes": 2,
+      "sha256": "8cb5c454b3ec8bc15b0d659ad28ca78ce31b65e0187c26cb219d8db4d517973b"
+    },
+    {
+      "address": 4253110,
+      "bytes": 5,
+      "sha256": "8f5b7971bcb2aa5c5e23572bf612398effde9753f96254c96cdd8ababfc9acc5"
+    },
+    {
+      "address": 4253122,
+      "bytes": 5,
+      "sha256": "77cd8a6d30b490786280dac48a701625e26fa7c6ddc159ffa7ec245865826e21"
+    },
+    {
+      "address": 4253131,
+      "bytes": 19,
+      "sha256": "d8ab0cd269c9dd3f3a8ded309d139fd98a66b850f3dc2954f38e58a44491de5d"
+    },
+    {
+      "address": 4253157,
+      "bytes": 5,
+      "sha256": "77cd8a6d30b490786280dac48a701625e26fa7c6ddc159ffa7ec245865826e21"
+    },
+    {
+      "address": 4252882,
+      "bytes": 5,
+      "sha256": "a1fc33f3524bcffd32c770aca8e944e387c4464600a09fca0d20f5ae2e26d6f7"
+    },
+    {
+      "address": 4252893,
+      "bytes": 13,
+      "sha256": "a3fc13e4d191ebdc9b303a100236cec057c42dd01cedd1538ade6a941108a702"
+    },
+    {
+      "address": 4252922,
+      "bytes": 16,
+      "sha256": "fd495fd8b6200245779a9a26962867059ac075c935736316aab8960da7be6742"
+    },
+    {
+      "address": 4253252,
+      "bytes": 19,
+      "sha256": "e989423b1168d1251692f5562c655878dca430b0fe1c758a0cfeb8aabd70fac1"
+    },
+    {
+      "address": 4253321,
+      "bytes": 14,
+      "sha256": "48ea0e0b54656fbc7d90afc712ce7217c57acf60957cd0f29a4d249ec6bec446"
+    },
+    {
+      "address": 4253421,
+      "bytes": 12,
+      "sha256": "b924f7e06181fe9c1cd3f96be58eb2361a8afa3f45878c6d14e2cb31829de845"
+    },
+    {
+      "address": 4253439,
+      "bytes": 14,
+      "sha256": "599020ee2654cd9732a4e870afa16328e05002003964e0ab429685222c0734d2"
+    },
+    {
+      "address": 4253460,
+      "bytes": 8,
+      "sha256": "9f0aad67acd6255202547ccf98421d11f4b354859947a27925d3509fccafd68d"
+    },
+    {
+      "address": 4253520,
+      "bytes": 2,
+      "sha256": "9ebc40312146a25852888261f8c7b30a5f4d68cb5bc976c262bfb07cc177f3a1"
+    },
+    {
+      "address": 4253653,
+      "bytes": 2,
+      "sha256": "1e09fbe614cf99ff9a4d188840c142558ccbce527a6b9085ce3e4f62b2214118"
+    },
+    {
+      "address": 4253219,
+      "bytes": 11,
+      "sha256": "dfa4072a49a2a6f75f3cee2376963276f9bfe124e30ba23af36fc775a7e22548"
+    },
+    {
+      "address": 4252991,
+      "bytes": 2,
+      "sha256": "72fb562c9d90dfcc008e5b0a391395fd2a244bb6bc231e2621a8ec6860d21fa3"
+    },
+    {
+      "address": 4253058,
+      "bytes": 2,
+      "sha256": "72fb562c9d90dfcc008e5b0a391395fd2a244bb6bc231e2621a8ec6860d21fa3"
+    },
+    {
+      "address": 4253077,
+      "bytes": 2,
+      "sha256": "72fb562c9d90dfcc008e5b0a391395fd2a244bb6bc231e2621a8ec6860d21fa3"
+    },
+    {
+      "address": 4253237,
+      "bytes": 1,
+      "sha256": "ae3f4619b0413d70d3004b9131c3752153074e45725be13b9a148978895e359e"
+    },
+    {
+      "address": 4261970,
+      "bytes": 7,
+      "sha256": "1fd86360bf2c7127333a86804e665678f7235c68506f52efc05bd44847b8cb51"
+    },
+    {
+      "address": 4262063,
+      "bytes": 2,
+      "sha256": "8ba193d5742d20672a128b9958afd9c1991fad82fd5cd0741c47399f2bd7b92f"
+    },
+    {
+      "address": 4262070,
+      "bytes": 2,
+      "sha256": "ad3e69e9aa860657cc6476770fe253d08198746b9fcf9dc3186b47eb85c30335"
+    }
+  ],
+  "checked_call_links": [
+    {
+      "site": 4218312,
+      "target": 4222328
+    },
+    {
+      "site": 4218550,
+      "target": 4258776
+    },
+    {
+      "site": 4218786,
+      "target": 4258776
+    },
+    {
+      "site": 4261027,
+      "target": 4251432
+    },
+    {
+      "site": 4261056,
+      "target": 4252968
+    },
+    {
+      "site": 4261195,
+      "target": 4251432
+    },
+    {
+      "site": 4261227,
+      "target": 4252968
+    },
+    {
+      "site": 4261366,
+      "target": 4251432
+    },
+    {
+      "site": 4261401,
+      "target": 4252968
+    },
+    {
+      "site": 4261540,
+      "target": 4251432
+    },
+    {
+      "site": 4261575,
+      "target": 4252968
+    },
+    {
+      "site": 4261714,
+      "target": 4251432
+    },
+    {
+      "site": 4261749,
+      "target": 4252968
+    },
+    {
+      "site": 4251501,
+      "target": 4246972
+    },
+    {
+      "site": 4253200,
+      "target": 4253240
+    },
+    {
+      "site": 4253474,
+      "target": 4252844
+    },
+    {
+      "site": 4253524,
+      "target": 4923724
+    },
+    {
+      "site": 4253592,
+      "target": 4923724
+    },
+    {
+      "site": 4253657,
+      "target": 4923580
+    },
+    {
+      "site": 4262065,
+      "target": 4248040
+    },
+    {
+      "site": 4262072,
+      "target": 4254356
+    },
+    {
+      "site": 4262122,
+      "target": 4248276
+    }
+  ],
+  "named_imports": [
+    {
+      "thunk": 4923724,
+      "IAT": 5100548,
+      "DLL": "KERNEL32.DLL",
+      "name": "WriteFile"
+    },
+    {
+      "thunk": 4923580,
+      "IAT": 5100452,
+      "DLL": "KERNEL32.DLL",
+      "name": "ReadFile"
+    }
+  ],
+  "private_listings": [
+    {
+      "name": "menu",
+      "start": 4218428,
+      "end": 4218858,
+      "sha256": "44282f404816a98cab6d24e4f899ff3251854edb9a7b0dca23fe9429d56fa2fe"
+    },
+    {
+      "name": "write_helper",
+      "start": 4252968,
+      "end": 4253238,
+      "sha256": "351a9ca01cc3cce59710cf0d7d6f07bb9dc59d713fcd786065afa7a742b1bfa6"
+    },
+    {
+      "name": "cdb_worker",
+      "start": 4253240,
+      "end": 4253743,
+      "sha256": "5e8e507046c3737dbe8a1809e89242a6a83631f111c66d15a131a70ca86b443a"
+    },
+    {
+      "name": "cbw_builder",
+      "start": 4252844,
+      "end": 4252968,
+      "sha256": "4eee3d36faceb5f139b82a189877dd95adcbaec4a58a4da1c8b52132d67b06e7"
+    },
+    {
+      "name": "restore_form",
+      "start": 4258776,
+      "end": 4262220,
+      "sha256": "64a32ab0d61b4c7849d838bcd08c6ecf90de811d469ce155dbbab426c69ea10b"
+    },
+    {
+      "name": "preblock_query",
+      "start": 4251432,
+      "end": 4251516,
+      "sha256": "360c9806a868d2e55b51642e2984dc6de763f828229cf7775219f3cd5d4d9101"
+    }
+  ],
+  "menu_actions": [
+    {
+      "name": "File03Click",
+      "role": "Full EEPROM restore",
+      "dialog_mode": 0,
+      "pattern": "**"
+    },
+    {
+      "name": "File04Click",
+      "role": "Initialization-data file",
+      "dialog_mode": 1,
+      "pattern": "**"
+    }
+  ],
+  "full_transfers": [
+    {
+      "query_site": 4261027,
+      "transfer_site": 4261056,
+      "area": 16,
+      "word_index": 0,
+      "byte_count": 8192,
+      "operation": "CDB e5/3d",
+      "mode_byte": 2
+    },
+    {
+      "query_site": 4261195,
+      "transfer_site": 4261227,
+      "area": 32,
+      "word_index": 0,
+      "byte_count": 8192,
+      "operation": "CDB e5/3d",
+      "mode_byte": 2
+    },
+    {
+      "query_site": 4261366,
+      "transfer_site": 4261401,
+      "area": 32,
+      "word_index": 4096,
+      "byte_count": 8192,
+      "operation": "CDB e5/3d",
+      "mode_byte": 2
+    },
+    {
+      "query_site": 4261540,
+      "transfer_site": 4261575,
+      "area": 32,
+      "word_index": 8192,
+      "byte_count": 8192,
+      "operation": "CDB e5/3d",
+      "mode_byte": 2
+    },
+    {
+      "query_site": 4261714,
+      "transfer_site": 4261749,
+      "area": 32,
+      "word_index": 12288,
+      "byte_count": 8192,
+      "operation": "CDB e5/3d",
+      "mode_byte": 2
+    }
+  ],
+  "total_settings_bytes": 40960,
+  "preblock_query": {
+    "opcode": 53,
+    "area": 32,
+    "word_index": 15842,
+    "caller_forces_success_check": true
+  },
+  "CDB": {
+    "command": 229,
+    "selector": 61,
+    "fields": {
+      "3": "area byte",
+      "4..5": "LE16 word offset",
+      "6..7": "LE16 byte count",
+      "8": "mode2",
+      "9..10": "Unspecified local-stack halfword",
+      "11": "zero"
+    }
+  },
+  "CBW": {
+    "signature": "USBC",
+    "tag_bytes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "tag_LE32": 50462976,
+    "data_bytes": 8192,
+    "flags": 128,
+    "lun": 0,
+    "CDB_bytes": 12,
+    "complete_bytes": 31
+  },
+  "data_path": {
+    "CBW_write_bytes": 31,
+    "data_write_bytes": 8192,
+    "status_read_bytes": 13,
+    "CSW_contents_validated_in_this_worker": false,
+    "block_wrapper_discards_worker_result": true,
+    "normal_block_wrapper_return": 0,
+    "physical_transfer_or_success_verified": false
+  },
+  "selected_word_branch": {
+    "pattern": "*2",
+    "word_indices": [
+      337,
+      369,
+      338,
+      370,
+      340,
+      343,
+      341,
+      345,
+      344,
+      342,
+      346
+    ],
+    "area": 32,
+    "write_opcode": 52,
+    "per_word_delay_ms": 100,
+    "final_opcode": 55,
+    "selected_by_reviewed_File03_File04_constructors": false
+  },
+  "newer_parser_audit_sha256": "f255c7949b4813cf8cdd90be71c1fb28a76fb5002d647e00e684589b7a3148d8",
+  "newer_parser_report_sha256": "8f472ac21efc6d6db869c751e24b0bd8ca2ec797bf403f00f1dba753ac501add",
+  "newer_parser_cases": 4983,
+  "newer_five_transfer_vectors_cover_known_fields_only": true,
+  "newer_vector_bytes9_10_are_declared_fixture_data_not_canonical_FZ30_bytes": true,
+  "full_Windows_workflow_executed": false,
+  "camera_contacted": false,
+  "compatible_GM1_GM5_settings_restore_or_physical_flash_success_proven": false
+}

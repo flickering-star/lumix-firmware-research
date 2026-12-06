@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "passed": true,
+  "model": "GX9",
+  "static_only": true,
+  "source_sha256": "d0167c5fc7f31b626a26f8cf806d8effd3344dad0e5217aa48642c9c613b967f",
+  "decoder_sha256": "8c4d0d55e6b7259c311bfa058a6bcb470658801c600d36cd9c7ca5cee416756f",
+  "parent_manifest_sha256": [
+    "e9de5f262f051d3aa783352bc33e882d63b2a0571ddaddb5486977cee194aade",
+    "7e49dd0d46ffcff0dc0b48b61da42fecca8b2d4d6f695cb0ec64ca02c06ff1e8"
+  ],
+  "functions": 82,
+  "main_functions": 81,
+  "new_original_entries": 27,
+  "instruction_rows": 3279,
+  "isolated_views": [
+    "gx9_view_41f0d00"
+  ],
+  "unresolved_entries": [],
+  "manifest_sha256": "7a91cc5702c6d584845390b200cc92a38708dd4105d9120b03eaffa65bc94ba8",
+  "camera_contacted": false,
+  "native_CPU_executed": false,
+  "scope": "Collect original GX9 USBMNT consumers and their next direct C callees.\n\nThis is original control-flow/source collection. Shared instruction bodies\nare exported as isolated views; no CPU, device or API result is synthesized.\n"
+}

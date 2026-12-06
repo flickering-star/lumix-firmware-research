@@ -44,7 +44,40 @@ A-bank control word. C copy/zero helpers are modeled. The test compares each
 entire generated response with the capture and checks the restored block.
 USB controller timing and MMU/cache behavior are outside this test.
 
+## Mapping status and persistent storage
+
+The [four-model protocol map](lumix-usb-protocol-map.md) supersedes the initial
+dispatch-only inventory. GX9 now has all 256 service, CDB and E5 selector routes,
+89 accepted B0/B2 pairs, C0/C2 constructor controls, selected complete replies,
+the main queued consumer, a deferred settings-save route and explicit raw-storage
+APIs. Its 6,786 successful native cases are independently audited. Full camera
+actions, completion/error paths and physical controller behavior remain
+incomplete; routing coverage is not a complete behavioral command map.
+
+The service is not intrinsically limited to RAM reads. GM1/GM5 use the
+address-based `0x5c` reader to acquire mapped NOR; GM5 has a complete verified
+32 MiB backup. GX9's physical `0x5c`/`0x9b`/`0x75` reads cover the documented
+service-memory ranges, including RAM copies of firmware. They do not establish
+a raw GX9 flash map. The stored-bank `0x38` path below reaches the flash read
+API in a bounded native model, with its full-bank byte read modeled.
+
+Absolute `0x9c` writes are demonstrated for RAM, including restoration.
+They are ordinary halfword stores, not a proved flash erase/program protocol.
+Parallel NOR requires its device-specific command sequence; GX9's storage
+driver uses separate coordinates and operations. Neither writing a value to
+a flash-looking CPU address nor receiving an ACK proves programming. No direct
+processor-ROM USB loader is established. Later native controls identify separate
+**CDB `e5`, selectors `a4/a5/a6`** for raw read/program/erase; these stop at the
+storage APIs. They are not ordinary service `a4/a5/a6` commands. No new physical
+flash command was sent. Observed SD updater installations use their own writers.
+
 ## Fixed-settings bank selection
+
+The table below records the earlier1.4 controls. Original1.5 dispatcher routes,
+four complete research C helpers, fallback-selector behavior and the protected
+write no-op are now recorded separately in the
+[1.5 static settings review](gx9-usb-settings-v15.md). No new execution or
+camera access was performed for that review.
 
 | Operation | GX9 handler | Native behavior |
 | --- | --- | --- |
@@ -62,7 +95,9 @@ contain `0xff` area placeholders and do not establish additional readable banks.
 **The fixed bank is area `0x22`.** The policy is its word index `0xc00d`, which
 corresponds to byte offset `0x1801a` and linked RAM address `0x03f1801a`.
 Native `0x34`/`0x35` controls change this simulated word `0 → 1 → 0`.
-This is a RAM-shadow edit; a persistent commit is not established.
+This operation itself edits a RAM shadow. The separately traced `USBMNT 37`
+route requests deferred action 7, reaching both settings writers. It does not
+establish that an arbitrary shadow edit was physically committed.
 
 For `0x38`, area `0x22` requests a complete 128 KiB bank from flash-driver
 address `0x40e00000` into service buffer `0x193d6800`, then returns the requested
@@ -119,6 +154,12 @@ and `0x37` through that route. The message class is two for `0x30`, `0x32` and
 the final queue send are modeled; packet copying, message construction,
 registration, dispatch and callback translation execute natively.
 
-The queue consumer remains to be traced. These routes therefore do not yet
-identify a USB persistent-save or updater-activation command. First-dispatch
-mapping is not a reason to send arbitrary opcodes to hardware.
+The later native consumer map reaches `0x041f0efe` through task `0xc1` event
+`0xe8202`. `USBMNT 37` retains its message and requests action 7 through
+`0x0409f4a4`; the drain at `0x0409f4bc` reaches settings writers `0x04226058` and
+`0x04226076`. Separate bank-commit controls at `0x0426ad96` reach `0x041ffdba`
+with the native bank source/address/length operands. Most class-2 requests
+forward to camera task `0x5a`, event `0x2c20a`. Their full effects, scheduler
+execution and storage completion remain open. No updater-activation or
+processor-ROM recovery claim follows from these routes. See the combined map
+for exact scopes, source hashes and remaining gaps.

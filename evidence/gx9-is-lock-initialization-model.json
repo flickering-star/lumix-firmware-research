@@ -1,0 +1,1905 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T19:38:33.673284+00:00",
+  "scope": "Audit native lock-slot prefixes and bounded loader initialization loops.\n\nReconstructs every saved byte, native store and instruction path from original\noperands, component literals and explicit ABI inputs. This establishes neither\na lock initializer nor physical RAM/reset state, and never continues the paired\nstartup with an assumed lock value.\n",
+  "passed": true,
+  "model_cases": 32,
+  "native_instructions": 20610,
+  "independently_reconstructed_native_stores": 5072,
+  "reconstructed_output_bytes": 348320,
+  "source_pins": [
+    {
+      "path": "tools/gx9_is_lock_initialization_probe.py",
+      "sha256": "3c9e0b4a931fba6e0224a6e69cf5d0dfd5dd1d29816d6e8b6903a663245b721b"
+    },
+    {
+      "path": "tools/gx9_is_lock_initialization_audit.py",
+      "sha256": "e4608bb13f6b8088b3ad5406c6dbcd02955c8ddd4fe2f68ca7474966df7e73d0"
+    }
+  ],
+  "component_metadata_pins": [
+    {
+      "path": "evidence/gx9-v14-decoded.json",
+      "sha256": "360d21a92551eb4fd1db4c8c648b94e3125518c88c7c39fd7af739b7acd941a1"
+    },
+    {
+      "path": "evidence/gx9-v15-decoded.json",
+      "sha256": "c910d69a29eca5587754c57134cac9b106e4dbade2d12baf42ca8543e1efc2ac"
+    }
+  ],
+  "lock_initialization_summary_sha256": "5eddd0a4283d80fc35470787c89dc1260344d6dcf7df16353823f38ae6096900",
+  "prior_ARM_context_summary_sha256": "780653c2791ca8f281f97364647cfe81ff3159921255f45b080d8b57d9beda00",
+  "original_instruction_checks": [
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fdc",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fde",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff2",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fdc",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fde",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff2",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fdc",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fde",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff2",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fdc",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fde",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff2",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fdc",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fde",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff2",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fdc",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fde",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff2",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fdc",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fde",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff2",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fdc",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fde",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff2",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fdc",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fde",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff2",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "fixed-slot-1-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41d4f32",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41d4f34",
+          "instruction": "ldr r3, [pc, #0x3b8]"
+        },
+        {
+          "pc": "0x41d4f36",
+          "instruction": "mov r5, r0"
+        },
+        {
+          "pc": "0x41d4f38",
+          "instruction": "mov.w r0, #1"
+        },
+        {
+          "pc": "0x41d4f3c",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41d4f40",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41d4f42",
+          "instruction": "ldrex r1, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "loader-init-loop",
+      "original_instructions": [
+        {
+          "pc": "0xd4",
+          "instruction": "ldr r1, [pc, #0x190]"
+        },
+        {
+          "pc": "0xd8",
+          "instruction": "ldr r2, [pc, #0x190]"
+        },
+        {
+          "pc": "0xdc",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0xe0",
+          "instruction": "beq #0x118"
+        },
+        {
+          "pc": "0xe4",
+          "instruction": "ldr r3, [pc, #0x188]"
+        },
+        {
+          "pc": "0xe8",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0xec",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0xf0",
+          "instruction": "ble #0x108"
+        },
+        {
+          "pc": "0xf4",
+          "instruction": "ldr r4, [r3], #4"
+        },
+        {
+          "pc": "0xf8",
+          "instruction": "str r4, [r1], #4"
+        },
+        {
+          "pc": "0xfc",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x100",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x104",
+          "instruction": "bhi #0xf4"
+        },
+        {
+          "pc": "0x108",
+          "instruction": "ldrb r4, [r3], #1"
+        },
+        {
+          "pc": "0x10c",
+          "instruction": "strb r4, [r1], #1"
+        },
+        {
+          "pc": "0x110",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x114",
+          "instruction": "bne #0x108"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "loader-init-loop",
+      "original_instructions": [
+        {
+          "pc": "0xd4",
+          "instruction": "ldr r1, [pc, #0x190]"
+        },
+        {
+          "pc": "0xd8",
+          "instruction": "ldr r2, [pc, #0x190]"
+        },
+        {
+          "pc": "0xdc",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0xe0",
+          "instruction": "beq #0x118"
+        },
+        {
+          "pc": "0xe4",
+          "instruction": "ldr r3, [pc, #0x188]"
+        },
+        {
+          "pc": "0xe8",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0xec",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0xf0",
+          "instruction": "ble #0x108"
+        },
+        {
+          "pc": "0xf4",
+          "instruction": "ldr r4, [r3], #4"
+        },
+        {
+          "pc": "0xf8",
+          "instruction": "str r4, [r1], #4"
+        },
+        {
+          "pc": "0xfc",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x100",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x104",
+          "instruction": "bhi #0xf4"
+        },
+        {
+          "pc": "0x108",
+          "instruction": "ldrb r4, [r3], #1"
+        },
+        {
+          "pc": "0x10c",
+          "instruction": "strb r4, [r1], #1"
+        },
+        {
+          "pc": "0x110",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x114",
+          "instruction": "bne #0x108"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "loader-init-loop",
+      "original_instructions": [
+        {
+          "pc": "0x7c180124",
+          "instruction": "ldr r1, [pc, #0x2fc]"
+        },
+        {
+          "pc": "0x7c180128",
+          "instruction": "ldr r2, [pc, #0x2fc]"
+        },
+        {
+          "pc": "0x7c18012c",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x7c180130",
+          "instruction": "beq #0x7c180160"
+        },
+        {
+          "pc": "0x7c180134",
+          "instruction": "mov r3, #0"
+        },
+        {
+          "pc": "0x7c180138",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x7c18013c",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x7c180140",
+          "instruction": "ble #0x7c180154"
+        },
+        {
+          "pc": "0x7c180144",
+          "instruction": "str r3, [r1], #4"
+        },
+        {
+          "pc": "0x7c180148",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x7c18014c",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x7c180150",
+          "instruction": "bhi #0x7c180144"
+        },
+        {
+          "pc": "0x7c180154",
+          "instruction": "strb r3, [r1], #1"
+        },
+        {
+          "pc": "0x7c180158",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x7c18015c",
+          "instruction": "bne #0x7c180154"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "loader-init-loop",
+      "original_instructions": [
+        {
+          "pc": "0x7c180124",
+          "instruction": "ldr r1, [pc, #0x2fc]"
+        },
+        {
+          "pc": "0x7c180128",
+          "instruction": "ldr r2, [pc, #0x2fc]"
+        },
+        {
+          "pc": "0x7c18012c",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x7c180130",
+          "instruction": "beq #0x7c180160"
+        },
+        {
+          "pc": "0x7c180134",
+          "instruction": "mov r3, #0"
+        },
+        {
+          "pc": "0x7c180138",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x7c18013c",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x7c180140",
+          "instruction": "ble #0x7c180154"
+        },
+        {
+          "pc": "0x7c180144",
+          "instruction": "str r3, [r1], #4"
+        },
+        {
+          "pc": "0x7c180148",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x7c18014c",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x7c180150",
+          "instruction": "bhi #0x7c180144"
+        },
+        {
+          "pc": "0x7c180154",
+          "instruction": "strb r3, [r1], #1"
+        },
+        {
+          "pc": "0x7c180158",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x7c18015c",
+          "instruction": "bne #0x7c180154"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "loader-init-loop",
+      "original_instructions": [
+        {
+          "pc": "0x138",
+          "instruction": "ldr r1, [pc, #0x370]"
+        },
+        {
+          "pc": "0x13c",
+          "instruction": "ldr r2, [pc, #0x370]"
+        },
+        {
+          "pc": "0x140",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x144",
+          "instruction": "beq #0x174"
+        },
+        {
+          "pc": "0x148",
+          "instruction": "mov r3, #0"
+        },
+        {
+          "pc": "0x14c",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x150",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x154",
+          "instruction": "ble #0x168"
+        },
+        {
+          "pc": "0x158",
+          "instruction": "str r3, [r1], #4"
+        },
+        {
+          "pc": "0x15c",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x160",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x164",
+          "instruction": "bhi #0x158"
+        },
+        {
+          "pc": "0x168",
+          "instruction": "strb r3, [r1], #1"
+        },
+        {
+          "pc": "0x16c",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x170",
+          "instruction": "bne #0x168"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "loader-init-loop",
+      "original_instructions": [
+        {
+          "pc": "0x138",
+          "instruction": "ldr r1, [pc, #0x370]"
+        },
+        {
+          "pc": "0x13c",
+          "instruction": "ldr r2, [pc, #0x370]"
+        },
+        {
+          "pc": "0x140",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x144",
+          "instruction": "beq #0x174"
+        },
+        {
+          "pc": "0x148",
+          "instruction": "mov r3, #0"
+        },
+        {
+          "pc": "0x14c",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x150",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x154",
+          "instruction": "ble #0x168"
+        },
+        {
+          "pc": "0x158",
+          "instruction": "str r3, [r1], #4"
+        },
+        {
+          "pc": "0x15c",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x160",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x164",
+          "instruction": "bhi #0x158"
+        },
+        {
+          "pc": "0x168",
+          "instruction": "strb r3, [r1], #1"
+        },
+        {
+          "pc": "0x16c",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x170",
+          "instruction": "bne #0x168"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fe2",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff4",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff6",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fe2",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff4",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff6",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fe2",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff4",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff6",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fe2",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff4",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff6",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fe2",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff4",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff6",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fe2",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff4",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff6",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fe2",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff4",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff6",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fe2",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff4",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff6",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41b2fe0",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41b2fe2",
+          "instruction": "mov r5, r1"
+        },
+        {
+          "pc": "0x41b2fe4",
+          "instruction": "mov.w r1, #0x60000"
+        },
+        {
+          "pc": "0x41b2fe8",
+          "instruction": "add.w r3, r1, r0, lsl #6"
+        },
+        {
+          "pc": "0x41b2fec",
+          "instruction": "mov.w r1, #1"
+        },
+        {
+          "pc": "0x41b2ff0",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41b2ff4",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41b2ff6",
+          "instruction": "ldrex r0, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "fixed-slot-1-prefix",
+      "original_instructions": [
+        {
+          "pc": "0x41d4f36",
+          "instruction": "push {r4, r5, r6, lr}"
+        },
+        {
+          "pc": "0x41d4f38",
+          "instruction": "ldr r3, [pc, #0x3b8]"
+        },
+        {
+          "pc": "0x41d4f3a",
+          "instruction": "mov r5, r0"
+        },
+        {
+          "pc": "0x41d4f3c",
+          "instruction": "mov.w r0, #1"
+        },
+        {
+          "pc": "0x41d4f40",
+          "instruction": "mrs r4, apsr"
+        },
+        {
+          "pc": "0x41d4f44",
+          "instruction": "cpsid i"
+        },
+        {
+          "pc": "0x41d4f46",
+          "instruction": "ldrex r1, [r3]"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "loader-init-loop",
+      "original_instructions": [
+        {
+          "pc": "0xd4",
+          "instruction": "ldr r1, [pc, #0x190]"
+        },
+        {
+          "pc": "0xd8",
+          "instruction": "ldr r2, [pc, #0x190]"
+        },
+        {
+          "pc": "0xdc",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0xe0",
+          "instruction": "beq #0x118"
+        },
+        {
+          "pc": "0xe4",
+          "instruction": "ldr r3, [pc, #0x188]"
+        },
+        {
+          "pc": "0xe8",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0xec",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0xf0",
+          "instruction": "ble #0x108"
+        },
+        {
+          "pc": "0xf4",
+          "instruction": "ldr r4, [r3], #4"
+        },
+        {
+          "pc": "0xf8",
+          "instruction": "str r4, [r1], #4"
+        },
+        {
+          "pc": "0xfc",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x100",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x104",
+          "instruction": "bhi #0xf4"
+        },
+        {
+          "pc": "0x108",
+          "instruction": "ldrb r4, [r3], #1"
+        },
+        {
+          "pc": "0x10c",
+          "instruction": "strb r4, [r1], #1"
+        },
+        {
+          "pc": "0x110",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x114",
+          "instruction": "bne #0x108"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "loader-init-loop",
+      "original_instructions": [
+        {
+          "pc": "0xd4",
+          "instruction": "ldr r1, [pc, #0x190]"
+        },
+        {
+          "pc": "0xd8",
+          "instruction": "ldr r2, [pc, #0x190]"
+        },
+        {
+          "pc": "0xdc",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0xe0",
+          "instruction": "beq #0x118"
+        },
+        {
+          "pc": "0xe4",
+          "instruction": "ldr r3, [pc, #0x188]"
+        },
+        {
+          "pc": "0xe8",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0xec",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0xf0",
+          "instruction": "ble #0x108"
+        },
+        {
+          "pc": "0xf4",
+          "instruction": "ldr r4, [r3], #4"
+        },
+        {
+          "pc": "0xf8",
+          "instruction": "str r4, [r1], #4"
+        },
+        {
+          "pc": "0xfc",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x100",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x104",
+          "instruction": "bhi #0xf4"
+        },
+        {
+          "pc": "0x108",
+          "instruction": "ldrb r4, [r3], #1"
+        },
+        {
+          "pc": "0x10c",
+          "instruction": "strb r4, [r1], #1"
+        },
+        {
+          "pc": "0x110",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x114",
+          "instruction": "bne #0x108"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "loader-init-loop",
+      "original_instructions": [
+        {
+          "pc": "0x7c180124",
+          "instruction": "ldr r1, [pc, #0x2fc]"
+        },
+        {
+          "pc": "0x7c180128",
+          "instruction": "ldr r2, [pc, #0x2fc]"
+        },
+        {
+          "pc": "0x7c18012c",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x7c180130",
+          "instruction": "beq #0x7c180160"
+        },
+        {
+          "pc": "0x7c180134",
+          "instruction": "mov r3, #0"
+        },
+        {
+          "pc": "0x7c180138",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x7c18013c",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x7c180140",
+          "instruction": "ble #0x7c180154"
+        },
+        {
+          "pc": "0x7c180144",
+          "instruction": "str r3, [r1], #4"
+        },
+        {
+          "pc": "0x7c180148",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x7c18014c",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x7c180150",
+          "instruction": "bhi #0x7c180144"
+        },
+        {
+          "pc": "0x7c180154",
+          "instruction": "strb r3, [r1], #1"
+        },
+        {
+          "pc": "0x7c180158",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x7c18015c",
+          "instruction": "bne #0x7c180154"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "loader-init-loop",
+      "original_instructions": [
+        {
+          "pc": "0x7c180124",
+          "instruction": "ldr r1, [pc, #0x2fc]"
+        },
+        {
+          "pc": "0x7c180128",
+          "instruction": "ldr r2, [pc, #0x2fc]"
+        },
+        {
+          "pc": "0x7c18012c",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x7c180130",
+          "instruction": "beq #0x7c180160"
+        },
+        {
+          "pc": "0x7c180134",
+          "instruction": "mov r3, #0"
+        },
+        {
+          "pc": "0x7c180138",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x7c18013c",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x7c180140",
+          "instruction": "ble #0x7c180154"
+        },
+        {
+          "pc": "0x7c180144",
+          "instruction": "str r3, [r1], #4"
+        },
+        {
+          "pc": "0x7c180148",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x7c18014c",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x7c180150",
+          "instruction": "bhi #0x7c180144"
+        },
+        {
+          "pc": "0x7c180154",
+          "instruction": "strb r3, [r1], #1"
+        },
+        {
+          "pc": "0x7c180158",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x7c18015c",
+          "instruction": "bne #0x7c180154"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "loader-init-loop",
+      "original_instructions": [
+        {
+          "pc": "0x138",
+          "instruction": "ldr r1, [pc, #0x370]"
+        },
+        {
+          "pc": "0x13c",
+          "instruction": "ldr r2, [pc, #0x370]"
+        },
+        {
+          "pc": "0x140",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x144",
+          "instruction": "beq #0x174"
+        },
+        {
+          "pc": "0x148",
+          "instruction": "mov r3, #0"
+        },
+        {
+          "pc": "0x14c",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x150",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x154",
+          "instruction": "ble #0x168"
+        },
+        {
+          "pc": "0x158",
+          "instruction": "str r3, [r1], #4"
+        },
+        {
+          "pc": "0x15c",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x160",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x164",
+          "instruction": "bhi #0x158"
+        },
+        {
+          "pc": "0x168",
+          "instruction": "strb r3, [r1], #1"
+        },
+        {
+          "pc": "0x16c",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x170",
+          "instruction": "bne #0x168"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "loader-init-loop",
+      "original_instructions": [
+        {
+          "pc": "0x138",
+          "instruction": "ldr r1, [pc, #0x370]"
+        },
+        {
+          "pc": "0x13c",
+          "instruction": "ldr r2, [pc, #0x370]"
+        },
+        {
+          "pc": "0x140",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x144",
+          "instruction": "beq #0x174"
+        },
+        {
+          "pc": "0x148",
+          "instruction": "mov r3, #0"
+        },
+        {
+          "pc": "0x14c",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x150",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x154",
+          "instruction": "ble #0x168"
+        },
+        {
+          "pc": "0x158",
+          "instruction": "str r3, [r1], #4"
+        },
+        {
+          "pc": "0x15c",
+          "instruction": "sub r5, r2, r1"
+        },
+        {
+          "pc": "0x160",
+          "instruction": "cmp r5, #4"
+        },
+        {
+          "pc": "0x164",
+          "instruction": "bhi #0x158"
+        },
+        {
+          "pc": "0x168",
+          "instruction": "strb r3, [r1], #1"
+        },
+        {
+          "pc": "0x16c",
+          "instruction": "cmp r1, r2"
+        },
+        {
+          "pc": "0x170",
+          "instruction": "bne #0x168"
+        }
+      ]
+    }
+  ],
+  "case_results": [
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "index": 0,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff2",
+      "native_writes": 4
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "index": 1,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff2",
+      "native_writes": 4
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "index": 2,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff2",
+      "native_writes": 4
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "index": 3,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff2",
+      "native_writes": 4
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "index": 63,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff2",
+      "native_writes": 4
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "index": 64,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff2",
+      "native_writes": 4
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "index": 67108863,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff2",
+      "native_writes": 4
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "index": 67108864,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff2",
+      "native_writes": 4
+    },
+    {
+      "version": "1.4",
+      "case": "indexed-lock-prefix",
+      "index": 4294967295,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff2",
+      "native_writes": 4
+    },
+    {
+      "version": "1.4",
+      "case": "fixed-slot-1-prefix",
+      "index": null,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41d4f42",
+      "native_writes": 4
+    },
+    {
+      "version": "1.4",
+      "case": "loader-init-loop",
+      "index": null,
+      "component": "loader1",
+      "poison": 165,
+      "terminal_pc": "0x118",
+      "native_writes": 109
+    },
+    {
+      "version": "1.4",
+      "case": "loader-init-loop",
+      "index": null,
+      "component": "loader1",
+      "poison": 60,
+      "terminal_pc": "0x118",
+      "native_writes": 109
+    },
+    {
+      "version": "1.4",
+      "case": "loader-init-loop",
+      "index": null,
+      "component": "loader2",
+      "poison": 165,
+      "terminal_pc": "0x7c180160",
+      "native_writes": 31
+    },
+    {
+      "version": "1.4",
+      "case": "loader-init-loop",
+      "index": null,
+      "component": "loader2",
+      "poison": 60,
+      "terminal_pc": "0x7c180160",
+      "native_writes": 31
+    },
+    {
+      "version": "1.4",
+      "case": "loader-init-loop",
+      "index": null,
+      "component": "loader3",
+      "poison": 165,
+      "terminal_pc": "0x174",
+      "native_writes": 1108
+    },
+    {
+      "version": "1.4",
+      "case": "loader-init-loop",
+      "index": null,
+      "component": "loader3",
+      "poison": 60,
+      "terminal_pc": "0x174",
+      "native_writes": 1108
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "index": 0,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff6",
+      "native_writes": 4
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "index": 1,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff6",
+      "native_writes": 4
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "index": 2,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff6",
+      "native_writes": 4
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "index": 3,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff6",
+      "native_writes": 4
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "index": 63,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff6",
+      "native_writes": 4
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "index": 64,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff6",
+      "native_writes": 4
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "index": 67108863,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff6",
+      "native_writes": 4
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "index": 67108864,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff6",
+      "native_writes": 4
+    },
+    {
+      "version": "1.5",
+      "case": "indexed-lock-prefix",
+      "index": 4294967295,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41b2ff6",
+      "native_writes": 4
+    },
+    {
+      "version": "1.5",
+      "case": "fixed-slot-1-prefix",
+      "index": null,
+      "component": null,
+      "poison": null,
+      "terminal_pc": "0x41d4f46",
+      "native_writes": 4
+    },
+    {
+      "version": "1.5",
+      "case": "loader-init-loop",
+      "index": null,
+      "component": "loader1",
+      "poison": 165,
+      "terminal_pc": "0x118",
+      "native_writes": 109
+    },
+    {
+      "version": "1.5",
+      "case": "loader-init-loop",
+      "index": null,
+      "component": "loader1",
+      "poison": 60,
+      "terminal_pc": "0x118",
+      "native_writes": 109
+    },
+    {
+      "version": "1.5",
+      "case": "loader-init-loop",
+      "index": null,
+      "component": "loader2",
+      "poison": 165,
+      "terminal_pc": "0x7c180160",
+      "native_writes": 31
+    },
+    {
+      "version": "1.5",
+      "case": "loader-init-loop",
+      "index": null,
+      "component": "loader2",
+      "poison": 60,
+      "terminal_pc": "0x7c180160",
+      "native_writes": 31
+    },
+    {
+      "version": "1.5",
+      "case": "loader-init-loop",
+      "index": null,
+      "component": "loader3",
+      "poison": 165,
+      "terminal_pc": "0x174",
+      "native_writes": 1108
+    },
+    {
+      "version": "1.5",
+      "case": "loader-init-loop",
+      "index": null,
+      "component": "loader3",
+      "poison": 60,
+      "terminal_pc": "0x174",
+      "native_writes": 1108
+    }
+  ],
+  "complete_saved_output_bytes_and_native_store_paths_verified": true,
+  "initial_lock_value_or_initializer_supplied": false,
+  "paired_startup_resumed": false,
+  "exhaustive_initializer_search_or_physical_lock_reset_or_DualIS2_verified": false,
+  "camera_contacted": false
+}

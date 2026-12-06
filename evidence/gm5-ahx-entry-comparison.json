@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-25T04:26:21.423273+00:00",
+  "model": "GM5",
+  "input_sha256": {
+    "main": "c918553771018e171605ecb1f177a4d64bc94b221fe5304b8ff419f4509d208d",
+    "secondary": "d3953f29553723e7375c537f2cf8e673ade4924e6c0de161243cf106575a74e7",
+    "retained_NOR": "5f9cdd66bb88503535ae32e6c94b19c2b22f8fa03f9d23b845608727eaa0b505"
+  },
+  "manual_sha256": "8b517daaaaad766987180fc4dc8fe13e3b7a0e31cdec848a471c73f09ce3a8de",
+  "manual_pages": {
+    "service_procedure": 27,
+    "input_ladders": 57
+  },
+  "native_cases": 30,
+  "observations": 2124,
+  "factory_combo": "Power on with Playback + Q.Menu/Return + UP held",
+  "service_combo": "Power on with Playback + Q.Menu/Return + RIGHT held",
+  "separate_marker_combo": "Playback + Q.Menu/Return + DOWN selects job mode1, not the AHX reader branch",
+  "button_mapping_source": "Manual ladder ordering anchored by documented service RIGHT and actual native ADC decoder controls",
+  "dial_checked_by_factory_predicate": false,
+  "physical_procedure_tested": false,
+  "ADC": {
+    "cross_IN1": [
+      221,
+      353
+    ],
+    "rear2_IN9": [
+      221,
+      353
+    ],
+    "rear1_IN8": [
+      0,
+      66
+    ]
+  },
+  "remaining_gates": "Card detect bit9 clear for10 reads per predicate; startup checks twice, with existing card setup/services and then filename reader/extent validation. Whole reset-to-reader not executed.",
+  "skipped_tail": {
+    "start": 33161216,
+    "end": 33554432,
+    "bytes": 393216,
+    "regions": [
+      {
+        "offset": 33161216,
+        "end": 33179648,
+        "bytes": 18432,
+        "description": "Normal settings bank A",
+        "sha256": "6e833cabbb700900110c4bc36d9029b50a7a93d13ddf300addd45f16d35b6d83",
+        "non_erased_bytes": 18369
+      },
+      {
+        "offset": 33226752,
+        "end": 33292288,
+        "bytes": 65536,
+        "description": "Additional settings/history A",
+        "sha256": "4f67dce7fefe071aacff25cd091e450b7b3d21521695a2fc8df566b8e0899818",
+        "non_erased_bytes": 54300
+      },
+      {
+        "offset": 33292288,
+        "end": 33310720,
+        "bytes": 18432,
+        "description": "Normal settings bank B",
+        "sha256": "5eb21ae4c7fa5f9cd9ca31fa0a11cd83387444644262ce9eb9c152daf3f160a5",
+        "non_erased_bytes": 18366
+      },
+      {
+        "offset": 33357824,
+        "end": 33423360,
+        "bytes": 65536,
+        "description": "Additional settings/history B",
+        "sha256": "23d56f938b95eca728172bdc6d0d0417e0b755c4f54c39a07a634aa104c6bfd8",
+        "non_erased_bytes": 54274
+      },
+      {
+        "offset": 33423360,
+        "end": 33472512,
+        "bytes": 49152,
+        "description": "Fixed adjustment/calibration component",
+        "sha256": "e7e35e26507ff9aed25da57234df548a08d8d414613cc6aff5d65da740e766d8",
+        "non_erased_bytes": 48503
+      },
+      {
+        "offset": 33472512,
+        "end": 33554432,
+        "bytes": 81920,
+        "description": "Not supplied by official update",
+        "sha256": "f9eb1e3eaad35a3b444ec214d4e4c81004c8ee621d2a88ac6d188ee3fe2a37d2",
+        "non_erased_bytes": 0
+      }
+    ],
+    "AHX_reader_main": 1076076435,
+    "AHX_predicate_secondary": 2077508128,
+    "AHX_programmer_secondary": 2077379574,
+    "updater_code_offsets": [
+      2334611,
+      22299168,
+      22170614
+    ],
+    "updater_code_in_skipped_tail": false,
+    "unnamed_padding_not_claimed_unused": true
+  },
+  "cpu_sha256": "c5734de55b8cd666f6ddc6b69f6a0288a3a4ea02abae7af4ce2ee19793c245d8",
+  "probe_sha256": "009c4132d85540fc3c0a1c9b280371087c0ee69ef57bd56855bfe9e07e1a3d67",
+  "camera_contacted": false,
+  "card_written": false,
+  "evidence_report_sha256": "8b54510570e96a1f8420566c8ee218ad7d79bed6c80345c22e8d5659eb3b4694",
+  "cases_summary": {
+    "AHX": 10,
+    "service": 10,
+    "marker": 10
+  }
+}

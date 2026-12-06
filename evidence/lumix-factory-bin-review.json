@@ -1,0 +1,600 @@
+{
+  "schema": 1,
+  "source_repository": "https://github.com/iampaulc/lumix-tz6-firmware-tools",
+  "source_commit": "176e28a7d949d8fef0fff122948ae46301572f97",
+  "external_input_sha256": {
+    "TZ6__130.bin": "db599b4477b2b4f970fd8ac79534933ef3b7a39d32ee4bc0457c415e931a8af2",
+    "TZ6__130_DECRYPTED.bin": "a9f2e39b0e41808371c29289dd5042d96423c960fca9e2ab0e2294141c243265",
+    "decrypted_partitions/01_program.bin": "fea0b971eace25dc4d59a9c763dae0dcdb183703e23cd3a85fea9d2459417c21",
+    "tz6_mt19937_state.json": "8acad68249a7a7633211315dcd06fb8a5ca036facb10c4f6330ed91686ab5db6",
+    "tz6_fw_tool.mjs": "7680052ab08c92554005d850fcc5edc59abc204b854c9b98fceeb3e80c36805b"
+  },
+  "models": [
+    {
+      "model": "TZ6 1.30",
+      "sources": [
+        {
+          "id": "program",
+          "bytes": 4718592,
+          "sha256": "fea0b971eace25dc4d59a9c763dae0dcdb183703e23cd3a85fea9d2459417c21",
+          "search_mapping_base": "0x77900000"
+        }
+      ],
+      "filenames": [
+        {
+          "image": "program",
+          "path": "\\TZ6.AHX",
+          "file_offset": "0x231350",
+          "address": "0x77b31350",
+          "address_span_literal_references": [
+            {
+              "image": "program",
+              "file_offset": "0x48f93",
+              "string_delta": 0
+            },
+            {
+              "image": "program",
+              "file_offset": "0x49027",
+              "string_delta": 0
+            },
+            {
+              "image": "program",
+              "file_offset": "0x7b328",
+              "string_delta": 0
+            }
+          ]
+        },
+        {
+          "image": "program",
+          "path": "\\TZ6E.AHX",
+          "file_offset": "0x231359",
+          "address": "0x77b31359",
+          "address_span_literal_references": [
+            {
+              "image": "program",
+              "file_offset": "0x49042",
+              "string_delta": 0
+            }
+          ]
+        },
+        {
+          "image": "program",
+          "path": "B:\\SETUP.ADJ",
+          "file_offset": "0x26ff78",
+          "address": "0x77b6ff78",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "program",
+          "path": "A:\\SETUP.ADJ",
+          "file_offset": "0x26ff86",
+          "address": "0x77b6ff86",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "program",
+          "path": "B:\\ROMDATA.BIN",
+          "file_offset": "0x26ff94",
+          "address": "0x77b6ff94",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "program",
+          "path": "A:\\ROMDATA.BIN",
+          "file_offset": "0x26ffa3",
+          "address": "0x77b6ffa3",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "program",
+          "path": "B:\\FIRMWARE.BIN",
+          "file_offset": "0x26ffb2",
+          "address": "0x77b6ffb2",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "program",
+          "path": "A:\\FIRMWARE.BIN",
+          "file_offset": "0x26ffc2",
+          "address": "0x77b6ffc2",
+          "address_span_literal_references": []
+        }
+      ]
+    },
+    {
+      "model": "GM1 0110",
+      "sources": [
+        {
+          "id": "program",
+          "bytes": 9437184,
+          "sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+          "search_mapping_base": "0x40000000"
+        },
+        {
+          "id": "program2",
+          "bytes": 3538944,
+          "sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+          "search_mapping_base": "0x7bc00000"
+        }
+      ],
+      "filenames": [
+        {
+          "image": "program",
+          "path": "A:\\GM1.AHX",
+          "file_offset": "0x3945dc",
+          "address": "0x403945dc",
+          "address_span_literal_references": [
+            {
+              "image": "program",
+              "file_offset": "0x15916e",
+              "string_delta": 0
+            }
+          ]
+        },
+        {
+          "image": "program",
+          "path": "A:\\GM1E.AHX",
+          "file_offset": "0x3945e7",
+          "address": "0x403945e7",
+          "address_span_literal_references": [
+            {
+              "image": "program",
+              "file_offset": "0x159193",
+              "string_delta": 0
+            }
+          ]
+        },
+        {
+          "image": "program",
+          "path": "B:\\ROMDATA.BIN",
+          "file_offset": "0x3bc838",
+          "address": "0x403bc838",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "program",
+          "path": "A:\\ROMDATA.BIN",
+          "file_offset": "0x3bc847",
+          "address": "0x403bc847",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "program",
+          "path": "B:\\FIRMWARE.BIN",
+          "file_offset": "0x3bc856",
+          "address": "0x403bc856",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "program",
+          "path": "A:\\FIRMWARE.BIN",
+          "file_offset": "0x3bc866",
+          "address": "0x403bc866",
+          "address_span_literal_references": []
+        }
+      ]
+    },
+    {
+      "model": "GM5 0110",
+      "sources": [
+        {
+          "id": "program",
+          "bytes": 8388608,
+          "sha256": "e6ce3a0764fd56e0f255d4412d30b1f9f73b5282b333c0fe80f16dc11833078c",
+          "search_mapping_base": "0x40000000"
+        },
+        {
+          "id": "program2",
+          "bytes": 3538944,
+          "sha256": "90dd3e4a19c6008571f1623e4d849f245b279473f43e3b13f8b763e6c94a53a5",
+          "search_mapping_base": "0x7bc00000"
+        }
+      ],
+      "filenames": [
+        {
+          "image": "program",
+          "path": "A:\\GM5.AHX",
+          "file_offset": "0x3a4de4",
+          "address": "0x403a4de4",
+          "address_span_literal_references": [
+            {
+              "image": "program",
+              "file_offset": "0x13360c",
+              "string_delta": 0
+            }
+          ]
+        },
+        {
+          "image": "program",
+          "path": "A:\\GM5E.AHX",
+          "file_offset": "0x3a4def",
+          "address": "0x403a4def",
+          "address_span_literal_references": [
+            {
+              "image": "program",
+              "file_offset": "0x133633",
+              "string_delta": 0
+            }
+          ]
+        },
+        {
+          "image": "program",
+          "path": "B:\\ROMDATA.BIN",
+          "file_offset": "0x450f1c",
+          "address": "0x40450f1c",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "program",
+          "path": "A:\\ROMDATA.BIN",
+          "file_offset": "0x450f2b",
+          "address": "0x40450f2b",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "program",
+          "path": "B:\\FIRMWARE.BIN",
+          "file_offset": "0x450f3a",
+          "address": "0x40450f3a",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "program",
+          "path": "A:\\FIRMWARE.BIN",
+          "file_offset": "0x450f4a",
+          "address": "0x40450f4a",
+          "address_span_literal_references": []
+        }
+      ]
+    },
+    {
+      "model": "GM1S 0106",
+      "sources": [
+        {
+          "id": "complete-NOR",
+          "bytes": 33554432,
+          "sha256": "31a976014477704164844ccb9618bf5e920f50a0cc250ecf824ca9189d5f3230",
+          "search_mapping_base": "0x40000000"
+        }
+      ],
+      "filenames": [
+        {
+          "image": "complete-NOR",
+          "path": "A:\\GM1S.AHX",
+          "file_offset": "0x396d68",
+          "address": "0x40396d68",
+          "address_span_literal_references": [
+            {
+              "image": "complete-NOR",
+              "file_offset": "0x133100",
+              "string_delta": 0
+            }
+          ]
+        },
+        {
+          "image": "complete-NOR",
+          "path": "A:\\GM1SE.AHX",
+          "file_offset": "0x396d74",
+          "address": "0x40396d74",
+          "address_span_literal_references": [
+            {
+              "image": "complete-NOR",
+              "file_offset": "0x133127",
+              "string_delta": 0
+            }
+          ]
+        },
+        {
+          "image": "complete-NOR",
+          "path": "B:\\ROMDATA.BIN",
+          "file_offset": "0x442964",
+          "address": "0x40442964",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "complete-NOR",
+          "path": "A:\\ROMDATA.BIN",
+          "file_offset": "0x442973",
+          "address": "0x40442973",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "complete-NOR",
+          "path": "B:\\FIRMWARE.BIN",
+          "file_offset": "0x442982",
+          "address": "0x40442982",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "complete-NOR",
+          "path": "A:\\FIRMWARE.BIN",
+          "file_offset": "0x442992",
+          "address": "0x40442992",
+          "address_span_literal_references": []
+        }
+      ]
+    },
+    {
+      "model": "GM5 0111",
+      "sources": [
+        {
+          "id": "complete-NOR",
+          "bytes": 33554432,
+          "sha256": "c51dca467a8bd24c0be75915acb54692f9213a7d7b9896c5e50a010d830a35ca",
+          "search_mapping_base": "0x40000000"
+        }
+      ],
+      "filenames": [
+        {
+          "image": "complete-NOR",
+          "path": "A:\\GM5.AHX",
+          "file_offset": "0x3a4de4",
+          "address": "0x403a4de4",
+          "address_span_literal_references": [
+            {
+              "image": "complete-NOR",
+              "file_offset": "0x13360c",
+              "string_delta": 0
+            }
+          ]
+        },
+        {
+          "image": "complete-NOR",
+          "path": "A:\\GM5E.AHX",
+          "file_offset": "0x3a4def",
+          "address": "0x403a4def",
+          "address_span_literal_references": [
+            {
+              "image": "complete-NOR",
+              "file_offset": "0x133633",
+              "string_delta": 0
+            }
+          ]
+        },
+        {
+          "image": "complete-NOR",
+          "path": "B:\\ROMDATA.BIN",
+          "file_offset": "0x450f1c",
+          "address": "0x40450f1c",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "complete-NOR",
+          "path": "A:\\ROMDATA.BIN",
+          "file_offset": "0x450f2b",
+          "address": "0x40450f2b",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "complete-NOR",
+          "path": "B:\\FIRMWARE.BIN",
+          "file_offset": "0x450f3a",
+          "address": "0x40450f3a",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "complete-NOR",
+          "path": "A:\\FIRMWARE.BIN",
+          "file_offset": "0x450f4a",
+          "address": "0x40450f4a",
+          "address_span_literal_references": []
+        }
+      ]
+    },
+    {
+      "model": "GM1 0111",
+      "sources": [
+        {
+          "id": "complete-NOR",
+          "bytes": 33554432,
+          "sha256": "1e1a5de4055d8ae12d97db5ca3298329d40422272711d4eb78e943e56ee69c86",
+          "search_mapping_base": "0x40000000"
+        }
+      ],
+      "filenames": [
+        {
+          "image": "complete-NOR",
+          "path": "A:\\GM1.AHX",
+          "file_offset": "0x3945d8",
+          "address": "0x403945d8",
+          "address_span_literal_references": [
+            {
+              "image": "complete-NOR",
+              "file_offset": "0x15916e",
+              "string_delta": 0
+            }
+          ]
+        },
+        {
+          "image": "complete-NOR",
+          "path": "A:\\GM1E.AHX",
+          "file_offset": "0x3945e3",
+          "address": "0x403945e3",
+          "address_span_literal_references": [
+            {
+              "image": "complete-NOR",
+              "file_offset": "0x159193",
+              "string_delta": 0
+            }
+          ]
+        },
+        {
+          "image": "complete-NOR",
+          "path": "B:\\ROMDATA.BIN",
+          "file_offset": "0x3bc834",
+          "address": "0x403bc834",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "complete-NOR",
+          "path": "A:\\ROMDATA.BIN",
+          "file_offset": "0x3bc843",
+          "address": "0x403bc843",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "complete-NOR",
+          "path": "B:\\FIRMWARE.BIN",
+          "file_offset": "0x3bc852",
+          "address": "0x403bc852",
+          "address_span_literal_references": []
+        },
+        {
+          "image": "complete-NOR",
+          "path": "A:\\FIRMWARE.BIN",
+          "file_offset": "0x3bc862",
+          "address": "0x403bc862",
+          "address_span_literal_references": []
+        }
+      ]
+    }
+  ],
+  "gx9_boot_application_scan": [
+    {
+      "id": "program.plaintext.bin",
+      "bytes": 9895936,
+      "sha256": "1ea24a84e5bbc1fa24beef59628a8c0fc13d8de042efbe187730031dc4f263d5",
+      "hits": []
+    },
+    {
+      "id": "loader1.plaintext.bin",
+      "bytes": 4096,
+      "sha256": "6240a8c8f8ecc3bb8ac60c652d0c60aee130e9c572f91320749e0d8b4ee2dc78",
+      "hits": []
+    },
+    {
+      "id": "loader2.plaintext.bin",
+      "bytes": 32768,
+      "sha256": "f9c397f1baaaba2ae0edbc6cf15dc87d8b0e6963bdca3db895516511efdb52f3",
+      "hits": []
+    },
+    {
+      "id": "loader3.plaintext.bin",
+      "bytes": 40960,
+      "sha256": "5bb1c4d827009738eaff6067a5befc1713b22ad6da3df6047f7d0d8fcd71518f",
+      "hits": []
+    },
+    {
+      "id": "zboot.plaintext.bin",
+      "bytes": 2048,
+      "sha256": "8752e78f68770c543e73dfb599fe23e5e658e725a825004530ba9b4cabfa0100",
+      "hits": []
+    },
+    {
+      "id": "apu_boot.plaintext.bin",
+      "bytes": 262144,
+      "sha256": "7e483ed6772e5c27f1c814af33c35f4d912a1f56851cdf9b593b33ea57082263",
+      "hits": []
+    },
+    {
+      "id": "apu_inst.plaintext.bin",
+      "bytes": 11264,
+      "sha256": "1621dc473b3f4f86f565d22281d349df9eb5e702074e99f7fe976effecae5076",
+      "hits": []
+    },
+    {
+      "id": "postboot1.runtime.bin",
+      "bytes": 4456448,
+      "sha256": "76e071e60e1c2cec98dd8bdda49fa0a02120e218e38ece36f97da3965b3b64ca",
+      "hits": []
+    },
+    {
+      "id": "postboot2.runtime.bin",
+      "bytes": 7602176,
+      "sha256": "65afd689cea043ccbfdf553beff784407ff6e9afec773b3753701a0641ff32fb",
+      "hits": []
+    },
+    {
+      "id": "postboot3.runtime.bin",
+      "bytes": 131072,
+      "sha256": "16098771484d4724dd489583aa19c08c9d624596f4369781d983ba15aef8de37",
+      "hits": []
+    },
+    {
+      "id": "postboot4.runtime.bin",
+      "bytes": 131072,
+      "sha256": "264611c5428258bd3ac46cd602ac1a024b179328a08150c7370120101c270a0b",
+      "hits": []
+    },
+    {
+      "id": "postboot5.runtime.bin",
+      "bytes": 1835008,
+      "sha256": "ea085c958d0ff4b3bf0bf091f0a885357a65045348513d507acb75c70347f08e",
+      "hits": []
+    }
+  ],
+  "crypto": {
+    "payload_bytes": 9831424,
+    "words_checked": 2457856,
+    "cipher_mismatches": 0,
+    "cipher_reproduced_byte_for_byte": true,
+    "plaintext_md5": "d1ba6dcd0c7ba8e7c15fad33e6566919",
+    "md5_matches_header": true,
+    "unchanged_outer_header": true,
+    "consumed_stream_words": 3099371,
+    "outer_format": "0x101",
+    "digest_selector": 2,
+    "cipher_selector": 1
+  },
+  "native_regions": [
+    {
+      "name": "complete-updater-job",
+      "start": "0x77a717e7",
+      "end_exclusive": "0x77a71f5d",
+      "instructions": 670,
+      "native_sha256": "be14e3c4f811b1443bce1fb4d7288c57d50474e241176bcadc14052d3b3448f3",
+      "disassembly_sha256": "7b3b4c565dffffef61b102a2453247e9663f26dc0abf0ea5555cddb98c60ee4a",
+      "source_bytes_match": true
+    },
+    {
+      "name": "outer-header-validator",
+      "start": "0x77a71f77",
+      "end_exclusive": "0x77a72037",
+      "instructions": 85,
+      "native_sha256": "0e5dc8322e82d0dac71548a546dcf67fc868a648b98efbbf3992fd79b614a762",
+      "disassembly_sha256": "052ebcaef51b6085962658ad6cf94fa1e085b788889e012e1d3cfe4c232a8424",
+      "source_bytes_match": true
+    },
+    {
+      "name": "inner-header-validator",
+      "start": "0x77a72037",
+      "end_exclusive": "0x77a72074",
+      "instructions": 27,
+      "native_sha256": "b24642c922cbedd7ddae4fbce46b2e12aa89b46e762474ece25dd3a8e1df6034",
+      "disassembly_sha256": "213338a8eee7582ac819717ccbbc826ee1cc47e4cffd5cdb345b37c68694c769",
+      "source_bytes_match": true
+    },
+    {
+      "name": "md5-wrapper",
+      "start": "0x77a720e0",
+      "end_exclusive": "0x77a72113",
+      "instructions": 22,
+      "native_sha256": "77a0c26a4b873b647d12f05e5e93e58932936839a382ef1a6851fce5312edac4",
+      "disassembly_sha256": "9da783800b6d324fcb6a3258824f5da57727f4bca89f002384b804dbab9dfa30",
+      "source_bytes_match": true
+    },
+    {
+      "name": "md5-init",
+      "start": "0x77911d15",
+      "end_exclusive": "0x77911d41",
+      "instructions": 13,
+      "native_sha256": "0ece03566e9bfcbdb70036db7267c73301ed2423950bf15c18f54beb6241c0bb",
+      "disassembly_sha256": "1f233af4aa1290989f6841016fa90c956f0ff5f538e7ec5b695d63523b3a6c50",
+      "source_bytes_match": true
+    }
+  ],
+  "audit_source_sha256": "313b62ad95e3501a40434ac2846c965dbd516a08160a708f81826f7a704dd7d8",
+  "downloaded_code_executed": false,
+  "native_execution_performed": false,
+  "camera_contacted": false,
+  "firmware_or_card_written": false,
+  "modified_firmware_created": false,
+  "limits": [
+    "No direct address-span references does not rule out computed/relative/alias references.",
+    "Filename presence establishes neither read/write direction nor a trigger or usable loader.",
+    "GX9 coverage is the listed boot/application images, not every Linux filesystem or runtime state.",
+    "NOR filename mapping is 0x40000000; no claim to enumerate every RAM/cached alias.",
+    "TZ6 crypto roundtrip is not a modified-update acceptance or hardware flash test.",
+    "MD5-stage tracing does not prove absence of every signature mechanism elsewhere in TZ6."
+  ]
+}

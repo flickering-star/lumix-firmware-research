@@ -1,0 +1,840 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T19:57:36.126077+00:00",
+  "scope": "Audit original loader lock writes and fresh paired lock acquisition.\n\nReconstructs initializer bytes/masks independently, follows their provenance\ninto fresh paired inputs, and reuses unchanged peer cache-byte oracles. No\ncontroller response, intervening boot execution or physical profile is proved.\n",
+  "passed": true,
+  "initializer_cases": 8,
+  "paired_cases": 19,
+  "initializer_native_stores": 152,
+  "initializer_native_instructions": 656,
+  "paired_native_ARM_input_stores": 166,
+  "reconstructed_output_and_mask_bytes": 4804504,
+  "paired_ARM_instructions": 230762,
+  "interpreted_peer_instructions": 230751,
+  "peer_oracle_events": {
+    "data-read": 1569,
+    "backing-write": 158238,
+    "data-store": 172644,
+    "external-ARM-store": 18,
+    "data-fill": 1156,
+    "data-hit": 14358,
+    "data-evict": 220,
+    "writeback-request": 184,
+    "I_bypass": 8964,
+    "I_fill": 346,
+    "I_hit": 222209,
+    "instruction-evict": 14
+  },
+  "original_loader_checks": [
+    {
+      "version": "1.4",
+      "component": "program",
+      "original_instructions": [
+        {
+          "pc": "0x40e24aa",
+          "instruction": "ldr r0, [pc, #0x2fc]"
+        },
+        {
+          "pc": "0x41d4f42",
+          "instruction": "ldrex r1, [r3]"
+        },
+        {
+          "pc": "0x41d4f52",
+          "instruction": "strex r2, r1, [r3]"
+        },
+        {
+          "pc": "0x41d4f64",
+          "instruction": "pop {r4, r5, r6, pc}"
+        },
+        {
+          "pc": "0x41d50e4",
+          "instruction": "adds r4, r4, #4"
+        },
+        {
+          "pc": "0x41d540e",
+          "instruction": "ldr r1, [r4]"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "component": "program",
+      "original_instructions": [
+        {
+          "pc": "0x40e24aa",
+          "instruction": "ldr r0, [pc, #0x2fc]"
+        },
+        {
+          "pc": "0x41d4f46",
+          "instruction": "ldrex r1, [r3]"
+        },
+        {
+          "pc": "0x41d4f56",
+          "instruction": "strex r2, r1, [r3]"
+        },
+        {
+          "pc": "0x41d4f68",
+          "instruction": "pop {r4, r5, r6, pc}"
+        },
+        {
+          "pc": "0x41d50e8",
+          "instruction": "adds r4, r4, #4"
+        },
+        {
+          "pc": "0x41d5412",
+          "instruction": "ldr r1, [r4]"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "component": "loader3",
+      "original_instructions": [
+        {
+          "pc": "0x204",
+          "instruction": "blx #0x2048"
+        },
+        {
+          "pc": "0x2048",
+          "instruction": "push {r2, r3, r4, lr}"
+        },
+        {
+          "pc": "0x204a",
+          "instruction": "movs r0, #0"
+        },
+        {
+          "pc": "0x204c",
+          "instruction": "mov.w r2, #0x60000"
+        },
+        {
+          "pc": "0x2050",
+          "instruction": "mov r3, r0"
+        },
+        {
+          "pc": "0x2052",
+          "instruction": "add.w r1, r2, r0, lsl #6"
+        },
+        {
+          "pc": "0x2056",
+          "instruction": "adds r0, r0, #1"
+        },
+        {
+          "pc": "0x2058",
+          "instruction": "cmp r0, #0x1e"
+        },
+        {
+          "pc": "0x205a",
+          "instruction": "str r3, [r1]"
+        },
+        {
+          "pc": "0x205c",
+          "instruction": "blt #0x2052"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "component": "loader3",
+      "original_instructions": [
+        {
+          "pc": "0x204",
+          "instruction": "blx #0x2048"
+        },
+        {
+          "pc": "0x2048",
+          "instruction": "push {r2, r3, r4, lr}"
+        },
+        {
+          "pc": "0x204a",
+          "instruction": "movs r0, #0"
+        },
+        {
+          "pc": "0x204c",
+          "instruction": "mov.w r2, #0x60000"
+        },
+        {
+          "pc": "0x2050",
+          "instruction": "mov r3, r0"
+        },
+        {
+          "pc": "0x2052",
+          "instruction": "add.w r1, r2, r0, lsl #6"
+        },
+        {
+          "pc": "0x2056",
+          "instruction": "adds r0, r0, #1"
+        },
+        {
+          "pc": "0x2058",
+          "instruction": "cmp r0, #0x1e"
+        },
+        {
+          "pc": "0x205a",
+          "instruction": "str r3, [r1]"
+        },
+        {
+          "pc": "0x205c",
+          "instruction": "blt #0x2052"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "component": "loader3",
+      "original_instructions": [
+        {
+          "pc": "0x204",
+          "instruction": "blx #0x2048"
+        },
+        {
+          "pc": "0x2048",
+          "instruction": "push {r2, r3, r4, lr}"
+        },
+        {
+          "pc": "0x204a",
+          "instruction": "movs r0, #0"
+        },
+        {
+          "pc": "0x204c",
+          "instruction": "mov.w r2, #0x60000"
+        },
+        {
+          "pc": "0x2050",
+          "instruction": "mov r3, r0"
+        },
+        {
+          "pc": "0x2052",
+          "instruction": "add.w r1, r2, r0, lsl #6"
+        },
+        {
+          "pc": "0x2056",
+          "instruction": "adds r0, r0, #1"
+        },
+        {
+          "pc": "0x2058",
+          "instruction": "cmp r0, #0x1e"
+        },
+        {
+          "pc": "0x205a",
+          "instruction": "str r3, [r1]"
+        },
+        {
+          "pc": "0x205c",
+          "instruction": "blt #0x2052"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "component": "loader3",
+      "original_instructions": [
+        {
+          "pc": "0x204",
+          "instruction": "blx #0x2048"
+        },
+        {
+          "pc": "0x2048",
+          "instruction": "push {r2, r3, r4, lr}"
+        },
+        {
+          "pc": "0x204a",
+          "instruction": "movs r0, #0"
+        },
+        {
+          "pc": "0x204c",
+          "instruction": "mov.w r2, #0x60000"
+        },
+        {
+          "pc": "0x2050",
+          "instruction": "mov r3, r0"
+        },
+        {
+          "pc": "0x2052",
+          "instruction": "add.w r1, r2, r0, lsl #6"
+        },
+        {
+          "pc": "0x2056",
+          "instruction": "adds r0, r0, #1"
+        },
+        {
+          "pc": "0x2058",
+          "instruction": "cmp r0, #0x1e"
+        },
+        {
+          "pc": "0x205a",
+          "instruction": "str r3, [r1]"
+        },
+        {
+          "pc": "0x205c",
+          "instruction": "blt #0x2052"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "component": "loader3",
+      "original_instructions": [
+        {
+          "pc": "0x204",
+          "instruction": "blx #0x2048"
+        },
+        {
+          "pc": "0x2048",
+          "instruction": "push {r2, r3, r4, lr}"
+        },
+        {
+          "pc": "0x204a",
+          "instruction": "movs r0, #0"
+        },
+        {
+          "pc": "0x204c",
+          "instruction": "mov.w r2, #0x60000"
+        },
+        {
+          "pc": "0x2050",
+          "instruction": "mov r3, r0"
+        },
+        {
+          "pc": "0x2052",
+          "instruction": "add.w r1, r2, r0, lsl #6"
+        },
+        {
+          "pc": "0x2056",
+          "instruction": "adds r0, r0, #1"
+        },
+        {
+          "pc": "0x2058",
+          "instruction": "cmp r0, #0x1e"
+        },
+        {
+          "pc": "0x205a",
+          "instruction": "str r3, [r1]"
+        },
+        {
+          "pc": "0x205c",
+          "instruction": "blt #0x2052"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "component": "loader3",
+      "original_instructions": [
+        {
+          "pc": "0x204",
+          "instruction": "blx #0x2048"
+        },
+        {
+          "pc": "0x2048",
+          "instruction": "push {r2, r3, r4, lr}"
+        },
+        {
+          "pc": "0x204a",
+          "instruction": "movs r0, #0"
+        },
+        {
+          "pc": "0x204c",
+          "instruction": "mov.w r2, #0x60000"
+        },
+        {
+          "pc": "0x2050",
+          "instruction": "mov r3, r0"
+        },
+        {
+          "pc": "0x2052",
+          "instruction": "add.w r1, r2, r0, lsl #6"
+        },
+        {
+          "pc": "0x2056",
+          "instruction": "adds r0, r0, #1"
+        },
+        {
+          "pc": "0x2058",
+          "instruction": "cmp r0, #0x1e"
+        },
+        {
+          "pc": "0x205a",
+          "instruction": "str r3, [r1]"
+        },
+        {
+          "pc": "0x205c",
+          "instruction": "blt #0x2052"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "component": "loader3",
+      "original_instructions": [
+        {
+          "pc": "0x204",
+          "instruction": "blx #0x2048"
+        },
+        {
+          "pc": "0x2048",
+          "instruction": "push {r2, r3, r4, lr}"
+        },
+        {
+          "pc": "0x204a",
+          "instruction": "movs r0, #0"
+        },
+        {
+          "pc": "0x204c",
+          "instruction": "mov.w r2, #0x60000"
+        },
+        {
+          "pc": "0x2050",
+          "instruction": "mov r3, r0"
+        },
+        {
+          "pc": "0x2052",
+          "instruction": "add.w r1, r2, r0, lsl #6"
+        },
+        {
+          "pc": "0x2056",
+          "instruction": "adds r0, r0, #1"
+        },
+        {
+          "pc": "0x2058",
+          "instruction": "cmp r0, #0x1e"
+        },
+        {
+          "pc": "0x205a",
+          "instruction": "str r3, [r1]"
+        },
+        {
+          "pc": "0x205c",
+          "instruction": "blt #0x2052"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "component": "loader3",
+      "original_instructions": [
+        {
+          "pc": "0x204",
+          "instruction": "blx #0x2048"
+        },
+        {
+          "pc": "0x2048",
+          "instruction": "push {r2, r3, r4, lr}"
+        },
+        {
+          "pc": "0x204a",
+          "instruction": "movs r0, #0"
+        },
+        {
+          "pc": "0x204c",
+          "instruction": "mov.w r2, #0x60000"
+        },
+        {
+          "pc": "0x2050",
+          "instruction": "mov r3, r0"
+        },
+        {
+          "pc": "0x2052",
+          "instruction": "add.w r1, r2, r0, lsl #6"
+        },
+        {
+          "pc": "0x2056",
+          "instruction": "adds r0, r0, #1"
+        },
+        {
+          "pc": "0x2058",
+          "instruction": "cmp r0, #0x1e"
+        },
+        {
+          "pc": "0x205a",
+          "instruction": "str r3, [r1]"
+        },
+        {
+          "pc": "0x205c",
+          "instruction": "blt #0x2052"
+        }
+      ]
+    }
+  ],
+  "case_results": [
+    {
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "poison": 165,
+      "terminal_pc": "0x40e24a2",
+      "faults": [],
+      "original_lock_acquired": false,
+      "bank_stores": 0
+    },
+    {
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "negative": null,
+      "poison": 165,
+      "terminal_pc": "0x40e24a0",
+      "faults": [],
+      "original_lock_acquired": false,
+      "bank_stores": 0
+    },
+    {
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": null,
+      "poison": 165,
+      "terminal_pc": "0x41d540e",
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69030926,
+          "address": 2081751628,
+          "bytes": 4,
+          "access": 19
+        }
+      ],
+      "original_lock_acquired": true,
+      "bank_stores": 1
+    },
+    {
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "negative": null,
+      "poison": 165,
+      "terminal_pc": "0x41d540e",
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69030926,
+          "address": 2081751628,
+          "bytes": 4,
+          "access": 19
+        }
+      ],
+      "original_lock_acquired": true,
+      "bank_stores": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "poison": 165,
+      "terminal_pc": "0x40e24a2",
+      "faults": [],
+      "original_lock_acquired": false,
+      "bank_stores": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "negative": null,
+      "poison": 165,
+      "terminal_pc": "0x40e24a0",
+      "faults": [],
+      "original_lock_acquired": false,
+      "bank_stores": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": null,
+      "poison": 165,
+      "terminal_pc": "0x41d5412",
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69030930,
+          "address": 2081751628,
+          "bytes": 4,
+          "access": 19
+        }
+      ],
+      "original_lock_acquired": true,
+      "bank_stores": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "negative": null,
+      "poison": 165,
+      "terminal_pc": "0x41d5412",
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69030930,
+          "address": 2081751628,
+          "bytes": 4,
+          "access": 19
+        }
+      ],
+      "original_lock_acquired": true,
+      "bank_stores": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "missing-lock-bank",
+      "poison": 165,
+      "terminal_pc": "0x41d4f46",
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69029702,
+          "address": 393280,
+          "bytes": 4,
+          "access": 19
+        }
+      ],
+      "original_lock_acquired": false,
+      "bank_stores": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "readonly-lock-bank",
+      "poison": 165,
+      "terminal_pc": "0x41d4f56",
+      "faults": [
+        {
+          "kind": "undeclared_or_protected",
+          "pc": 69029718,
+          "address": 393280,
+          "bytes": 4,
+          "access": "w"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69029718,
+          "address": 393280,
+          "bytes": 4,
+          "access": 22
+        }
+      ],
+      "original_lock_acquired": false,
+      "bank_stores": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "undefined-lock-bank",
+      "poison": 165,
+      "terminal_pc": "0x41d4f46",
+      "faults": [
+        {
+          "kind": "undefined_ARM_input",
+          "pc": 69029702,
+          "address": 393280,
+          "bytes": 4,
+          "access": "r"
+        }
+      ],
+      "original_lock_acquired": false,
+      "bank_stores": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "missing-context",
+      "poison": 165,
+      "terminal_pc": "0x40e24a8",
+      "faults": [
+        {
+          "kind": "undeclared_or_protected",
+          "pc": 68035752,
+          "address": 99347644,
+          "bytes": 4,
+          "access": "w"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 68035752,
+          "address": 99347644,
+          "bytes": 4,
+          "access": 20
+        }
+      ],
+      "original_lock_acquired": false,
+      "bank_stores": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "readonly-context",
+      "poison": 165,
+      "terminal_pc": "0x40e24a8",
+      "faults": [
+        {
+          "kind": "undeclared_or_protected",
+          "pc": 68035752,
+          "address": 99347644,
+          "bytes": 4,
+          "access": "w"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 68035752,
+          "address": 99347644,
+          "bytes": 4,
+          "access": 22
+        }
+      ],
+      "original_lock_acquired": false,
+      "bank_stores": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "undefined-context",
+      "poison": 165,
+      "terminal_pc": "0x41d5412",
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69030930,
+          "address": 2081751628,
+          "bytes": 4,
+          "access": 19
+        }
+      ],
+      "original_lock_acquired": true,
+      "bank_stores": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "missing-stack",
+      "poison": 165,
+      "terminal_pc": "0x41d50b6",
+      "faults": [
+        {
+          "kind": "undeclared_or_protected",
+          "pc": 69030070,
+          "address": 587243480,
+          "bytes": 4,
+          "access": "w"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69030070,
+          "address": 587243480,
+          "bytes": 4,
+          "access": 20
+        }
+      ],
+      "original_lock_acquired": false,
+      "bank_stores": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "readonly-stack",
+      "poison": 165,
+      "terminal_pc": "0x41d50b6",
+      "faults": [
+        {
+          "kind": "undeclared_or_protected",
+          "pc": 69030070,
+          "address": 587243480,
+          "bytes": 4,
+          "access": "w"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69030070,
+          "address": 587243480,
+          "bytes": 4,
+          "access": 22
+        }
+      ],
+      "original_lock_acquired": false,
+      "bank_stores": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "undefined-stack-read",
+      "poison": 165,
+      "terminal_pc": "0x40e24b0",
+      "faults": [
+        {
+          "kind": "undefined_ARM_input",
+          "pc": 68035760,
+          "address": 587243528,
+          "bytes": 4,
+          "access": "r"
+        }
+      ],
+      "original_lock_acquired": false,
+      "bank_stores": 0
+    },
+    {
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": null,
+      "poison": 60,
+      "terminal_pc": "0x41d540e",
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69030926,
+          "address": 2081751628,
+          "bytes": 4,
+          "access": 19
+        }
+      ],
+      "original_lock_acquired": true,
+      "bank_stores": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": null,
+      "poison": 60,
+      "terminal_pc": "0x41d5412",
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69030930,
+          "address": 2081751628,
+          "bytes": 4,
+          "access": 19
+        }
+      ],
+      "original_lock_acquired": true,
+      "bank_stores": 1
+    }
+  ],
+  "source_pins": [
+    {
+      "path": "tools/gx9_is_lock_bank_probe.py",
+      "sha256": "679f4bca34e1a8ee92ae282f8cc0442c41e3d647b7ddf1874a73b2576f7e0ae1"
+    },
+    {
+      "path": "tools/gx9_is_lock_bank_audit.py",
+      "sha256": "dde5d5e2838622fab26fd6dd132ae94fab0d21c45b9550fada4ed030ff24589c"
+    }
+  ],
+  "native_bank_summary_sha256": "9eb1d0d51bedbbfc857b506dbc1f9cd54d0b3cd123e82efcf071290933b68e2e",
+  "prior_context_summary_sha256": "780653c2791ca8f281f97364647cfe81ff3159921255f45b080d8b57d9beda00",
+  "native_initializer_bytes_masks_and_fresh_paired_provenance_verified": true,
+  "stopped_CPU_resumed_or_controller_result_supplied": false,
+  "intervening_boot_other_clients_or_physical_profile_or_DualIS2_verified": false,
+  "camera_contacted": false
+}

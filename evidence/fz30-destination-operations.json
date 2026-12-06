@@ -1,0 +1,536 @@
+{
+  "schema": 1,
+  "passed": true,
+  "executable_sha256": "5a5852ebb7f9455f61566634baf1861cec65d4b235032117c3612a93da63da70",
+  "source_sha256": "873f6960cc1c7dcf152087d6cdf81420e6488a24d4eabf9551cfcd0207f2cf21",
+  "compiler_records_checked": 110,
+  "buttons": [
+    {
+      "method": "UsButtonClick",
+      "entry": 4227748,
+      "value": 1,
+      "opcode": 69,
+      "argument_bytes": 1,
+      "helper_call": 4227889,
+      "confirmation_call": 4227814,
+      "delay_call": 4227911,
+      "key_call": 4227930
+    },
+    {
+      "method": "EuButtonClick",
+      "entry": 4227976,
+      "value": 2,
+      "opcode": 69,
+      "argument_bytes": 1,
+      "helper_call": 4228117,
+      "confirmation_call": 4228042,
+      "delay_call": 4228139,
+      "key_call": 4228158
+    },
+    {
+      "method": "UkButtonClick",
+      "entry": 4228204,
+      "value": 3,
+      "opcode": 69,
+      "argument_bytes": 1,
+      "helper_call": 4228345,
+      "confirmation_call": 4228270,
+      "delay_call": 4228367,
+      "key_call": 4228386
+    },
+    {
+      "method": "JpButtonClick",
+      "entry": 4228432,
+      "value": 0,
+      "opcode": 69,
+      "argument_bytes": 1,
+      "helper_call": 4228570,
+      "confirmation_call": 4228498,
+      "delay_call": 4228592,
+      "key_call": 4228611
+    },
+    {
+      "method": "KrButtonClick",
+      "entry": 4228656,
+      "value": 4,
+      "opcode": 69,
+      "argument_bytes": 1,
+      "helper_call": 4228797,
+      "confirmation_call": 4228722,
+      "delay_call": 4228819,
+      "key_call": 4228838
+    },
+    {
+      "method": "AsButtonClick",
+      "entry": 4228884,
+      "value": 5,
+      "opcode": 69,
+      "argument_bytes": 1,
+      "helper_call": 4229025,
+      "confirmation_call": 4228950,
+      "delay_call": 4229047,
+      "key_call": 4229066
+    },
+    {
+      "method": "TwButtonClick",
+      "entry": 4229112,
+      "value": 6,
+      "opcode": 69,
+      "argument_bytes": 1,
+      "helper_call": 4229253,
+      "confirmation_call": 4229178,
+      "delay_call": 4229275,
+      "key_call": 4229294
+    },
+    {
+      "method": "CnButtonClick",
+      "entry": 4229340,
+      "value": 7,
+      "opcode": 69,
+      "argument_bytes": 1,
+      "helper_call": 4229481,
+      "confirmation_call": 4229406,
+      "delay_call": 4229503,
+      "key_call": 4229522
+    },
+    {
+      "method": "EgButtonClick",
+      "entry": 4229568,
+      "value": 9,
+      "opcode": 69,
+      "argument_bytes": 1,
+      "helper_call": 4229709,
+      "confirmation_call": 4229634,
+      "delay_call": 4229731,
+      "key_call": 4229750
+    }
+  ],
+  "instruction_sites": [
+    {
+      "address": 4227882,
+      "bytes": 7,
+      "sha256": "570411ff627e1cb5752cd532bf165efcd5e1ffe5a63007537de03fcb7ea9012f"
+    },
+    {
+      "address": 4227894,
+      "bytes": 5,
+      "sha256": "9d19873add30520a27efa2075ae9151880ced2b92e060794017267c0cb9fe4e7"
+    },
+    {
+      "address": 4227819,
+      "bytes": 8,
+      "sha256": "2551d404471eecf331034fb329890d03c18256764c856e6f70d67426c579bf92"
+    },
+    {
+      "address": 4227906,
+      "bytes": 5,
+      "sha256": "3c393f5532da81e290cab1f5d32c306a75abf531a054cf2db264115da6c512d0"
+    },
+    {
+      "address": 4227917,
+      "bytes": 13,
+      "sha256": "a6031fb6c3a2c5a677e41d8c9af5670185692cf26f44c1215144682cb4f79645"
+    },
+    {
+      "address": 4228110,
+      "bytes": 7,
+      "sha256": "2598c7ccf96c89701f0fc4f31b1189688419426a6bee9b9716fd1815ae24378d"
+    },
+    {
+      "address": 4228122,
+      "bytes": 5,
+      "sha256": "9d19873add30520a27efa2075ae9151880ced2b92e060794017267c0cb9fe4e7"
+    },
+    {
+      "address": 4228047,
+      "bytes": 8,
+      "sha256": "2551d404471eecf331034fb329890d03c18256764c856e6f70d67426c579bf92"
+    },
+    {
+      "address": 4228134,
+      "bytes": 5,
+      "sha256": "3c393f5532da81e290cab1f5d32c306a75abf531a054cf2db264115da6c512d0"
+    },
+    {
+      "address": 4228145,
+      "bytes": 13,
+      "sha256": "a6031fb6c3a2c5a677e41d8c9af5670185692cf26f44c1215144682cb4f79645"
+    },
+    {
+      "address": 4228338,
+      "bytes": 7,
+      "sha256": "9fa3dd90d1bebc823084df8c45c1c2f59113f354a031f6f9e732ea18924aade7"
+    },
+    {
+      "address": 4228350,
+      "bytes": 5,
+      "sha256": "9d19873add30520a27efa2075ae9151880ced2b92e060794017267c0cb9fe4e7"
+    },
+    {
+      "address": 4228275,
+      "bytes": 8,
+      "sha256": "2551d404471eecf331034fb329890d03c18256764c856e6f70d67426c579bf92"
+    },
+    {
+      "address": 4228362,
+      "bytes": 5,
+      "sha256": "3c393f5532da81e290cab1f5d32c306a75abf531a054cf2db264115da6c512d0"
+    },
+    {
+      "address": 4228373,
+      "bytes": 13,
+      "sha256": "a6031fb6c3a2c5a677e41d8c9af5670185692cf26f44c1215144682cb4f79645"
+    },
+    {
+      "address": 4228566,
+      "bytes": 4,
+      "sha256": "dded78db8cac2f024c0e5f44c3de63415972c45ab7e46f859c1224ec9cd3fb62"
+    },
+    {
+      "address": 4228575,
+      "bytes": 5,
+      "sha256": "9d19873add30520a27efa2075ae9151880ced2b92e060794017267c0cb9fe4e7"
+    },
+    {
+      "address": 4228503,
+      "bytes": 8,
+      "sha256": "2551d404471eecf331034fb329890d03c18256764c856e6f70d67426c579bf92"
+    },
+    {
+      "address": 4228587,
+      "bytes": 5,
+      "sha256": "3c393f5532da81e290cab1f5d32c306a75abf531a054cf2db264115da6c512d0"
+    },
+    {
+      "address": 4228598,
+      "bytes": 13,
+      "sha256": "a6031fb6c3a2c5a677e41d8c9af5670185692cf26f44c1215144682cb4f79645"
+    },
+    {
+      "address": 4228790,
+      "bytes": 7,
+      "sha256": "0de37594b593397285499e99162995bb906692fcd8337b315b639b3bcc97988f"
+    },
+    {
+      "address": 4228802,
+      "bytes": 5,
+      "sha256": "9d19873add30520a27efa2075ae9151880ced2b92e060794017267c0cb9fe4e7"
+    },
+    {
+      "address": 4228727,
+      "bytes": 8,
+      "sha256": "2551d404471eecf331034fb329890d03c18256764c856e6f70d67426c579bf92"
+    },
+    {
+      "address": 4228814,
+      "bytes": 5,
+      "sha256": "3c393f5532da81e290cab1f5d32c306a75abf531a054cf2db264115da6c512d0"
+    },
+    {
+      "address": 4228825,
+      "bytes": 13,
+      "sha256": "a6031fb6c3a2c5a677e41d8c9af5670185692cf26f44c1215144682cb4f79645"
+    },
+    {
+      "address": 4229018,
+      "bytes": 7,
+      "sha256": "980d527042f75f85887fabd11488659061f2c60cce0dc86683e33da064587ca0"
+    },
+    {
+      "address": 4229030,
+      "bytes": 5,
+      "sha256": "9d19873add30520a27efa2075ae9151880ced2b92e060794017267c0cb9fe4e7"
+    },
+    {
+      "address": 4228955,
+      "bytes": 8,
+      "sha256": "2551d404471eecf331034fb329890d03c18256764c856e6f70d67426c579bf92"
+    },
+    {
+      "address": 4229042,
+      "bytes": 5,
+      "sha256": "3c393f5532da81e290cab1f5d32c306a75abf531a054cf2db264115da6c512d0"
+    },
+    {
+      "address": 4229053,
+      "bytes": 13,
+      "sha256": "a6031fb6c3a2c5a677e41d8c9af5670185692cf26f44c1215144682cb4f79645"
+    },
+    {
+      "address": 4229246,
+      "bytes": 7,
+      "sha256": "c48cc0445b56f88c960c023d429adcf0fdc793d2eb2d55e49d0b60d3b5cf0e43"
+    },
+    {
+      "address": 4229258,
+      "bytes": 5,
+      "sha256": "9d19873add30520a27efa2075ae9151880ced2b92e060794017267c0cb9fe4e7"
+    },
+    {
+      "address": 4229183,
+      "bytes": 8,
+      "sha256": "2551d404471eecf331034fb329890d03c18256764c856e6f70d67426c579bf92"
+    },
+    {
+      "address": 4229270,
+      "bytes": 5,
+      "sha256": "3c393f5532da81e290cab1f5d32c306a75abf531a054cf2db264115da6c512d0"
+    },
+    {
+      "address": 4229281,
+      "bytes": 13,
+      "sha256": "a6031fb6c3a2c5a677e41d8c9af5670185692cf26f44c1215144682cb4f79645"
+    },
+    {
+      "address": 4229474,
+      "bytes": 7,
+      "sha256": "687cbf660b87e6660635874c1211ee6b2d932b6674157ad8c429eaa22e488204"
+    },
+    {
+      "address": 4229486,
+      "bytes": 5,
+      "sha256": "9d19873add30520a27efa2075ae9151880ced2b92e060794017267c0cb9fe4e7"
+    },
+    {
+      "address": 4229411,
+      "bytes": 8,
+      "sha256": "2551d404471eecf331034fb329890d03c18256764c856e6f70d67426c579bf92"
+    },
+    {
+      "address": 4229498,
+      "bytes": 5,
+      "sha256": "3c393f5532da81e290cab1f5d32c306a75abf531a054cf2db264115da6c512d0"
+    },
+    {
+      "address": 4229509,
+      "bytes": 13,
+      "sha256": "a6031fb6c3a2c5a677e41d8c9af5670185692cf26f44c1215144682cb4f79645"
+    },
+    {
+      "address": 4229702,
+      "bytes": 7,
+      "sha256": "1c33174cd6eb0582fb1cbf66a1135d2fc125da9bb426a240d2e9c173a593bae2"
+    },
+    {
+      "address": 4229714,
+      "bytes": 5,
+      "sha256": "9d19873add30520a27efa2075ae9151880ced2b92e060794017267c0cb9fe4e7"
+    },
+    {
+      "address": 4229639,
+      "bytes": 8,
+      "sha256": "2551d404471eecf331034fb329890d03c18256764c856e6f70d67426c579bf92"
+    },
+    {
+      "address": 4229726,
+      "bytes": 5,
+      "sha256": "3c393f5532da81e290cab1f5d32c306a75abf531a054cf2db264115da6c512d0"
+    },
+    {
+      "address": 4229737,
+      "bytes": 13,
+      "sha256": "a6031fb6c3a2c5a677e41d8c9af5670185692cf26f44c1215144682cb4f79645"
+    },
+    {
+      "address": 4248897,
+      "bytes": 7,
+      "sha256": "c002c510bb25d154741f597db23d68147d6d627030b0d8080e8b3692b28f73bb"
+    },
+    {
+      "address": 4248904,
+      "bytes": 6,
+      "sha256": "1718a1d28296a2d5a26784c156cca3686c1b1f6617916a78dfb051411cdfc3f8"
+    },
+    {
+      "address": 4248910,
+      "bytes": 16,
+      "sha256": "45d10f9299a7683a7d7111ac52f9cf1a74208b63b8b62ea1b124068b61f0ea85"
+    },
+    {
+      "address": 4248931,
+      "bytes": 12,
+      "sha256": "309799b8dc4ebecff1e7b8354fbabf8580dcf55c2272de40104de12b04798412"
+    },
+    {
+      "address": 4249166,
+      "bytes": 3,
+      "sha256": "1de676a2d7b2acd0e2d9902720516eb45747651fc1b72da775266f842fb70cca"
+    },
+    {
+      "address": 4249171,
+      "bytes": 2,
+      "sha256": "5bbc5bfabfc3553dfedc9330b8318b2f152eb1da00cb08f894cc88b395a0b178"
+    },
+    {
+      "address": 4249178,
+      "bytes": 4,
+      "sha256": "9754eaf12c9fb29862f7b569a71f1f7e66bc81a8392bc0eeafc04f8e0e54701e"
+    }
+  ],
+  "direct_calls": [
+    {
+      "site": 4227889,
+      "target": 4248896
+    },
+    {
+      "site": 4227930,
+      "target": 4249152
+    },
+    {
+      "site": 4227911,
+      "target": 4254356
+    },
+    {
+      "site": 4227814,
+      "target": 4254772
+    },
+    {
+      "site": 4228117,
+      "target": 4248896
+    },
+    {
+      "site": 4228158,
+      "target": 4249152
+    },
+    {
+      "site": 4228139,
+      "target": 4254356
+    },
+    {
+      "site": 4228042,
+      "target": 4254772
+    },
+    {
+      "site": 4228345,
+      "target": 4248896
+    },
+    {
+      "site": 4228386,
+      "target": 4249152
+    },
+    {
+      "site": 4228367,
+      "target": 4254356
+    },
+    {
+      "site": 4228270,
+      "target": 4254772
+    },
+    {
+      "site": 4228570,
+      "target": 4248896
+    },
+    {
+      "site": 4228611,
+      "target": 4249152
+    },
+    {
+      "site": 4228592,
+      "target": 4254356
+    },
+    {
+      "site": 4228498,
+      "target": 4254772
+    },
+    {
+      "site": 4228797,
+      "target": 4248896
+    },
+    {
+      "site": 4228838,
+      "target": 4249152
+    },
+    {
+      "site": 4228819,
+      "target": 4254356
+    },
+    {
+      "site": 4228722,
+      "target": 4254772
+    },
+    {
+      "site": 4229025,
+      "target": 4248896
+    },
+    {
+      "site": 4229066,
+      "target": 4249152
+    },
+    {
+      "site": 4229047,
+      "target": 4254356
+    },
+    {
+      "site": 4228950,
+      "target": 4254772
+    },
+    {
+      "site": 4229253,
+      "target": 4248896
+    },
+    {
+      "site": 4229294,
+      "target": 4249152
+    },
+    {
+      "site": 4229275,
+      "target": 4254356
+    },
+    {
+      "site": 4229178,
+      "target": 4254772
+    },
+    {
+      "site": 4229481,
+      "target": 4248896
+    },
+    {
+      "site": 4229522,
+      "target": 4249152
+    },
+    {
+      "site": 4229503,
+      "target": 4254356
+    },
+    {
+      "site": 4229406,
+      "target": 4254772
+    },
+    {
+      "site": 4229709,
+      "target": 4248896
+    },
+    {
+      "site": 4229750,
+      "target": 4249152
+    },
+    {
+      "site": 4229731,
+      "target": 4254356
+    },
+    {
+      "site": 4229634,
+      "target": 4254772
+    },
+    {
+      "site": 4248926,
+      "target": 4247240
+    },
+    {
+      "site": 4249182,
+      "target": 4247240
+    }
+  ],
+  "outer_contract": {
+    "frame_class": 8,
+    "opcode": 69,
+    "argument_bytes": 1,
+    "field": "f4 destination selector; unused frame payload zero-filled by shared builder"
+  },
+  "guards": "Original confirmation helper must return6. Destination helper demo flag1 bypasses transport. Shared request busy/ready checks remain separate.",
+  "continuation": "Caller ignores destination helper result, updates UI, waits2000ms, sends2a with one-byte01, then closes form. No separate37 call in this reviewed direct button path.",
+  "newer_model_difference": "GM1/GM5/GM1S generic45 constructors copy ONE byte, matching the historical outer argument size; their consumers have additional model/settings/validation gates. GX9 copies TWO bytes. Historical selector meanings and completion are not proven compatible.",
+  "Windows_program_or_driver_executed": false,
+  "camera_contacted": false,
+  "physical_destination_programming_proven": false
+}

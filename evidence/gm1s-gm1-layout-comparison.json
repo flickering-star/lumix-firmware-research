@@ -1,0 +1,313 @@
+{
+  "schema": 1,
+  "scope": "Static offline GM1S partial capture versus official GM1 1.1",
+  "verifier_sha256": "83a745cd5abd5e50584e00e37477e5e5b5f9b5ff15989968662f7af8a2e88191",
+  "protocol_verifier_sha256": "588b850956ba06a73b02b76ab08e51a1a9ec0907304b9cdaf45f3c6a40f41d4e",
+  "decoder_sha256": "5c32f2795ae86e4c56c45a0e540a8fab9208464f37d0c43669a3eb260abbfbde",
+  "gm1_official_package_sha256": "3e8b4aab23f79db160cd016af0e466011f047add07bb7441c642f6b70df30d90",
+  "gm1s_capture": {
+    "bytes": 30944256,
+    "sha256": "21020554919ed257e7791a8719fca574987f2bc449025f25129f0c48732f8ca7",
+    "base": "0x40000000",
+    "end_exclusive": "0x41d82c00",
+    "target_bytes": 33554432,
+    "complete": false,
+    "verified_saved_responses": 30219,
+    "terminal_error": "Prepare USB direction failed (libusb -1)",
+    "reader_sha256": "ae9f275510a56740852c1862b4d8855b08ed4b47dce511d7f0fe6788e7b61b25"
+  },
+  "components": [
+    {
+      "name": "program",
+      "gm1_start": "0x40000000",
+      "gm1_end_exclusive": "0x40900000",
+      "gm1_bytes": 9437184,
+      "gm1_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+      "gm1s_start": "0x40000000",
+      "gm1s_end_exclusive": "0x40800000",
+      "gm1s_window_bytes": 8388608,
+      "gm1s_captured_bytes": 8388608,
+      "gm1s_window_complete": true,
+      "gm1s_captured_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+      "compared_bytes": 8388608,
+      "compared_prefix_equal": false,
+      "complete_compared_windows_identical": false
+    },
+    {
+      "name": "guires",
+      "gm1_start": "0x40900000",
+      "gm1_end_exclusive": "0x41400000",
+      "gm1_bytes": 11534336,
+      "gm1_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+      "gm1s_start": "0x40800000",
+      "gm1s_end_exclusive": "0x41400000",
+      "gm1s_window_bytes": 12582912,
+      "gm1s_captured_bytes": 12582912,
+      "gm1s_window_complete": true,
+      "gm1s_captured_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+      "compared_bytes": 11534336,
+      "compared_prefix_equal": false,
+      "complete_compared_windows_identical": false
+    },
+    {
+      "name": "program2",
+      "gm1_start": "0x41400000",
+      "gm1_end_exclusive": "0x41760000",
+      "gm1_bytes": 3538944,
+      "gm1_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+      "gm1s_start": "0x41400000",
+      "gm1s_end_exclusive": "0x41760000",
+      "gm1s_window_bytes": 3538944,
+      "gm1s_captured_bytes": 3538944,
+      "gm1s_window_complete": true,
+      "gm1s_captured_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+      "compared_bytes": 3538944,
+      "compared_prefix_equal": false,
+      "complete_compared_windows_identical": false
+    },
+    {
+      "name": "armcode",
+      "gm1_start": "0x41760000",
+      "gm1_end_exclusive": "0x41aa0000",
+      "gm1_bytes": 3407872,
+      "gm1_sha256": "f9918698295c495373a41dcc8689c4faa05ac9aee8965ee2118ba29a3b1b1124",
+      "gm1s_start": "0x41760000",
+      "gm1s_end_exclusive": "0x41aa0000",
+      "gm1s_window_bytes": 3407872,
+      "gm1s_captured_bytes": 3407872,
+      "gm1s_window_complete": true,
+      "gm1s_captured_sha256": "61132d7d5109cae9f564a97eef23f9b4148bc651102886889724fcee5e0282ec",
+      "compared_bytes": 3407872,
+      "compared_prefix_equal": false,
+      "complete_compared_windows_identical": false,
+      "gm1s_end_basis": "GM1 comparison window only; GM1S full extent not established"
+    },
+    {
+      "name": "other",
+      "gm1_start": "0x41b40000",
+      "gm1_end_exclusive": "0x41ec0000",
+      "gm1_bytes": 3670016,
+      "gm1_sha256": "a2368124c44360d805968200249bd0f20172748a4b410ab6c2ae7454b2b07454",
+      "gm1s_start": "0x41b40000",
+      "gm1s_end_exclusive": "0x41ec0000",
+      "gm1s_window_bytes": 3670016,
+      "gm1s_captured_bytes": 2370560,
+      "gm1s_window_complete": false,
+      "gm1s_captured_sha256": "d797be3efb273b6c8cecf0b0883cf816de6daa73df230660a410f5c2d2213f02",
+      "compared_bytes": 2370560,
+      "compared_prefix_equal": true,
+      "complete_compared_windows_identical": null,
+      "gm1s_end_basis": "GM1 comparison window only; GM1S full extent not established"
+    },
+    {
+      "name": "eep",
+      "gm1_start": "0x41fa0000",
+      "gm1_end_exclusive": "0x42000000",
+      "gm1_bytes": 393216,
+      "gm1_sha256": "9e7f1ea599b8ef41559a5911b6933d5c9ca2a5ee8c7199c2bd5ee3a36d2c5b5e",
+      "gm1s_start": "0x41fa0000",
+      "gm1s_end_exclusive": "0x42000000",
+      "gm1s_window_bytes": 393216,
+      "gm1s_captured_bytes": 0,
+      "gm1s_window_complete": false,
+      "gm1s_captured_sha256": null,
+      "compared_bytes": 0,
+      "compared_prefix_equal": null,
+      "complete_compared_windows_identical": null,
+      "gm1s_end_basis": "GM1 comparison window only; GM1S full extent not established"
+    }
+  ],
+  "instruction_regions": [
+    {
+      "model": "gm1",
+      "name": "reset",
+      "start": "0x40000000",
+      "end_exclusive": "0x40000038",
+      "instruction_count": 32,
+      "native_sha256": "3b8ad9bd7053757c5b5307e62522abc1028ab4d17085d19a7beec9631eb7e130",
+      "raw_annotations_match_source": true
+    },
+    {
+      "model": "gm1s",
+      "name": "reset",
+      "start": "0x40000000",
+      "end_exclusive": "0x40000038",
+      "instruction_count": 32,
+      "native_sha256": "3b8ad9bd7053757c5b5307e62522abc1028ab4d17085d19a7beec9631eb7e130",
+      "raw_annotations_match_source": true
+    },
+    {
+      "model": "gm1",
+      "name": "initialized_data_copy",
+      "start": "0x4000018f",
+      "end_exclusive": "0x400001af",
+      "instruction_count": 13,
+      "native_sha256": "0bfd02ae5ece8febb1e72f2aacfae1064584669eefa73f6b0330555071e4f5bd",
+      "raw_annotations_match_source": true
+    },
+    {
+      "model": "gm1s",
+      "name": "initialized_data_copy",
+      "start": "0x4000018f",
+      "end_exclusive": "0x400001af",
+      "instruction_count": 13,
+      "native_sha256": "1a9aa383021d462d773a9df0af3f24552c8665de9e3da4b679c46e305dda81ff",
+      "raw_annotations_match_source": true
+    },
+    {
+      "model": "gm1",
+      "name": "secondary_copy",
+      "start": "0x400510dd",
+      "end_exclusive": "0x4005121d",
+      "instruction_count": 97,
+      "native_sha256": "70a2bce1be5b430a6388aae8a39177ab1d0ee8ccc30f1d4382d7f08ddddcbd1e",
+      "raw_annotations_match_source": true
+    },
+    {
+      "model": "gm1s",
+      "name": "secondary_copy",
+      "start": "0x4001e7cd",
+      "end_exclusive": "0x4001e90d",
+      "instruction_count": 97,
+      "native_sha256": "86eefced069421b5b38e94c70e23bfab1fa74e47a49f0d5b77ad71d4b15f7e98",
+      "raw_annotations_match_source": true
+    },
+    {
+      "model": "gm1",
+      "name": "font_resource_base",
+      "start": "0x402504d6",
+      "end_exclusive": "0x402504e2",
+      "instruction_count": 2,
+      "native_sha256": "bcc44f6e071077102c8cfdc6ea69826d154349d2a9bedee85406f65d29eb25e1",
+      "raw_annotations_match_source": true
+    },
+    {
+      "model": "gm1s",
+      "name": "font_resource_base",
+      "start": "0x40238927",
+      "end_exclusive": "0x40238933",
+      "instruction_count": 2,
+      "native_sha256": "e1b4331787159bfb25d3772a06e7533b42a64ddf0270ccc073a505013dc5ae99",
+      "raw_annotations_match_source": true
+    },
+    {
+      "model": "gm1s",
+      "name": "ahx_file_selection",
+      "start": "0x401330f7",
+      "end_exclusive": "0x4013319d",
+      "instruction_count": 59,
+      "native_sha256": "835c06d23f2056e5bef85f3834db9e35a5a7b64626fb1a607af2b41ea4bff8b0",
+      "raw_annotations_match_source": true
+    },
+    {
+      "model": "gm1s",
+      "name": "ahx_reader",
+      "start": "0x40237952",
+      "end_exclusive": "0x40237a39",
+      "instruction_count": 103,
+      "native_sha256": "dee86d4503fe4b59e5b9e0992f326a62ff8ea657805ef206b605ac1c1a3f4504",
+      "raw_annotations_match_source": true
+    },
+    {
+      "model": "gm1s",
+      "name": "ahx_parser",
+      "start": "0x40237b77",
+      "end_exclusive": "0x40237c5d",
+      "instruction_count": 113,
+      "native_sha256": "7de8712df140d9124ed8128d0e85c324443135b076d3bcdd0a107eb0119bc6fa",
+      "raw_annotations_match_source": true
+    },
+    {
+      "model": "gm1s",
+      "name": "ahx_extent",
+      "start": "0x40133266",
+      "end_exclusive": "0x40133294",
+      "instruction_count": 18,
+      "native_sha256": "4e9ba4ee2d88ea5b1b7ce45dc48129e312fa4d4e7d0ded974b741829cbef567d",
+      "raw_annotations_match_source": true
+    }
+  ],
+  "native_layout": [
+    {
+      "model": "gm1",
+      "initialized_data_source_start": "0x405a3884",
+      "initialized_data_source_end_exclusive": "0x405ab54c",
+      "initialized_data_bytes": 31944,
+      "initialized_data_destination": "0x70000000",
+      "initialized_data_ram_end_exclusive": "0x70007cc8",
+      "font_base_reference": "0x402504d6",
+      "font_base": "0x40900000",
+      "secondary_copy": "0x400511d6",
+      "secondary_source": "0x41400000",
+      "secondary_source_end_exclusive": "0x41760000",
+      "secondary_runtime_destination": "0x7bc00000"
+    },
+    {
+      "model": "gm1s",
+      "initialized_data_source_start": "0x40629e74",
+      "initialized_data_source_end_exclusive": "0x406318b0",
+      "initialized_data_bytes": 31292,
+      "initialized_data_destination": "0x70000000",
+      "initialized_data_ram_end_exclusive": "0x70007a3c",
+      "font_base_reference": "0x40238927",
+      "font_base": "0x40800000",
+      "secondary_copy": "0x4001e8c6",
+      "secondary_source": "0x41400000",
+      "secondary_source_end_exclusive": "0x41760000",
+      "secondary_runtime_destination": "0x7bc00000"
+    }
+  ],
+  "identical_reset_prefix_bytes": 56,
+  "identical_secondary_copy_tail_bytes": 71,
+  "gm1s_ahx": {
+    "filenames": [
+      {
+        "reference": "0x401330fe",
+        "address": "0x40396d68",
+        "filename": "A:\\GM1S.AHX"
+      },
+      {
+        "reference": "0x40133125",
+        "address": "0x40396d74",
+        "filename": "A:\\GM1SE.AHX"
+      }
+    ],
+    "calls": [
+      {
+        "address": "0x40133111",
+        "target": "0x40237952"
+      },
+      {
+        "address": "0x40133138",
+        "target": "0x40237952"
+      },
+      {
+        "address": "0x4013314a",
+        "target": "0x40133266"
+      },
+      {
+        "address": "0x402379d3",
+        "target": "0x40237b77"
+      },
+      {
+        "address": "0x40133194",
+        "target": "0x7bd23603"
+      }
+    ],
+    "staging_base": "0xb3200000",
+    "reader": "0x40237952",
+    "parser": "0x40237b77",
+    "interpretation": "S3 sequential-image-offset reader; static native review only"
+  },
+  "limits": {
+    "camera_contacted": false,
+    "firmware_or_settings_written": false,
+    "gm1s_official_container_available": false,
+    "gm1s_complete_backup": false,
+    "gm1s_other_complete": false,
+    "gm1s_eep_read": false,
+    "complete_ram_map_verified": false,
+    "physical_ahx_entry_verified": false,
+    "cross_model_install_compatibility": false
+  }
+}

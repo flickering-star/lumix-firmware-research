@@ -1,0 +1,2867 @@
+{
+  "schema": 1,
+  "date": "2026-12-03",
+  "models": [
+    {
+      "model": "GM5",
+      "main_sha256": "c918553771018e171605ecb1f177a4d64bc94b221fe5304b8ff419f4509d208d",
+      "functions": [
+        {
+          "name": "prepare_generic",
+          "entry": 1077334465,
+          "end_exclusive": 1077334959,
+          "instructions": 185,
+          "original_sha256": "ba5ea5f21b14d308aa102bbc199101869768bbfdf17e3fac80813b42b80e6aa8",
+          "listing_sha256": "152cc41cac0be5de97725d9d2b851ed7e56dcc7a0fe122048fa66a39aaac1233",
+          "normalized_logic_sha256": "ceb13705633890f332535bfc249ce17346908bd36f1211b55e701a8bacb2181e",
+          "calls": [
+            {
+              "at": 1077334476,
+              "target": 2078294067,
+              "frame": 24
+            },
+            {
+              "at": 1077334509,
+              "target": 2078294067,
+              "frame": 24
+            },
+            {
+              "at": 1077334499,
+              "target": 2078300946,
+              "frame": 28
+            },
+            {
+              "at": 1077334554,
+              "target": 2076676128,
+              "frame": 4
+            },
+            {
+              "at": 1077334568,
+              "target": 2076676246,
+              "frame": 4
+            },
+            {
+              "at": 1077334532,
+              "target": 1077334198,
+              "frame": 16
+            },
+            {
+              "at": 1077334709,
+              "target": 2078300946,
+              "frame": 28
+            },
+            {
+              "at": 1077334718,
+              "target": 1077342946,
+              "frame": 4
+            }
+          ],
+          "native_mask": "d2,a2,a3",
+          "native_frame": 24,
+          "complete_body": true,
+          "research_C": "gm5_usb_prepare_generic"
+        },
+        {
+          "name": "prepare_control28",
+          "entry": 1077337045,
+          "end_exclusive": 1077337217,
+          "instructions": 53,
+          "original_sha256": "255b5d115701e1ef4c838c5b6f92efcd5c8494326da25c87ca693ccddb923e20",
+          "listing_sha256": "08d362bb76144fd935ae6b4a5343c79d3315e7a66c7aeaf6d76942a5f310f3d1",
+          "normalized_logic_sha256": "9878ade7f5613220015f3ec3fa66c92502f1ebf296da13bc8d67b19eafd3dad3",
+          "calls": [
+            {
+              "at": 1077337054,
+              "target": 2078294067,
+              "frame": 24
+            },
+            {
+              "at": 1077337087,
+              "target": 2078294067,
+              "frame": 24
+            },
+            {
+              "at": 1077337077,
+              "target": 2078300946,
+              "frame": 28
+            },
+            {
+              "at": 1077337130,
+              "target": 2076676128,
+              "frame": 4
+            },
+            {
+              "at": 1077337144,
+              "target": 2076676246,
+              "frame": 4
+            },
+            {
+              "at": 1077337109,
+              "target": 1077334198,
+              "frame": 16
+            }
+          ],
+          "native_mask": "d2,a2,a3",
+          "native_frame": 20,
+          "complete_body": true,
+          "research_C": "gm5_usb_prepare_control28"
+        },
+        {
+          "name": "prepare_control2b",
+          "entry": 1077337217,
+          "end_exclusive": 1077337381,
+          "instructions": 51,
+          "original_sha256": "fe4f2e173c89540a707834f9a412a41380abb1eb52821b3472bde3ec4715cbff",
+          "listing_sha256": "133bebf235dc8ae5176464361e8257a2594f1408f2e9e8bba2ed9c82ecbf17fc",
+          "normalized_logic_sha256": "cdb0d167a55b937bc64c544c9941e7d2e4238dd40d7118fb8f0899f666a411b8",
+          "calls": [
+            {
+              "at": 1077337226,
+              "target": 2078294067,
+              "frame": 24
+            },
+            {
+              "at": 1077337259,
+              "target": 2078294067,
+              "frame": 24
+            },
+            {
+              "at": 1077337249,
+              "target": 2078300946,
+              "frame": 28
+            },
+            {
+              "at": 1077337302,
+              "target": 2076676128,
+              "frame": 4
+            },
+            {
+              "at": 1077337316,
+              "target": 2076676246,
+              "frame": 4
+            },
+            {
+              "at": 1077337281,
+              "target": 1077334198,
+              "frame": 16
+            }
+          ],
+          "native_mask": "d2,a2,a3",
+          "native_frame": 20,
+          "complete_body": true,
+          "research_C": "gm5_usb_prepare_control2b"
+        },
+        {
+          "name": "prepare_b4",
+          "entry": 1077341868,
+          "end_exclusive": 1077342005,
+          "instructions": 36,
+          "original_sha256": "f893553472d68d67468f74d81369431d8e3a1c19abaad076c2e39f2ef6c57acb",
+          "listing_sha256": "6d63394fe454fb1514279ef6e371c6186614f4d67f5d890e7d5001fe98b536e8",
+          "normalized_logic_sha256": "9bb3c36f02633c01b686727ed260d068dd640ae68d3b2d63c6e29795c1fa5048",
+          "calls": [
+            {
+              "at": 1077341877,
+              "target": 2078294067,
+              "frame": 24
+            },
+            {
+              "at": 1077341891,
+              "target": 1077334198,
+              "frame": 16
+            },
+            {
+              "at": 1077341908,
+              "target": 2076676128,
+              "frame": 4
+            },
+            {
+              "at": 1077341922,
+              "target": 2076676246,
+              "frame": 4
+            }
+          ],
+          "native_mask": "d2,a2,a3",
+          "native_frame": 16,
+          "complete_body": true,
+          "research_C": "gm5_usb_prepare_b4"
+        },
+        {
+          "name": "prepare_class3_extended",
+          "entry": 1077343253,
+          "end_exclusive": 1077343542,
+          "instructions": 107,
+          "original_sha256": "86a2af6ebf068808adf548f1d0e2e823095692d9af7a7773e737f50949acb58f",
+          "listing_sha256": "a509f41a6fbe8044d625ebbcbe7ecdfdffbd3b39e0abe5b7f44c510dd66ae21f",
+          "normalized_logic_sha256": "5dbaf1cecd641cb1c3680bf4a35b70e3442e37a719b618bccc8fb8ff54d3e3c9",
+          "calls": [
+            {
+              "at": 1077343270,
+              "target": 2078294067,
+              "frame": 24
+            },
+            {
+              "at": 1077343285,
+              "target": 1077334198,
+              "frame": 16
+            },
+            {
+              "at": 1077343305,
+              "target": 2076676128,
+              "frame": 4
+            },
+            {
+              "at": 1077343319,
+              "target": 2076676246,
+              "frame": 4
+            },
+            {
+              "at": 1077343440,
+              "target": 2078300946,
+              "frame": 28
+            },
+            {
+              "at": 1077343449,
+              "target": 1077342946,
+              "frame": 4
+            },
+            {
+              "at": 1077343379,
+              "target": 1077342807,
+              "frame": 4
+            }
+          ],
+          "native_mask": "d2,d3,a2,a3",
+          "native_frame": 32,
+          "complete_body": true,
+          "research_C": "gm5_usb_prepare_class3_extended"
+        }
+      ],
+      "model_address_bindings": {
+        "code:0x7be04033": 2078294067,
+        "address:0x702ff4ac": 1882191020,
+        "code:0x7be05b12": 2078300946,
+        "address:0x702fe750": 1882187600,
+        "code:0x4036d0b6": 1077334198,
+        "code:0x7bc79020": 2076676128,
+        "address:0x4061e48c": 1080157324,
+        "code:0x7bc79096": 2076676246,
+        "address:0x4061e864": 1080158308,
+        "address:0x4061ea64": 1080158820,
+        "address:0x70a841a8": 1890075048,
+        "address:0x702ff4b0": 1882191024,
+        "address:0x70a841a4": 1890075044,
+        "address:0x7bfb187e": 2080053374,
+        "code:0x4036f2e2": 1077342946,
+        "address:0x702fe74e": 1882187598,
+        "address:0x702ff588": 1882191240,
+        "address:0x702ff58a": 1882191242,
+        "address:0x7bfb0338": 2080047928,
+        "address:0x702fe834": 1882187828,
+        "address:0x1a40d": 107533,
+        "address:0xb1485c00": 2974309376,
+        "address:0x1a40e": 107534,
+        "code:0x4036f257": 1077342807
+      },
+      "formatter_hash": {
+        "address": 1080158308,
+        "bytes": 512,
+        "sha256": "88e1c3fdfe61450adeb0407c8b80aecce68cdd2212f4bd883c8f1dd4c7845841",
+        "class_offsets": [
+          177,
+          191,
+          207,
+          209
+        ],
+        "routes": [
+          {
+            "opcode": 2,
+            "target": 1077334656
+          },
+          {
+            "opcode": 3,
+            "target": null
+          },
+          {
+            "opcode": 4,
+            "target": null
+          },
+          {
+            "opcode": 5,
+            "target": null
+          },
+          {
+            "opcode": 6,
+            "target": null
+          },
+          {
+            "opcode": 7,
+            "target": null
+          },
+          {
+            "opcode": 8,
+            "target": 1077334656
+          },
+          {
+            "opcode": 9,
+            "target": null
+          },
+          {
+            "opcode": 10,
+            "target": null
+          },
+          {
+            "opcode": 11,
+            "target": null
+          },
+          {
+            "opcode": 12,
+            "target": null
+          },
+          {
+            "opcode": 13,
+            "target": null
+          },
+          {
+            "opcode": 14,
+            "target": null
+          },
+          {
+            "opcode": 15,
+            "target": null
+          },
+          {
+            "opcode": 16,
+            "target": 1077334642
+          },
+          {
+            "opcode": 17,
+            "target": null
+          },
+          {
+            "opcode": 18,
+            "target": null
+          },
+          {
+            "opcode": 19,
+            "target": null
+          },
+          {
+            "opcode": 20,
+            "target": null
+          },
+          {
+            "opcode": 21,
+            "target": null
+          },
+          {
+            "opcode": 22,
+            "target": null
+          },
+          {
+            "opcode": 23,
+            "target": null
+          },
+          {
+            "opcode": 24,
+            "target": null
+          },
+          {
+            "opcode": 25,
+            "target": null
+          },
+          {
+            "opcode": 26,
+            "target": null
+          },
+          {
+            "opcode": 27,
+            "target": null
+          },
+          {
+            "opcode": 28,
+            "target": null
+          },
+          {
+            "opcode": 29,
+            "target": null
+          },
+          {
+            "opcode": 30,
+            "target": null
+          },
+          {
+            "opcode": 31,
+            "target": 1077334656
+          },
+          {
+            "opcode": 32,
+            "target": null
+          },
+          {
+            "opcode": 33,
+            "target": null
+          },
+          {
+            "opcode": 34,
+            "target": null
+          },
+          {
+            "opcode": 35,
+            "target": null
+          },
+          {
+            "opcode": 36,
+            "target": null
+          },
+          {
+            "opcode": 37,
+            "target": null
+          },
+          {
+            "opcode": 38,
+            "target": null
+          },
+          {
+            "opcode": 39,
+            "target": null
+          },
+          {
+            "opcode": 40,
+            "target": null
+          },
+          {
+            "opcode": 41,
+            "target": null
+          },
+          {
+            "opcode": 42,
+            "target": 1077334656
+          },
+          {
+            "opcode": 43,
+            "target": null
+          },
+          {
+            "opcode": 44,
+            "target": 1077334656
+          },
+          {
+            "opcode": 45,
+            "target": 1077334656
+          },
+          {
+            "opcode": 46,
+            "target": null
+          },
+          {
+            "opcode": 47,
+            "target": null
+          },
+          {
+            "opcode": 48,
+            "target": 1077334672
+          },
+          {
+            "opcode": 49,
+            "target": 1077334656
+          },
+          {
+            "opcode": 50,
+            "target": 1077334672
+          },
+          {
+            "opcode": 51,
+            "target": 1077334672
+          },
+          {
+            "opcode": 52,
+            "target": null
+          },
+          {
+            "opcode": 53,
+            "target": null
+          },
+          {
+            "opcode": 54,
+            "target": null
+          },
+          {
+            "opcode": 55,
+            "target": 1077334656
+          },
+          {
+            "opcode": 56,
+            "target": null
+          },
+          {
+            "opcode": 57,
+            "target": 1077334656
+          },
+          {
+            "opcode": 58,
+            "target": null
+          },
+          {
+            "opcode": 59,
+            "target": null
+          },
+          {
+            "opcode": 60,
+            "target": null
+          },
+          {
+            "opcode": 61,
+            "target": 1077334656
+          },
+          {
+            "opcode": 62,
+            "target": null
+          },
+          {
+            "opcode": 63,
+            "target": null
+          },
+          {
+            "opcode": 64,
+            "target": 1077334672
+          },
+          {
+            "opcode": 65,
+            "target": 1077334672
+          },
+          {
+            "opcode": 66,
+            "target": 1077334672
+          },
+          {
+            "opcode": 67,
+            "target": null
+          },
+          {
+            "opcode": 68,
+            "target": 1077334656
+          },
+          {
+            "opcode": 69,
+            "target": 1077334656
+          },
+          {
+            "opcode": 70,
+            "target": null
+          },
+          {
+            "opcode": 71,
+            "target": null
+          },
+          {
+            "opcode": 72,
+            "target": null
+          },
+          {
+            "opcode": 73,
+            "target": null
+          },
+          {
+            "opcode": 74,
+            "target": null
+          },
+          {
+            "opcode": 75,
+            "target": null
+          },
+          {
+            "opcode": 76,
+            "target": 1077334656
+          },
+          {
+            "opcode": 77,
+            "target": 1077334656
+          },
+          {
+            "opcode": 78,
+            "target": null
+          },
+          {
+            "opcode": 79,
+            "target": null
+          },
+          {
+            "opcode": 80,
+            "target": null
+          },
+          {
+            "opcode": 81,
+            "target": null
+          },
+          {
+            "opcode": 82,
+            "target": null
+          },
+          {
+            "opcode": 83,
+            "target": 1077334656
+          },
+          {
+            "opcode": 84,
+            "target": 1077334656
+          },
+          {
+            "opcode": 85,
+            "target": 1077334656
+          },
+          {
+            "opcode": 86,
+            "target": 1077334656
+          },
+          {
+            "opcode": 87,
+            "target": 1077334656
+          },
+          {
+            "opcode": 88,
+            "target": 1077334656
+          },
+          {
+            "opcode": 89,
+            "target": null
+          },
+          {
+            "opcode": 90,
+            "target": null
+          },
+          {
+            "opcode": 91,
+            "target": null
+          },
+          {
+            "opcode": 92,
+            "target": null
+          },
+          {
+            "opcode": 93,
+            "target": 1077334672
+          },
+          {
+            "opcode": 94,
+            "target": null
+          },
+          {
+            "opcode": 95,
+            "target": 1077334672
+          },
+          {
+            "opcode": 96,
+            "target": null
+          },
+          {
+            "opcode": 97,
+            "target": 1077334674
+          },
+          {
+            "opcode": 98,
+            "target": 1077334674
+          },
+          {
+            "opcode": 99,
+            "target": 1077334674
+          },
+          {
+            "opcode": 100,
+            "target": 1077334674
+          },
+          {
+            "opcode": 101,
+            "target": 1077334674
+          },
+          {
+            "opcode": 102,
+            "target": 1077334674
+          },
+          {
+            "opcode": 103,
+            "target": 1077334674
+          },
+          {
+            "opcode": 104,
+            "target": 1077334674
+          },
+          {
+            "opcode": 105,
+            "target": 1077334674
+          },
+          {
+            "opcode": 106,
+            "target": 1077334674
+          },
+          {
+            "opcode": 107,
+            "target": 1077334674
+          },
+          {
+            "opcode": 108,
+            "target": 1077334674
+          },
+          {
+            "opcode": 109,
+            "target": 1077334674
+          },
+          {
+            "opcode": 110,
+            "target": 1077334674
+          },
+          {
+            "opcode": 111,
+            "target": null
+          },
+          {
+            "opcode": 112,
+            "target": null
+          },
+          {
+            "opcode": 113,
+            "target": 1077334656
+          },
+          {
+            "opcode": 114,
+            "target": 1077334656
+          },
+          {
+            "opcode": 115,
+            "target": null
+          },
+          {
+            "opcode": 116,
+            "target": null
+          },
+          {
+            "opcode": 117,
+            "target": null
+          },
+          {
+            "opcode": 118,
+            "target": null
+          },
+          {
+            "opcode": 119,
+            "target": 1077334656
+          },
+          {
+            "opcode": 120,
+            "target": 1077334656
+          },
+          {
+            "opcode": 121,
+            "target": null
+          },
+          {
+            "opcode": 122,
+            "target": null
+          },
+          {
+            "opcode": 123,
+            "target": 1077334656
+          },
+          {
+            "opcode": 124,
+            "target": null
+          },
+          {
+            "opcode": 125,
+            "target": null
+          },
+          {
+            "opcode": 126,
+            "target": null
+          },
+          {
+            "opcode": 127,
+            "target": null
+          },
+          {
+            "opcode": 128,
+            "target": null
+          },
+          {
+            "opcode": 129,
+            "target": null
+          },
+          {
+            "opcode": 130,
+            "target": null
+          },
+          {
+            "opcode": 131,
+            "target": 1077334656
+          },
+          {
+            "opcode": 132,
+            "target": null
+          },
+          {
+            "opcode": 133,
+            "target": null
+          },
+          {
+            "opcode": 134,
+            "target": null
+          },
+          {
+            "opcode": 135,
+            "target": null
+          },
+          {
+            "opcode": 136,
+            "target": null
+          },
+          {
+            "opcode": 137,
+            "target": null
+          },
+          {
+            "opcode": 138,
+            "target": null
+          },
+          {
+            "opcode": 139,
+            "target": null
+          },
+          {
+            "opcode": 140,
+            "target": null
+          },
+          {
+            "opcode": 141,
+            "target": null
+          },
+          {
+            "opcode": 142,
+            "target": null
+          },
+          {
+            "opcode": 143,
+            "target": null
+          },
+          {
+            "opcode": 144,
+            "target": null
+          },
+          {
+            "opcode": 145,
+            "target": null
+          },
+          {
+            "opcode": 146,
+            "target": null
+          },
+          {
+            "opcode": 147,
+            "target": null
+          },
+          {
+            "opcode": 148,
+            "target": null
+          },
+          {
+            "opcode": 149,
+            "target": 1077334656
+          },
+          {
+            "opcode": 150,
+            "target": null
+          },
+          {
+            "opcode": 151,
+            "target": null
+          },
+          {
+            "opcode": 152,
+            "target": null
+          },
+          {
+            "opcode": 153,
+            "target": null
+          },
+          {
+            "opcode": 154,
+            "target": null
+          },
+          {
+            "opcode": 155,
+            "target": null
+          },
+          {
+            "opcode": 156,
+            "target": null
+          },
+          {
+            "opcode": 157,
+            "target": null
+          },
+          {
+            "opcode": 158,
+            "target": null
+          },
+          {
+            "opcode": 159,
+            "target": null
+          },
+          {
+            "opcode": 160,
+            "target": 1077334656
+          },
+          {
+            "opcode": 161,
+            "target": 1077334656
+          }
+        ]
+      },
+      "opcode83": {
+        "accepted_by_formatter": true,
+        "main_consumer_table": 1078514656,
+        "table_sha256": "ca1a768c072e1214859ca9d40b99d223823550803837f167e64ef33b0dcb18ea",
+        "main_hash_target": null,
+        "response84_retention_cannot_be_assumed_from_opcode_number": true
+      }
+    },
+    {
+      "model": "GM1",
+      "main_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+      "functions": [
+        {
+          "name": "prepare_generic",
+          "entry": 1077322932,
+          "end_exclusive": 1077323426,
+          "instructions": 185,
+          "original_sha256": "1d2d2e3add719d40b30692805454247014d525f0903842dc1cae47adc7ff8573",
+          "listing_sha256": "ffd87c39db5da963939f3aa99d9ef29e6621e1b49f6e6331800577f5228bf574",
+          "normalized_logic_sha256": "ceb13705633890f332535bfc249ce17346908bd36f1211b55e701a8bacb2181e",
+          "calls": [
+            {
+              "at": 1077322943,
+              "target": 2078228872,
+              "frame": 24
+            },
+            {
+              "at": 1077322976,
+              "target": 2078228872,
+              "frame": 24
+            },
+            {
+              "at": 1077322966,
+              "target": 2078236835,
+              "frame": 28
+            },
+            {
+              "at": 1077323021,
+              "target": 2076672498,
+              "frame": 4
+            },
+            {
+              "at": 1077323035,
+              "target": 2076672616,
+              "frame": 4
+            },
+            {
+              "at": 1077322999,
+              "target": 1077322665,
+              "frame": 16
+            },
+            {
+              "at": 1077323176,
+              "target": 2078236835,
+              "frame": 28
+            },
+            {
+              "at": 1077323185,
+              "target": 1077331413,
+              "frame": 4
+            }
+          ],
+          "native_mask": "d2,a2,a3",
+          "native_frame": 24,
+          "complete_body": true,
+          "research_C": "gm1_usb_prepare_generic"
+        },
+        {
+          "name": "prepare_control28",
+          "entry": 1077325512,
+          "end_exclusive": 1077325684,
+          "instructions": 53,
+          "original_sha256": "6d3ab1917675dc28a10374855d7f5d8ded24365791674d264867de8bebf0d9bf",
+          "listing_sha256": "ecb84d951d0e8f67539842008b9ff859a0fe845e596396d72e5558585bd3d130",
+          "normalized_logic_sha256": "9878ade7f5613220015f3ec3fa66c92502f1ebf296da13bc8d67b19eafd3dad3",
+          "calls": [
+            {
+              "at": 1077325521,
+              "target": 2078228872,
+              "frame": 24
+            },
+            {
+              "at": 1077325554,
+              "target": 2078228872,
+              "frame": 24
+            },
+            {
+              "at": 1077325544,
+              "target": 2078236835,
+              "frame": 28
+            },
+            {
+              "at": 1077325597,
+              "target": 2076672498,
+              "frame": 4
+            },
+            {
+              "at": 1077325611,
+              "target": 2076672616,
+              "frame": 4
+            },
+            {
+              "at": 1077325576,
+              "target": 1077322665,
+              "frame": 16
+            }
+          ],
+          "native_mask": "d2,a2,a3",
+          "native_frame": 20,
+          "complete_body": true,
+          "research_C": "gm1_usb_prepare_control28"
+        },
+        {
+          "name": "prepare_control2b",
+          "entry": 1077325684,
+          "end_exclusive": 1077325848,
+          "instructions": 51,
+          "original_sha256": "ce6e090fca9c4c98e7d0bde072ac71ef63063faba724798d5427c324b7a42b94",
+          "listing_sha256": "4e7e434f0dd8a98a62992da5f8b0ebc6fc06858b7d35aceacbc7ca9d1291c6c8",
+          "normalized_logic_sha256": "cdb0d167a55b937bc64c544c9941e7d2e4238dd40d7118fb8f0899f666a411b8",
+          "calls": [
+            {
+              "at": 1077325693,
+              "target": 2078228872,
+              "frame": 24
+            },
+            {
+              "at": 1077325726,
+              "target": 2078228872,
+              "frame": 24
+            },
+            {
+              "at": 1077325716,
+              "target": 2078236835,
+              "frame": 28
+            },
+            {
+              "at": 1077325769,
+              "target": 2076672498,
+              "frame": 4
+            },
+            {
+              "at": 1077325783,
+              "target": 2076672616,
+              "frame": 4
+            },
+            {
+              "at": 1077325748,
+              "target": 1077322665,
+              "frame": 16
+            }
+          ],
+          "native_mask": "d2,a2,a3",
+          "native_frame": 20,
+          "complete_body": true,
+          "research_C": "gm1_usb_prepare_control2b"
+        },
+        {
+          "name": "prepare_b4",
+          "entry": 1077330335,
+          "end_exclusive": 1077330472,
+          "instructions": 36,
+          "original_sha256": "9ff56c765b259a564df841578c4405f5a91b5ad49f0fdac3c4b63d17e3ef8f4a",
+          "listing_sha256": "41322fcd02bdadeee2ff751cf2fab469975ea4909c9f887e6330e87df2ecf516",
+          "normalized_logic_sha256": "9bb3c36f02633c01b686727ed260d068dd640ae68d3b2d63c6e29795c1fa5048",
+          "calls": [
+            {
+              "at": 1077330344,
+              "target": 2078228872,
+              "frame": 24
+            },
+            {
+              "at": 1077330358,
+              "target": 1077322665,
+              "frame": 16
+            },
+            {
+              "at": 1077330375,
+              "target": 2076672498,
+              "frame": 4
+            },
+            {
+              "at": 1077330389,
+              "target": 2076672616,
+              "frame": 4
+            }
+          ],
+          "native_mask": "d2,a2,a3",
+          "native_frame": 16,
+          "complete_body": true,
+          "research_C": "gm1_usb_prepare_b4"
+        },
+        {
+          "name": "prepare_class3_extended",
+          "entry": 1077331720,
+          "end_exclusive": 1077332009,
+          "instructions": 107,
+          "original_sha256": "b25526df0f4ef2e3a68293033beb7cfe84b943177a450d231b53963ca20dbabd",
+          "listing_sha256": "9c384e65589bc9453a6bfa5df848f4511176b378fdad03a26f3100767b82f68d",
+          "normalized_logic_sha256": "5dbaf1cecd641cb1c3680bf4a35b70e3442e37a719b618bccc8fb8ff54d3e3c9",
+          "calls": [
+            {
+              "at": 1077331737,
+              "target": 2078228872,
+              "frame": 24
+            },
+            {
+              "at": 1077331752,
+              "target": 1077322665,
+              "frame": 16
+            },
+            {
+              "at": 1077331772,
+              "target": 2076672498,
+              "frame": 4
+            },
+            {
+              "at": 1077331786,
+              "target": 2076672616,
+              "frame": 4
+            },
+            {
+              "at": 1077331907,
+              "target": 2078236835,
+              "frame": 28
+            },
+            {
+              "at": 1077331916,
+              "target": 1077331413,
+              "frame": 4
+            },
+            {
+              "at": 1077331846,
+              "target": 1077331274,
+              "frame": 4
+            }
+          ],
+          "native_mask": "d2,d3,a2,a3",
+          "native_frame": 32,
+          "complete_body": true,
+          "research_C": "gm1_usb_prepare_class3_extended"
+        }
+      ],
+      "model_address_bindings": {
+        "code:0x7be04033": 2078228872,
+        "address:0x702ff4ac": 1881451260,
+        "code:0x7be05b12": 2078236835,
+        "address:0x702fe750": 1881447840,
+        "code:0x4036d0b6": 1077322665,
+        "code:0x7bc79020": 2076672498,
+        "address:0x4061e48c": 1079490948,
+        "code:0x7bc79096": 2076672616,
+        "address:0x4061e864": 1079491932,
+        "address:0x4061ea64": 1079492444,
+        "address:0x70a841a8": 1888621652,
+        "address:0x702ff4b0": 1881451264,
+        "address:0x70a841a4": 1888621648,
+        "address:0x7bfb187e": 1879109042,
+        "code:0x4036f2e2": 1077331413,
+        "address:0x702fe74e": 1881447838,
+        "address:0x702ff588": 1881451480,
+        "address:0x702ff58a": 1881451482,
+        "address:0x7bfb0338": 1879103596,
+        "address:0x702fe834": 1881448068,
+        "address:0x1a40d": 111629,
+        "address:0xb1485c00": 2972143872,
+        "address:0x1a40e": 111630,
+        "code:0x4036f257": 1077331274
+      },
+      "formatter_hash": {
+        "address": 1079491932,
+        "bytes": 512,
+        "sha256": "db7703234bc4871d3d4bf55976d81c8533d4a179c2f4e165cebb71908a26961d",
+        "class_offsets": [
+          177,
+          191,
+          207,
+          209
+        ],
+        "routes": [
+          {
+            "opcode": 2,
+            "target": 1077323123
+          },
+          {
+            "opcode": 3,
+            "target": null
+          },
+          {
+            "opcode": 4,
+            "target": null
+          },
+          {
+            "opcode": 5,
+            "target": null
+          },
+          {
+            "opcode": 6,
+            "target": null
+          },
+          {
+            "opcode": 7,
+            "target": null
+          },
+          {
+            "opcode": 8,
+            "target": 1077323123
+          },
+          {
+            "opcode": 9,
+            "target": null
+          },
+          {
+            "opcode": 10,
+            "target": null
+          },
+          {
+            "opcode": 11,
+            "target": null
+          },
+          {
+            "opcode": 12,
+            "target": null
+          },
+          {
+            "opcode": 13,
+            "target": null
+          },
+          {
+            "opcode": 14,
+            "target": null
+          },
+          {
+            "opcode": 15,
+            "target": null
+          },
+          {
+            "opcode": 16,
+            "target": 1077323109
+          },
+          {
+            "opcode": 17,
+            "target": null
+          },
+          {
+            "opcode": 18,
+            "target": null
+          },
+          {
+            "opcode": 19,
+            "target": null
+          },
+          {
+            "opcode": 20,
+            "target": null
+          },
+          {
+            "opcode": 21,
+            "target": null
+          },
+          {
+            "opcode": 22,
+            "target": null
+          },
+          {
+            "opcode": 23,
+            "target": null
+          },
+          {
+            "opcode": 24,
+            "target": null
+          },
+          {
+            "opcode": 25,
+            "target": null
+          },
+          {
+            "opcode": 26,
+            "target": null
+          },
+          {
+            "opcode": 27,
+            "target": null
+          },
+          {
+            "opcode": 28,
+            "target": null
+          },
+          {
+            "opcode": 29,
+            "target": null
+          },
+          {
+            "opcode": 30,
+            "target": null
+          },
+          {
+            "opcode": 31,
+            "target": 1077323123
+          },
+          {
+            "opcode": 32,
+            "target": null
+          },
+          {
+            "opcode": 33,
+            "target": null
+          },
+          {
+            "opcode": 34,
+            "target": null
+          },
+          {
+            "opcode": 35,
+            "target": null
+          },
+          {
+            "opcode": 36,
+            "target": null
+          },
+          {
+            "opcode": 37,
+            "target": null
+          },
+          {
+            "opcode": 38,
+            "target": null
+          },
+          {
+            "opcode": 39,
+            "target": null
+          },
+          {
+            "opcode": 40,
+            "target": null
+          },
+          {
+            "opcode": 41,
+            "target": null
+          },
+          {
+            "opcode": 42,
+            "target": 1077323123
+          },
+          {
+            "opcode": 43,
+            "target": null
+          },
+          {
+            "opcode": 44,
+            "target": 1077323123
+          },
+          {
+            "opcode": 45,
+            "target": 1077323123
+          },
+          {
+            "opcode": 46,
+            "target": null
+          },
+          {
+            "opcode": 47,
+            "target": null
+          },
+          {
+            "opcode": 48,
+            "target": 1077323139
+          },
+          {
+            "opcode": 49,
+            "target": 1077323123
+          },
+          {
+            "opcode": 50,
+            "target": 1077323139
+          },
+          {
+            "opcode": 51,
+            "target": 1077323139
+          },
+          {
+            "opcode": 52,
+            "target": null
+          },
+          {
+            "opcode": 53,
+            "target": null
+          },
+          {
+            "opcode": 54,
+            "target": null
+          },
+          {
+            "opcode": 55,
+            "target": 1077323123
+          },
+          {
+            "opcode": 56,
+            "target": null
+          },
+          {
+            "opcode": 57,
+            "target": 1077323123
+          },
+          {
+            "opcode": 58,
+            "target": null
+          },
+          {
+            "opcode": 59,
+            "target": null
+          },
+          {
+            "opcode": 60,
+            "target": null
+          },
+          {
+            "opcode": 61,
+            "target": 1077323123
+          },
+          {
+            "opcode": 62,
+            "target": null
+          },
+          {
+            "opcode": 63,
+            "target": null
+          },
+          {
+            "opcode": 64,
+            "target": 1077323139
+          },
+          {
+            "opcode": 65,
+            "target": 1077323139
+          },
+          {
+            "opcode": 66,
+            "target": 1077323139
+          },
+          {
+            "opcode": 67,
+            "target": null
+          },
+          {
+            "opcode": 68,
+            "target": 1077323123
+          },
+          {
+            "opcode": 69,
+            "target": 1077323123
+          },
+          {
+            "opcode": 70,
+            "target": null
+          },
+          {
+            "opcode": 71,
+            "target": null
+          },
+          {
+            "opcode": 72,
+            "target": null
+          },
+          {
+            "opcode": 73,
+            "target": null
+          },
+          {
+            "opcode": 74,
+            "target": null
+          },
+          {
+            "opcode": 75,
+            "target": null
+          },
+          {
+            "opcode": 76,
+            "target": 1077323123
+          },
+          {
+            "opcode": 77,
+            "target": 1077323123
+          },
+          {
+            "opcode": 78,
+            "target": null
+          },
+          {
+            "opcode": 79,
+            "target": null
+          },
+          {
+            "opcode": 80,
+            "target": null
+          },
+          {
+            "opcode": 81,
+            "target": null
+          },
+          {
+            "opcode": 82,
+            "target": null
+          },
+          {
+            "opcode": 83,
+            "target": 1077323123
+          },
+          {
+            "opcode": 84,
+            "target": 1077323123
+          },
+          {
+            "opcode": 85,
+            "target": 1077323123
+          },
+          {
+            "opcode": 86,
+            "target": 1077323123
+          },
+          {
+            "opcode": 87,
+            "target": 1077323123
+          },
+          {
+            "opcode": 88,
+            "target": 1077323123
+          },
+          {
+            "opcode": 89,
+            "target": null
+          },
+          {
+            "opcode": 90,
+            "target": null
+          },
+          {
+            "opcode": 91,
+            "target": null
+          },
+          {
+            "opcode": 92,
+            "target": null
+          },
+          {
+            "opcode": 93,
+            "target": 1077323139
+          },
+          {
+            "opcode": 94,
+            "target": null
+          },
+          {
+            "opcode": 95,
+            "target": 1077323139
+          },
+          {
+            "opcode": 96,
+            "target": null
+          },
+          {
+            "opcode": 97,
+            "target": 1077323141
+          },
+          {
+            "opcode": 98,
+            "target": 1077323141
+          },
+          {
+            "opcode": 99,
+            "target": 1077323141
+          },
+          {
+            "opcode": 100,
+            "target": 1077323141
+          },
+          {
+            "opcode": 101,
+            "target": 1077323141
+          },
+          {
+            "opcode": 102,
+            "target": 1077323141
+          },
+          {
+            "opcode": 103,
+            "target": 1077323141
+          },
+          {
+            "opcode": 104,
+            "target": 1077323141
+          },
+          {
+            "opcode": 105,
+            "target": 1077323141
+          },
+          {
+            "opcode": 106,
+            "target": 1077323141
+          },
+          {
+            "opcode": 107,
+            "target": 1077323141
+          },
+          {
+            "opcode": 108,
+            "target": 1077323141
+          },
+          {
+            "opcode": 109,
+            "target": 1077323141
+          },
+          {
+            "opcode": 110,
+            "target": 1077323141
+          },
+          {
+            "opcode": 111,
+            "target": null
+          },
+          {
+            "opcode": 112,
+            "target": null
+          },
+          {
+            "opcode": 113,
+            "target": 1077323123
+          },
+          {
+            "opcode": 114,
+            "target": 1077323123
+          },
+          {
+            "opcode": 115,
+            "target": null
+          },
+          {
+            "opcode": 116,
+            "target": null
+          },
+          {
+            "opcode": 117,
+            "target": null
+          },
+          {
+            "opcode": 118,
+            "target": null
+          },
+          {
+            "opcode": 119,
+            "target": 1077323123
+          },
+          {
+            "opcode": 120,
+            "target": 1077323123
+          },
+          {
+            "opcode": 121,
+            "target": null
+          },
+          {
+            "opcode": 122,
+            "target": null
+          },
+          {
+            "opcode": 123,
+            "target": 1077323123
+          },
+          {
+            "opcode": 124,
+            "target": null
+          },
+          {
+            "opcode": 125,
+            "target": null
+          },
+          {
+            "opcode": 126,
+            "target": null
+          },
+          {
+            "opcode": 127,
+            "target": null
+          },
+          {
+            "opcode": 128,
+            "target": null
+          },
+          {
+            "opcode": 129,
+            "target": null
+          },
+          {
+            "opcode": 130,
+            "target": null
+          },
+          {
+            "opcode": 131,
+            "target": 1077323123
+          },
+          {
+            "opcode": 132,
+            "target": null
+          },
+          {
+            "opcode": 133,
+            "target": null
+          },
+          {
+            "opcode": 134,
+            "target": null
+          },
+          {
+            "opcode": 135,
+            "target": null
+          },
+          {
+            "opcode": 136,
+            "target": null
+          },
+          {
+            "opcode": 137,
+            "target": null
+          },
+          {
+            "opcode": 138,
+            "target": null
+          },
+          {
+            "opcode": 139,
+            "target": null
+          },
+          {
+            "opcode": 140,
+            "target": null
+          },
+          {
+            "opcode": 141,
+            "target": null
+          },
+          {
+            "opcode": 142,
+            "target": null
+          },
+          {
+            "opcode": 143,
+            "target": null
+          },
+          {
+            "opcode": 144,
+            "target": null
+          },
+          {
+            "opcode": 145,
+            "target": null
+          },
+          {
+            "opcode": 146,
+            "target": null
+          },
+          {
+            "opcode": 147,
+            "target": null
+          },
+          {
+            "opcode": 148,
+            "target": null
+          },
+          {
+            "opcode": 149,
+            "target": 1077323123
+          },
+          {
+            "opcode": 150,
+            "target": null
+          },
+          {
+            "opcode": 151,
+            "target": null
+          },
+          {
+            "opcode": 152,
+            "target": null
+          },
+          {
+            "opcode": 153,
+            "target": null
+          },
+          {
+            "opcode": 154,
+            "target": null
+          },
+          {
+            "opcode": 155,
+            "target": null
+          },
+          {
+            "opcode": 156,
+            "target": null
+          },
+          {
+            "opcode": 157,
+            "target": null
+          },
+          {
+            "opcode": 158,
+            "target": null
+          },
+          {
+            "opcode": 159,
+            "target": null
+          },
+          {
+            "opcode": 160,
+            "target": 1077323123
+          },
+          {
+            "opcode": 161,
+            "target": 1077323123
+          }
+        ]
+      },
+      "opcode83": {
+        "accepted_by_formatter": true,
+        "main_consumer_table": 1077899360,
+        "table_sha256": "f3634b52f960f66a7efdc5850edc7a0cc4dc7829f593443ecbba35b3d058b007",
+        "main_hash_target": null,
+        "response84_retention_cannot_be_assumed_from_opcode_number": true
+      }
+    },
+    {
+      "model": "GM1S",
+      "main_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+      "functions": [
+        {
+          "name": "prepare_generic",
+          "entry": 1077277004,
+          "end_exclusive": 1077277498,
+          "instructions": 185,
+          "original_sha256": "836a4b6c9602ee6fef7cdda53332b329332ae19d7e68e13ad9414b3d3da47814",
+          "listing_sha256": "1256ddc261fe302a7f303d94e53149e402265bf0dd574a0619b4eaae698abf27",
+          "normalized_logic_sha256": "ceb13705633890f332535bfc249ce17346908bd36f1211b55e701a8bacb2181e",
+          "calls": [
+            {
+              "at": 1077277015,
+              "target": 2078254251,
+              "frame": 24
+            },
+            {
+              "at": 1077277048,
+              "target": 2078254251,
+              "frame": 24
+            },
+            {
+              "at": 1077277038,
+              "target": 2078261130,
+              "frame": 28
+            },
+            {
+              "at": 1077277093,
+              "target": 2076674401,
+              "frame": 4
+            },
+            {
+              "at": 1077277107,
+              "target": 2076674519,
+              "frame": 4
+            },
+            {
+              "at": 1077277071,
+              "target": 1077276737,
+              "frame": 16
+            },
+            {
+              "at": 1077277248,
+              "target": 2078261130,
+              "frame": 28
+            },
+            {
+              "at": 1077277257,
+              "target": 1077285485,
+              "frame": 4
+            }
+          ],
+          "native_mask": "d2,a2,a3",
+          "native_frame": 24,
+          "complete_body": true,
+          "research_C": "gm1s_usb_prepare_generic"
+        },
+        {
+          "name": "prepare_control28",
+          "entry": 1077279584,
+          "end_exclusive": 1077279756,
+          "instructions": 53,
+          "original_sha256": "8384dbc2a4e2dc66f4ba317e3dc867e5740428ffa32a012ffba2d31302eed9a8",
+          "listing_sha256": "f9fba3aa0bba5719795082f38f68cc35deb664ee26eea5c0609c8ba806c8b4a6",
+          "normalized_logic_sha256": "9878ade7f5613220015f3ec3fa66c92502f1ebf296da13bc8d67b19eafd3dad3",
+          "calls": [
+            {
+              "at": 1077279593,
+              "target": 2078254251,
+              "frame": 24
+            },
+            {
+              "at": 1077279626,
+              "target": 2078254251,
+              "frame": 24
+            },
+            {
+              "at": 1077279616,
+              "target": 2078261130,
+              "frame": 28
+            },
+            {
+              "at": 1077279669,
+              "target": 2076674401,
+              "frame": 4
+            },
+            {
+              "at": 1077279683,
+              "target": 2076674519,
+              "frame": 4
+            },
+            {
+              "at": 1077279648,
+              "target": 1077276737,
+              "frame": 16
+            }
+          ],
+          "native_mask": "d2,a2,a3",
+          "native_frame": 20,
+          "complete_body": true,
+          "research_C": "gm1s_usb_prepare_control28"
+        },
+        {
+          "name": "prepare_control2b",
+          "entry": 1077279756,
+          "end_exclusive": 1077279920,
+          "instructions": 51,
+          "original_sha256": "edffed6c31348d854ff409d5fb7306ac2bcccd6f2e24afe145b3077deee0b474",
+          "listing_sha256": "d4258dfec20d02844bebd0cbf9cce5ba0af3b6af9d1901e10039faeb2f3225bd",
+          "normalized_logic_sha256": "cdb0d167a55b937bc64c544c9941e7d2e4238dd40d7118fb8f0899f666a411b8",
+          "calls": [
+            {
+              "at": 1077279765,
+              "target": 2078254251,
+              "frame": 24
+            },
+            {
+              "at": 1077279798,
+              "target": 2078254251,
+              "frame": 24
+            },
+            {
+              "at": 1077279788,
+              "target": 2078261130,
+              "frame": 28
+            },
+            {
+              "at": 1077279841,
+              "target": 2076674401,
+              "frame": 4
+            },
+            {
+              "at": 1077279855,
+              "target": 2076674519,
+              "frame": 4
+            },
+            {
+              "at": 1077279820,
+              "target": 1077276737,
+              "frame": 16
+            }
+          ],
+          "native_mask": "d2,a2,a3",
+          "native_frame": 20,
+          "complete_body": true,
+          "research_C": "gm1s_usb_prepare_control2b"
+        },
+        {
+          "name": "prepare_b4",
+          "entry": 1077284407,
+          "end_exclusive": 1077284544,
+          "instructions": 36,
+          "original_sha256": "b631bd47d37d70c7a078848082ee072fe812f56f60afed7e023887c0ee357c3e",
+          "listing_sha256": "e45cec88641133542c3dc353d6e4a7308561be417ad64dbacbc3710f2b5d161a",
+          "normalized_logic_sha256": "9bb3c36f02633c01b686727ed260d068dd640ae68d3b2d63c6e29795c1fa5048",
+          "calls": [
+            {
+              "at": 1077284416,
+              "target": 2078254251,
+              "frame": 24
+            },
+            {
+              "at": 1077284430,
+              "target": 1077276737,
+              "frame": 16
+            },
+            {
+              "at": 1077284447,
+              "target": 2076674401,
+              "frame": 4
+            },
+            {
+              "at": 1077284461,
+              "target": 2076674519,
+              "frame": 4
+            }
+          ],
+          "native_mask": "d2,a2,a3",
+          "native_frame": 16,
+          "complete_body": true,
+          "research_C": "gm1s_usb_prepare_b4"
+        },
+        {
+          "name": "prepare_class3_extended",
+          "entry": 1077285792,
+          "end_exclusive": 1077286081,
+          "instructions": 107,
+          "original_sha256": "785b456b27009d140767618e5f9f8c0351f53646f877de92dfcc8ead366927ad",
+          "listing_sha256": "ce46524e74a53df6a1ef2de092dca4cc4c429fb4161f5c1bc253a74010a6d875",
+          "normalized_logic_sha256": "5dbaf1cecd641cb1c3680bf4a35b70e3442e37a719b618bccc8fb8ff54d3e3c9",
+          "calls": [
+            {
+              "at": 1077285809,
+              "target": 2078254251,
+              "frame": 24
+            },
+            {
+              "at": 1077285824,
+              "target": 1077276737,
+              "frame": 16
+            },
+            {
+              "at": 1077285844,
+              "target": 2076674401,
+              "frame": 4
+            },
+            {
+              "at": 1077285858,
+              "target": 2076674519,
+              "frame": 4
+            },
+            {
+              "at": 1077285979,
+              "target": 2078261130,
+              "frame": 28
+            },
+            {
+              "at": 1077285988,
+              "target": 1077285485,
+              "frame": 4
+            },
+            {
+              "at": 1077285918,
+              "target": 1077285346,
+              "frame": 4
+            }
+          ],
+          "native_mask": "d2,d3,a2,a3",
+          "native_frame": 32,
+          "complete_body": true,
+          "research_C": "gm1s_usb_prepare_class3_extended"
+        }
+      ],
+      "model_address_bindings": {
+        "code:0x7be04033": 2078254251,
+        "address:0x702ff4ac": 1882120152,
+        "code:0x7be05b12": 2078261130,
+        "address:0x702fe750": 1882116732,
+        "code:0x4036d0b6": 1077276737,
+        "code:0x7bc79020": 2076674401,
+        "address:0x4061e48c": 1080051792,
+        "code:0x7bc79096": 2076674519,
+        "address:0x4061e864": 1080052776,
+        "address:0x4061ea64": 1080053288,
+        "address:0x70a841a8": 1889968144,
+        "address:0x702ff4b0": 1882120156,
+        "address:0x70a841a4": 1889968140,
+        "address:0x7bfb187e": 2080053374,
+        "code:0x4036f2e2": 1077285485,
+        "address:0x702fe74e": 1882116730,
+        "address:0x702ff588": 1882120372,
+        "address:0x702ff58a": 1882120374,
+        "address:0x7bfb0338": 2080047928,
+        "address:0x702fe834": 1882116960,
+        "address:0x1a40d": 107533,
+        "address:0xb1485c00": 2974309376,
+        "address:0x1a40e": 107534,
+        "code:0x4036f257": 1077285346
+      },
+      "formatter_hash": {
+        "address": 1080052776,
+        "bytes": 512,
+        "sha256": "dd93390b464d63f8352652402ade3f83e68c6572c4e8e6bf88e0e149bd4a7e6d",
+        "class_offsets": [
+          177,
+          191,
+          207,
+          209
+        ],
+        "routes": [
+          {
+            "opcode": 2,
+            "target": 1077277195
+          },
+          {
+            "opcode": 3,
+            "target": null
+          },
+          {
+            "opcode": 4,
+            "target": null
+          },
+          {
+            "opcode": 5,
+            "target": null
+          },
+          {
+            "opcode": 6,
+            "target": null
+          },
+          {
+            "opcode": 7,
+            "target": null
+          },
+          {
+            "opcode": 8,
+            "target": 1077277195
+          },
+          {
+            "opcode": 9,
+            "target": null
+          },
+          {
+            "opcode": 10,
+            "target": null
+          },
+          {
+            "opcode": 11,
+            "target": null
+          },
+          {
+            "opcode": 12,
+            "target": null
+          },
+          {
+            "opcode": 13,
+            "target": null
+          },
+          {
+            "opcode": 14,
+            "target": null
+          },
+          {
+            "opcode": 15,
+            "target": null
+          },
+          {
+            "opcode": 16,
+            "target": 1077277181
+          },
+          {
+            "opcode": 17,
+            "target": null
+          },
+          {
+            "opcode": 18,
+            "target": null
+          },
+          {
+            "opcode": 19,
+            "target": null
+          },
+          {
+            "opcode": 20,
+            "target": null
+          },
+          {
+            "opcode": 21,
+            "target": null
+          },
+          {
+            "opcode": 22,
+            "target": null
+          },
+          {
+            "opcode": 23,
+            "target": null
+          },
+          {
+            "opcode": 24,
+            "target": null
+          },
+          {
+            "opcode": 25,
+            "target": null
+          },
+          {
+            "opcode": 26,
+            "target": null
+          },
+          {
+            "opcode": 27,
+            "target": null
+          },
+          {
+            "opcode": 28,
+            "target": null
+          },
+          {
+            "opcode": 29,
+            "target": null
+          },
+          {
+            "opcode": 30,
+            "target": null
+          },
+          {
+            "opcode": 31,
+            "target": 1077277195
+          },
+          {
+            "opcode": 32,
+            "target": null
+          },
+          {
+            "opcode": 33,
+            "target": null
+          },
+          {
+            "opcode": 34,
+            "target": null
+          },
+          {
+            "opcode": 35,
+            "target": null
+          },
+          {
+            "opcode": 36,
+            "target": null
+          },
+          {
+            "opcode": 37,
+            "target": null
+          },
+          {
+            "opcode": 38,
+            "target": null
+          },
+          {
+            "opcode": 39,
+            "target": null
+          },
+          {
+            "opcode": 40,
+            "target": null
+          },
+          {
+            "opcode": 41,
+            "target": null
+          },
+          {
+            "opcode": 42,
+            "target": 1077277195
+          },
+          {
+            "opcode": 43,
+            "target": null
+          },
+          {
+            "opcode": 44,
+            "target": 1077277195
+          },
+          {
+            "opcode": 45,
+            "target": 1077277195
+          },
+          {
+            "opcode": 46,
+            "target": null
+          },
+          {
+            "opcode": 47,
+            "target": null
+          },
+          {
+            "opcode": 48,
+            "target": 1077277211
+          },
+          {
+            "opcode": 49,
+            "target": 1077277195
+          },
+          {
+            "opcode": 50,
+            "target": 1077277211
+          },
+          {
+            "opcode": 51,
+            "target": 1077277211
+          },
+          {
+            "opcode": 52,
+            "target": null
+          },
+          {
+            "opcode": 53,
+            "target": null
+          },
+          {
+            "opcode": 54,
+            "target": null
+          },
+          {
+            "opcode": 55,
+            "target": 1077277195
+          },
+          {
+            "opcode": 56,
+            "target": null
+          },
+          {
+            "opcode": 57,
+            "target": 1077277195
+          },
+          {
+            "opcode": 58,
+            "target": null
+          },
+          {
+            "opcode": 59,
+            "target": null
+          },
+          {
+            "opcode": 60,
+            "target": null
+          },
+          {
+            "opcode": 61,
+            "target": 1077277195
+          },
+          {
+            "opcode": 62,
+            "target": null
+          },
+          {
+            "opcode": 63,
+            "target": null
+          },
+          {
+            "opcode": 64,
+            "target": 1077277211
+          },
+          {
+            "opcode": 65,
+            "target": 1077277211
+          },
+          {
+            "opcode": 66,
+            "target": 1077277211
+          },
+          {
+            "opcode": 67,
+            "target": null
+          },
+          {
+            "opcode": 68,
+            "target": 1077277195
+          },
+          {
+            "opcode": 69,
+            "target": 1077277195
+          },
+          {
+            "opcode": 70,
+            "target": null
+          },
+          {
+            "opcode": 71,
+            "target": null
+          },
+          {
+            "opcode": 72,
+            "target": null
+          },
+          {
+            "opcode": 73,
+            "target": null
+          },
+          {
+            "opcode": 74,
+            "target": null
+          },
+          {
+            "opcode": 75,
+            "target": null
+          },
+          {
+            "opcode": 76,
+            "target": 1077277195
+          },
+          {
+            "opcode": 77,
+            "target": 1077277195
+          },
+          {
+            "opcode": 78,
+            "target": null
+          },
+          {
+            "opcode": 79,
+            "target": null
+          },
+          {
+            "opcode": 80,
+            "target": null
+          },
+          {
+            "opcode": 81,
+            "target": null
+          },
+          {
+            "opcode": 82,
+            "target": null
+          },
+          {
+            "opcode": 83,
+            "target": 1077277195
+          },
+          {
+            "opcode": 84,
+            "target": 1077277195
+          },
+          {
+            "opcode": 85,
+            "target": 1077277195
+          },
+          {
+            "opcode": 86,
+            "target": 1077277195
+          },
+          {
+            "opcode": 87,
+            "target": 1077277195
+          },
+          {
+            "opcode": 88,
+            "target": 1077277195
+          },
+          {
+            "opcode": 89,
+            "target": null
+          },
+          {
+            "opcode": 90,
+            "target": null
+          },
+          {
+            "opcode": 91,
+            "target": null
+          },
+          {
+            "opcode": 92,
+            "target": null
+          },
+          {
+            "opcode": 93,
+            "target": 1077277211
+          },
+          {
+            "opcode": 94,
+            "target": null
+          },
+          {
+            "opcode": 95,
+            "target": 1077277211
+          },
+          {
+            "opcode": 96,
+            "target": null
+          },
+          {
+            "opcode": 97,
+            "target": 1077277213
+          },
+          {
+            "opcode": 98,
+            "target": 1077277213
+          },
+          {
+            "opcode": 99,
+            "target": 1077277213
+          },
+          {
+            "opcode": 100,
+            "target": 1077277213
+          },
+          {
+            "opcode": 101,
+            "target": 1077277213
+          },
+          {
+            "opcode": 102,
+            "target": 1077277213
+          },
+          {
+            "opcode": 103,
+            "target": 1077277213
+          },
+          {
+            "opcode": 104,
+            "target": 1077277213
+          },
+          {
+            "opcode": 105,
+            "target": 1077277213
+          },
+          {
+            "opcode": 106,
+            "target": 1077277213
+          },
+          {
+            "opcode": 107,
+            "target": 1077277213
+          },
+          {
+            "opcode": 108,
+            "target": 1077277213
+          },
+          {
+            "opcode": 109,
+            "target": 1077277213
+          },
+          {
+            "opcode": 110,
+            "target": 1077277213
+          },
+          {
+            "opcode": 111,
+            "target": null
+          },
+          {
+            "opcode": 112,
+            "target": null
+          },
+          {
+            "opcode": 113,
+            "target": 1077277195
+          },
+          {
+            "opcode": 114,
+            "target": 1077277195
+          },
+          {
+            "opcode": 115,
+            "target": null
+          },
+          {
+            "opcode": 116,
+            "target": null
+          },
+          {
+            "opcode": 117,
+            "target": null
+          },
+          {
+            "opcode": 118,
+            "target": null
+          },
+          {
+            "opcode": 119,
+            "target": 1077277195
+          },
+          {
+            "opcode": 120,
+            "target": 1077277195
+          },
+          {
+            "opcode": 121,
+            "target": null
+          },
+          {
+            "opcode": 122,
+            "target": null
+          },
+          {
+            "opcode": 123,
+            "target": 1077277195
+          },
+          {
+            "opcode": 124,
+            "target": null
+          },
+          {
+            "opcode": 125,
+            "target": null
+          },
+          {
+            "opcode": 126,
+            "target": null
+          },
+          {
+            "opcode": 127,
+            "target": null
+          },
+          {
+            "opcode": 128,
+            "target": null
+          },
+          {
+            "opcode": 129,
+            "target": null
+          },
+          {
+            "opcode": 130,
+            "target": null
+          },
+          {
+            "opcode": 131,
+            "target": 1077277195
+          },
+          {
+            "opcode": 132,
+            "target": null
+          },
+          {
+            "opcode": 133,
+            "target": null
+          },
+          {
+            "opcode": 134,
+            "target": null
+          },
+          {
+            "opcode": 135,
+            "target": null
+          },
+          {
+            "opcode": 136,
+            "target": null
+          },
+          {
+            "opcode": 137,
+            "target": null
+          },
+          {
+            "opcode": 138,
+            "target": null
+          },
+          {
+            "opcode": 139,
+            "target": null
+          },
+          {
+            "opcode": 140,
+            "target": null
+          },
+          {
+            "opcode": 141,
+            "target": null
+          },
+          {
+            "opcode": 142,
+            "target": null
+          },
+          {
+            "opcode": 143,
+            "target": null
+          },
+          {
+            "opcode": 144,
+            "target": null
+          },
+          {
+            "opcode": 145,
+            "target": null
+          },
+          {
+            "opcode": 146,
+            "target": null
+          },
+          {
+            "opcode": 147,
+            "target": null
+          },
+          {
+            "opcode": 148,
+            "target": null
+          },
+          {
+            "opcode": 149,
+            "target": 1077277195
+          },
+          {
+            "opcode": 150,
+            "target": null
+          },
+          {
+            "opcode": 151,
+            "target": null
+          },
+          {
+            "opcode": 152,
+            "target": null
+          },
+          {
+            "opcode": 153,
+            "target": null
+          },
+          {
+            "opcode": 154,
+            "target": null
+          },
+          {
+            "opcode": 155,
+            "target": null
+          },
+          {
+            "opcode": 156,
+            "target": null
+          },
+          {
+            "opcode": 157,
+            "target": null
+          },
+          {
+            "opcode": 158,
+            "target": null
+          },
+          {
+            "opcode": 159,
+            "target": null
+          },
+          {
+            "opcode": 160,
+            "target": 1077277195
+          },
+          {
+            "opcode": 161,
+            "target": 1077277195
+          }
+        ]
+      },
+      "opcode83": {
+        "accepted_by_formatter": true,
+        "main_consumer_table": 1078455832,
+        "table_sha256": "b59790564dd12d1f27aa7bf9e6408640107a712cd7f2b35e2c2c5d288e11568d",
+        "main_hash_target": null,
+        "response84_retention_cannot_be_assumed_from_opcode_number": true
+      }
+    }
+  ],
+  "complete_original_model_function_bodies": 15,
+  "reviewed_original_C_functions": 5,
+  "emitted_model_C_functions": 15,
+  "original_instructions": 1296,
+  "research_C": {
+    "source": "research/decompiled/gm_native_usb_message.c",
+    "sha256": "f31cc58d354c2b427b47c3b2d299808765c9e68bb54f7f0219a5315bac730272",
+    "model_views": [
+      {
+        "model": "GM5",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-message-preparation-C-20261203-1/gm5_native_usb_message.c",
+        "sha256": "f31cc58d354c2b427b47c3b2d299808765c9e68bb54f7f0219a5315bac730272",
+        "functions": 5,
+        "compile_command": [
+          "clang",
+          "-target",
+          "armv7-none-eabi",
+          "-std=c11",
+          "-ffreestanding",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-c",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-message-preparation-C-20261203-1/gm5_native_usb_message.c",
+          "-o",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-message-preparation-C-20261203-1/gm5-research.o"
+        ],
+        "syntax_compilation_only": true,
+        "object_executed": false
+      },
+      {
+        "model": "GM1",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-message-preparation-C-20261203-1/gm1_native_usb_message.c",
+        "sha256": "26640e71f95d6816171cdc49edbcbbf8e5406d83047658276d161fdec8f072f4",
+        "functions": 5,
+        "compile_command": [
+          "clang",
+          "-target",
+          "armv7-none-eabi",
+          "-std=c11",
+          "-ffreestanding",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-c",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-message-preparation-C-20261203-1/gm1_native_usb_message.c",
+          "-o",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-message-preparation-C-20261203-1/gm1-research.o"
+        ],
+        "syntax_compilation_only": true,
+        "object_executed": false
+      },
+      {
+        "model": "GM1S",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-message-preparation-C-20261203-1/gm1s_native_usb_message.c",
+        "sha256": "dabcdea27a990d09b2903eb9933856b64241d40cdbe4992ffc1a2b4a26e43cf5",
+        "functions": 5,
+        "compile_command": [
+          "clang",
+          "-target",
+          "armv7-none-eabi",
+          "-std=c11",
+          "-ffreestanding",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-c",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-message-preparation-C-20261203-1/gm1s_native_usb_message.c",
+          "-o",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-message-preparation-C-20261203-1/gm1s-research.o"
+        ],
+        "syntax_compilation_only": true,
+        "object_executed": false
+      }
+    ]
+  },
+  "local_result_allocation_published_only_after_success": true,
+  "generic_and_28_2b_retry_on_any_initial_error": true,
+  "retry_releases_previous_global_only_for_minus50": true,
+  "allocation_size_is_pool_configuration_not_argument_248": true,
+  "initialized_payload_bytes": 248,
+  "invalid_constructors_leave_freed_global_pointer": true,
+  "dedicated_B4_and_extended_C0_C2_use_one_direct_global_allocation": true,
+  "dedicated_28_2b_do_not_set_pending_or_work": true,
+  "B4_and_extended_prepare_phase17_not_upload_phase6": true,
+  "full_5b_preparation_and_retained_object_lifetime_closed": false,
+  "tests_run": false,
+  "native_or_C_execution": false,
+  "camera_contacted": false,
+  "card_written": false,
+  "unchanged_firmware": true,
+  "new_USB_command_count": 0,
+  "source_sha256": "612d039c1520dcd665d600d2814094f83511901dafc0de6b95c88bc1618448f2",
+  "decoder_sha256": "5c32f2795ae86e4c56c45a0e540a8fab9208464f37d0c43669a3eb260abbfbde",
+  "normalizer_source_sha256": "e683b3b9b0450de45c655d62f47e6a3abe780125f801506659c1f1719a228c30"
+}

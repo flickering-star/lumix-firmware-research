@@ -1,0 +1,4006 @@
+{
+  "schema": 1,
+  "passed": true,
+  "model": "GX9",
+  "native_cases": 944,
+  "native_instructions_checked": 43394,
+  "distinct_instruction_extents": 656,
+  "constructor_pairs": 89,
+  "phases": {
+    "acceptor": 534,
+    "worker": 178,
+    "completion": 176,
+    "extended_generic": 56
+  },
+  "pairs": [
+    {
+      "kind": 1,
+      "action": 1,
+      "request_payload_bytes": 12,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "action": 2,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": false,
+          "external_boundary": 67123890,
+          "final_phase": 16,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            104139892,
+            104139898
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": false,
+          "external_boundary": 67123890,
+          "final_phase": 16,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            104139892,
+            104139898
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "action": 3,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "action": 4,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 2,
+      "action": 1,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            66082752,
+            99410596,
+            104137884
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            66082752,
+            99410596,
+            104137884
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 2,
+      "action": 2,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596,
+            104137884
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596,
+            104137884
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 2,
+      "action": 3,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596,
+            104136812,
+            104137884
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596,
+            104136812,
+            104137884
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 2,
+      "action": 4,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            66082754,
+            99410596,
+            104137884
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            66082754,
+            99410596,
+            104137884
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 2,
+      "action": 5,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            66082756,
+            99410596,
+            104137884
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            66082756,
+            99410596,
+            104137884
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 2,
+      "action": 6,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            66082758,
+            99410596,
+            104137884
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            66082758,
+            99410596,
+            104137884
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 2,
+      "action": 7,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            66082760,
+            99410596,
+            104137884
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            66082760,
+            99410596,
+            104137884
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 2,
+      "action": 8,
+      "request_payload_bytes": 4,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 4,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 5,
+          "declared_reply_count": 6,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99409732,
+            99410596,
+            104135824,
+            104139900,
+            104139902
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 4,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 5,
+          "declared_reply_count": 6,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99409732,
+            99410596,
+            104135824,
+            104139900,
+            104139902
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 2,
+      "action": 9,
+      "request_payload_bytes": 4,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            66082764,
+            66082766,
+            99410596,
+            104137884
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            66082764,
+            66082766,
+            99410596,
+            104137884
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 3,
+      "action": 1,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 3,
+      "action": 2,
+      "request_payload_bytes": 26,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 4,
+      "action": 1,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 4,
+      "action": 2,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 5,
+      "action": 1,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 5,
+      "action": 2,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 5,
+      "action": 5,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 6,
+      "action": 1,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 6,
+      "action": 2,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 6,
+      "action": 3,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 6,
+      "action": 4,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 6,
+      "action": 5,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 6,
+      "action": 6,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 6,
+      "action": 7,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 6,
+      "action": 8,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 6,
+      "action": 9,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 7,
+      "action": 1,
+      "request_payload_bytes": 0,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 14,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 15,
+          "declared_reply_count": 6,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 14,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 15,
+          "declared_reply_count": 6,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 7,
+      "action": 2,
+      "request_payload_bytes": 0,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 12,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 12,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 7,
+      "action": 3,
+      "request_payload_bytes": 0,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 12,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 12,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 7,
+      "action": 4,
+      "request_payload_bytes": 0,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 7,
+      "action": 6,
+      "request_payload_bytes": 0,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 12,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 12,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 7,
+      "action": 11,
+      "request_payload_bytes": 0,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 12,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 13,
+          "declared_reply_count": 6,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 12,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 13,
+          "declared_reply_count": 6,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 7,
+      "action": 5,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 12,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 12,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 7,
+      "action": 7,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 7,
+      "action": 8,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 7,
+      "action": 9,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 7,
+      "action": 10,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 1,
+      "request_payload_bytes": 3,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 38,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 38,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 11,
+      "request_payload_bytes": 3,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 2,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 3,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 4,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 5,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 7,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 8,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 9,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 12,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 10,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 10,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 13,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 6,
+      "request_payload_bytes": 5,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 10,
+      "request_payload_bytes": 7,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 8,
+      "action": 14,
+      "request_payload_bytes": 9,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 1,
+      "request_payload_bytes": 0,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596,
+            100251926
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596,
+            100251926
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 6,
+      "request_payload_bytes": 0,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 2,
+      "request_payload_bytes": 3,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 3,
+      "request_payload_bytes": 3,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 4,
+      "request_payload_bytes": 3,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 5,
+      "request_payload_bytes": 3,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 7,
+      "request_payload_bytes": 3,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 8,
+      "request_payload_bytes": 3,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 9,
+      "request_payload_bytes": 3,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 12,
+      "request_payload_bytes": 3,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 13,
+      "request_payload_bytes": 3,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 14,
+      "request_payload_bytes": 3,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 10,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 11,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 26,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 28,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 15,
+      "request_payload_bytes": 15,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 16,
+      "request_payload_bytes": 8,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 17,
+      "request_payload_bytes": 4,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 18,
+      "request_payload_bytes": 2,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 19,
+      "request_payload_bytes": 5,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 21,
+      "request_payload_bytes": 5,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 22,
+      "request_payload_bytes": 5,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 23,
+      "request_payload_bytes": 5,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 32,
+      "request_payload_bytes": 5,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 20,
+      "request_payload_bytes": 6,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 24,
+      "request_payload_bytes": 7,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 25,
+      "request_payload_bytes": 12,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "action": 27,
+      "request_payload_bytes": 17,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 38,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 38,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 10,
+      "action": 1,
+      "request_payload_bytes": 0,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596,
+            100251926
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596,
+            100251926
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 10,
+      "action": 2,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 10,
+      "action": 3,
+      "request_payload_bytes": 1,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 10,
+      "action": 4,
+      "request_payload_bytes": 3,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 15,
+      "action": 1,
+      "request_payload_bytes": 5,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 15,
+      "action": 2,
+      "request_payload_bytes": 5,
+      "patterns": [
+        {
+          "pattern": 0,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        },
+        {
+          "pattern": 1,
+          "initial_phase": 16,
+          "worker_returned": true,
+          "external_boundary": null,
+          "final_phase": 17,
+          "declared_reply_count": 2,
+          "reply_marker": 177,
+          "reply_assigned_offsets": [
+            10,
+            11,
+            123,
+            124
+          ],
+          "effect_addresses": [
+            99410596
+          ]
+        }
+      ]
+    }
+  ],
+  "ordinary_and_IRQ_queue_API_entries_checked": true,
+  "actual_message_handoffs_checked": true,
+  "acceptor_gate_diagnostic_priority_and_pointer_publication_checked": true,
+  "reply_ring_fields_and_pre_post_pending_state_checked": true,
+  "original_instruction_extents_checked": true,
+  "native_CPU_rerun": false,
+  "native_summary_sha256": "3f09a1c86cdf7ae6a30895b6ca0bd466e0f8654ddc2ff586ea76b77f4c09c09e",
+  "journal_sha256": "49dda1d3a93233fe712da5cd6d35fd8c621774e783a8b8aecc46048d38e797c5",
+  "source_map_sha256": "341dd8243e6625dbf2c2deda65df11cd75cdba9541d6b0189951cc35c189ed4e",
+  "source_sha256": "53b8e7c927954f499639e1cc2503a6a7364f670c93d91054c4d0ea9b68b15738",
+  "native_core_sha256": "fe152614716165d73858b3616ba263e1bc0da47b1b5f050552f0d4156d1d92bd",
+  "original_image_hashes": {
+    "0x3e80000": "1ea24a84e5bbc1fa24beef59628a8c0fc13d8de042efbe187730031dc4f263d5",
+    "0x47f0000": "76e071e60e1c2cec98dd8bdda49fa0a02120e218e38ece36f97da3965b3b64ca",
+    "0x53b0000": "ea085c958d0ff4b3bf0bf091f0a885357a65045348513d507acb75c70347f08e"
+  },
+  "camera_contacted": false,
+  "external_API_return_supplied": false,
+  "physical_queue_delivery_or_actions_proven": false,
+  "scope": "Audit saved GX9 queued-worker instructions, gates, messages and reply ring.\n\nNo CPU rerun. Checks original instruction extents, complete selector inventory,\nactual message handoffs and original pre-post queue operands. Queue delivery,\nexternal actions, physical transfer and whole-camera execution remain open.\n"
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "passed": true,
+  "model": "GX9",
+  "native_cases": 2324,
+  "native_instructions_checked": 921062,
+  "datasets": {
+    "registration_refused": {
+      "summary_sha256": "fded2cab7b73fde351d24e07ecd23bda4d659a1ad1d5ecfd168b226c93adbad5",
+      "journal_sha256": "a0facef156984cdb2e93cb508d8530a2e670d2eff8d03cfec26ab5a590a71928",
+      "native_cases": 549,
+      "native_instructions_checked": 233325
+    },
+    "registration_enabled": {
+      "summary_sha256": "b8fa9554bac3a998c6002c1991a1d71cda5408d265610cbf3f0b59076198ab75",
+      "journal_sha256": "08e276533febef70c660d75747c1a52d903d9222ede859ee2e16d71f34e39273",
+      "native_cases": 549,
+      "native_instructions_checked": 233325
+    },
+    "dispatch_enabled": {
+      "summary_sha256": "a608f1a4466686a9f116b06e6d9a1e51f89774ea6d55a2d829cd4f5e3934502b",
+      "journal_sha256": "0107f58189620efca7784227a70638b3bd5c14c55c21832e4473bc7bd3a39b08",
+      "native_cases": 549,
+      "native_instructions_checked": 282735
+    },
+    "B4": {
+      "summary_sha256": "c9bd532d1dc3af261e455f6455e2a63f055375a0484a537b734f5718e286a55a",
+      "journal_sha256": "12da193a24c1ca9dcb59d4a2997c75d9ba037e28b7f218de6e27ad15e91ef09d",
+      "native_cases": 30,
+      "native_instructions_checked": 4392
+    },
+    "policy_C": {
+      "summary_sha256": "116404fe1a00f6de10a564a700946ff9dc9d8013b6d038d15810b42e59fbf5c8",
+      "journal_sha256": "f4e953a15e6c1cc6532e7d968674d213c9e41facba73530841000eff7706d9a3",
+      "native_cases": 627,
+      "native_instructions_checked": 159945
+    },
+    "refusal_continuation": {
+      "summary_sha256": "9118b60e5a5edce0badb1d219cc8be8f56fe6e233f5a0ac62c5d2abdd5771bcb",
+      "journal_sha256": "163f1a00b03dfa64e4b9e72c415c8d2d55e4112871c2d9f08070e81880a320c7",
+      "native_cases": 8,
+      "native_instructions_checked": 500
+    },
+    "submission_latch": {
+      "summary_sha256": "c4d415a2472f19522ca551c8a4bf5abb13e0d085234a3d4d1deba3e0ba59aff7",
+      "journal_sha256": "0d4b33571a1762039144900e4cbeebbb2eb9f1a27261be52f4fa96558fa71241",
+      "native_cases": 12,
+      "native_instructions_checked": 6840
+    }
+  },
+  "original_image_hashes": {
+    "0x3e80000": "1ea24a84e5bbc1fa24beef59628a8c0fc13d8de042efbe187730031dc4f263d5",
+    "0x47f0000": "76e071e60e1c2cec98dd8bdda49fa0a02120e218e38ece36f97da3965b3b64ca",
+    "0x53b0000": "ea085c958d0ff4b3bf0bf091f0a885357a65045348513d507acb75c70347f08e"
+  },
+  "original_instruction_extents": 772,
+  "default_refusal_distinguished_from_enabled_registration": true,
+  "active_batch_fields": [
+    "operation",
+    "state",
+    "success_callback",
+    "error_callback",
+    "original_policy_word"
+  ],
+  "B4_postallocation_message_and_event_checked": true,
+  "policy_original_IDs": 55,
+  "policy_control_variants": 11,
+  "C_native_comparisons": 1254,
+  "C_compared_bytes": 20545536,
+  "refusal_can_be_reformatted_with_C3_marker": true,
+  "C3_marker_is_not_proof_of_hardware_success": true,
+  "submission_transfer_forms": 6,
+  "submission_control_latch_variants": 2,
+  "submission_MMIO_configuration_is_explicit_unmeasured_input": true,
+  "submission_descriptor_and_continuations_checked": true,
+  "submission_next_API": 68885484,
+  "submission_first_IRQ_number": 273,
+  "original_instruction_extents_checked": true,
+  "native_core_sha256": "fe152614716165d73858b3616ba263e1bc0da47b1b5f050552f0d4156d1d92bd",
+  "source_sha256": "cc83203bf3683e744bd36087a261d56b12f709a229f893a8d81f02b7bec3d8c7",
+  "native_CPU_rerun": false,
+  "API_or_hardware_return_supplied": false,
+  "camera_contacted": false,
+  "physical_completion_proven": false,
+  "scope": "Check saved GX9 registration, dispatch, B4, policy/C and refusal continuations.\n\nThis checks original instruction extents, linked inputs and selected actual data\neffects. It does not rerun the CPU or claim peripheral/queue/USB completion.\n"
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "date": "2026-11-24",
+  "scope": "Revised experimental GM1/GM5 65:24 display/labels/languages test handoff",
+  "models": [
+    {
+      "model": "DMC-GM1",
+      "ready_for_experimental_camera_test": true,
+      "seal_sha256": "2618022828b9a3b4bc9bfecd942c33c2c228edb45dea04b42a4b0fa73dc0b65b",
+      "packages": [
+        {
+          "role": "candidate",
+          "bytes": 23987712,
+          "sha256": "0edf06ae75b5e006c1c0289c904ea1655ee0f7f9264c4d7560b89cf8ab80bc8f"
+        },
+        {
+          "role": "rollback",
+          "bytes": 23987712,
+          "sha256": "c7b195e542d493d33a60ebd71837a87f083c44205056ff73a79560a04c322c4a"
+        }
+      ],
+      "labels": {
+        "native_badge_cases": 60,
+        "native_resource_cases": 6,
+        "original_badge_outputs_preserved": true,
+        "revised_native_display_handoff_checked": true,
+        "complete_language_count": 26,
+        "native_recording_limits_preserved": true,
+        "language_overlay_reconstructed_on_exact_cpu_tested_label_component": true,
+        "physical_label_or_lcd_rendering_verified": false
+      },
+      "native_checks": {
+        "native_instructions": 2360573811,
+        "exact_native_prefix_install_and_saved_cell_restore_verified": true
+      },
+      "saved_lut_banks_preserved_by_both_packages": true,
+      "physical_lcd_framing_af_faces_mf_capture_dma_cold_boot_or_recovery_proven": false
+    },
+    {
+      "model": "DMC-GM5",
+      "ready_for_experimental_camera_test": true,
+      "seal_sha256": "665204e749912f2db9021e23c3d70f131a3d703353e07d99b676d07fa3f3e480",
+      "packages": [
+        {
+          "role": "candidate",
+          "bytes": 24118784,
+          "sha256": "87000a6530f3f4b0f8d773080344a897d63b95c15193996d5715bf00ff5e997c"
+        },
+        {
+          "role": "rollback",
+          "bytes": 24118784,
+          "sha256": "fa17315ef8527dfad4bd72444caac786fe0a2e96d85e4802e26c68995989597d"
+        }
+      ],
+      "labels": {
+        "native_badge_cases": 60,
+        "native_resource_cases": 4,
+        "original_badge_outputs_preserved": true,
+        "revised_native_display_handoff_checked": true,
+        "complete_language_count": 26,
+        "native_recording_limits_preserved": true,
+        "language_overlay_reconstructed_on_exact_cpu_tested_label_component": true,
+        "physical_label_or_lcd_rendering_verified": false
+      },
+      "native_checks": {
+        "native_installer_controls": 12,
+        "warm_task8_stages": 101,
+        "warm_task8_instructions": 10142052,
+        "native_stack_restores": 48,
+        "all_ten_tables_and_native_pool_ownership_verified": true,
+        "no_sd_access_or_nor_write_during_restore": true
+      },
+      "saved_lut_banks_preserved_by_both_packages": true,
+      "physical_lcd_framing_af_faces_mf_capture_dma_cold_boot_or_recovery_proven": false
+    }
+  ],
+  "complete_goal_achieved": false,
+  "physical_camera_verification_pending": true,
+  "camera_contacted": false,
+  "sd_card_written": false,
+  "desktop_updater_changed": false,
+  "publication_performed": false,
+  "firmware_memory_settings_or_keys_included": false
+}

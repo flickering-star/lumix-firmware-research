@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "model": "DMC-GM5",
+  "status": "validated-experimental-camera-test",
+  "candidate_build": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-live-source-build-1/build.json",
+  "main_sha256": "f63840ec12048942c6f050ef42a483e7833b72e7df83cbf5d140a1a9577fac64",
+  "secondary_sha256": "afaedfca1577769e40187fa599077dbabcc4ed398d42d8d2828ef95458b927a4",
+  "native_playback_calls": 52,
+  "native_grid_adapter_calls": 32,
+  "native_original_renderer_and_display_object_prefixes": 16,
+  "native_original_aspect_renderer_descriptor_and_register_parity": true,
+  "picture_size_grid_width": 350,
+  "measured_native_viewport_width": 352,
+  "live_view_physical_repair_verified": false,
+  "full_renderer_or_horizontal_zoom_submission_complete": false,
+  "complete_native_grid_drawing_verified": false,
+  "camera_contacted": false,
+  "sd_card_written": false,
+  "requested_additional_lut_cells": 13,
+  "requested_total_lut_cells": 23,
+  "total_quick_menu_choices": 30,
+  "usb_mapping_resumed": false,
+  "references": {
+    "playback": {
+      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-playback-fit-native-2/summary.json",
+      "sha256": "1eeb66055a822a066c53a1d45c1aaf5a6a0bb118e0849710db1a0ad29e6a08df"
+    },
+    "width": {
+      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-display-width-native-1/summary.json",
+      "sha256": "52341a617d46a235417803481a0cc765a5cbc402f9527554aef463769dfff696"
+    },
+    "renderer": {
+      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-live-source-native-1/summary.json",
+      "sha256": "71afa34ac2bddd7d5ca905c92dfe06f104fb4b9c8554efe951a1b944281786d9"
+    },
+    "package": {
+      "path": "/Users/USERNAME/Documents/firmware/test-builds/65-24-2026-11-26-gm5-renderer-fit/GM5/READY-FOR-CAMERA-TEST.json",
+      "sha256": "7fe6c2b62a24e384876425c1477adf89637244d00d1eb4a77aa405eb786d6bff"
+    }
+  },
+  "ready_for_camera_test": true,
+  "test_bundle": "/Users/USERNAME/Documents/firmware/test-builds/65-24-2026-11-26-gm5-renderer-fit/GM5",
+  "native_package_controls": 12,
+  "packages": [
+    {
+      "role": "candidate",
+      "path": "/Users/USERNAME/Documents/firmware/test-builds/65-24-2026-11-26-gm5-renderer-fit/GM5/candidate/GM5__V11.bin",
+      "bytes": 24118784,
+      "sha256": "6281f0cb969a50905830f728c04386949b3a605cae47df922824bbd8076d8a04"
+    },
+    {
+      "role": "rollback",
+      "path": "/Users/USERNAME/Documents/firmware/test-builds/65-24-2026-11-26-gm5-renderer-fit/GM5/rollback/GM5__V11.bin",
+      "bytes": 24118784,
+      "sha256": "fa17315ef8527dfad4bd72444caac786fe0a2e96d85e4802e26c68995989597d"
+    }
+  ]
+}

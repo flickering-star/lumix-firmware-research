@@ -1,0 +1,499 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T16:58:25.014340+00:00",
+  "scope": "Audit GX9 reset index-cache footprints, metadata and original-store provenance.\n\nThe address-sequence oracle comes from explicit original reset-loop bounds,\nand the metadata oracle uses documented index-bit geometry and set coverage.\nThis audits declared index-only models, not a physical cache or ordinary\nfetch/fill/writeback/TLB/coherence behavior. Counterexamples remain results.\n",
+  "passed": true,
+  "model_cases": 16,
+  "audited_index_operations": 4032,
+  "ARM_instructions": 6686,
+  "interpreted_peer_instructions": 6690,
+  "reconstructed_shared_output_bytes": 2097152,
+  "checked_original_cache_instructions": [
+    {
+      "pc": "0x13e20878",
+      "opcode": "iiu",
+      "offset": 0
+    },
+    {
+      "pc": "0x13e2087b",
+      "opcode": "iiu",
+      "offset": 64
+    },
+    {
+      "pc": "0x13e2087e",
+      "opcode": "iiu",
+      "offset": 128
+    },
+    {
+      "pc": "0x13e20881",
+      "opcode": "iiu",
+      "offset": 192
+    },
+    {
+      "pc": "0x13e20892",
+      "opcode": "iii",
+      "offset": 0
+    },
+    {
+      "pc": "0x13e20895",
+      "opcode": "iii",
+      "offset": 64
+    },
+    {
+      "pc": "0x13e20898",
+      "opcode": "iii",
+      "offset": 128
+    },
+    {
+      "pc": "0x13e2089b",
+      "opcode": "iii",
+      "offset": 192
+    },
+    {
+      "pc": "0x13e208ac",
+      "opcode": "diu",
+      "offset": 0
+    },
+    {
+      "pc": "0x13e208af",
+      "opcode": "diu",
+      "offset": 64
+    },
+    {
+      "pc": "0x13e208b2",
+      "opcode": "diu",
+      "offset": 128
+    },
+    {
+      "pc": "0x13e208b5",
+      "opcode": "diu",
+      "offset": 192
+    },
+    {
+      "pc": "0x13e208c3",
+      "opcode": "dii",
+      "offset": 0
+    },
+    {
+      "pc": "0x13e208c6",
+      "opcode": "dii",
+      "offset": 64
+    },
+    {
+      "pc": "0x13e208c9",
+      "opcode": "dii",
+      "offset": 128
+    },
+    {
+      "pc": "0x13e208cc",
+      "opcode": "dii",
+      "offset": 192
+    }
+  ],
+  "profile_results": [
+    {
+      "case": "declared-2K-4K-64B",
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        }
+      }
+    },
+    {
+      "case": "declared-2K-4K-64B",
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        }
+      }
+    },
+    {
+      "case": "declared-2K-4K-64B",
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        }
+      }
+    },
+    {
+      "case": "declared-2K-4K-64B",
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        }
+      }
+    },
+    {
+      "case": "declared-2K-4K-64B",
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        }
+      }
+    },
+    {
+      "case": "declared-2K-4K-64B",
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        }
+      }
+    },
+    {
+      "case": "declared-2K-4K-64B",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        }
+      }
+    },
+    {
+      "case": "declared-2K-4K-64B",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        }
+      }
+    },
+    {
+      "case": "invalid-initial-metadata",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        }
+      }
+    },
+    {
+      "case": "direct-mapped-index-hypothesis",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        }
+      }
+    },
+    {
+      "case": "four-way-index-hypothesis",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        }
+      }
+    },
+    {
+      "case": "I-unlock-also-invalidates",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 0,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        }
+      }
+    },
+    {
+      "case": "larger-capacity-unresolved",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 32,
+          "locked_lines": 0,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 64,
+          "locked_lines": 0,
+          "dirty_lines": 64
+        }
+      }
+    },
+    {
+      "case": "32B-line-unresolved",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "cache_operations": 288,
+      "boundary": {
+        "kind": "unsupported_instruction",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 32,
+          "locked_lines": 32,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 64,
+          "locked_lines": 64,
+          "dirty_lines": 64
+        }
+      }
+    },
+    {
+      "case": "absent-index-lock-option",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "cache_operations": 0,
+      "boundary": {
+        "kind": "cache_illegal_instruction",
+        "pc": 333580408,
+        "opcode": "iiu",
+        "reason": "declared_index_lock_option_absent"
+      },
+      "remaining_metadata": {
+        "I": {
+          "valid_lines": 32,
+          "locked_lines": 32,
+          "dirty_lines": 0
+        },
+        "D": {
+          "valid_lines": 64,
+          "locked_lines": 64,
+          "dirty_lines": 64
+        }
+      }
+    },
+    {
+      "case": "unspecified-cache-geometry",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "cache_operations": 0,
+      "boundary": {
+        "kind": "cache_geometry_unknown",
+        "pc": 333580408,
+        "opcode": "iiu"
+      },
+      "remaining_metadata": null
+    }
+  ],
+  "independent_profile_counterexamples_retained": true,
+  "source_pins": [
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gx9_is_cache_index_probe.py",
+      "sha256": "81bcda061534d8652ed6171bed2ad4a7f87faeb9b558ec03a333e8bf1dfa1a27"
+    },
+    {
+      "path": "tools/gx9_xtensa_cache_index.py",
+      "sha256": "70bd7b75db57a6e03fccfa0389ecdfddb3c857f4a4e9b4cc78a01a1aeb9afdd9"
+    },
+    {
+      "path": "tools/gx9_is_paired_startup_probe.py",
+      "sha256": "85e806cfe3851e8bf05eaa3376f333dbc422904eb4fb8b7dc4d6c97d8ff6d927"
+    },
+    {
+      "path": "tools/gx9_xtensa_execution.py",
+      "sha256": "b4e8e160187ff73fe6f44c1c5e11877d505c3b156968de7d08e21c49b181fe1d"
+    },
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gx9_is_cache_index_audit.py",
+      "sha256": "2033ddcdc420abca410312cf1d0108d0f833ba934f99d57fd1e30b4e90f67ca4"
+    }
+  ],
+  "cache_model_summary_sha256": "a3e69f49bee20d1d7986f2f5c5b9cafd3ee57e47b4413a298f9ccb621430d765",
+  "original_paired_runner_unchanged": true,
+  "strict_default_IIU_boundary_preserved": true,
+  "physical_cache_geometry_or_index_mapping_verified": false,
+  "ordinary_cache_access_writeback_TLB_or_coherence_verified": false,
+  "full_startup_or_Dual_IS_2_verified": false,
+  "camera_contacted": false
+}

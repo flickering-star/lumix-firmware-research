@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-06T21:03:57.518506+00:00",
+  "scope": "GX9 service interface discovery and bounded read-only probe preparation",
+  "gm5_work_paused_by_owner": true,
+  "gx9_detected": false,
+  "gx9_service_protocol_verified": false,
+  "gx9_signature_flag_located": false,
+  "gx9_usb_request_count": 0,
+  "gx9_ram_settings_or_firmware_writes": 0,
+  "gx9_firmware_installation_performed": false,
+  "offline_framing_checks_passed": true,
+  "registry_observations": [
+    {
+      "directory": "captures/gx9-usb-inspect-CvFEIClZ",
+      "summary": {
+        "schema": 1,
+        "model_profile": "DC-GX9/DC-GX7MK3",
+        "mode": "inspect",
+        "exit_status": 0,
+        "interface_opened": false,
+        "control_requests_attempted": 0,
+        "bulk_read_requests_sent": 0,
+        "bulk_read_transfers": 0,
+        "validated_word_responses": 0,
+        "ram_settings_or_flash_write_commands": 0,
+        "reset_seize_detach_or_configuration_changes": false
+      },
+      "enumeration": {
+        "event": "enumeration",
+        "panasonic_interfaces": 0,
+        "gx9_exact_service_profiles": 0
+      },
+      "artifacts": [
+        {
+          "path": "captures/gx9-usb-inspect-CvFEIClZ/probe-source.c",
+          "bytes": 14093,
+          "sha256": "9243231e53bd7027fb06cd3ccdec348c7ca22e3b40396157081b1d2cb2383ad2"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-CvFEIClZ/driver-source.sh",
+          "bytes": 1315,
+          "sha256": "83c06bca807fc0b61984387c416ee3df5966b250d1221d753ac7096d54bf36d9"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-CvFEIClZ/gx9-usb-probe",
+          "bytes": 36368,
+          "sha256": "5fc35d8ebe584cc5db1669dbebdb6e4dc31cc7d050f37882df63f67d760d02e3"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-CvFEIClZ/result/events.jsonl",
+          "bytes": 291,
+          "sha256": "f0181f632e0c79e46b88e2c454d4bf8fa7390b57daad6648851eb3ce4160adb7"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-CvFEIClZ/result/summary.json",
+          "bytes": 345,
+          "sha256": "87a83dfa5f979e653b7e306533d749848e3bec605d448f867cfd2d380f4d575a"
+        }
+      ]
+    },
+    {
+      "directory": "captures/gx9-usb-inspect-7y2Il5yj",
+      "summary": {
+        "schema": 1,
+        "model_profile": "DC-GX9/DC-GX7MK3",
+        "mode": "inspect",
+        "exit_status": 0,
+        "interface_opened": false,
+        "control_requests_attempted": 0,
+        "bulk_read_requests_sent": 0,
+        "bulk_read_transfers": 0,
+        "validated_word_responses": 0,
+        "ram_settings_or_flash_write_commands": 0,
+        "reset_seize_detach_or_configuration_changes": false
+      },
+      "enumeration": {
+        "event": "enumeration",
+        "panasonic_interfaces": 0,
+        "gx9_exact_service_profiles": 0
+      },
+      "artifacts": [
+        {
+          "path": "captures/gx9-usb-inspect-7y2Il5yj/probe-source.c",
+          "bytes": 14093,
+          "sha256": "9243231e53bd7027fb06cd3ccdec348c7ca22e3b40396157081b1d2cb2383ad2"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-7y2Il5yj/driver-source.sh",
+          "bytes": 1315,
+          "sha256": "83c06bca807fc0b61984387c416ee3df5966b250d1221d753ac7096d54bf36d9"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-7y2Il5yj/gx9-usb-probe",
+          "bytes": 36368,
+          "sha256": "5fc35d8ebe584cc5db1669dbebdb6e4dc31cc7d050f37882df63f67d760d02e3"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-7y2Il5yj/result/events.jsonl",
+          "bytes": 291,
+          "sha256": "b68926cb06933a3d6dd5e85d664c7bfc923dc035596074b9c4c5316dbfa047dd"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-7y2Il5yj/result/summary.json",
+          "bytes": 345,
+          "sha256": "87a83dfa5f979e653b7e306533d749848e3bec605d448f867cfd2d380f4d575a"
+        }
+      ]
+    },
+    {
+      "directory": "captures/gx9-usb-inspect-abu2cvbh",
+      "summary": {
+        "schema": 1,
+        "model_profile": "DC-GX9/DC-GX7MK3",
+        "mode": "inspect",
+        "exit_status": 0,
+        "interface_opened": false,
+        "control_requests_attempted": 0,
+        "bulk_read_requests_sent": 0,
+        "bulk_read_transfers": 0,
+        "validated_word_responses": 0,
+        "ram_settings_or_flash_write_commands": 0,
+        "reset_seize_detach_or_configuration_changes": false
+      },
+      "enumeration": {
+        "event": "enumeration",
+        "panasonic_interfaces": 0,
+        "gx9_exact_service_profiles": 0
+      },
+      "artifacts": [
+        {
+          "path": "captures/gx9-usb-inspect-abu2cvbh/probe-source.c",
+          "bytes": 14093,
+          "sha256": "9243231e53bd7027fb06cd3ccdec348c7ca22e3b40396157081b1d2cb2383ad2"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-abu2cvbh/driver-source.sh",
+          "bytes": 1315,
+          "sha256": "83c06bca807fc0b61984387c416ee3df5966b250d1221d753ac7096d54bf36d9"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-abu2cvbh/gx9-usb-probe",
+          "bytes": 36368,
+          "sha256": "5fc35d8ebe584cc5db1669dbebdb6e4dc31cc7d050f37882df63f67d760d02e3"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-abu2cvbh/result/events.jsonl",
+          "bytes": 291,
+          "sha256": "01d25b55a50bebafd323f1e6bed3fc780426383e875db11fb496345de8ddfe2b"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-abu2cvbh/result/summary.json",
+          "bytes": 345,
+          "sha256": "87a83dfa5f979e653b7e306533d749848e3bec605d448f867cfd2d380f4d575a"
+        }
+      ]
+    },
+    {
+      "directory": "captures/gx9-usb-inspect-eNXmGC47",
+      "summary": {
+        "schema": 1,
+        "model_profile": "DC-GX9/DC-GX7MK3",
+        "mode": "inspect",
+        "exit_status": 0,
+        "interface_opened": false,
+        "control_requests_attempted": 0,
+        "bulk_read_requests_sent": 0,
+        "bulk_read_transfers": 0,
+        "validated_word_responses": 0,
+        "ram_settings_or_flash_write_commands": 0,
+        "reset_seize_detach_or_configuration_changes": false
+      },
+      "enumeration": {
+        "event": "enumeration",
+        "panasonic_interfaces": 0,
+        "gx9_exact_service_profiles": 0
+      },
+      "artifacts": [
+        {
+          "path": "captures/gx9-usb-inspect-eNXmGC47/probe-source.c",
+          "bytes": 14093,
+          "sha256": "9243231e53bd7027fb06cd3ccdec348c7ca22e3b40396157081b1d2cb2383ad2"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-eNXmGC47/driver-source.sh",
+          "bytes": 1315,
+          "sha256": "83c06bca807fc0b61984387c416ee3df5966b250d1221d753ac7096d54bf36d9"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-eNXmGC47/gx9-usb-probe",
+          "bytes": 36368,
+          "sha256": "5fc35d8ebe584cc5db1669dbebdb6e4dc31cc7d050f37882df63f67d760d02e3"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-eNXmGC47/result/events.jsonl",
+          "bytes": 291,
+          "sha256": "f8f64192377359e8bbc433ea991000f9792c1d1953559f48b0f997ddb164808e"
+        },
+        {
+          "path": "captures/gx9-usb-inspect-eNXmGC47/result/summary.json",
+          "bytes": 345,
+          "sha256": "87a83dfa5f979e653b7e306533d749848e3bec605d448f867cfd2d380f4d575a"
+        }
+      ],
+      "owner_state": "Camera turned on normally; owner reportsPC(Storage)default"
+    }
+  ],
+  "candidate_service_profile_is_unverified_for_gx9": true,
+  "manufacturer_manual": {
+    "order": "DSC1803005CE",
+    "section": "6.1",
+    "page": 33,
+    "url": "https://www.scribd.com/document/609396269/panasonic-service-manual-gx9"
+  },
+  "official_update_reference": {
+    "url": "https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/fts/dl/gx9.html",
+    "advertised_zip": "GX9__V15.zip",
+    "advertised_zip_bytes": 100196752,
+    "firmware_downloaded": false,
+    "license_accepted": false
+  },
+  "next_required": "Owner camera must enumerate; screen/cable/USB-mode state awaiting owner response",
+  "normal_storage_test_requested_by_owner": true,
+  "current_physical_test": "No Panasonic device after owner reports normal power-on andPC(Storage)default; USB connection path needs diagnosis",
+  "normal_storage_watch": {
+    "summary": {
+      "time_utc": "2026-11-06T21:03:22.337032+00:00",
+      "panasonic_detected": false,
+      "registry_only": true,
+      "usb_requests_sent": 0,
+      "output": "captures/gx9-normal-usb-watch-20261106T210235Z"
+    },
+    "transcript": {
+      "path": "captures/gx9-normal-usb-watch-20261106T210235Z/registry-events.jsonl",
+      "bytes": 1732,
+      "sha256": "d5798268e01f31131e47aa20bf13417dd3beee74b7fc6b3e0f0ca18135f7ee1f"
+    }
+  },
+  "windows_observation": {
+    "model": "DC-GX7MK3",
+    "vendor_id": "04da",
+    "product_id": "2370",
+    "compatible_interface_class": "ff/a0/b0",
+    "problem_code": 28,
+    "bound_driver_service": null,
+    "bound_driver_inf": null,
+    "camera_memory_read_demonstrated": false,
+    "camera_service_commands_sent": 0,
+    "complete_flash_dump_acquired": false,
+    "raw_instance_identifiers_omitted": true
+  }
+}

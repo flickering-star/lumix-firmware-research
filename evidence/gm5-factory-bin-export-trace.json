@@ -1,0 +1,279 @@
+{
+  "schema": 1,
+  "scope": "Write/export-side FIRMWARE.BIN follow-up; partial static analysis, no camera exports invoked",
+  "source_sha256": {
+    "main": "5364cde77a78a40fce270bf1c24642a9fbd2e6d7d3501bb38d8b806548a48d67",
+    "secondary": "d3953f29553723e7375c537f2cf8e673ade4924e6c0de161243cf106575a74e7"
+  },
+  "checked_native_regions": [
+    {
+      "function": "0x40237431",
+      "start": "0x40237431",
+      "end_exclusive": "0x402374af",
+      "instruction_rows": 61,
+      "native_sha256": "8e4ed2a6c48e505d0e4d80e04feb25ea3854a07a01d0bde67f9853172933a349",
+      "disassembly_sha256": "cbf6b7c2de965dd2b3866e61ed323c287a905de8226bbd2c819530c02ea6701e"
+    },
+    {
+      "function": "0x402375b5",
+      "start": "0x402375b5",
+      "end_exclusive": "0x40237608",
+      "instruction_rows": 26,
+      "native_sha256": "19c0c460d66f1953e8ebc66f36715f86a3c6e27364a33520c73b3ece5071e9e2",
+      "disassembly_sha256": "f3eb2492ef94fd21d2e0f81c7ad46567927930d3430b116b5238ba563beebcf7"
+    },
+    {
+      "function": "0x40237608",
+      "start": "0x40237608",
+      "end_exclusive": "0x40237647",
+      "instruction_rows": 22,
+      "native_sha256": "c26d5ad43138876ab5372c237d40fc3ba26fcea2ee960b1a779fa2111b6ff33d",
+      "disassembly_sha256": "a4b4b546e2f4a0d3ff63e2b7d92dd92b7818248867898a66694b6359c6bc2f31"
+    },
+    {
+      "function": "0x40237748",
+      "start": "0x40237748",
+      "end_exclusive": "0x40237794",
+      "instruction_rows": 32,
+      "native_sha256": "c2635b3e8d0d6f997d5f56307a4c534327f6b064501d9fe068b4415d7ae828e3",
+      "disassembly_sha256": "38fcb818ed39ca8c42c552c18ce08d3732b673a46d30ac7dc67353dd38e8dac6"
+    },
+    {
+      "function": "0x4023ab16",
+      "start": "0x4023ab16",
+      "end_exclusive": "0x4023aba2",
+      "instruction_rows": 60,
+      "native_sha256": "fad7d3a1e0cf776d421467809a95e8e2c911668246f64a8060b75cfcb089907b",
+      "disassembly_sha256": "af488d080a8617637b78019457d4882bbe549823222f6b7d01961fed1a810e5e"
+    },
+    {
+      "function": "0x401e1c09",
+      "start": "0x401e1c09",
+      "end_exclusive": "0x401e1c47",
+      "instruction_rows": 15,
+      "native_sha256": "8f19877f5cbf636dcf14536c94883d5fccfe915fca6d25307a6e96adeffe60f2",
+      "disassembly_sha256": "335677101abb80088a89df35c1de913cd991a01e6c760a0a808a77d94ec89d8b"
+    },
+    {
+      "function": "0x401e1d00",
+      "start": "0x401e1d00",
+      "end_exclusive": "0x401e1e3b",
+      "instruction_rows": 132,
+      "native_sha256": "fa2f5c399c071b07eeaa91f108493b0ffb3e76662951a79356cb4ffdf938259e",
+      "disassembly_sha256": "550b8b2d81babcc56b808bb2eb81944c6a0652a2c9e9b38fe777c809cb343fd2"
+    },
+    {
+      "function": "0x401e1e93",
+      "start": "0x401e1e93",
+      "end_exclusive": "0x401e1f02",
+      "instruction_rows": 51,
+      "native_sha256": "468daba1b0c344d9e946054300f6f607dd6f143cc5c5e7460f1f3b4566743721",
+      "disassembly_sha256": "ec6468021da7d54b36ff9ac80346fbd1380924bd44e00cb4a4e061bc28987974"
+    }
+  ],
+  "checked_filename_literals": [
+    {
+      "address": "0x404979f0",
+      "text": "A:\\histlog.bin"
+    },
+    {
+      "address": "0x404979ff",
+      "text": "A:\\develop.bin"
+    },
+    {
+      "address": "0x40497a0e",
+      "text": "A:\\userlog.bin"
+    },
+    {
+      "address": "0x40497a3c",
+      "text": "A:\\SELFTEST.TXT"
+    },
+    {
+      "address": "0x40497e1c",
+      "text": "A:\\EEPROM00.txt"
+    },
+    {
+      "address": "0x40497e2c",
+      "text": "A:\\EEPROM01.txt"
+    },
+    {
+      "address": "0x40497e3c",
+      "text": "A:\\FACT_U.TXT"
+    },
+    {
+      "address": "0x40497e4a",
+      "text": "A:\\FACT_F.TXT"
+    },
+    {
+      "address": "0x40497e58",
+      "text": "A:\\%sU.TXT"
+    },
+    {
+      "address": "0x40497e63",
+      "text": "A:\\%sF.TXT"
+    },
+    {
+      "address": "0x40466bf8",
+      "text": "\\AD_LUMIX"
+    },
+    {
+      "address": "0x40466c02",
+      "text": "\\LUMIXUP"
+    },
+    {
+      "address": "0x40466c0b",
+      "text": "\\LUMIXUPS.DAT"
+    }
+  ],
+  "raw_write_call_candidates": [
+    {
+      "image": "main",
+      "target": "0x7bdbf42e",
+      "relative_call_candidates": [
+        "0x400b80a1",
+        "0x400bb0b7",
+        "0x400bb354",
+        "0x400bb3d5",
+        "0x400bb5a9",
+        "0x4019c6bf",
+        "0x4019c9a9",
+        "0x4019c9da",
+        "0x4019ca9a",
+        "0x401e1caf",
+        "0x401e1dfa",
+        "0x401e1e81",
+        "0x401e1ef1",
+        "0x40237475",
+        "0x4023a89a",
+        "0x40250af4",
+        "0x40251b87",
+        "0x40251c96",
+        "0x402523fc",
+        "0x402618d0",
+        "0x402653c5",
+        "0x402678fd",
+        "0x40267933",
+        "0x40267970",
+        "0x402679a7",
+        "0x402679d1",
+        "0x402679f4",
+        "0x40275619",
+        "0x40286911",
+        "0x403354c4",
+        "0x403515c6",
+        "0x403768bd",
+        "0x40376a25",
+        "0x40376b25",
+        "0x40378af6"
+      ]
+    },
+    {
+      "image": "main",
+      "target": "0x7bc7e482",
+      "relative_call_candidates": []
+    },
+    {
+      "image": "secondary",
+      "target": "0x7bdbf42e",
+      "relative_call_candidates": [
+        "0x7bc6d033",
+        "0x7bc6d082",
+        "0x7bc6d0a0",
+        "0x7bc6d0fc",
+        "0x7bc6d5d9",
+        "0x7bc6dae1",
+        "0x7bc6dbde",
+        "0x7bc6e2e1",
+        "0x7bc6ec5d",
+        "0x7bc6ecd0",
+        "0x7bc6ed43",
+        "0x7bc6edc7",
+        "0x7bc7043a",
+        "0x7bc706c3",
+        "0x7bc7301c",
+        "0x7bc730e2",
+        "0x7bc73136",
+        "0x7bc731fe",
+        "0x7bc73262",
+        "0x7bc732ff",
+        "0x7bc73394",
+        "0x7bc76136",
+        "0x7bc76182",
+        "0x7bc761bb",
+        "0x7bc76285",
+        "0x7bc762dd",
+        "0x7bc7633b",
+        "0x7bc76404",
+        "0x7bc7e48b",
+        "0x7bd71544",
+        "0x7beda178",
+        "0x7beda3b8"
+      ]
+    },
+    {
+      "image": "secondary",
+      "target": "0x7bc7e482",
+      "relative_call_candidates": [
+        "0x7bc7f49b",
+        "0x7bc6599f",
+        "0x7bc6936c"
+      ]
+    }
+  ],
+  "manual_findings": [
+    {
+      "entry": "0x402375b5",
+      "direction": "camera buffer to SD",
+      "files": {
+        "A:\\develop.bin": 1024,
+        "A:\\histlog.bin": 16384
+      }
+    },
+    {
+      "entry": "0x40237608",
+      "direction": "camera buffer to SD",
+      "files": {
+        "A:\\userlog.bin": 16384
+      }
+    },
+    {
+      "entry": "0x40237748",
+      "direction": "caller buffer to SD",
+      "file": "A:\\SELFTEST.TXT",
+      "length": "caller supplied"
+    },
+    {
+      "entry": "0x40237541",
+      "direction": "caller buffer to SD",
+      "filename_builder": "0x4023ab16",
+      "files": "EEPROM00/01.txt, FACT_U/F.TXT or model U/F text names"
+    },
+    {
+      "entry": "0x401e1c09",
+      "operation": "Build RAM path \\AD_LUMIX\\LUMIXUP\\LUMIXUPS.DAT"
+    },
+    {
+      "entry": "0x401e1d00",
+      "direction": "camera buffer to SD",
+      "operation": "Create0xd4-byte settings-data header"
+    },
+    {
+      "entry": "0x401e1e93",
+      "direction": "camera buffer to SD",
+      "operation": "Write0x417c-byte settings-data records"
+    }
+  ],
+  "startup_factory_branch": "The reviewed factory job consumes AHX; its separate mode1 opens ESFFFFFF.BIN as a presence marker. This does not rule out an exporter elsewhere.",
+  "verified_firmware_bin_export": false,
+  "verified_romdata_bin_export": false,
+  "investigation_closed": false,
+  "native_cpu_executed": false,
+  "camera_contacted": false,
+  "card_written": false,
+  "limits": [
+    "Raw relative-call matches are candidate call sites, not full function/reachability coverage.",
+    "Several generic writers accept caller-supplied names or buffers; those callers are not all resolved.",
+    "No FIRMWARE.BIN or ROMDATA.BIN writer, source image range, format or activation procedure is established.",
+    "Loader absence alone cannot exclude a dump/export route."
+  ]
+}

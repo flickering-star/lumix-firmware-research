@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "date": "2026-12-02",
+  "owner_authorized_connected_card_JPEG_reads": true,
+  "JPEG_headers_inspected": 76,
+  "selected_files": [
+    {
+      "file": "P9600115.JPG",
+      "model": "DMC-GM5",
+      "main": {
+        "width": 4592,
+        "height": 3448,
+        "SOF": "0xc0"
+      },
+      "original_sha256": "586d1d0b12acdf2b68098f93cd26b42545725b2042c98d56052824d011145add",
+      "previews": [
+        {
+          "dimensions": {
+            "width": 1440,
+            "height": 1080,
+            "SOF": "0xc0"
+          },
+          "offset": 5155328,
+          "bytes": 671379,
+          "sha256": "d378b3507ef5d4424cb73b362c01247e58d6d0ccd1320343323f1a9bee32e0ea"
+        }
+      ]
+    },
+    {
+      "file": "P9600111.JPG",
+      "model": "DMC-GM5",
+      "main": {
+        "width": 4160,
+        "height": 1536,
+        "SOF": "0xc0"
+      },
+      "original_sha256": "6bb6fc7e3ee02399118c4c15d94a113edc86d42c516cf9ba3dd026707ec929f6",
+      "previews": [
+        {
+          "dimensions": {
+            "width": 1920,
+            "height": 1080,
+            "SOF": "0xc0"
+          },
+          "offset": 2208768,
+          "bytes": 618596,
+          "sha256": "b3321e7e3a046f5dd6fb142fca8d3ffc8e679f36d27fca62f66d2872417860ee"
+        }
+      ]
+    },
+    {
+      "file": "P9600106.JPG",
+      "model": "DMC-GM5",
+      "main": {
+        "width": 3120,
+        "height": 1152,
+        "SOF": "0xc0"
+      },
+      "original_sha256": "5e069b70e95774e201123e60dc8c056faa8ccf332749aba2f95fa241aa250180",
+      "previews": [
+        {
+          "dimensions": {
+            "width": 1920,
+            "height": 1080,
+            "SOF": "0xc0"
+          },
+          "offset": 1636352,
+          "bytes": 714085,
+          "sha256": "4468b71a8c0a7c4e1fd72ef8a443383d106f2e233f8a5a3716257a4df59ef87c"
+        }
+      ]
+    },
+    {
+      "file": "P9600103.JPG",
+      "model": "DMC-GM5",
+      "main": {
+        "width": 2080,
+        "height": 768,
+        "SOF": "0xc0"
+      },
+      "original_sha256": "ce6a86d130e189cd1faefdba2c1c1163f271ed5451d2e4eeecfdd702e1cd1a2a",
+      "previews": []
+    },
+    {
+      "file": "P9600099.JPG",
+      "model": "DMC-GM5",
+      "main": {
+        "width": 4160,
+        "height": 1536,
+        "SOF": "0xc0"
+      },
+      "original_sha256": "b13a1e97363f758399e0046416bf5b13a80c5a5f40534e79a8c436a098b7f94f",
+      "previews": [
+        {
+          "dimensions": {
+            "width": 1440,
+            "height": 1080,
+            "SOF": "0xc0"
+          },
+          "offset": 2088960,
+          "bytes": 587837,
+          "sha256": "f7442449fea2f270a5fff14d94f3cef7dcaaa08568deacac9a38ca5dd64e5d42"
+        }
+      ]
+    },
+    {
+      "file": "P9600080.JPG",
+      "model": "DMC-GM5",
+      "main": {
+        "width": 3424,
+        "height": 3424,
+        "SOF": "0xc0"
+      },
+      "original_sha256": "71074eeb5191df4ef0034040251428357fc6f4a5ac39f9919fbc649ea5da08a6",
+      "previews": [
+        {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080,
+            "SOF": "0xc0"
+          },
+          "offset": 3470336,
+          "bytes": 467924,
+          "sha256": "931184c4e5d5e6a5b3ebcd5fdef86a93391b151714942e4e1975ec7175a2773f"
+        }
+      ]
+    },
+    {
+      "file": "P1650652.JPG",
+      "model": "DMC-GM5",
+      "main": {
+        "width": 2272,
+        "height": 1704,
+        "SOF": "0xc0"
+      },
+      "original_sha256": "ac8117de2449cd734c50215188344649d4f452cdb71f0d2ae41ef895fb3a20eb",
+      "previews": [
+        {
+          "dimensions": {
+            "width": 1440,
+            "height": 1080,
+            "SOF": "0xc0"
+          },
+          "offset": 1093120,
+          "bytes": 436712,
+          "sha256": "1ba045ef55dda3e121ef6b4a2fc02d435ada07470e2013aeba9db84722ec366a"
+        }
+      ]
+    }
+  ],
+  "source_inventory": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-card-preview-inspection-20261202-1/inventory.json",
+  "host_visual_observations": {
+    "P9600115-MPF1.JPG": "Intact native4:3 preview",
+    "P9600099-MPF1.JPG": "Coherent older65:24 preview with stretched geometry",
+    "P9600111-MPF1.JPG": "Repeated horizontal image strips and blank lower area",
+    "P9600106-MPF1.JPG": "Repeated horizontal image strips and blank lower area"
+  },
+  "new_main_photos_intact": true,
+  "new_preview_corruption_visually_observed": true,
+  "incorrect_source_override_is_cause": "inference from source plus old/new preview evidence; physical correction pending",
+  "full_decode_fallback_as_delay_cause_proved": false,
+  "card_written": false,
+  "existing_JPEGs_rewritten": false,
+  "tests_run": false,
+  "target_code_executed": false,
+  "camera_USB_contacted": false
+}

@@ -1,0 +1,1756 @@
+{
+  "schema": 1,
+  "date": "2026-12-03",
+  "models": [
+    {
+      "model": "GM5",
+      "main_sha256": "c918553771018e171605ecb1f177a4d64bc94b221fe5304b8ff419f4509d208d",
+      "functions": [
+        {
+          "name": "save_prepare",
+          "entry": 1075980421,
+          "end_exclusive": 1075980533,
+          "instructions": 31,
+          "original_sha256": "411ff4457319bb91878765d374355f85170ccc74302810fc49e99874d38f5d52",
+          "listing_sha256": "aee2c5805e9a57af754c4b3c578fc0b85581c739558fa40fd626b3a675c2c849",
+          "calls": [
+            {
+              "at": 1075980449,
+              "target": 1075749522,
+              "frame": 4
+            },
+            {
+              "at": 1075980491,
+              "target": 1076132477,
+              "frame": 12
+            },
+            {
+              "at": 1075980523,
+              "target": 2076739179,
+              "frame": 32
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "c20479c7e337849454eae40ab591bdd704d9a03ff7c267bbf1f94355bffa84d2",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_prepare"
+        },
+        {
+          "name": "save_finish",
+          "entry": 1075980569,
+          "end_exclusive": 1075980646,
+          "instructions": 21,
+          "original_sha256": "f72804e436d91f306bd93b0678459d6fbf6abf24e12b1c15d6b25f181192d179",
+          "listing_sha256": "ca8b8bd7616df0af4366a4e210dd912ddc858ba64a170d8e77bf861123c00c1b",
+          "calls": [
+            {
+              "at": 1075980604,
+              "target": 1076132477,
+              "frame": 12
+            },
+            {
+              "at": 1075980636,
+              "target": 2076739179,
+              "frame": 32
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "7285acf92eb33aaf4a784c7185e3b23bd2d351b424a874cc98d603550b462250",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_finish"
+        },
+        {
+          "name": "save_run_pending",
+          "entry": 1075980533,
+          "end_exclusive": 1075980569,
+          "instructions": 7,
+          "original_sha256": "8186951cd276dca310d475c1da597904863eb3c86519c01f751524b9a5d3cc42",
+          "listing_sha256": "9a84425694f869b10ac943f10c5e3fb352b010ac74a0bd27e087692111c0f144",
+          "calls": [
+            {
+              "at": 1075980551,
+              "target": 1075794779,
+              "frame": 12
+            },
+            {
+              "at": 1075980559,
+              "target": 1075749522,
+              "frame": 4
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "a3c2e23ee3967ed19bba31efefc428e76481a492229eab255fe6336b59c397b7",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_run_pending"
+        },
+        {
+          "name": "save_action_request",
+          "entry": 1075794749,
+          "end_exclusive": 1075794779,
+          "instructions": 9,
+          "original_sha256": "6ed22ce21f7d5ab92a04c7c885dd805d4cac0be42bcb2c024f44590fcfde4caf",
+          "listing_sha256": "943fc11155b9aff49f69ba8e12fe9bd6d764c352a27ab086d310f507d53f63f7",
+          "calls": [
+            {
+              "at": 1075794763,
+              "target": 1075980421,
+              "frame": 20
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "2a7a996450faab4af1c68cfa567a4e3fd1d56d21844c54156780a4cab1103538",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_action_request"
+        },
+        {
+          "name": "save_request",
+          "entry": 1075841692,
+          "end_exclusive": 1075841710,
+          "instructions": 4,
+          "original_sha256": "cfb2f4b73c1a11170e604471b03af076a53de199287e2ebdd4ac48474ebeb04f",
+          "listing_sha256": "645e2efe326142f9a521a27461a99a7763f70e9425624c84e1f6a219c2f1ca2f",
+          "calls": [
+            {
+              "at": 1075841700,
+              "target": 1075794749,
+              "frame": 8
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "54707e132e1d784cfaa11b01cfceb45d698fcfdf4f19a9681f8d34a57e6c2aed",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_request"
+        },
+        {
+          "name": "save_reply",
+          "entry": 1075841710,
+          "end_exclusive": 1075841727,
+          "instructions": 5,
+          "original_sha256": "c57f039c7c8fa59aa0d3ad75df94e24f3dcd1bc935c93368da31f531eced4960",
+          "listing_sha256": "80a6fd61587eeffff60c197d6bc1f29f887316fa92a3c0462dca26faf86f049a",
+          "calls": [
+            {
+              "at": 1075841719,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "75c63d6820e9ecb9a5e7aa45df84811ee3a38a606799186fa3b169476319989a",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_reply"
+        },
+        {
+          "name": "save_action_drain",
+          "entry": 1075794779,
+          "end_exclusive": 1075794890,
+          "instructions": 32,
+          "original_sha256": "aa3f99224f174e95de1ef469bca509647c0264186f02aba16cabc79dc2aefe1f",
+          "listing_sha256": "f4062b82563829e23678eab482df21ec1eb08bf1617a2e41b5af80141b0a7f65",
+          "calls": [
+            {
+              "at": 1075794810,
+              "target": 1075794890,
+              "frame": 4
+            },
+            {
+              "at": 1075794817,
+              "target": 1075794890,
+              "frame": 4
+            },
+            {
+              "at": 1075794848,
+              "target": 1075720932,
+              "frame": 8
+            },
+            {
+              "at": 1075794822,
+              "target": 1075841710,
+              "frame": 4
+            },
+            {
+              "at": 1075794839,
+              "target": 1074953833,
+              "frame": 4
+            },
+            {
+              "at": 1075794872,
+              "target": 1075980569,
+              "frame": 20
+            },
+            {
+              "at": 1075794865,
+              "target": 1075974013,
+              "frame": 4
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "fe90efd9289e672fe090c07969903a0277e4f3898bc2e558a66fd1fd5def9a3d",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_action_drain"
+        },
+        {
+          "name": "save_core",
+          "entry": 1075794890,
+          "end_exclusive": 1075794907,
+          "instructions": 3,
+          "original_sha256": "d11255d75b401dc2df122941a6a9eaeb900f167787f8078f74ca27f70ff0ee82",
+          "listing_sha256": "fd75e65c71caeec2c704f5086d86863848270d07f287dc989bae87fe3a7ae93e",
+          "calls": [
+            {
+              "at": 1075794890,
+              "target": 1075720694,
+              "frame": 4
+            },
+            {
+              "at": 1075794897,
+              "target": 1075720724,
+              "frame": 12
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "788057de09ec5a6c2a300c95a3a9c58fe6e0edd6dfc628bd8884ba4a3f8166ec",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_core"
+        },
+        {
+          "name": "save_validate",
+          "entry": 1075720631,
+          "end_exclusive": 1075720680,
+          "instructions": 25,
+          "original_sha256": "45256f6d1234f665c37f18e7d24f8fed2464bcf4a3fef56115fea722843607f3",
+          "listing_sha256": "a4c182fa413e1fcdd1d91d4a080b4ac92e6a192f1d845858c1d89ff82b4d1206",
+          "calls": [],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "dc93dc5e0a3a1e0ae92bf2b16707b1a6d5dc195ded426f50981794f1ac7e91af",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_validate"
+        },
+        {
+          "name": "save_adjustments",
+          "entry": 1075720694,
+          "end_exclusive": 1075720724,
+          "instructions": 9,
+          "original_sha256": "a701aa9250e8d7a243164e24ad4b6b28d33b8b9da730fb7fb715de7c3c9352ce",
+          "listing_sha256": "437fffdd45af1e92bc572054d44cf45f87a089fb47c4e983914c149df325fc18",
+          "calls": [
+            {
+              "at": 1075720700,
+              "target": 1075720631,
+              "frame": 12
+            },
+            {
+              "at": 1075720714,
+              "target": 1076323260,
+              "frame": 8
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "9d4b2710b3363f7e2462710e2a520f71fd99c2856f7af4b1255b0757c30a8740",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_adjustments"
+        },
+        {
+          "name": "save_settings",
+          "entry": 1075720724,
+          "end_exclusive": 1075720932,
+          "instructions": 50,
+          "original_sha256": "e9c98c289ad4493a418586331ae5b7cf4d785f4ba7d0806f250a91e4fa7bb542",
+          "listing_sha256": "30069ec356624ab11ca27766dbf9c11a980a6bbcbe09377bb6a70e361026da2e",
+          "calls": [
+            {
+              "at": 1075720731,
+              "target": 2077518333,
+              "frame": 4
+            },
+            {
+              "at": 1075720744,
+              "target": 1075720631,
+              "frame": 12
+            },
+            {
+              "at": 1075720782,
+              "target": 1076323260,
+              "frame": 8
+            },
+            {
+              "at": 1075720792,
+              "target": 1076323260,
+              "frame": 8
+            },
+            {
+              "at": 1075720799,
+              "target": 1076374452,
+              "frame": 4
+            },
+            {
+              "at": 1075720808,
+              "target": 1076374460,
+              "frame": 4
+            },
+            {
+              "at": 1075720830,
+              "target": 2077341200,
+              "frame": 36
+            },
+            {
+              "at": 1075720850,
+              "target": 1076352197,
+              "frame": 12
+            },
+            {
+              "at": 1075720860,
+              "target": 1076323260,
+              "frame": 8
+            },
+            {
+              "at": 1075720870,
+              "target": 1076323260,
+              "frame": 8
+            },
+            {
+              "at": 1075720877,
+              "target": 1076374452,
+              "frame": 4
+            },
+            {
+              "at": 1075720886,
+              "target": 1076374460,
+              "frame": 4
+            },
+            {
+              "at": 1075720908,
+              "target": 2077341200,
+              "frame": 36
+            },
+            {
+              "at": 1075720922,
+              "target": 1076352197,
+              "frame": 12
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "88732545374c591e54bc7faa36790d7203493867c0cb41a028bf9f0f93c41182",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_settings"
+        }
+      ],
+      "model_address_bindings": {
+        "address:0x701b708c": 1880846476,
+        "address:0x70a6824d": 1889960525,
+        "code:0x401ea292": 1075749522,
+        "address:0x1a303": 107267,
+        "address:0x702ffcec": 1882193132,
+        "address:0x26000000": 637534208,
+        "code:0x40247a7d": 1076132477,
+        "code:0x7bc8866b": 2076739179,
+        "address:0x1a304": 107268,
+        "code:0x401f535b": 1075794779,
+        "address:0x701a8dd4": 1880788436,
+        "code:0x40222885": 1075980421,
+        "address:0x701a8ec0": 1880788672,
+        "code:0x401f533d": 1075794749,
+        "code:0x40201047": 1075843143,
+        "address:0x4048c5e4": 1078511076,
+        "code:0x401f53ca": 1075794890,
+        "code:0x40200aae": 1075841710,
+        "address:0xf050004": 251985924,
+        "code:0x40127e69": 1074953833,
+        "code:0x401e32e4": 1075720932,
+        "code:0x40220f7d": 1075974013,
+        "code:0x40222919": 1075980569,
+        "code:0x401e31f6": 1075720694,
+        "code:0x401e3214": 1075720724,
+        "address:0x40466cd2": 1078357202,
+        "address:0x40466ca8": 1078357160,
+        "address:0x7bfb0000": 2080047104,
+        "code:0x401e31b7": 1075720631,
+        "code:0x402763bc": 1076323260,
+        "address:0x70a67470": 1889956976,
+        "code:0x7bd469fd": 2077518333,
+        "address:0x7bfb032e": 2080047918,
+        "address:0x701a7b76": 1880783734,
+        "code:0x40282bb4": 1076374452,
+        "code:0x40282bbc": 1076374460,
+        "address:0x81fc4800": 2180794368,
+        "address:0x6b6c0": 440000,
+        "code:0x7bd1b610": 2077341200,
+        "address:0x401e358f": 1075721615,
+        "address:0x41fc6800": 1107060736,
+        "code:0x4027d4c5": 1076352197,
+        "address:0x81fa4800": 2180663296,
+        "address:0x41fa6800": 1106929664
+      },
+      "action_slot": 1880788436,
+      "retained_message_slot": 1880788672,
+      "action_table": 1078511076,
+      "action_targets": [
+        1075794810,
+        1075794810,
+        1075794810,
+        1075794810,
+        1075794810,
+        1075794810,
+        1075794817,
+        1075794831,
+        1075794831,
+        1075794831,
+        1075794831,
+        1075794831,
+        1075794831,
+        1075794831,
+        1075794848
+      ],
+      "USBMNT_save_branch": 1075841005,
+      "GM1_immediate_ACK_call": null,
+      "preparation_events": [
+        107267,
+        107268
+      ],
+      "queue": 38,
+      "sender_task": 8,
+      "module": 8,
+      "receiver_task": 26,
+      "shadow_validation": {
+        "index_table": 1078357160,
+        "expected_table": 1078357202,
+        "pairs": [
+          {
+            "word_index": 1,
+            "value": 24912
+          },
+          {
+            "word_index": 2,
+            "value": 24942
+          },
+          {
+            "word_index": 415,
+            "value": 4369
+          },
+          {
+            "word_index": 552,
+            "value": 8738
+          },
+          {
+            "word_index": 828,
+            "value": 17476
+          },
+          {
+            "word_index": 1091,
+            "value": 34952
+          },
+          {
+            "word_index": 1373,
+            "value": 4660
+          },
+          {
+            "word_index": 1638,
+            "value": 17185
+          },
+          {
+            "word_index": 1793,
+            "value": 24912
+          },
+          {
+            "word_index": 1794,
+            "value": 24942
+          },
+          {
+            "word_index": 2049,
+            "value": 24912
+          },
+          {
+            "word_index": 2050,
+            "value": 24942
+          },
+          {
+            "word_index": 2305,
+            "value": 24912
+          },
+          {
+            "word_index": 2306,
+            "value": 24942
+          },
+          {
+            "word_index": 3271,
+            "value": 65535
+          },
+          {
+            "word_index": 3541,
+            "value": 42405
+          },
+          {
+            "word_index": 3819,
+            "value": 23130
+          },
+          {
+            "word_index": 4092,
+            "value": 24912
+          },
+          {
+            "word_index": 4093,
+            "value": 24942
+          },
+          {
+            "word_index": 4094,
+            "value": 24912
+          },
+          {
+            "word_index": 4095,
+            "value": 24942
+          }
+        ],
+        "checks_sentinel_word": true,
+        "full_data_checksum": false
+      },
+      "ACK_depends_on_erase_program_success": false
+    },
+    {
+      "model": "GM1S",
+      "main_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+      "functions": [
+        {
+          "name": "save_prepare",
+          "entry": 1075971501,
+          "end_exclusive": 1075971613,
+          "instructions": 31,
+          "original_sha256": "381efa63cc228c04cfd01527e446c4bba011da7675ee7c005debb42716e48eab",
+          "listing_sha256": "6831f41a8b7ec9bc8c371c483bfed5ae53904b032ecbc1c94ef588884a81d876",
+          "calls": [
+            {
+              "at": 1075971529,
+              "target": 1075740320,
+              "frame": 4
+            },
+            {
+              "at": 1075971571,
+              "target": 1076122143,
+              "frame": 12
+            },
+            {
+              "at": 1075971603,
+              "target": 2076737470,
+              "frame": 32
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "c20479c7e337849454eae40ab591bdd704d9a03ff7c267bbf1f94355bffa84d2",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_prepare"
+        },
+        {
+          "name": "save_finish",
+          "entry": 1075971649,
+          "end_exclusive": 1075971726,
+          "instructions": 21,
+          "original_sha256": "4b4f0a80cb1eb9aa43dcc252dba9487c1ed80f3cd1dd0fdda7fdb662338d79f1",
+          "listing_sha256": "3009ca371d992eed407eed6a88c71751e2bcfa7f385ac89c0541f80ab57b1585",
+          "calls": [
+            {
+              "at": 1075971684,
+              "target": 1076122143,
+              "frame": 12
+            },
+            {
+              "at": 1075971716,
+              "target": 2076737470,
+              "frame": 32
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "7285acf92eb33aaf4a784c7185e3b23bd2d351b424a874cc98d603550b462250",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_finish"
+        },
+        {
+          "name": "save_run_pending",
+          "entry": 1075971613,
+          "end_exclusive": 1075971649,
+          "instructions": 7,
+          "original_sha256": "d6f86895adb1a67084a6a6d8d72b26c969837888b70ed94323f9c8fdf49aa2ab",
+          "listing_sha256": "43a4d1565eb8566c3b9d5a76990bab9bd31087c2da8dbfa1e71c8baf304ff489",
+          "calls": [
+            {
+              "at": 1075971631,
+              "target": 1075785653,
+              "frame": 12
+            },
+            {
+              "at": 1075971639,
+              "target": 1075740320,
+              "frame": 4
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "a3c2e23ee3967ed19bba31efefc428e76481a492229eab255fe6336b59c397b7",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_run_pending"
+        },
+        {
+          "name": "save_action_request",
+          "entry": 1075785623,
+          "end_exclusive": 1075785653,
+          "instructions": 9,
+          "original_sha256": "096fd2f846a8c8a2f0630445a9f1fd53f3b67ccf0c0a7892963e587ec18d9962",
+          "listing_sha256": "c35503831d08b193631b62b13b8dff63d963e7ff083b895e2730a85629782695",
+          "calls": [
+            {
+              "at": 1075785637,
+              "target": 1075971501,
+              "frame": 20
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "2a7a996450faab4af1c68cfa567a4e3fd1d56d21844c54156780a4cab1103538",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_action_request"
+        },
+        {
+          "name": "save_request",
+          "entry": 1075832713,
+          "end_exclusive": 1075832731,
+          "instructions": 4,
+          "original_sha256": "84ee8b3dc5572887fbde56c061320846edd1c325ba884fb9155a888a97562db3",
+          "listing_sha256": "7f72a1393080413b7405b9444766902cb206f935fb48a9bb7607f461fe59ab79",
+          "calls": [
+            {
+              "at": 1075832721,
+              "target": 1075785623,
+              "frame": 8
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "54707e132e1d784cfaa11b01cfceb45d698fcfdf4f19a9681f8d34a57e6c2aed",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_request"
+        },
+        {
+          "name": "save_reply",
+          "entry": 1075832731,
+          "end_exclusive": 1075832748,
+          "instructions": 5,
+          "original_sha256": "329ecf28e84c76e1f83934d92d4eff8a8a8f363fd91c79ec7f03dcce84b6f4f7",
+          "listing_sha256": "de7654f6b355cc9489689c0239c2cc5e401b729945a86eca6537c1c7d5edbc65",
+          "calls": [
+            {
+              "at": 1075832740,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "75c63d6820e9ecb9a5e7aa45df84811ee3a38a606799186fa3b169476319989a",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_reply"
+        },
+        {
+          "name": "save_action_drain",
+          "entry": 1075785653,
+          "end_exclusive": 1075785764,
+          "instructions": 32,
+          "original_sha256": "2e985ff2c27b7fdf529126e70971cd8e7a42da4c4df39def102998b4742707b1",
+          "listing_sha256": "40760c70744a50b1fb8deae0f4353569f4334bfea17aae840ed64897a080d682",
+          "calls": [
+            {
+              "at": 1075785684,
+              "target": 1075785764,
+              "frame": 4
+            },
+            {
+              "at": 1075785691,
+              "target": 1075785764,
+              "frame": 4
+            },
+            {
+              "at": 1075785722,
+              "target": 1075711734,
+              "frame": 8
+            },
+            {
+              "at": 1075785696,
+              "target": 1075832731,
+              "frame": 4
+            },
+            {
+              "at": 1075785713,
+              "target": 1074952535,
+              "frame": 4
+            },
+            {
+              "at": 1075785746,
+              "target": 1075971649,
+              "frame": 20
+            },
+            {
+              "at": 1075785739,
+              "target": 1075965093,
+              "frame": 4
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "fe90efd9289e672fe090c07969903a0277e4f3898bc2e558a66fd1fd5def9a3d",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_action_drain"
+        },
+        {
+          "name": "save_core",
+          "entry": 1075785764,
+          "end_exclusive": 1075785781,
+          "instructions": 3,
+          "original_sha256": "d9795dec7d558b3f7dc4000206ba32eb4ef87eaeb768d0e3199887b723365113",
+          "listing_sha256": "0469edd5fd3543e891277003f696c1a4e66123cd179c2a723c103e77512b1d3d",
+          "calls": [
+            {
+              "at": 1075785764,
+              "target": 1075711496,
+              "frame": 4
+            },
+            {
+              "at": 1075785771,
+              "target": 1075711526,
+              "frame": 12
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "788057de09ec5a6c2a300c95a3a9c58fe6e0edd6dfc628bd8884ba4a3f8166ec",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_core"
+        },
+        {
+          "name": "save_validate",
+          "entry": 1075711433,
+          "end_exclusive": 1075711482,
+          "instructions": 25,
+          "original_sha256": "c6efb301c06ea3c9df9d4e572a9775d4d3b4c6be09a902fce880443abdfac0db",
+          "listing_sha256": "8dbf89929e7c18ab0b3d19bc731a4adda8041eb31bbc53773cdcec47e3c91939",
+          "calls": [],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "dc93dc5e0a3a1e0ae92bf2b16707b1a6d5dc195ded426f50981794f1ac7e91af",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_validate"
+        },
+        {
+          "name": "save_adjustments",
+          "entry": 1075711496,
+          "end_exclusive": 1075711526,
+          "instructions": 9,
+          "original_sha256": "f982de34b14f7a48758d4a7c17c8052ac6edba0c28b01581fed975248a097c14",
+          "listing_sha256": "847a762bfad5d7cf77bf9d4f080d14999a027d0653c48a90df8872a5e057d97c",
+          "calls": [
+            {
+              "at": 1075711502,
+              "target": 1075711433,
+              "frame": 12
+            },
+            {
+              "at": 1075711516,
+              "target": 1076315875,
+              "frame": 8
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "9d4b2710b3363f7e2462710e2a520f71fd99c2856f7af4b1255b0757c30a8740",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_adjustments"
+        },
+        {
+          "name": "save_settings",
+          "entry": 1075711526,
+          "end_exclusive": 1075711734,
+          "instructions": 50,
+          "original_sha256": "82f3600e4251faa379b0fd826e5ce5b811a91618241ab2380703101abd163a1d",
+          "listing_sha256": "627c556f8c1e06aa74134d2134468c97f825579a7c48abd5acebe9c22323c52e",
+          "calls": [
+            {
+              "at": 1075711533,
+              "target": 2077513179,
+              "frame": 4
+            },
+            {
+              "at": 1075711546,
+              "target": 1075711433,
+              "frame": 12
+            },
+            {
+              "at": 1075711584,
+              "target": 1076315875,
+              "frame": 8
+            },
+            {
+              "at": 1075711594,
+              "target": 1076315875,
+              "frame": 8
+            },
+            {
+              "at": 1075711601,
+              "target": 1076366250,
+              "frame": 4
+            },
+            {
+              "at": 1075711610,
+              "target": 1076366258,
+              "frame": 4
+            },
+            {
+              "at": 1075711632,
+              "target": 2077337574,
+              "frame": 36
+            },
+            {
+              "at": 1075711652,
+              "target": 1076343995,
+              "frame": 12
+            },
+            {
+              "at": 1075711662,
+              "target": 1076315875,
+              "frame": 8
+            },
+            {
+              "at": 1075711672,
+              "target": 1076315875,
+              "frame": 8
+            },
+            {
+              "at": 1075711679,
+              "target": 1076366250,
+              "frame": 4
+            },
+            {
+              "at": 1075711688,
+              "target": 1076366258,
+              "frame": 4
+            },
+            {
+              "at": 1075711710,
+              "target": 2077337574,
+              "frame": 36
+            },
+            {
+              "at": 1075711724,
+              "target": 1076343995,
+              "frame": 12
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "88732545374c591e54bc7faa36790d7203493867c0cb41a028bf9f0f93c41182",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_settings"
+        }
+      ],
+      "model_address_bindings": {
+        "address:0x701b708c": 1880845316,
+        "address:0x70a6824d": 1889855881,
+        "code:0x401ea292": 1075740320,
+        "address:0x1a303": 107267,
+        "address:0x702ffcec": 1882122264,
+        "address:0x26000000": 637534208,
+        "code:0x40247a7d": 1076122143,
+        "code:0x7bc8866b": 2076737470,
+        "address:0x1a304": 107268,
+        "code:0x401f535b": 1075785653,
+        "address:0x701a8dd4": 1880787276,
+        "code:0x40222885": 1075971501,
+        "address:0x701a8ec0": 1880787516,
+        "code:0x401f533d": 1075785623,
+        "code:0x40201047": 1075834164,
+        "address:0x4048c5e4": 1078452268,
+        "code:0x401f53ca": 1075785764,
+        "code:0x40200aae": 1075832731,
+        "address:0xf050004": 251985924,
+        "code:0x40127e69": 1074952535,
+        "code:0x401e32e4": 1075711734,
+        "code:0x40220f7d": 1075965093,
+        "code:0x40222919": 1075971649,
+        "code:0x401e31f6": 1075711496,
+        "code:0x401e3214": 1075711526,
+        "address:0x40466cd2": 1078298394,
+        "address:0x40466ca8": 1078298352,
+        "address:0x7bfb0000": 2080047104,
+        "code:0x401e31b7": 1075711433,
+        "code:0x402763bc": 1076315875,
+        "address:0x70a67470": 1889852324,
+        "code:0x7bd469fd": 2077513179,
+        "address:0x7bfb032e": 2080047918,
+        "address:0x701a7b76": 1880782574,
+        "code:0x40282bb4": 1076366250,
+        "code:0x40282bbc": 1076366258,
+        "address:0x81fc4800": 2180794368,
+        "address:0x6b6c0": 440000,
+        "code:0x7bd1b610": 2077337574,
+        "address:0x401e358f": 1075712417,
+        "address:0x41fc6800": 1107060736,
+        "code:0x4027d4c5": 1076343995,
+        "address:0x81fa4800": 2180663296,
+        "address:0x41fa6800": 1106929664
+      },
+      "action_slot": 1880787276,
+      "retained_message_slot": 1880787516,
+      "action_table": 1078452268,
+      "action_targets": [
+        1075785684,
+        1075785684,
+        1075785684,
+        1075785684,
+        1075785684,
+        1075785684,
+        1075785691,
+        1075785705,
+        1075785705,
+        1075785705,
+        1075785705,
+        1075785705,
+        1075785705,
+        1075785705,
+        1075785722
+      ],
+      "USBMNT_save_branch": 1075832026,
+      "GM1_immediate_ACK_call": null,
+      "preparation_events": [
+        107267,
+        107268
+      ],
+      "queue": 38,
+      "sender_task": 8,
+      "module": 8,
+      "receiver_task": 26,
+      "shadow_validation": {
+        "index_table": 1078298352,
+        "expected_table": 1078298394,
+        "pairs": [
+          {
+            "word_index": 1,
+            "value": 24912
+          },
+          {
+            "word_index": 2,
+            "value": 24942
+          },
+          {
+            "word_index": 415,
+            "value": 4369
+          },
+          {
+            "word_index": 552,
+            "value": 8738
+          },
+          {
+            "word_index": 828,
+            "value": 17476
+          },
+          {
+            "word_index": 1091,
+            "value": 34952
+          },
+          {
+            "word_index": 1373,
+            "value": 4660
+          },
+          {
+            "word_index": 1638,
+            "value": 17185
+          },
+          {
+            "word_index": 1793,
+            "value": 24912
+          },
+          {
+            "word_index": 1794,
+            "value": 24942
+          },
+          {
+            "word_index": 2049,
+            "value": 24912
+          },
+          {
+            "word_index": 2050,
+            "value": 24942
+          },
+          {
+            "word_index": 2305,
+            "value": 24912
+          },
+          {
+            "word_index": 2306,
+            "value": 24942
+          },
+          {
+            "word_index": 3271,
+            "value": 65535
+          },
+          {
+            "word_index": 3541,
+            "value": 42405
+          },
+          {
+            "word_index": 3819,
+            "value": 23130
+          },
+          {
+            "word_index": 4092,
+            "value": 24912
+          },
+          {
+            "word_index": 4093,
+            "value": 24942
+          },
+          {
+            "word_index": 4094,
+            "value": 24912
+          },
+          {
+            "word_index": 4095,
+            "value": 24942
+          }
+        ],
+        "checks_sentinel_word": true,
+        "full_data_checksum": false
+      },
+      "ACK_depends_on_erase_program_success": false
+    },
+    {
+      "model": "GM1",
+      "main_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+      "functions": [
+        {
+          "name": "save_prepare",
+          "entry": 1076057780,
+          "end_exclusive": 1076057892,
+          "instructions": 31,
+          "original_sha256": "66984611569c581e2652f2979ff96e49bbebe95abc241b87c22e7be1a1c5de44",
+          "listing_sha256": "3caf8a1c8d54412a653b3b03130ac778995ab35321a8bbae3a96fb2176481cc2",
+          "calls": [
+            {
+              "at": 1076057808,
+              "target": 1075868807,
+              "frame": 4
+            },
+            {
+              "at": 1076057850,
+              "target": 1076224568,
+              "frame": 12
+            },
+            {
+              "at": 1076057882,
+              "target": 2076734049,
+              "frame": 32
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "c20479c7e337849454eae40ab591bdd704d9a03ff7c267bbf1f94355bffa84d2",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [
+            {
+              "at": 1076057821,
+              "original": "mov\t111363,d1",
+              "canonical": "mov\t107267,d1"
+            },
+            {
+              "at": 1076057842,
+              "original": "mov\t654311424,d0",
+              "canonical": "mov\t637534208,d0"
+            },
+            {
+              "at": 1076057857,
+              "original": "mov\t111363,d0",
+              "canonical": "mov\t107267,d0"
+            },
+            {
+              "at": 1076057874,
+              "original": "mov\t39,d0",
+              "canonical": "mov\t38,d0"
+            },
+            {
+              "at": 1076057876,
+              "original": "mov\t9,d1",
+              "canonical": "mov\t8,d1"
+            },
+            {
+              "at": 1076057878,
+              "original": "mov\t9,a0",
+              "canonical": "mov\t8,a0"
+            }
+          ],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1_usb_save_prepare"
+        },
+        {
+          "name": "save_finish",
+          "entry": 1076057928,
+          "end_exclusive": 1076058005,
+          "instructions": 21,
+          "original_sha256": "a3f65b15f5dced31e4adf7521d7565d9e47c519a67655d7c6db3c015b199747c",
+          "listing_sha256": "13435344517f775a74cb5eacda9a8186c489a04abeb50bfec7bb889e6f48956b",
+          "calls": [
+            {
+              "at": 1076057963,
+              "target": 1076224568,
+              "frame": 12
+            },
+            {
+              "at": 1076057995,
+              "target": 2076734049,
+              "frame": 32
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "7285acf92eb33aaf4a784c7185e3b23bd2d351b424a874cc98d603550b462250",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [
+            {
+              "at": 1076057934,
+              "original": "mov\t111364,d1",
+              "canonical": "mov\t107268,d1"
+            },
+            {
+              "at": 1076057955,
+              "original": "mov\t654311424,d0",
+              "canonical": "mov\t637534208,d0"
+            },
+            {
+              "at": 1076057970,
+              "original": "mov\t111364,d0",
+              "canonical": "mov\t107268,d0"
+            },
+            {
+              "at": 1076057987,
+              "original": "mov\t39,d0",
+              "canonical": "mov\t38,d0"
+            },
+            {
+              "at": 1076057989,
+              "original": "mov\t9,d1",
+              "canonical": "mov\t8,d1"
+            },
+            {
+              "at": 1076057991,
+              "original": "mov\t9,a0",
+              "canonical": "mov\t8,a0"
+            }
+          ],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1_usb_save_finish"
+        },
+        {
+          "name": "save_run_pending",
+          "entry": 1076057892,
+          "end_exclusive": 1076057928,
+          "instructions": 7,
+          "original_sha256": "0424177c0bce4d95cab1f1ef2fcf1caa72ad2044998a9eddce9d81a689f71dc6",
+          "listing_sha256": "b9e340b9249641fa26aa280253f72a0d9b1396b2a13b661f6e0aff63175faa43",
+          "calls": [
+            {
+              "at": 1076057910,
+              "target": 1075906894,
+              "frame": 12
+            },
+            {
+              "at": 1076057918,
+              "target": 1075868807,
+              "frame": 4
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "a3c2e23ee3967ed19bba31efefc428e76481a492229eab255fe6336b59c397b7",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1_usb_save_run_pending"
+        },
+        {
+          "name": "save_action_request",
+          "entry": 1075906864,
+          "end_exclusive": 1075906894,
+          "instructions": 9,
+          "original_sha256": "e878c0a5e89206fed7fa30d43261a6d2b01706d6b715b0ba174cab8cfa0d9bd0",
+          "listing_sha256": "5409bd313a21f6ca98819c40bcda0cbc677a3c4384254fd054497e73c3a8375a",
+          "calls": [
+            {
+              "at": 1075906878,
+              "target": 1076057780,
+              "frame": 20
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "2a7a996450faab4af1c68cfa567a4e3fd1d56d21844c54156780a4cab1103538",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1_usb_save_action_request"
+        },
+        {
+          "name": "save_action_drain",
+          "entry": 1075906894,
+          "end_exclusive": 1075906991,
+          "instructions": 29,
+          "original_sha256": "96735462d403ad55ead6a9f3874c96af12c1e740fc7734c48c40d1e766e47b21",
+          "listing_sha256": "0fcb20e5c6aaac1745b44f0bc3d7fa0267821ee0cedcf19e047ac2eae1fb8117",
+          "calls": [
+            {
+              "at": 1075906925,
+              "target": 1075906991,
+              "frame": 4
+            },
+            {
+              "at": 1075906949,
+              "target": 1075843885,
+              "frame": 16
+            },
+            {
+              "at": 1075906940,
+              "target": 1075111664,
+              "frame": 4
+            },
+            {
+              "at": 1075906973,
+              "target": 1076057928,
+              "frame": 20
+            },
+            {
+              "at": 1075906966,
+              "target": 1076051954,
+              "frame": 4
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": null,
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": true,
+          "research_C": "gm1_usb_save_action_drain"
+        },
+        {
+          "name": "save_core",
+          "entry": 1075906991,
+          "end_exclusive": 1075907008,
+          "instructions": 3,
+          "original_sha256": "c958002cc9fcc59a6c49b6f1fa62915709ad801f627aa09df45d0d568a8c5611",
+          "listing_sha256": "cfca5eb248f32c7462f73a6f846a2fee23d3344f03a5a9624b52b7c917a9670a",
+          "calls": [
+            {
+              "at": 1075906991,
+              "target": 1075842872,
+              "frame": 24
+            },
+            {
+              "at": 1075906998,
+              "target": 1075843233,
+              "frame": 48
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "788057de09ec5a6c2a300c95a3a9c58fe6e0edd6dfc628bd8884ba4a3f8166ec",
+          "declared_CALL_ABI_differences": [
+            {
+              "reference_at": 1075794890,
+              "actual_at": 1075906991,
+              "reference_mask": 0,
+              "reference_frame": 4,
+              "actual_mask": 240,
+              "actual_frame": 24
+            },
+            {
+              "reference_at": 1075794897,
+              "actual_at": 1075906998,
+              "reference_mask": 160,
+              "reference_frame": 12,
+              "actual_mask": 240,
+              "actual_frame": 48
+            }
+          ],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1_usb_save_core"
+        },
+        {
+          "name": "save_validate",
+          "entry": 1075842809,
+          "end_exclusive": 1075842858,
+          "instructions": 25,
+          "original_sha256": "129770609d940f6787d2ae9a6dc02f2e10170bf5295e511521d44648ec947025",
+          "listing_sha256": "b9d8bb147ad0bdab4c8370aab678d27b48ea9701bbf892ea1788bff60acf8725",
+          "calls": [],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "dc93dc5e0a3a1e0ae92bf2b16707b1a6d5dc195ded426f50981794f1ac7e91af",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1_usb_save_validate"
+        },
+        {
+          "name": "save_adjustments",
+          "entry": 1075842872,
+          "end_exclusive": 1075843233,
+          "instructions": 100,
+          "original_sha256": "2ed677f6906b52d0a56fdb492ef51c1120cfaab8898a0c9982886865c5b82f84",
+          "listing_sha256": "f645eaba0391bc6bdaed626a69d838579801bb0b01e4fb2e84860fae8509e0f0",
+          "calls": [
+            {
+              "at": 1075842878,
+              "target": 1075842809,
+              "frame": 12
+            },
+            {
+              "at": 1075842905,
+              "target": 1075815404,
+              "frame": 8
+            },
+            {
+              "at": 1075842911,
+              "target": 2077340080,
+              "frame": 0
+            },
+            {
+              "at": 1075842975,
+              "target": 2077339824,
+              "frame": 16
+            },
+            {
+              "at": 1075843172,
+              "target": 2077339824,
+              "frame": 16
+            },
+            {
+              "at": 1075843001,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843195,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843204,
+              "target": 2077340080,
+              "frame": 0
+            },
+            {
+              "at": 1075843213,
+              "target": 1075815404,
+              "frame": 8
+            },
+            {
+              "at": 1075843030,
+              "target": 2077339824,
+              "frame": 16
+            },
+            {
+              "at": 1075843049,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843079,
+              "target": 2077339824,
+              "frame": 16
+            },
+            {
+              "at": 1075843102,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843132,
+              "target": 2077339824,
+              "frame": 16
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": null,
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": true,
+          "research_C": "gm1_usb_save_adjustments"
+        },
+        {
+          "name": "save_settings",
+          "entry": 1075843233,
+          "end_exclusive": 1075843885,
+          "instructions": 169,
+          "original_sha256": "c198cfc51cbd870050077e41d45134a83b345d24f82b6aca2fe335d87aeedc57",
+          "listing_sha256": "c13ceb6492802a03c51be1be4563280f64049858e12ad4c02757459c834f5992",
+          "calls": [
+            {
+              "at": 1075843240,
+              "target": 2077496982,
+              "frame": 4
+            },
+            {
+              "at": 1075843254,
+              "target": 1075842809,
+              "frame": 12
+            },
+            {
+              "at": 1075843281,
+              "target": 1075815404,
+              "frame": 8
+            },
+            {
+              "at": 1075843309,
+              "target": 2077340080,
+              "frame": 0
+            },
+            {
+              "at": 1075843345,
+              "target": 2077339824,
+              "frame": 16
+            },
+            {
+              "at": 1075843366,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843410,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843438,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843469,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843506,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843531,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843538,
+              "target": 1076459675,
+              "frame": 4
+            },
+            {
+              "at": 1075843547,
+              "target": 1076459683,
+              "frame": 4
+            },
+            {
+              "at": 1075843581,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843596,
+              "target": 1076439138,
+              "frame": 12
+            },
+            {
+              "at": 1075843628,
+              "target": 2077339824,
+              "frame": 16
+            },
+            {
+              "at": 1075843647,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843684,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843706,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843731,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843762,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843781,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843788,
+              "target": 1076459675,
+              "frame": 4
+            },
+            {
+              "at": 1075843797,
+              "target": 1076459683,
+              "frame": 4
+            },
+            {
+              "at": 1075843833,
+              "target": 2077339926,
+              "frame": 24
+            },
+            {
+              "at": 1075843847,
+              "target": 1076439138,
+              "frame": 12
+            },
+            {
+              "at": 1075843856,
+              "target": 2077340080,
+              "frame": 0
+            },
+            {
+              "at": 1075843865,
+              "target": 1075815404,
+              "frame": 8
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": null,
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": true,
+          "research_C": "gm1_usb_save_settings"
+        }
+      ],
+      "model_address_bindings": {
+        "address:0x701b708c": 1880136076,
+        "address:0x70a6824d": 1888495485,
+        "code:0x401ea292": 1075868807,
+        "address:0x1a303": 107267,
+        "address:0x702ffcec": 1879151924,
+        "address:0x26000000": 637534208,
+        "code:0x40247a7d": 1076224568,
+        "code:0x7bc8866b": 2076734049,
+        "address:0x1a304": 107268,
+        "code:0x401f535b": 1075906894,
+        "address:0x701a8dd4": 1880083936,
+        "code:0x40222885": 1076057780,
+        "code:0x401e31f6": 1075842872,
+        "code:0x401e3214": 1075843233,
+        "address:0x40466cd2": 1077747794,
+        "address:0x40466ca8": 1077747752
+      },
+      "action_slot": 1880083936,
+      "retained_message_slot": null,
+      "action_table": 1077896700,
+      "action_targets": [
+        1075906925,
+        1075906925,
+        1075906925,
+        1075906925,
+        1075906925,
+        1075906925,
+        1075906925,
+        1075906932,
+        1075906932,
+        1075906932,
+        1075906932,
+        1075906932,
+        1075906932,
+        1075906932,
+        1075906949
+      ],
+      "USBMNT_save_branch": 1075944613,
+      "GM1_immediate_ACK_call": {
+        "at": 1075944617,
+        "target": 1075946000,
+        "frame": 4
+      },
+      "preparation_events": [
+        111363,
+        111364
+      ],
+      "queue": 39,
+      "sender_task": 9,
+      "module": 9,
+      "receiver_task": 27,
+      "shadow_validation": {
+        "index_table": 1077747752,
+        "expected_table": 1077747794,
+        "pairs": [
+          {
+            "word_index": 1,
+            "value": 24912
+          },
+          {
+            "word_index": 2,
+            "value": 24942
+          },
+          {
+            "word_index": 415,
+            "value": 4369
+          },
+          {
+            "word_index": 552,
+            "value": 8738
+          },
+          {
+            "word_index": 828,
+            "value": 17476
+          },
+          {
+            "word_index": 1091,
+            "value": 34952
+          },
+          {
+            "word_index": 1373,
+            "value": 4660
+          },
+          {
+            "word_index": 1638,
+            "value": 17185
+          },
+          {
+            "word_index": 1793,
+            "value": 24912
+          },
+          {
+            "word_index": 1794,
+            "value": 24942
+          },
+          {
+            "word_index": 2049,
+            "value": 24912
+          },
+          {
+            "word_index": 2050,
+            "value": 24942
+          },
+          {
+            "word_index": 2305,
+            "value": 24912
+          },
+          {
+            "word_index": 2306,
+            "value": 24942
+          },
+          {
+            "word_index": 3271,
+            "value": 65535
+          },
+          {
+            "word_index": 3541,
+            "value": 42405
+          },
+          {
+            "word_index": 3819,
+            "value": 23130
+          },
+          {
+            "word_index": 4092,
+            "value": 24912
+          },
+          {
+            "word_index": 4093,
+            "value": 24942
+          },
+          {
+            "word_index": 4094,
+            "value": 24912
+          },
+          {
+            "word_index": 4095,
+            "value": 24942
+          }
+        ],
+        "checks_sentinel_word": true,
+        "full_data_checksum": false
+      },
+      "ACK_depends_on_erase_program_success": false
+    }
+  ],
+  "complete_original_bodies": 31,
+  "reviewed_logic_templates": 14,
+  "original_instructions": 786,
+  "research_C": {
+    "path": "research/decompiled/gm_native_usb_save.c",
+    "sha256": "b0f73d0c875e87f9da45d9b613808abc49aa1b69ff9556243e90fd4cedcb2aef",
+    "additional_sources": {
+      "research/decompiled/gm1_native_usb_save.inc": "f7a947b4ac0bd0112dce08aa41ad5ac25e27976319eb64a247bd3f608a92f044"
+    },
+    "model_views": [
+      {
+        "model": "GM5",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-save-source-20261203-4/gm5-usb-save.c",
+        "sha256": "b0f73d0c875e87f9da45d9b613808abc49aa1b69ff9556243e90fd4cedcb2aef",
+        "syntax_compilation_only": true
+      },
+      {
+        "model": "GM1S",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-save-source-20261203-4/gm1s-usb-save.c",
+        "sha256": "7df47adc6e41fca1c63a209396fefc27e3fb40d69b06ede6a7f533ab2398becb",
+        "syntax_compilation_only": true
+      },
+      {
+        "model": "GM1",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-save-source-20261203-4/gm1-usb-save.c",
+        "sha256": "2fc06cff71e1e81b1fceff7f4f1e8774c1e8ad10f44e9a1b8f6a33b01a0fa7af",
+        "syntax_compilation_only": true
+      }
+    ]
+  },
+  "source_sha256": "eaeadebfeff10b130e091aae8c28f4353ef2e9955ab9cadcd93f420689a5d96c",
+  "tests_run": false,
+  "native_or_C_execution": false,
+  "camera_contacted": false,
+  "firmware_changed": false,
+  "final_USB_delivery_observed": false,
+  "physical_persistence_observed": false,
+  "unresolved": [
+    "Camera-event/scheduler delivery to run_pending",
+    "Controller IRQ/status and final USB delivery",
+    "Upload5b complete preparation/retained-object lifecycle"
+  ]
+}

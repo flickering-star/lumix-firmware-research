@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "original_models": {
+    "GX9-1.5": {
+      "program_sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
+      "initializer": "0x41394ce",
+      "body": "0x5ec4c28",
+      "workspace_pointer_offset": "0x44",
+      "sign_array_offset": "0x72",
+      "configuration_address": "0x3f06c40",
+      "configuration": "0x106",
+      "word_index_offset": "0x31dc",
+      "format_flag_offset": "0x31e2",
+      "word_indices": [
+        1,
+        0,
+        2
+      ],
+      "conversion_flags": [
+        0,
+        0,
+        0
+      ],
+      "signs": [
+        1,
+        1,
+        -1
+      ],
+      "native_instructions": 35,
+      "native_graph_sha256": "abb1e07bedd1e4c65cdc704b959763c2a2a7cc3797403d8a7221f3dfd6620f1e"
+    },
+    "G9-2.7": {
+      "program_sha256": "76e83497c7ae11d9b1e1fe56a3bf11be6931709667b454503e272d5e4f8dd324",
+      "initializer": "0x63a5dfe",
+      "body": "0x81bdac0",
+      "workspace_pointer_offset": "0x48",
+      "sign_array_offset": "0x76",
+      "configuration_address": "0x6126c40",
+      "configuration": "0xc92",
+      "word_index_offset": "0x31dc",
+      "format_flag_offset": "0x31e2",
+      "word_indices": [
+        0,
+        1,
+        2
+      ],
+      "conversion_flags": [
+        1,
+        1,
+        0
+      ],
+      "signs": [
+        -1,
+        1,
+        1
+      ],
+      "native_instructions": 34,
+      "native_graph_sha256": "50758561b9c30332e88d433c3048dae253d4b4761da5ec3a3e24dda3c7d70049"
+    },
+    "S5-2.9": {
+      "program_sha256": "fc496d62a91f6e9b1b84807183bb805bc546c9105d2938546b58a66ad9d132fe",
+      "initializer": "0x6637ab6",
+      "body": "0x8a9db90",
+      "workspace_pointer_offset": "0x58",
+      "sign_array_offset": "0x7e",
+      "configuration_address": "0x6306c40",
+      "configuration": "0xedc",
+      "word_index_offset": "0x320c",
+      "format_flag_offset": "0x3212",
+      "word_indices": [
+        2,
+        1,
+        0
+      ],
+      "conversion_flags": [
+        1,
+        1,
+        1
+      ],
+      "signs": [
+        -1,
+        -1,
+        -1
+      ],
+      "native_instructions": 34,
+      "native_graph_sha256": "23a6211057dcd69f3f1f4012694ab757e36f33f9da7ebd04322a62dbe665b5bb"
+    }
+  },
+  "complete_routing_functions_match_after_bindings": true,
+  "canonical_routing_instructions": 34,
+  "S5_native_functions": {
+    "mode": {
+      "entry": "0x6518064",
+      "end_exclusive": "0x6518082",
+      "instructions": 15,
+      "bytes": 30,
+      "sha256": "c88f5dc2affb32aaec0db11cd3fce5047828d8cd9095118096a0144d71015801"
+    },
+    "gain_row": {
+      "entry": "0x6637b1a",
+      "end_exclusive": "0x6637b92",
+      "instructions": 46,
+      "bytes": 120,
+      "sha256": "a16294788a0d379a8b9e25ffa5faf654de4bda5ac461d50b54211966dcd446ff"
+    }
+  },
+  "S5_mode": {
+    "flags_address": "0x063069e4",
+    "flags": "0x1000",
+    "override": 0,
+    "maximum_override_exclusive": 2,
+    "default_return": 1,
+    "numeric_values_equated_to_MFT_DualIS_generations": false
+  },
+  "S5_gain_row": {
+    "primary_pointer": "BODY+0x4c",
+    "row_stride": 12,
+    "primary_offsets": [
+      "0x10c",
+      "0x110",
+      "0x114"
+    ],
+    "cache_base": "0x08bee010",
+    "force_constant": 10000000,
+    "force_configuration_address": "0x06306c44"
+  },
+  "new_native_function_logics_reconstructed": 3,
+  "C_source": "research/decompiled/s5_native_is_reference.c",
+  "C_source_sha256": "47e91711eb579ff988f78534f72afb2002169fb2fc607af77db01decc4a35c74",
+  "compiler_command": [
+    "clang",
+    "--target=armv7a-none-eabi",
+    "-mcpu=cortex-a7",
+    "-mthumb",
+    "-std=c11",
+    "-Oz",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-c",
+    "research/decompiled/s5_native_is_reference.c",
+    "-o",
+    "/Volumes/X9 Pro/lumix-firmware-research/private/s5-is-native-reference-20261130-1/s5-is-reference.ARM32-syntax-only.o"
+  ],
+  "source_sha256": "0ede49f2201210320fefbc6b9c158822a96204d797805e488d658b78841e0dce",
+  "S5_peer_format_interpretation_verified": false,
+  "physical_sensor_identity_axes_units_rate_verified": false,
+  "full_stabilization_algorithm_or_actuator_compatibility_verified": false,
+  "native_C_execution_parity_verified": false,
+  "test_suite_run": false,
+  "firmware_execution_run": false,
+  "camera_contacted": false,
+  "firmware_or_delivered_candidates_changed": false,
+  "published": false,
+  "private_receipt": "/Volumes/X9 Pro/lumix-firmware-research/private/s5-is-native-reference-20261130-1/report.json",
+  "private_decode_receipt": "/Volumes/X9 Pro/lumix-firmware-research/private/s5-reference-v29-decoded-1/report.json",
+  "documentation": "docs/s5-native-is-reference.md",
+  "documentation_sha256": "de11c6565e8c91baf688b4dc6953acc6718d376322bd768c2828b604bb94bcdd",
+  "source_snapshots": [
+    {
+      "path": "tools/s5_reference_decode.py",
+      "sha256": "3f3325a33a05a7f768c33f6492d42a990b093d0eea0b6f4f5cc3d81b11e15aa6"
+    },
+    {
+      "path": "tools/s5_is_native_reference.py",
+      "sha256": "0ede49f2201210320fefbc6b9c158822a96204d797805e488d658b78841e0dce"
+    },
+    {
+      "path": "research/decompiled/s5_native_is_reference.c",
+      "sha256": "47e91711eb579ff988f78534f72afb2002169fb2fc607af77db01decc4a35c74"
+    },
+    {
+      "path": "docs/s5-native-is-reference.md",
+      "sha256": "de11c6565e8c91baf688b4dc6953acc6718d376322bd768c2828b604bb94bcdd"
+    },
+    {
+      "path": "docs/gx9-is-reference-comparison.md",
+      "sha256": "bfbc24f880e105b1370545bfbab09c6a184202d081610aa03a4e68af016e8d13"
+    },
+    {
+      "path": "docs/lumix-dualis2-protocol.md",
+      "sha256": "110f2213d87e24bcd82deeef7a50644a61a9ccfbaf0050f56639ec2bd3fa6752"
+    },
+    {
+      "path": "CREDITS.md",
+      "sha256": "46f654a27e179ef297fd785745cfd33fa253b01b0560ed11b4011e6c2651880c"
+    }
+  ],
+  "C_object_sha256": "9fc0229d083ff04364c30fde7c368fff8290cac54180b41f8dc27b9c7edda370"
+}

@@ -1,0 +1,387 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T19:10:17.410680+00:00",
+  "scope": "Audit original ARM ready storage, scatter inputs and undefined-stack boundaries.\n\nReuses the unchanged independent peer cache-byte oracles, reconstructs all ARM\ninput bytes/masks from original initializers and actual stores, and checks the\nactual next exclusive-load boundary. No lock/controller/header response is\nprovided. The native preceding device setup and physical profile remain open.\n",
+  "passed": true,
+  "model_cases": 14,
+  "original_instruction_checks": [
+    {
+      "version": "1.4",
+      "pc": "0x40e24a6",
+      "instruction": "ldr r0, [pc, #0x2fc]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x40e24a8",
+      "instruction": "str r1, [r0, #4]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x40e24b0",
+      "instruction": "ldr r0, [sp, #8]"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x41d50b2",
+      "instruction": "push.w {r0, r1, r2, r3, r4, r5, r6, r7, r8, lr}"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x41d4f32",
+      "instruction": "push {r4, r5, r6, lr}"
+    },
+    {
+      "version": "1.4",
+      "pc": "0x41d4f42",
+      "instruction": "ldrex r1, [r3]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x40e24a6",
+      "instruction": "ldr r0, [pc, #0x2fc]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x40e24a8",
+      "instruction": "str r1, [r0, #4]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x40e24b0",
+      "instruction": "ldr r0, [sp, #8]"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x41d50b6",
+      "instruction": "push.w {r0, r1, r2, r3, r4, r5, r6, r7, r8, lr}"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x41d4f36",
+      "instruction": "push {r4, r5, r6, lr}"
+    },
+    {
+      "version": "1.5",
+      "pc": "0x41d4f46",
+      "instruction": "ldrex r1, [r3]"
+    }
+  ],
+  "profile_results": [
+    {
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "terminal": "peer_boundary",
+      "ARM_pc": "0x40e24a2",
+      "ARM_faults": [],
+      "peer_fault": {
+        "kind": "window_overflow",
+        "pc": 333599795,
+        "words": 4
+      },
+      "native_context_stores": 0
+    },
+    {
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "negative": null,
+      "terminal": "peer_boundary",
+      "ARM_pc": "0x40e24a0",
+      "ARM_faults": [],
+      "peer_fault": {
+        "kind": "window_overflow",
+        "pc": 333599795,
+        "words": 4
+      },
+      "native_context_stores": 0
+    },
+    {
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": null,
+      "terminal": "ARM_boundary",
+      "ARM_pc": "0x41d4f42",
+      "ARM_faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69029698,
+          "address": 393280,
+          "bytes": 4,
+          "access": 19
+        }
+      ],
+      "peer_fault": null,
+      "native_context_stores": 1
+    },
+    {
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "negative": null,
+      "terminal": "ARM_boundary",
+      "ARM_pc": "0x41d4f42",
+      "ARM_faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69029698,
+          "address": 393280,
+          "bytes": 4,
+          "access": 19
+        }
+      ],
+      "peer_fault": null,
+      "native_context_stores": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "terminal": "peer_boundary",
+      "ARM_pc": "0x40e24a2",
+      "ARM_faults": [],
+      "peer_fault": {
+        "kind": "window_overflow",
+        "pc": 333599795,
+        "words": 4
+      },
+      "native_context_stores": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "negative": null,
+      "terminal": "peer_boundary",
+      "ARM_pc": "0x40e24a0",
+      "ARM_faults": [],
+      "peer_fault": {
+        "kind": "window_overflow",
+        "pc": 333599795,
+        "words": 4
+      },
+      "native_context_stores": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": null,
+      "terminal": "ARM_boundary",
+      "ARM_pc": "0x41d4f46",
+      "ARM_faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69029702,
+          "address": 393280,
+          "bytes": 4,
+          "access": 19
+        }
+      ],
+      "peer_fault": null,
+      "native_context_stores": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "negative": null,
+      "terminal": "ARM_boundary",
+      "ARM_pc": "0x41d4f46",
+      "ARM_faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69029702,
+          "address": 393280,
+          "bytes": 4,
+          "access": 19
+        }
+      ],
+      "peer_fault": null,
+      "native_context_stores": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "missing-context",
+      "terminal": "ARM_boundary",
+      "ARM_pc": "0x40e24a8",
+      "ARM_faults": [
+        {
+          "kind": "undeclared_or_protected",
+          "pc": 68035752,
+          "address": 99347644,
+          "bytes": 4,
+          "access": "w"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 68035752,
+          "address": 99347644,
+          "bytes": 4,
+          "access": 20
+        }
+      ],
+      "peer_fault": null,
+      "native_context_stores": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "readonly-context",
+      "terminal": "ARM_boundary",
+      "ARM_pc": "0x40e24a8",
+      "ARM_faults": [
+        {
+          "kind": "undeclared_or_protected",
+          "pc": 68035752,
+          "address": 99347644,
+          "bytes": 4,
+          "access": "w"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 68035752,
+          "address": 99347644,
+          "bytes": 4,
+          "access": 22
+        }
+      ],
+      "peer_fault": null,
+      "native_context_stores": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "undefined-context",
+      "terminal": "ARM_boundary",
+      "ARM_pc": "0x41d4f46",
+      "ARM_faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69029702,
+          "address": 393280,
+          "bytes": 4,
+          "access": 19
+        }
+      ],
+      "peer_fault": null,
+      "native_context_stores": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "missing-stack",
+      "terminal": "ARM_boundary",
+      "ARM_pc": "0x41d50b6",
+      "ARM_faults": [
+        {
+          "kind": "undeclared_or_protected",
+          "pc": 69030070,
+          "address": 587243480,
+          "bytes": 4,
+          "access": "w"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69030070,
+          "address": 587243480,
+          "bytes": 4,
+          "access": 20
+        }
+      ],
+      "peer_fault": null,
+      "native_context_stores": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "readonly-stack",
+      "terminal": "ARM_boundary",
+      "ARM_pc": "0x41d50b6",
+      "ARM_faults": [
+        {
+          "kind": "undeclared_or_protected",
+          "pc": 69030070,
+          "address": 587243480,
+          "bytes": 4,
+          "access": "w"
+        },
+        {
+          "kind": "unmapped_or_protected",
+          "pc": 69030070,
+          "address": 587243480,
+          "bytes": 4,
+          "access": 22
+        }
+      ],
+      "peer_fault": null,
+      "native_context_stores": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": "undefined-stack-read",
+      "terminal": "ARM_boundary",
+      "ARM_pc": "0x40e24b0",
+      "ARM_faults": [
+        {
+          "kind": "undefined_ARM_input",
+          "pc": 68035760,
+          "address": 587243528,
+          "bytes": 4,
+          "access": "r"
+        }
+      ],
+      "peer_fault": null,
+      "native_context_stores": 0
+    }
+  ],
+  "reconstructed_ARM_input_stores": 77,
+  "reconstructed_output_and_mask_bytes": 3269872,
+  "reconstructed_peer_events": {
+    "data-read": 867,
+    "backing-write": 114263,
+    "data-store": 124664,
+    "external-ARM-store": 13,
+    "data-fill": 826,
+    "data-hit": 10323,
+    "data-evict": 150,
+    "writeback-request": 124,
+    "I_bypass": 6474,
+    "I_fill": 236,
+    "I_hit": 159468,
+    "instruction-evict": 9
+  },
+  "ARM_instructions": 165858,
+  "interpreted_peer_instructions": 165852,
+  "source_pins": [
+    {
+      "path": "tools/gx9_is_arm_context_probe.py",
+      "sha256": "151c03152daabccc85a74d8f7e4acf2f6cb77ee5bdff41dc72a3e96df05ffa5d"
+    },
+    {
+      "path": "tools/gx9_is_controller_init_probe.py",
+      "sha256": "98ae3b2a3f0964cf147ed27e60840fde9fc649a6eb6335a6f7c93e8924ac0ebd"
+    },
+    {
+      "path": "tools/gx9_is_arm_context_audit.py",
+      "sha256": "bf122ea256f4e18f86d5a9dbb2c7b57a534b532ed9cfb5db0826a30af4f87676"
+    }
+  ],
+  "arm_context_summary_sha256": "780653c2791ca8f281f97364647cfe81ff3159921255f45b080d8b57d9beda00",
+  "prior_cached_summary_sha256": "614e766a05af941c0e5a4f10272027b3beed3d5fed204dc0afcd70d0f2dad1ab",
+  "entire_context_and_stack_bytes_and_definedness_verified": true,
+  "controller_lock_initial_value_or_header_response_supplied": false,
+  "original_preceding_device_setup_or_full_startup_or_physical_profile_or_DualIS2_verified": false,
+  "camera_contacted": false
+}

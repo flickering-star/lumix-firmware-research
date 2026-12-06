@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "target_firmware": "1.5",
+  "components": [
+    {
+      "name": "program",
+      "bytes": 9895936,
+      "sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c"
+    },
+    {
+      "name": "postboot1",
+      "bytes": 4456448,
+      "sha256": "d1e333a7aed0102fbf9b724e39da9167a395c572ae3f7425f2e7dd1f008599ee"
+    },
+    {
+      "name": "postboot2",
+      "bytes": 7602176,
+      "sha256": "2231b4b8fe65dd4b0a6f91706c99e7f69394e70fed5b371e82737ca68fd8e4c4"
+    },
+    {
+      "name": "postboot3",
+      "bytes": 131072,
+      "sha256": "16098771484d4724dd489583aa19c08c9d624596f4369781d983ba15aef8de37"
+    },
+    {
+      "name": "postboot4",
+      "bytes": 131072,
+      "sha256": "264611c5428258bd3ac46cd602ac1a024b179328a08150c7370120101c270a0b"
+    },
+    {
+      "name": "postboot5",
+      "bytes": 1835008,
+      "sha256": "e22cf5f4f34c340be6304dfd9988e4951c7efa675f68575562eb5c2830f331fc"
+    }
+  ],
+  "functions": {
+    "capacity": {
+      "entry": 88062350,
+      "instructions": 18,
+      "reached_instruction_bytes_sha256": "db4e6a68cd385dc52e5d564677f4afe335c7380c3b9db60e5c245ab28fc5fe5e",
+      "calls": [
+        {
+          "at": 88062356,
+          "target": 88057978,
+          "frame": null
+        },
+        {
+          "at": 88062370,
+          "target": 76219656,
+          "frame": null
+        }
+      ],
+      "external_literal_values": {}
+    },
+    "shadow_read": {
+      "entry": 88062390,
+      "instructions": 59,
+      "reached_instruction_bytes_sha256": "8104bf2339808732bbeb1a83260e21d99426875d6ad467a0a29cf48251dc2dcb",
+      "calls": [
+        {
+          "at": 88062510,
+          "target": 88062350,
+          "frame": null
+        },
+        {
+          "at": 88062520,
+          "target": 88057416,
+          "frame": null
+        },
+        {
+          "at": 88062490,
+          "target": 88057228,
+          "frame": null
+        }
+      ],
+      "external_literal_values": {
+        "0x53fbbe4": "0x8aa7b68",
+        "0x53fbbfc": "0x6126b28",
+        "0x53fbbec": "0x3ea0000",
+        "0x53fbc00": "0x3ee0000",
+        "0x53fbc04": "0x3f00000"
+      }
+    },
+    "shadow_write": {
+      "entry": 88062708,
+      "instructions": 55,
+      "reached_instruction_bytes_sha256": "91cd9ce212a2a20ec6bf0e728503106e773d4cf11eed7dc619758cfbd423202f",
+      "calls": [
+        {
+          "at": 88062826,
+          "target": 88062350,
+          "frame": null
+        }
+      ],
+      "external_literal_values": {
+        "0x53fbbe4": "0x8aa7b68",
+        "0x53fbbfc": "0x6126b28",
+        "0x53fbc18": "0x3eb5c28",
+        "0x53fbbec": "0x3ea0000",
+        "0x53fbc00": "0x3ee0000",
+        "0x53fbc04": "0x3f00000"
+      }
+    },
+    "USER_compare": {
+      "entry": 88065124,
+      "instructions": 20,
+      "reached_instruction_bytes_sha256": "435c8562cacc8d72776606f18e836233a3c7060fe063f577905d013d5a7b125a",
+      "calls": [],
+      "external_literal_values": {
+        "0x53fc858": "0x8aa7b68",
+        "0x53fc85c": "0x3ea0000"
+      }
+    }
+  },
+  "original_dispatch_entry": 88063254,
+  "qualified_opcode_routes": [
+    {
+      "opcode": 52,
+      "TBB_branch": 88063554,
+      "handler": 88062708,
+      "branch_original_bytes": "57e6"
+    },
+    {
+      "opcode": 53,
+      "TBB_branch": 88063558,
+      "handler": 88062390,
+      "branch_original_bytes": "b6e5"
+    }
+  ],
+  "first_dispatch_table_sha256": "d77cf8ee7e76cd7b64ccda4daed4d0514e400f64a8a9fd944cf2037d73eae206",
+  "area_shadow_selection": {
+    "0x10": 65667072,
+    "0x11": 65667072,
+    "0x21": 65929216,
+    "0x22": 66060288
+  },
+  "rejected_area_selectors": [
+    96,
+    97,
+    98,
+    99
+  ],
+  "every_other_area_uses_fallback_buffer": 101870376,
+  "fallback_word_count": 3072,
+  "protected_shadow_address": 65756200,
+  "protected_address_write_is_skipped_with_success_ACK": true,
+  "candidate_LUT_record_address": 65740936,
+  "candidate_LUT_record_word_index": 36932,
+  "candidate_LUT_record_is_not_the_protected_address": true,
+  "candidate_tail_service_access_requires_word_capacity_above_0x9044": true,
+  "service_bank_access_is_intentional_not_native_field_ownership": true,
+  "compare_helper_index_bits": 16,
+  "compare_helper_opcode_or_live_invocation_established": false,
+  "native_shadow_write_calls_flash_program_or_bank_commit": false,
+  "research_C_complete_functions": 4,
+  "research_C_installed": false,
+  "research_C_source_sha256": "49a60586d8d547b9255e691fa353a868b7c823505833c572c66980ea75313906",
+  "research_C_object_sha256": "0be63888f0e07112bf2a20255004bacf074cca45bcb4cbed032bf75d678cc070",
+  "compile_command": [
+    "clang",
+    "--target=armv7a-none-eabi",
+    "-mcpu=cortex-a7",
+    "-mthumb",
+    "-mfloat-abi=soft",
+    "-mno-unaligned-access",
+    "-Os",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-c",
+    "research/decompiled/gx9_native_service_settings.c",
+    "-o",
+    "/Volumes/X9 Pro/lumix-firmware-research/private/gx9-usb-settings-static-1/native-service-settings.o"
+  ],
+  "native_C_execution_parity_proven": false,
+  "native_execution_performed": false,
+  "tests_run": false,
+  "camera_contacted": false,
+  "source_sha256": "d959ec47c139ad66405d6dc619c0a48c59b7dd6f967a4f0328d7a4de0f881110",
+  "CFG_decoder_source_sha256": "aa37e1294e3ee8ee924a592958c9a88d80e4d1ebfb9b984eb555debf837f93e2",
+  "private_profile": "gx9-usb-settings-static-1",
+  "profile_receipt_sha256": "2516727c2489d40decce82615ab41254b1f717a9fe1d6b2a22373d658dbee6ca"
+}

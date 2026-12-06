@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "passed": true,
+  "scope": "Independent bit-definedness audit of bounded original GX9 controller call; no device semantics or paired continuation",
+  "native_cases": 12,
+  "completed_native_instruction_observations": 83266,
+  "terminal_faulting_loads": 4,
+  "distinct_instruction_extents": 384,
+  "truth_table_controls": 1154,
+  "native_stores_checked": 348,
+  "conditional_branches_checked": 6666,
+  "native_model_summary_sha256": "beed393f9e0eb2e1d4885dafa6e9be1dbefea717f50ee24c816be08763f5b044",
+  "audit_report_sha256": "b8a148ad6d269303dd92b36ad3e83e3166133cda6e184aa75c17c544fe02fbfa",
+  "native_core_sha256": "fe152614716165d73858b3616ba263e1bc0da47b1b5f050552f0d4156d1d92bd",
+  "source_pins": [
+    {
+      "path": "tools/gx9_is_controller_bus_audit.py",
+      "sha256": "ebb77498961da6c67ebbde67b674a7c7bd6c848117fdb33eb34c7ba4eb1dfa20"
+    },
+    {
+      "path": "tools/gx9_arm_bus_definedness.py",
+      "sha256": "77aa3e282a5621ea6b2c55615c7c7cb7944fdac18e7c6d3455ad98eba61c02c9"
+    }
+  ],
+  "native_model_sources": [
+    {
+      "path": "tools/gx9_is_controller_bus_probe.py",
+      "sha256": "69d8254b646f6ea2dcdfe05c28e0e855f5d545a15e5ec762b4ed7c146abc9fef"
+    }
+  ],
+  "processor_state_reference": {
+    "upstream_commit": "2bf1098e0defd95dd28553e78f853412e0507958",
+    "op_helper_c_sha256": "80ffd7f4b9cc12742c891a3a4618b9b0baee188c57982d705a1504538f68d5fc",
+    "cpu_h_sha256": "06adbe85ff2f82ccb81043c7b4c02ace765fa7b02b155114610532bc7b67508e",
+    "behavior": "Unchanged helper(cpsr_read) masks CPSR_EXEC and PSTATE_SS. The auditor reproduces that mask, including Thumb/IT bits."
+  },
+  "inputs": {
+    "bus_load_known_bits": 0,
+    "independent_bus_reads_per_full_call": 3,
+    "register_values_measured": false
+  },
+  "software_result": {
+    "addresses_branches_and_return_addresses_defined_for_all_bus_values": true,
+    "unknown_output_register": "r0",
+    "unknown_output_bits": "0000ffff",
+    "known_output_bits": "ffff0000",
+    "control_register_address": "7c15024c",
+    "control_store_known_bits": "ffff0000",
+    "control_store_known_value": "00100000",
+    "command_capture_address": "7c150258",
+    "command_store_values": [
+      "00080000",
+      "00080000",
+      "00000000",
+      "00000000"
+    ],
+    "original_RAM_lock_released": true
+  },
+  "limits": [
+    "Return R0 low16 bits remain unknown; no continuation may consume their witness as defined data",
+    "Unknown bus reads are not ready/completion responses; write captures have no device effect",
+    "Earlier paired CPU remains stopped; full hardware startup, header handshake and DualIS2 are unfinished"
+  ],
+  "retained_auditor_surveys": [
+    "audit-survey-1: MRS initially included hidden execution bits; corrected against exact original native helper",
+    "audit-survey-2: caller-clobbered R0 was incorrectly checked as preserved; low16 now explicitly remain unknown"
+  ],
+  "camera_contacted": false,
+  "physical_operations": 0
+}

@@ -1,0 +1,642 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-25T05:43:59.281677+00:00",
+  "model": "DMC-FZ30",
+  "kind": "Historical host static analysis; non-demo transport branch",
+  "executable_sha256": "5a5852ebb7f9455f61566634baf1861cec65d4b235032117c3612a93da63da70",
+  "method_record_count": 110,
+  "method_inventory_sha256": "8584b0a640ecbb026ff9047e8d6b0ae512daf2d0b47d3d6ae7435b653e67ce64",
+  "checked_call_links": [
+    {
+      "site": 4202186,
+      "target": 4249088
+    },
+    {
+      "site": 4202229,
+      "target": 4249088
+    },
+    {
+      "site": 4249132,
+      "target": 4247240
+    },
+    {
+      "site": 4202273,
+      "target": 4249152
+    },
+    {
+      "site": 4202317,
+      "target": 4249152
+    },
+    {
+      "site": 4202361,
+      "target": 4249152
+    },
+    {
+      "site": 4202405,
+      "target": 4249152
+    },
+    {
+      "site": 4202449,
+      "target": 4249152
+    },
+    {
+      "site": 4202493,
+      "target": 4249152
+    },
+    {
+      "site": 4202537,
+      "target": 4249152
+    },
+    {
+      "site": 4202578,
+      "target": 4249152
+    },
+    {
+      "site": 4202621,
+      "target": 4249152
+    },
+    {
+      "site": 4249182,
+      "target": 4247240
+    },
+    {
+      "site": 4202099,
+      "target": 4248488
+    },
+    {
+      "site": 4248559,
+      "target": 4247240
+    },
+    {
+      "site": 4202147,
+      "target": 4248808
+    },
+    {
+      "site": 4248870,
+      "target": 4247240
+    },
+    {
+      "site": 4202695,
+      "target": 4248944
+    },
+    {
+      "site": 4248974,
+      "target": 4247240
+    },
+    {
+      "site": 4202767,
+      "target": 4248992
+    },
+    {
+      "site": 4249022,
+      "target": 4247240
+    },
+    {
+      "site": 4202839,
+      "target": 4249040
+    },
+    {
+      "site": 4249070,
+      "target": 4247240
+    },
+    {
+      "site": 4262879,
+      "target": 4253748
+    },
+    {
+      "site": 4253884,
+      "target": 4253992
+    },
+    {
+      "site": 4254035,
+      "target": 4246972
+    },
+    {
+      "site": 4247022,
+      "target": 4245220
+    },
+    {
+      "site": 4265891,
+      "target": 4248040
+    },
+    {
+      "site": 4265913,
+      "target": 4248276
+    },
+    {
+      "site": 4265937,
+      "target": 4253748
+    },
+    {
+      "site": 4248206,
+      "target": 4247240
+    },
+    {
+      "site": 4248399,
+      "target": 4247240
+    },
+    {
+      "site": 4247276,
+      "target": 4245220
+    },
+    {
+      "site": 4267913,
+      "target": 4248040
+    },
+    {
+      "site": 4267935,
+      "target": 4248276
+    },
+    {
+      "site": 4267959,
+      "target": 4253748
+    }
+  ],
+  "private_listings": [
+    {
+      "name": "outside-buttons",
+      "start": 4202068,
+      "end": 4202856,
+      "instruction_or_data_rows": 292,
+      "sha256": "0700eb528f3391afdc35494b3083e80bb81eed0ab7c090faa657ecfe26e2dbc6"
+    },
+    {
+      "name": "color-helper",
+      "start": 4248488,
+      "end": 4248584,
+      "instruction_or_data_rows": 40,
+      "sha256": "299d420f57e318e84075445ddcadfcfacd83cb3e005fb4710b8998d5cd59b6cf"
+    },
+    {
+      "name": "display-helper",
+      "start": 4248808,
+      "end": 4248896,
+      "instruction_or_data_rows": 37,
+      "sha256": "5349b13722cbaac88f7e9fe2f9e2d4695fbe9eaf3abaa69f99b84f24e41d6812"
+    },
+    {
+      "name": "iris-helper",
+      "start": 4248944,
+      "end": 4248992,
+      "instruction_or_data_rows": 23,
+      "sha256": "c0c3ea7faf17edc0dad774837c0f4ffe3ede2eeceed9740f17ee8c33d16b7f99"
+    },
+    {
+      "name": "shutter-white-helpers",
+      "start": 4248992,
+      "end": 4249088,
+      "instruction_or_data_rows": 46,
+      "sha256": "1741e39d31804155e4611cd563a8ff7008020b8faf9eb608642d8b326fa77bb0"
+    },
+    {
+      "name": "shutter-key-helpers",
+      "start": 4249088,
+      "end": 4249200,
+      "instruction_or_data_rows": 56,
+      "sha256": "22a40266c5684254e5e70ca3198f403c51e3334a8f6fde508d4d9b2c5777290b"
+    },
+    {
+      "name": "status-read-loop",
+      "start": 4253748,
+      "end": 4253992,
+      "instruction_or_data_rows": 79,
+      "sha256": "bcd6bb5df7524f4b7871cc191060c1a1344b992e334990149cb69024c2493443"
+    },
+    {
+      "name": "status-query",
+      "start": 4253992,
+      "end": 4254076,
+      "instruction_or_data_rows": 36,
+      "sha256": "586358af70c9380aa30d06f391598bd8e07edace5f90c6466ad831ed42f26a41"
+    },
+    {
+      "name": "status-query-UI",
+      "start": 4262832,
+      "end": 4262901,
+      "instruction_or_data_rows": 19,
+      "sha256": "73b46ac47b1b1ae063413762520ef37d65888793d00cdecc9ee4c9c7571c21c7"
+    },
+    {
+      "name": "status-reset-masks",
+      "start": 4265104,
+      "end": 4265864,
+      "instruction_or_data_rows": 174,
+      "sha256": "9328e623aace3ad8f385237f5652c97dc92429a07af0b404c65e5bfaeae16471"
+    },
+    {
+      "name": "status-set-masks-and-tail",
+      "start": 4267144,
+      "end": 4267964,
+      "instruction_or_data_rows": 196,
+      "sha256": "be394f1bb480faac6718e55569f0321c760c6f89d34ab54db23da6e4a0f1224a"
+    },
+    {
+      "name": "status-reset-tail",
+      "start": 4265864,
+      "end": 4265942,
+      "instruction_or_data_rows": 22,
+      "sha256": "f633bda818e104f655803d5ae24aa4540fe19b6e1087f6431f7baa861a27b8b0"
+    },
+    {
+      "name": "word-write",
+      "start": 4248040,
+      "end": 4248276,
+      "instruction_or_data_rows": 74,
+      "sha256": "19741e057695070b6c8c902b9a269d33af8f611d4f5d57d4106bbf12e48aa514"
+    },
+    {
+      "name": "commit",
+      "start": 4248276,
+      "end": 4248464,
+      "instruction_or_data_rows": 61,
+      "sha256": "1cdf31f3fb1038f37f509c91019f77aeec454ad4ba1d1ad8f4ac095e25292e22"
+    },
+    {
+      "name": "read-wrapper",
+      "start": 4246972,
+      "end": 4247116,
+      "instruction_or_data_rows": 60,
+      "sha256": "a0fcae1a5627b3847428230812336aaf49e72d1637e29284b4c99472c69235ae"
+    },
+    {
+      "name": "send-wrapper",
+      "start": 4247240,
+      "end": 4247360,
+      "instruction_or_data_rows": 52,
+      "sha256": "3de4ce5548cd21d994597972e484bc91a3b356aa07904f33df1669e6a1e3e339"
+    },
+    {
+      "name": "frame-builder",
+      "start": 4245220,
+      "end": 4245584,
+      "instruction_or_data_rows": 109,
+      "sha256": "736be129c6b395587545eeea7d032152509cbfe5ca5380da0569815e94172513"
+    }
+  ],
+  "operations": [
+    {
+      "method": "BtShutHalfClick",
+      "opcode": 43,
+      "argument_bytes": 0
+    },
+    {
+      "method": "BtShutFullClick",
+      "opcode": 40,
+      "argument_bytes": 0
+    },
+    {
+      "method": "BtMenuClick",
+      "UI": 4202248,
+      "helper": 4249152,
+      "opcode": 42,
+      "argument_bytes": 1,
+      "argument": 4
+    },
+    {
+      "method": "BtSetClick",
+      "UI": 4202292,
+      "helper": 4249152,
+      "opcode": 42,
+      "argument_bytes": 1,
+      "argument": 5
+    },
+    {
+      "method": "BtWideClick",
+      "UI": 4202336,
+      "helper": 4249152,
+      "opcode": 42,
+      "argument_bytes": 1,
+      "argument": 7
+    },
+    {
+      "method": "BtTeleClick",
+      "UI": 4202380,
+      "helper": 4249152,
+      "opcode": 42,
+      "argument_bytes": 1,
+      "argument": 6
+    },
+    {
+      "method": "BtDustClick",
+      "UI": 4202424,
+      "helper": 4249152,
+      "opcode": 42,
+      "argument_bytes": 1,
+      "argument": 8
+    },
+    {
+      "method": "BtUpClick",
+      "UI": 4202468,
+      "helper": 4249152,
+      "opcode": 42,
+      "argument_bytes": 1,
+      "argument": 2
+    },
+    {
+      "method": "BtDownClick",
+      "UI": 4202512,
+      "helper": 4249152,
+      "opcode": 42,
+      "argument_bytes": 1,
+      "argument": 3
+    },
+    {
+      "method": "BtLeftClick",
+      "UI": 4202556,
+      "helper": 4249152,
+      "opcode": 42,
+      "argument_bytes": 1,
+      "argument": 0
+    },
+    {
+      "method": "BtRightClick",
+      "UI": 4202596,
+      "helper": 4249152,
+      "opcode": 42,
+      "argument_bytes": 1,
+      "argument": 1
+    },
+    {
+      "method": "ColorRadioGroupClick",
+      "opcode": 49,
+      "argument_bytes": 1,
+      "valid_indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "method": "LcdEvfRadioGroupClick",
+      "opcode": 113,
+      "argument_bytes": 1,
+      "valid_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "method": "BtIrisSelectClick",
+      "opcode": 64,
+      "argument_bytes": 1,
+      "argument_source": "Low byte of selected DWORD from host table4bf8dc; table values not yet mapped"
+    },
+    {
+      "method": "BtShtSelectClick",
+      "opcode": 50,
+      "argument_bytes": 1,
+      "argument_source": "Low byte of selected DWORD from host table4bf980; table values not yet mapped"
+    },
+    {
+      "method": "BtWhtSelectClick",
+      "opcode": 51,
+      "argument_bytes": 1,
+      "argument_source": "Low byte of selected DWORD from host table4bfa24; control name retained without guessing later-model semantics"
+    },
+    {
+      "method": "BtInfoGetClick",
+      "opcode": 148,
+      "argument_bytes": 1,
+      "selectors": [
+        160,
+        161,
+        162,
+        163,
+        164,
+        165
+      ],
+      "reply_word_offsets": [
+        4,
+        5
+      ]
+    },
+    {
+      "method": "BtResetClick",
+      "sequence": [
+        {
+          "opcode": 52,
+          "argument_bytes": 5,
+          "word_indices": [
+            272,
+            273,
+            274,
+            275,
+            276,
+            277
+          ],
+          "area": 32,
+          "fields": "LE16 word index, LE16 modified word, area byte"
+        },
+        {
+          "opcode": 55,
+          "argument_bytes": 4,
+          "payload_values": "Unspecified local stack contents; not a canonical zero payload"
+        },
+        {
+          "opcode": 148,
+          "selectors": [
+            160,
+            161,
+            162,
+            163,
+            164,
+            165
+          ]
+        }
+      ]
+    },
+    {
+      "method": "BtSetClick",
+      "UI": 4267144,
+      "sequence": [
+        {
+          "opcode": 52,
+          "argument_bytes": 5,
+          "word_indices": [
+            272,
+            273,
+            274,
+            275,
+            276,
+            277
+          ],
+          "area": 32
+        },
+        {
+          "opcode": 55,
+          "argument_bytes": 4,
+          "payload_values": "Unspecified local stack contents"
+        },
+        {
+          "opcode": 148,
+          "selectors": [
+            160,
+            161,
+            162,
+            163,
+            164,
+            165
+          ]
+        }
+      ]
+    }
+  ],
+  "status_nibble_masks": [
+    {
+      "word_index": 272,
+      "nibble": 0,
+      "reset_AND": 65520,
+      "set_OR": 15
+    },
+    {
+      "word_index": 272,
+      "nibble": 1,
+      "reset_AND": 65295,
+      "set_OR": 240
+    },
+    {
+      "word_index": 272,
+      "nibble": 2,
+      "reset_AND": 61695,
+      "set_OR": 3840
+    },
+    {
+      "word_index": 272,
+      "nibble": 3,
+      "reset_AND": 4095,
+      "set_OR": 61440
+    },
+    {
+      "word_index": 273,
+      "nibble": 0,
+      "reset_AND": 65520,
+      "set_OR": 15
+    },
+    {
+      "word_index": 273,
+      "nibble": 1,
+      "reset_AND": 65295,
+      "set_OR": 240
+    },
+    {
+      "word_index": 273,
+      "nibble": 2,
+      "reset_AND": 61695,
+      "set_OR": 3840
+    },
+    {
+      "word_index": 273,
+      "nibble": 3,
+      "reset_AND": 4095,
+      "set_OR": 61440
+    },
+    {
+      "word_index": 274,
+      "nibble": 0,
+      "reset_AND": 65520,
+      "set_OR": 15
+    },
+    {
+      "word_index": 274,
+      "nibble": 1,
+      "reset_AND": 65295,
+      "set_OR": 240
+    },
+    {
+      "word_index": 274,
+      "nibble": 2,
+      "reset_AND": 61695,
+      "set_OR": 3840
+    },
+    {
+      "word_index": 274,
+      "nibble": 3,
+      "reset_AND": 4095,
+      "set_OR": 61440
+    },
+    {
+      "word_index": 275,
+      "nibble": 0,
+      "reset_AND": 65520,
+      "set_OR": 15
+    },
+    {
+      "word_index": 275,
+      "nibble": 1,
+      "reset_AND": 65295,
+      "set_OR": 240
+    },
+    {
+      "word_index": 275,
+      "nibble": 2,
+      "reset_AND": 61695,
+      "set_OR": 3840
+    },
+    {
+      "word_index": 275,
+      "nibble": 3,
+      "reset_AND": 4095,
+      "set_OR": 61440
+    },
+    {
+      "word_index": 276,
+      "nibble": 0,
+      "reset_AND": 65520,
+      "set_OR": 15
+    },
+    {
+      "word_index": 276,
+      "nibble": 1,
+      "reset_AND": 65295,
+      "set_OR": 240
+    },
+    {
+      "word_index": 276,
+      "nibble": 2,
+      "reset_AND": 61695,
+      "set_OR": 3840
+    },
+    {
+      "word_index": 276,
+      "nibble": 3,
+      "reset_AND": 4095,
+      "set_OR": 61440
+    },
+    {
+      "word_index": 277,
+      "nibble": 0,
+      "reset_AND": 65520,
+      "set_OR": 15
+    },
+    {
+      "word_index": 277,
+      "nibble": 1,
+      "reset_AND": 65295,
+      "set_OR": 240
+    },
+    {
+      "word_index": 277,
+      "nibble": 2,
+      "reset_AND": 61695,
+      "set_OR": 3840
+    }
+  ],
+  "unused_key_argument_byte_is_zero": true,
+  "menu_configuration": {
+    "sha256": "c5ef12a04767d04c7295359ba73ad2650b82975444e584342efcfd711810d0d6",
+    "full_restore": true,
+    "initial_data_write": true,
+    "separate_LCD_and_EVF_restore_entries": false,
+    "note": "Howto page4 uses an older FZ1 example. Its selective LCD/EVF restore descriptions are not actual entries in this FZ30 menu file."
+  },
+  "transport_class": 8,
+  "frame_builder": 4245220,
+  "send_wrapper": 4247240,
+  "read_wrapper": 4246972,
+  "Windows_program_or_driver_executed": false,
+  "camera_contacted": false,
+  "GM1_GM5_semantic_compatibility_verified": false,
+  "source_sha256": "c8e505bf184a9156f0b6d22344c1fc759e668b94f136f7a98a723005a7c205d5",
+  "private_report_sha256": "36c521ad1921c7fe5f02576ccde99c4b9c93225a5c99410fd865e3fea557e57c",
+  "private_report": "work/goal-20261125/fz30-service-operations-map-5/report.json"
+}

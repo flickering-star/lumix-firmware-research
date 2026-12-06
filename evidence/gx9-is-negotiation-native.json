@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "checked_date": "2026-11-17",
+  "status": "native-negotiation-proven-upgrade-unproven",
+  "source": "tools/gx9_is_negotiation_probe.py",
+  "source_sha256": "77d3b1b6f9d5665964a73fa032b59623d8d90b986b99826a85c1bd29c36f965e",
+  "native_receipt": "gx9-is-negotiation-native-1/summary.json",
+  "native_receipt_sha256": "7d8999a7382961f57c6af59dec38742f4f2a9463873317eb816e4d8588a8c797",
+  "audit_receipt": "gx9-is-negotiation-audit-1/summary.json",
+  "audit_sha256": "2f630f490ea029f2e1adc3aa7f04d1b3c26d452d41b69921a821ebc56b2a2732",
+  "model": "DC-GX9 / DC-GX7MK3",
+  "profiles": {
+    "1.4": {
+      "sha256": "1ea24a84e5bbc1fa24beef59628a8c0fc13d8de042efbe187730031dc4f263d5",
+      "parameter": 68703926,
+      "mode": 68960572,
+      "gate": 68703816,
+      "tables": [
+        73512024,
+        73512168
+      ]
+    },
+    "1.5": {
+      "sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
+      "parameter": 68703930,
+      "mode": 68960576,
+      "gate": 68703820,
+      "tables": [
+        73512088,
+        73512232
+      ]
+    }
+  },
+  "native_stages": 220,
+  "native_instructions": 12122,
+  "constructor_cases": 192,
+  "mode_cases": 4,
+  "admission_cases": 16,
+  "expected_native_fault_controls": 8,
+  "original_mode": 1,
+  "newer_reference_body_mode": 2,
+  "newer_lens_capability_fixture": "04e5",
+  "generated_negotiation_parameter": 6,
+  "first_layout_ready_word_set": true,
+  "second_layout_ready_word_untouched": true,
+  "original_program_and_ROM_configuration_unchanged": true,
+  "private_reference_repository": "flickering-star/pen-f",
+  "private_reference_commit": "179116a4d28d16e51942fadd8852dc08f051456d",
+  "private_reference_branch": "codex/decompile-c-correctness",
+  "upstream_reference_repository": "flwrgirl/lumix-g9-firmware",
+  "upstream_reference_commit": "34b7cb5beb09e04602cbff3ee67ea0ab4f1314b8",
+  "official_compatibility_url": "https://av.jpn.support.panasonic.com/support/global/cs/dsc/connect/dual_is.html",
+  "full_initialization_dispatcher_executed": false,
+  "lens_transport_executed": false,
+  "physical_stabilization_or_Dual_IS_2_verified": false,
+  "firmware_patched": false,
+  "camera_contacted": false,
+  "desktop_builds_changed": false,
+  "published": false
+}

@@ -1,0 +1,1032 @@
+{
+  "schema": 1,
+  "date": "2026-12-03",
+  "models": [
+    {
+      "model": "GM5",
+      "functions": [
+        {
+          "name": "save_return_bridge",
+          "entry": 1075977755,
+          "end_exclusive": 1075977783,
+          "instructions": 12,
+          "original_sha256": "9139bf6d585a5351644f6b9d82b3465251ce717668a654879cf41f4167ef89ba",
+          "listing_sha256": "6d8869d78f4af71922e67400efc73cd74ca3d411c9a7c4a717b2b07eb1a54645",
+          "calls": [
+            {
+              "at": 1075977764,
+              "target": 1075977783,
+              "frame": 100
+            },
+            {
+              "at": 1075977775,
+              "target": 1075979378,
+              "frame": 28
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "91e00758b0a5a3697bc4c598d81d6c8899a3fb961b5db8d10969c854e84baa0c",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_return_bridge"
+        },
+        {
+          "name": "save_finish_retry",
+          "entry": 1075980646,
+          "end_exclusive": 1075980689,
+          "instructions": 10,
+          "original_sha256": "2384d0388984a2fbc27c702774ab69910037597eef52815a1299e2ae6de25891",
+          "listing_sha256": "e3bfc3aed8cbd2d49e3260b440ba8bc86fadfbb1e19362d31ee902d3ae2dd90e",
+          "calls": [
+            {
+              "at": 1075980681,
+              "target": 1075980421,
+              "frame": 20
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "24159a418b4029eea353c1cfd49882ce48b8c156d21043d8443986a38f2f4599",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_finish_retry"
+        },
+        {
+          "name": "save_post_main",
+          "entry": 2077675354,
+          "end_exclusive": 2077675476,
+          "instructions": 39,
+          "original_sha256": "e3e3fba54173a314812910ef89869f8e984f125ecc200c29578661a3cb80171a",
+          "listing_sha256": "824773f7da2bafec47a2d963cc24bf4925f9424eac66ada91cbd839c4de4484b",
+          "calls": [
+            {
+              "at": 2077675357,
+              "target": 2077551262,
+              "frame": 0
+            },
+            {
+              "at": 2077675398,
+              "target": 2077551274,
+              "frame": 0
+            },
+            {
+              "at": 2077675423,
+              "target": 2078303746,
+              "frame": 0
+            },
+            {
+              "at": 2077675452,
+              "target": 2078295739,
+              "frame": 28
+            },
+            {
+              "at": 2077675439,
+              "target": 2078286736,
+              "frame": 24
+            },
+            {
+              "at": 2077675467,
+              "target": 2077674774,
+              "frame": 12
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "87bf94c23a0f0f7fddc5782f58ae215a14c607b3fbfdd1c3f871175280760399",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_post_main"
+        },
+        {
+          "name": "save_controller",
+          "entry": 2077568478,
+          "end_exclusive": 2077568802,
+          "instructions": 100,
+          "original_sha256": "969cdc02bcf3bfbb3c90898824cc77e3fe3ff39efce96162651f9e4fe36844b6",
+          "listing_sha256": "cc2876bd0459ce92b45d3a6a47dc1391de396bc46de5811cc30e68af4a62384c",
+          "calls": [
+            {
+              "at": 2077568515,
+              "target": 2077323110,
+              "frame": 12
+            },
+            {
+              "at": 2077568593,
+              "target": 2077675354,
+              "frame": 20
+            },
+            {
+              "at": 2077568548,
+              "target": 2077883613,
+              "frame": 0
+            },
+            {
+              "at": 2077568626,
+              "target": 2077675354,
+              "frame": 20
+            },
+            {
+              "at": 2077568600,
+              "target": 2077323153,
+              "frame": 4
+            },
+            {
+              "at": 2077568662,
+              "target": 2077883613,
+              "frame": 0
+            },
+            {
+              "at": 2077568536,
+              "target": 2077675354,
+              "frame": 20
+            },
+            {
+              "at": 2077568669,
+              "target": 2077323357,
+              "frame": 4
+            },
+            {
+              "at": 2077568754,
+              "target": 2077674774,
+              "frame": 12
+            },
+            {
+              "at": 2077568565,
+              "target": 2077915475,
+              "frame": 20
+            },
+            {
+              "at": 2077568708,
+              "target": 2077675354,
+              "frame": 20
+            },
+            {
+              "at": 2077568646,
+              "target": 2077323382,
+              "frame": 4
+            },
+            {
+              "at": 2077568774,
+              "target": 2077674774,
+              "frame": 12
+            },
+            {
+              "at": 2077568790,
+              "target": 2077674774,
+              "frame": 12
+            },
+            {
+              "at": 2077568731,
+              "target": 2077915475,
+              "frame": 20
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "8f9b70542416b0169f03dd79e1c91338572598823329b4283718798038c83fb9",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm5_usb_save_controller"
+        }
+      ],
+      "model_address_bindings": {
+        "code:0x40221e37": 1075977783,
+        "code:0x40222472": 1075979378,
+        "address:0x701b708c": 1880846476,
+        "address:0x70a6824d": 1889960525,
+        "code:0x40222885": 1075980421,
+        "code:0x7bd4ea9e": 2077551262,
+        "address:0x70a9379c": 1890138012,
+        "address:0x7038d7e4": 1882773476,
+        "code:0x7bd4eaaa": 2077551274,
+        "code:0x7be06602": 2078303746,
+        "code:0x7be02390": 2078286736,
+        "code:0x7be046bb": 2078295739,
+        "code:0x7bd6cd16": 2077674774,
+        "address:0x70382468": 1882727528,
+        "code:0x7bd16f66": 2077323110,
+        "address:0x1a303": 107267,
+        "code:0x7bd6cf5a": 2077675354,
+        "code:0x7bd9fcdd": 2077883613,
+        "address:0x7038246c": 1882727532,
+        "code:0x7bda7953": 2077915475,
+        "address:0x1a304": 107268,
+        "code:0x7bd16f91": 2077323153,
+        "code:0x7bd17076": 2077323382,
+        "code:0x7bd1705d": 2077323357
+      },
+      "main_sha256": "c918553771018e171605ecb1f177a4d64bc94b221fe5304b8ff419f4509d208d",
+      "secondary_sha256": "d3953f29553723e7375c537f2cf8e673ade4924e6c0de161243cf106575a74e7",
+      "main_save_reply_routes": [
+        {
+          "event": 107267,
+          "case": 1075979459,
+          "callee": 1075980533,
+          "hash_probe": [
+            {
+              "slot": 27,
+              "key": 74235,
+              "target": 1075979459
+            }
+          ],
+          "original_calls": [
+            {
+              "at": 1075979459,
+              "target": 1075980533,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "event": 107268,
+          "case": 1075979467,
+          "callee": 1075980646,
+          "hash_probe": [
+            {
+              "slot": 28,
+              "key": 74236,
+              "target": 1075979467
+            }
+          ],
+          "original_calls": [
+            {
+              "at": 1075979467,
+              "target": 1075980646,
+              "frame": 4
+            }
+          ]
+        }
+      ],
+      "camera_request_routes": [
+        {
+          "event": 107267,
+          "mapper_key": 259,
+          "mapper_case": 2077661794,
+          "token": 536870940,
+          "selector_case": 2077663994,
+          "controller_argument": 0,
+          "original_calls": [
+            {
+              "at": 2077663999,
+              "target": 2077568478,
+              "frame": 20
+            }
+          ],
+          "hash_probe": [
+            {
+              "slot": 3,
+              "key": 259,
+              "target": 2077661794
+            }
+          ]
+        },
+        {
+          "event": 107268,
+          "mapper_key": 260,
+          "mapper_case": 2077661803,
+          "token": 536870941,
+          "selector_case": 2077663997,
+          "controller_argument": 2,
+          "original_calls": [
+            {
+              "at": 2077663999,
+              "target": 2077568478,
+              "frame": 20
+            }
+          ],
+          "hash_probe": [
+            {
+              "slot": 4,
+              "key": 260,
+              "target": 2077661803
+            }
+          ]
+        }
+      ],
+      "main_reply_bridge": 1075977755,
+      "main_urgent_handler": 1075979378,
+      "main_urgent_hash_table": 1078543472,
+      "main_urgent_complete_source_instructions": 321,
+      "camera_selector": {
+        "entry": 2077663938,
+        "table": 2078459124,
+        "lower": 26,
+        "upper": 73,
+        "count": 48,
+        "instructions": 100,
+        "upper_bound_bias_applied": true
+      },
+      "controller_event1_and3_producers_closed": false,
+      "physical_delivery_proved": false
+    },
+    {
+      "model": "GM1S",
+      "functions": [
+        {
+          "name": "save_return_bridge",
+          "entry": 1075968835,
+          "end_exclusive": 1075968863,
+          "instructions": 12,
+          "original_sha256": "9139bf6d585a5351644f6b9d82b3465251ce717668a654879cf41f4167ef89ba",
+          "listing_sha256": "fe1b73b90c3285afabe132ce1ea69e98b033beeda8492db8be9a8468805455d6",
+          "calls": [
+            {
+              "at": 1075968844,
+              "target": 1075968863,
+              "frame": 100
+            },
+            {
+              "at": 1075968855,
+              "target": 1075970458,
+              "frame": 28
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "91e00758b0a5a3697bc4c598d81d6c8899a3fb961b5db8d10969c854e84baa0c",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_return_bridge"
+        },
+        {
+          "name": "save_finish_retry",
+          "entry": 1075971726,
+          "end_exclusive": 1075971769,
+          "instructions": 10,
+          "original_sha256": "3c7ac3be008ba037d2a29e6e79ce376bfa074d6e09fc02ceb056627aff1f0c48",
+          "listing_sha256": "2dfeece351dd674849b49b9c177355304d0d4ecc8d81bd79781fd47220e58ea7",
+          "calls": [
+            {
+              "at": 1075971761,
+              "target": 1075971501,
+              "frame": 20
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "24159a418b4029eea353c1cfd49882ce48b8c156d21043d8443986a38f2f4599",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_finish_retry"
+        },
+        {
+          "name": "save_post_main",
+          "entry": 2077669508,
+          "end_exclusive": 2077669630,
+          "instructions": 39,
+          "original_sha256": "b37939e45380ff9b8cd1b3236628b9794da3a13a1a8cce95fa2005d404d20f25",
+          "listing_sha256": "7626d396e73ca77e2d33809b08bd3c34628a347b01ec3c37e9b85cf9cc8db9f1",
+          "calls": [
+            {
+              "at": 2077669511,
+              "target": 2077546102,
+              "frame": 0
+            },
+            {
+              "at": 2077669552,
+              "target": 2077546114,
+              "frame": 0
+            },
+            {
+              "at": 2077669577,
+              "target": 2078263930,
+              "frame": 0
+            },
+            {
+              "at": 2077669606,
+              "target": 2078255923,
+              "frame": 28
+            },
+            {
+              "at": 2077669593,
+              "target": 2078246920,
+              "frame": 24
+            },
+            {
+              "at": 2077669621,
+              "target": 2077668928,
+              "frame": 12
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "87bf94c23a0f0f7fddc5782f58ae215a14c607b3fbfdd1c3f871175280760399",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_post_main"
+        },
+        {
+          "name": "save_controller",
+          "entry": 2077563306,
+          "end_exclusive": 2077563630,
+          "instructions": 100,
+          "original_sha256": "74b6d55eafb5a2223bf42193523daaa6cd756cb1229c3850dcfd65fee7e79620",
+          "listing_sha256": "ac1fec83f2376ba3db036664365baa4a2f9e8a56979841c741c398a79ee4276e",
+          "calls": [
+            {
+              "at": 2077563343,
+              "target": 2077319576,
+              "frame": 12
+            },
+            {
+              "at": 2077563421,
+              "target": 2077669508,
+              "frame": 20
+            },
+            {
+              "at": 2077563376,
+              "target": 2077843699,
+              "frame": 0
+            },
+            {
+              "at": 2077563454,
+              "target": 2077669508,
+              "frame": 20
+            },
+            {
+              "at": 2077563428,
+              "target": 2077319619,
+              "frame": 4
+            },
+            {
+              "at": 2077563490,
+              "target": 2077843699,
+              "frame": 0
+            },
+            {
+              "at": 2077563364,
+              "target": 2077669508,
+              "frame": 20
+            },
+            {
+              "at": 2077563497,
+              "target": 2077319823,
+              "frame": 4
+            },
+            {
+              "at": 2077563582,
+              "target": 2077668928,
+              "frame": 12
+            },
+            {
+              "at": 2077563393,
+              "target": 2077875504,
+              "frame": 20
+            },
+            {
+              "at": 2077563536,
+              "target": 2077669508,
+              "frame": 20
+            },
+            {
+              "at": 2077563474,
+              "target": 2077319848,
+              "frame": 4
+            },
+            {
+              "at": 2077563602,
+              "target": 2077668928,
+              "frame": 12
+            },
+            {
+              "at": 2077563618,
+              "target": 2077668928,
+              "frame": 12
+            },
+            {
+              "at": 2077563559,
+              "target": 2077875504,
+              "frame": 20
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "8f9b70542416b0169f03dd79e1c91338572598823329b4283718798038c83fb9",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1s_usb_save_controller"
+        }
+      ],
+      "model_address_bindings": {
+        "code:0x40221e37": 1075968863,
+        "code:0x40222472": 1075970458,
+        "address:0x701b708c": 1880845316,
+        "address:0x70a6824d": 1889855881,
+        "code:0x40222885": 1075971501,
+        "code:0x7bd4ea9e": 2077546102,
+        "address:0x70a9379c": 1890031064,
+        "address:0x7038d7e4": 1882702464,
+        "code:0x7bd4eaaa": 2077546114,
+        "code:0x7be06602": 2078263930,
+        "code:0x7be02390": 2078246920,
+        "code:0x7be046bb": 2078255923,
+        "code:0x7bd6cd16": 2077668928,
+        "address:0x70382468": 1882656532,
+        "code:0x7bd16f66": 2077319576,
+        "address:0x1a303": 107267,
+        "code:0x7bd6cf5a": 2077669508,
+        "code:0x7bd9fcdd": 2077843699,
+        "address:0x7038246c": 1882656536,
+        "code:0x7bda7953": 2077875504,
+        "address:0x1a304": 107268,
+        "code:0x7bd16f91": 2077319619,
+        "code:0x7bd17076": 2077319848,
+        "code:0x7bd1705d": 2077319823
+      },
+      "main_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+      "secondary_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+      "main_save_reply_routes": [
+        {
+          "event": 107267,
+          "case": 1075970539,
+          "callee": 1075971613,
+          "hash_probe": [
+            {
+              "slot": 27,
+              "key": 74235,
+              "target": 1075970539
+            }
+          ],
+          "original_calls": [
+            {
+              "at": 1075970539,
+              "target": 1075971613,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "event": 107268,
+          "case": 1075970547,
+          "callee": 1075971726,
+          "hash_probe": [
+            {
+              "slot": 28,
+              "key": 74236,
+              "target": 1075970547
+            }
+          ],
+          "original_calls": [
+            {
+              "at": 1075970547,
+              "target": 1075971726,
+              "frame": 4
+            }
+          ]
+        }
+      ],
+      "camera_request_routes": [
+        {
+          "event": 107267,
+          "mapper_key": 259,
+          "mapper_case": 2077656055,
+          "token": 536870940,
+          "selector_case": 2077658246,
+          "controller_argument": 0,
+          "original_calls": [
+            {
+              "at": 2077658251,
+              "target": 2077563306,
+              "frame": 20
+            }
+          ],
+          "hash_probe": [
+            {
+              "slot": 3,
+              "key": 259,
+              "target": 2077656055
+            }
+          ]
+        },
+        {
+          "event": 107268,
+          "mapper_key": 260,
+          "mapper_case": 2077656064,
+          "token": 536870941,
+          "selector_case": 2077658249,
+          "controller_argument": 2,
+          "original_calls": [
+            {
+              "at": 2077658251,
+              "target": 2077563306,
+              "frame": 20
+            }
+          ],
+          "hash_probe": [
+            {
+              "slot": 4,
+              "key": 260,
+              "target": 2077656064
+            }
+          ]
+        }
+      ],
+      "main_reply_bridge": 1075968835,
+      "main_urgent_handler": 1075970458,
+      "main_urgent_hash_table": 1078484636,
+      "main_urgent_complete_source_instructions": 321,
+      "camera_selector": {
+        "entry": 2077658190,
+        "table": 2078418312,
+        "lower": 26,
+        "upper": 73,
+        "count": 48,
+        "instructions": 100,
+        "upper_bound_bias_applied": true
+      },
+      "controller_event1_and3_producers_closed": false,
+      "physical_delivery_proved": false
+    },
+    {
+      "model": "GM1",
+      "functions": [
+        {
+          "name": "save_return_bridge",
+          "entry": 1076055275,
+          "end_exclusive": 1076055303,
+          "instructions": 12,
+          "original_sha256": "eb2583587c6d993b0e394ca05f7c91387d6564b392090ca43bfd81e3b0ba67e4",
+          "listing_sha256": "43c28c67d5816ed146f913197190ffc7eeb6bd04f8a40e2c045399813c8e3239",
+          "calls": [
+            {
+              "at": 1076055284,
+              "target": 1076055303,
+              "frame": 100
+            },
+            {
+              "at": 1076055295,
+              "target": 1076056809,
+              "frame": 28
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "91e00758b0a5a3697bc4c598d81d6c8899a3fb961b5db8d10969c854e84baa0c",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1_usb_save_return_bridge"
+        },
+        {
+          "name": "save_finish_retry",
+          "entry": 1076058005,
+          "end_exclusive": 1076058048,
+          "instructions": 10,
+          "original_sha256": "529544cd16cc4f08f89089451f5cecbed9aaccf62c03d18cc77b10cf4031c801",
+          "listing_sha256": "5ee08a310f5ca425e35fa05afa2afd07c2285b233a367fb9721532e7a802b53a",
+          "calls": [
+            {
+              "at": 1076058040,
+              "target": 1076057780,
+              "frame": 20
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "24159a418b4029eea353c1cfd49882ce48b8c156d21043d8443986a38f2f4599",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1_usb_save_finish_retry"
+        },
+        {
+          "name": "save_post_main",
+          "entry": 2077654329,
+          "end_exclusive": 2077654451,
+          "instructions": 39,
+          "original_sha256": "b43d60a0e1437b0a99b356f402050b33508447a5d572d84a3f8d8e9b6e7241fc",
+          "listing_sha256": "2776ee5a966918d2674f3f0e1d33819ee092d795facfb863d6720754a188f3db",
+          "calls": [
+            {
+              "at": 2077654332,
+              "target": 2077528863,
+              "frame": 0
+            },
+            {
+              "at": 2077654373,
+              "target": 2077528875,
+              "frame": 0
+            },
+            {
+              "at": 2077654398,
+              "target": 2078239751,
+              "frame": 0
+            },
+            {
+              "at": 2077654427,
+              "target": 2078231106,
+              "frame": 28
+            },
+            {
+              "at": 2077654414,
+              "target": 2078221541,
+              "frame": 24
+            },
+            {
+              "at": 2077654442,
+              "target": 2077653826,
+              "frame": 12
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": "87bf94c23a0f0f7fddc5782f58ae215a14c607b3fbfdd1c3f871175280760399",
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [
+            {
+              "at": 2077654380,
+              "original": "mov\t39,d0",
+              "canonical": "mov\t38,d0"
+            },
+            {
+              "at": 2077654384,
+              "original": "mov\t27,d0",
+              "canonical": "mov\t26,d0"
+            },
+            {
+              "at": 2077654410,
+              "original": "mov\t9,d0",
+              "canonical": "mov\t8,d0"
+            },
+            {
+              "at": 2077654423,
+              "original": "mov\t9,d0",
+              "canonical": "mov\t8,d0"
+            }
+          ],
+          "separate_GM1_implementation": false,
+          "research_C": "gm1_usb_save_post_main"
+        },
+        {
+          "name": "save_controller",
+          "entry": 2077550199,
+          "end_exclusive": 2077550513,
+          "instructions": 98,
+          "original_sha256": "ebdc06519bb2d93d00c4e4436f0eafab5a20fcd706ffbeff77a2339855df9fd7",
+          "listing_sha256": "9d15c575c2d827c7ca2e283422ec97619630f416b63c8ba60f448dc407d67817",
+          "calls": [
+            {
+              "at": 2077550236,
+              "target": 2077324007,
+              "frame": 12
+            },
+            {
+              "at": 2077550314,
+              "target": 2077654329,
+              "frame": 20
+            },
+            {
+              "at": 2077550269,
+              "target": 2077821323,
+              "frame": 0
+            },
+            {
+              "at": 2077550344,
+              "target": 2077654329,
+              "frame": 20
+            },
+            {
+              "at": 2077550321,
+              "target": 2077324050,
+              "frame": 4
+            },
+            {
+              "at": 2077550373,
+              "target": 2077821323,
+              "frame": 0
+            },
+            {
+              "at": 2077550257,
+              "target": 2077654329,
+              "frame": 20
+            },
+            {
+              "at": 2077550465,
+              "target": 2077653826,
+              "frame": 12
+            },
+            {
+              "at": 2077550380,
+              "target": 2077324254,
+              "frame": 4
+            },
+            {
+              "at": 2077550286,
+              "target": 2077851138,
+              "frame": 20
+            },
+            {
+              "at": 2077550419,
+              "target": 2077654329,
+              "frame": 20
+            },
+            {
+              "at": 2077550485,
+              "target": 2077653826,
+              "frame": 12
+            },
+            {
+              "at": 2077550501,
+              "target": 2077653826,
+              "frame": 12
+            },
+            {
+              "at": 2077550442,
+              "target": 2077851138,
+              "frame": 20
+            }
+          ],
+          "complete_body": true,
+          "normalized_local_logic_sha256": null,
+          "declared_CALL_ABI_differences": [],
+          "declared_model_constants": [
+            {
+              "at": 2077550247,
+              "original": "mov\t111363,d0",
+              "canonical": "mov\t107267,d0"
+            },
+            {
+              "at": 2077550304,
+              "original": "mov\t111364,d0",
+              "canonical": "mov\t107268,d0"
+            },
+            {
+              "at": 2077550334,
+              "original": "mov\t111363,d0",
+              "canonical": "mov\t107267,d0"
+            },
+            {
+              "at": 2077550409,
+              "original": "mov\t111364,d0",
+              "canonical": "mov\t107268,d0"
+            }
+          ],
+          "separate_GM1_implementation": true,
+          "research_C": "gm1_usb_save_controller"
+        }
+      ],
+      "model_address_bindings": {
+        "code:0x40221e37": 1076055303,
+        "code:0x40222472": 1076056809,
+        "address:0x701b708c": 1880136076,
+        "address:0x70a6824d": 1888495485,
+        "code:0x40222885": 1076057780,
+        "code:0x7bd4ea9e": 2077528863,
+        "address:0x70a9379c": 1888682988,
+        "address:0x7038d7e4": 1881977288,
+        "code:0x7bd4eaaa": 2077528875,
+        "code:0x7be06602": 2078239751,
+        "code:0x7be02390": 2078221541,
+        "code:0x7be046bb": 2078231106,
+        "code:0x7bd6cd16": 2077653826,
+        "code:0x7bd16f66": 2077324007,
+        "code:0x7bd9fcdd": 2077821323,
+        "code:0x7bda7953": 2077851138,
+        "code:0x7bd16f91": 2077324050,
+        "code:0x7bd1705d": 2077324254,
+        "address:0x70382468": 1881932716,
+        "address:0x7038246c": 1881932720
+      },
+      "main_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+      "secondary_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+      "main_save_reply_routes": [
+        {
+          "event": 111363,
+          "case": 1076056890,
+          "callee": 1076057892,
+          "hash_probe": [
+            {
+              "slot": 27,
+              "key": 74235,
+              "target": 1076056890
+            }
+          ],
+          "original_calls": [
+            {
+              "at": 1076056890,
+              "target": 1076057892,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "event": 111364,
+          "case": 1076056898,
+          "callee": 1076058005,
+          "hash_probe": [
+            {
+              "slot": 28,
+              "key": 74236,
+              "target": 1076056898
+            }
+          ],
+          "original_calls": [
+            {
+              "at": 1076056898,
+              "target": 1076058005,
+              "frame": 4
+            }
+          ]
+        }
+      ],
+      "camera_request_routes": [
+        {
+          "event": 111363,
+          "mapper_key": 259,
+          "mapper_case": 2077641523,
+          "token": 536870941,
+          "selector_case": 2077643674,
+          "controller_argument": 0,
+          "original_calls": [
+            {
+              "at": 2077643679,
+              "target": 2077550199,
+              "frame": 20
+            }
+          ],
+          "hash_probe": [
+            {
+              "slot": 3,
+              "key": 259,
+              "target": 2077641523
+            }
+          ]
+        },
+        {
+          "event": 111364,
+          "mapper_key": 260,
+          "mapper_case": 2077641532,
+          "token": 536870942,
+          "selector_case": 2077643677,
+          "controller_argument": 2,
+          "original_calls": [
+            {
+              "at": 2077643679,
+              "target": 2077550199,
+              "frame": 20
+            }
+          ],
+          "hash_probe": [
+            {
+              "slot": 4,
+              "key": 260,
+              "target": 2077641532
+            }
+          ]
+        }
+      ],
+      "main_reply_bridge": 1076055275,
+      "main_urgent_handler": 1076056809,
+      "main_urgent_hash_table": 1077922872,
+      "main_urgent_complete_source_instructions": 302,
+      "camera_selector": {
+        "entry": 2077643618,
+        "table": 2078402544,
+        "lower": 27,
+        "upper": 63,
+        "count": 37,
+        "instructions": 87,
+        "upper_bound_bias_applied": true
+      },
+      "controller_event1_and3_producers_closed": false,
+      "physical_delivery_proved": false
+    }
+  ],
+  "complete_original_bodies": 12,
+  "reviewed_logic_templates": 5,
+  "original_instructions": 481,
+  "research_C": {
+    "path": "research/decompiled/gm_native_usb_save_handshake.c",
+    "sha256": "6b3932a585caf41e6ddc897df094f5e199b97233f5f2193cfb909088e7f6543b",
+    "model_views": [
+      {
+        "model": "GM5",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-save-handshake-source-20261203-2/gm5-usb-save-handshake.c",
+        "sha256": "6b3932a585caf41e6ddc897df094f5e199b97233f5f2193cfb909088e7f6543b",
+        "syntax_compilation_only": true
+      },
+      {
+        "model": "GM1S",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-save-handshake-source-20261203-2/gm1s-usb-save-handshake.c",
+        "sha256": "fd661a1525eec59e42d29db604befbb4996b76d3e184537cf256cc15f4ca0173",
+        "syntax_compilation_only": true
+      },
+      {
+        "model": "GM1",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-save-handshake-source-20261203-2/gm1-usb-save-handshake.c",
+        "sha256": "15475c5990497034ffc8a85336e3f1191531ba475137a324d5f580706291ed03",
+        "syntax_compilation_only": true
+      }
+    ]
+  },
+  "source_sha256": "750bb78548f6b3f6706dc4b3b37ff89c6ed9a9276058564f4fd389ca4c4d11b3",
+  "tests_run": false,
+  "native_or_C_execution": false,
+  "camera_contacted": false,
+  "firmware_changed": false,
+  "scope": "Join original camera save coordination replies to main-task save continuations.\n\nRead/decode original bytes and compile research C only. No tests, firmware/C\nexecution, camera, USB, scheduler or hardware operation is performed.\n",
+  "new_USB_command_count": 0,
+  "unresolved": [
+    "Controller event1/3 producers and hardware predicates",
+    "Actual scheduler/queue delivery and final USB transmission",
+    "Upload5b complete preparation/retained-object lifecycle"
+  ]
+}

@@ -1,0 +1,887 @@
+{
+  "schema": 1,
+  "passed": true,
+  "model": "DMC-FZ30",
+  "kind": "Original restore record/error/EOF map plus audited numeric leaf",
+  "executable_sha256": "5a5852ebb7f9455f61566634baf1861cec65d4b235032117c3612a93da63da70",
+  "source_sha256": "97b948760c08f9540f5e81bb5367b9f2cccee8b177a60e8fb6f3b282d2ddcb55",
+  "method_inventory_sha256": "8584b0a640ecbb026ff9047e8d6b0ae512daf2d0b47d3d6ae7435b653e67ce64",
+  "method_binding": {
+    "name": "FormActivate",
+    "address": 4258908,
+    "record_offset": 755662
+  },
+  "parent_restore_map_sha256": "7319e88dc6053002d7226d0fed9f915755842cb9e42e0853d26ddc2336b927f2",
+  "parent_backup_map_sha256": "45a6cb1b011ad32300ea13bfe6caa8d4e094e17c4ae11deee5db73399fe5ea7f",
+  "checked_instruction_sites": [
+    {
+      "address": 4258936,
+      "bytes": 16,
+      "sha256": "072215271b1f1b3910940c92ce4c48d60e8ff5019ed797f18a25ef52441750a9"
+    },
+    {
+      "address": 4259116,
+      "bytes": 5,
+      "sha256": "11c88651f7cb5a20f2b59738604a847a5c8c59dbcfca397099eb9267f915bc85"
+    },
+    {
+      "address": 4259208,
+      "bytes": 5,
+      "sha256": "f28df4c3810a01a5ca4c1209b987dadabcc52ee61f1deec6e04f79905df73110"
+    },
+    {
+      "address": 4259486,
+      "bytes": 10,
+      "sha256": "3f1957c256af350bcd071c5e28e0a391ac5a88e72286fc374a2c9bd6a75c834b"
+    },
+    {
+      "address": 4259505,
+      "bytes": 5,
+      "sha256": "5222ac68dfe28403cd478f95ad541ce12f0c03984eb3afe31d19db7fd7824565"
+    },
+    {
+      "address": 4259575,
+      "bytes": 10,
+      "sha256": "d66c7f194866fb594bf27e5b446a1fb3f6bc5e78ca6dbdb40e0a850053b093f4"
+    },
+    {
+      "address": 4259600,
+      "bytes": 5,
+      "sha256": "b9d7f44bf15b9548c00ba1847adfd13bedfcfeac25bd22374209ef912e52ee18"
+    },
+    {
+      "address": 4259611,
+      "bytes": 6,
+      "sha256": "059e9b2a8beed0830dfcb1f8ee40c28ea5ec1b129e4f408890dfacb8a94ae19f"
+    },
+    {
+      "address": 4259623,
+      "bytes": 6,
+      "sha256": "4fdb2e73f2b7ea1862822919c08c67f264b9e85748093c929b13b455777676cb"
+    },
+    {
+      "address": 4259629,
+      "bytes": 9,
+      "sha256": "7b9b0138a17fd86140ae413268b25b379bc04cce42651adcb776acb9435ee729"
+    },
+    {
+      "address": 4259644,
+      "bytes": 7,
+      "sha256": "0b02c44ad95967b28eacff148e7d5499199415d40944b8d4c00979eb51653614"
+    },
+    {
+      "address": 4259722,
+      "bytes": 5,
+      "sha256": "f4e8e187a6b813d1ed462a9c0b9e4f6863e66dbeaa4f314b3c59fd0159a4bb25"
+    },
+    {
+      "address": 4259742,
+      "bytes": 2,
+      "sha256": "0209d377e44a088f75f84b1fb9d699c808ef7895d1929a4f7d7e171f9afab4f9"
+    },
+    {
+      "address": 4259745,
+      "bytes": 6,
+      "sha256": "acf788eaff8db7165c79f6386c48aac0c58fb1607366d2f740fc900ac0f11df1"
+    },
+    {
+      "address": 4259834,
+      "bytes": 5,
+      "sha256": "eba854aa7234842197f754900e3657e416c8cfa64714876d769d1bdc05fed81c"
+    },
+    {
+      "address": 4259854,
+      "bytes": 2,
+      "sha256": "0209d377e44a088f75f84b1fb9d699c808ef7895d1929a4f7d7e171f9afab4f9"
+    },
+    {
+      "address": 4259857,
+      "bytes": 6,
+      "sha256": "acf788eaff8db7165c79f6386c48aac0c58fb1607366d2f740fc900ac0f11df1"
+    },
+    {
+      "address": 4259952,
+      "bytes": 5,
+      "sha256": "6d52e6be692e1d8ba7ae9384217a3a70d8002b0703e0a94a1693867f9d012f3c"
+    },
+    {
+      "address": 4259972,
+      "bytes": 2,
+      "sha256": "529f3060e495dae2543502e047ae9adc630863954315d56f7e0074b19871f0a8"
+    },
+    {
+      "address": 4259975,
+      "bytes": 6,
+      "sha256": "acf788eaff8db7165c79f6386c48aac0c58fb1607366d2f740fc900ac0f11df1"
+    },
+    {
+      "address": 4260064,
+      "bytes": 5,
+      "sha256": "6a4ff50013c939069a930821852acd862331607904e3f1aaf0819c13e0720060"
+    },
+    {
+      "address": 4260084,
+      "bytes": 2,
+      "sha256": "529f3060e495dae2543502e047ae9adc630863954315d56f7e0074b19871f0a8"
+    },
+    {
+      "address": 4260087,
+      "bytes": 6,
+      "sha256": "acf788eaff8db7165c79f6386c48aac0c58fb1607366d2f740fc900ac0f11df1"
+    },
+    {
+      "address": 4260182,
+      "bytes": 5,
+      "sha256": "8ffc08241171c5562357ab023ed6cd4424a0be8109be251f1cd8775575da0df3"
+    },
+    {
+      "address": 4260202,
+      "bytes": 6,
+      "sha256": "eaa9bcbb42860252b97dcc416a76a3f29d5f3979897bce2bc7edd860fddb5c7f"
+    },
+    {
+      "address": 4260209,
+      "bytes": 6,
+      "sha256": "acf788eaff8db7165c79f6386c48aac0c58fb1607366d2f740fc900ac0f11df1"
+    },
+    {
+      "address": 4260298,
+      "bytes": 5,
+      "sha256": "1ea0256ea1d1d4634b32134165aea39bde4129dae367eb84c15d4d30c0f9f5ad"
+    },
+    {
+      "address": 4260318,
+      "bytes": 6,
+      "sha256": "eaa9bcbb42860252b97dcc416a76a3f29d5f3979897bce2bc7edd860fddb5c7f"
+    },
+    {
+      "address": 4260325,
+      "bytes": 6,
+      "sha256": "acf788eaff8db7165c79f6386c48aac0c58fb1607366d2f740fc900ac0f11df1"
+    },
+    {
+      "address": 4260420,
+      "bytes": 5,
+      "sha256": "be67605606342a59c0c1383ff7e4dd7773f38ab6e6432feea2718713bfb15457"
+    },
+    {
+      "address": 4260440,
+      "bytes": 6,
+      "sha256": "44f8bc9075da2aeffd4a168536e094603e0c96446216578491a839e380c37251"
+    },
+    {
+      "address": 4260447,
+      "bytes": 6,
+      "sha256": "acf788eaff8db7165c79f6386c48aac0c58fb1607366d2f740fc900ac0f11df1"
+    },
+    {
+      "address": 4260536,
+      "bytes": 5,
+      "sha256": "f97256ef87b6fe2b82bebb4f41c507011234e2314825ded2a93e098f3ffa7443"
+    },
+    {
+      "address": 4260556,
+      "bytes": 6,
+      "sha256": "44f8bc9075da2aeffd4a168536e094603e0c96446216578491a839e380c37251"
+    },
+    {
+      "address": 4260563,
+      "bytes": 6,
+      "sha256": "acf788eaff8db7165c79f6386c48aac0c58fb1607366d2f740fc900ac0f11df1"
+    },
+    {
+      "address": 4260658,
+      "bytes": 5,
+      "sha256": "83dab66bbba9ad9d65ac903b3fbaf2934233c83f8c52d0867eccfeb7073632de"
+    },
+    {
+      "address": 4260678,
+      "bytes": 6,
+      "sha256": "36eca70be40e6c332c0fec445d965fdc2f0dfe5e74bcbb8525eb444096e9d006"
+    },
+    {
+      "address": 4260685,
+      "bytes": 6,
+      "sha256": "acf788eaff8db7165c79f6386c48aac0c58fb1607366d2f740fc900ac0f11df1"
+    },
+    {
+      "address": 4260774,
+      "bytes": 5,
+      "sha256": "f2c46ee9b417699fb06a04ab23a8c6cc49ebcc78af0bf8c4bc3e3a052a57e907"
+    },
+    {
+      "address": 4260794,
+      "bytes": 6,
+      "sha256": "36eca70be40e6c332c0fec445d965fdc2f0dfe5e74bcbb8525eb444096e9d006"
+    },
+    {
+      "address": 4260801,
+      "bytes": 6,
+      "sha256": "acf788eaff8db7165c79f6386c48aac0c58fb1607366d2f740fc900ac0f11df1"
+    },
+    {
+      "address": 4260840,
+      "bytes": 6,
+      "sha256": "7762a004a253dd3ce3358ffe6251f58e9f35ab799931e1210c8b384614008d47"
+    },
+    {
+      "address": 4260852,
+      "bytes": 10,
+      "sha256": "b08687524f5bb880a355c7576c14c9bfa284807d76b9efa81857eeab9931dde9"
+    },
+    {
+      "address": 4260864,
+      "bytes": 21,
+      "sha256": "f81ea4a256480b87dce2991f8f499527aa73bb739c9eb4d0ecc331b9a944574a"
+    },
+    {
+      "address": 4260887,
+      "bytes": 19,
+      "sha256": "193f7e0fd7a30edf29ab29bad85b4f3ebecd02d5d24498ec2362a6ba90dca2b8"
+    },
+    {
+      "address": 4260935,
+      "bytes": 5,
+      "sha256": "a13cb99ccadf71e5d2aedddd090a02d48219a642d37f2d0607833f223cb0d84d"
+    },
+    {
+      "address": 4921993,
+      "bytes": 6,
+      "sha256": "df15dfd764b1ded33f4e6048b314d333473af358cdf190f0ac2c38d90bcc6abd"
+    },
+    {
+      "address": 4409731,
+      "bytes": 8,
+      "sha256": "2064a7913aa34a026025bb0d940f935a1d79d288a99a77129654ee4a8c775e72"
+    },
+    {
+      "address": 4409793,
+      "bytes": 6,
+      "sha256": "c014414a2bde2d9b87bb2db8e7c5dc4f8a77d8454a0ae2b6c664a5248da96ddd"
+    },
+    {
+      "address": 4410068,
+      "bytes": 4,
+      "sha256": "11754432dca0ecd97457c081a0f5d3a549cbeda1f4c873875a0755acadb5d996"
+    },
+    {
+      "address": 4410082,
+      "bytes": 8,
+      "sha256": "3d87dff99e7ac42f56476a1a346a4ac8ad1700bc39fa8e427fdeb6d357858950"
+    },
+    {
+      "address": 4922493,
+      "bytes": 10,
+      "sha256": "812b917ed4da2b81d6804507a797de51e208e1b8d3b9b051c68624b38b201f49"
+    },
+    {
+      "address": 4922575,
+      "bytes": 10,
+      "sha256": "80834348c3de7f09dc3d3dcfcf4d10700289210b8f02d1573708c00d5990519d"
+    },
+    {
+      "address": 4922585,
+      "bytes": 13,
+      "sha256": "522e32f1f55c0706d19fa065678c511914d1977cf53c3a3c13ee63218f7d4ec8"
+    },
+    {
+      "address": 4922604,
+      "bytes": 10,
+      "sha256": "aecf5d1d0f332b9ace4a0792285f588d691c06533d3a3d4dc1fe600b3975a290"
+    },
+    {
+      "address": 4882588,
+      "bytes": 3,
+      "sha256": "acc329e4ea3c79dd11b727582dcb23568892bbfa127654a289f6c45abbd7fee0"
+    },
+    {
+      "address": 4882628,
+      "bytes": 2,
+      "sha256": "cee00b08a818db87e17e703273818e5194f83280e1ef3eae9214ff14675d9e6d"
+    },
+    {
+      "address": 4882758,
+      "bytes": 3,
+      "sha256": "a5ab8c97f8301f96dc8a0769c57555c8c06e3d8cbfe730e7e35c7ada70329d09"
+    },
+    {
+      "address": 4882839,
+      "bytes": 7,
+      "sha256": "0c7110369255f74a1d32f3cb3a1e042873fd63f8d5bb0064e0afd0956415c92e"
+    },
+    {
+      "address": 4342474,
+      "bytes": 4,
+      "sha256": "fd0d09262226ce3399043c930d68c680830717496cfa590abfa33feb5afdb024"
+    },
+    {
+      "address": 4407787,
+      "bytes": 5,
+      "sha256": "3da356c154472812ffa166f475fa9fe1553a4c5d64b404cac4a2747ed635d7b3"
+    },
+    {
+      "address": 4407793,
+      "bytes": 6,
+      "sha256": "cb271866a4c70d7dffd653bdbf172a4faa39801f599ec991f507be8d4d3f1897"
+    },
+    {
+      "address": 4417680,
+      "bytes": 10,
+      "sha256": "5e6403209bd126b383d819902ddb51c25dbf85920fb90a6e0855f824fdaad746"
+    },
+    {
+      "address": 4923574,
+      "bytes": 6,
+      "sha256": "8d4078937d498247c82900fb727baf215125572b6c49d3370876ab53c39a6810"
+    }
+  ],
+  "checked_CALL_links": [
+    {
+      "site": 4259176,
+      "target": 4883444,
+      "bytes": 5
+    },
+    {
+      "site": 4259268,
+      "target": 4883444,
+      "bytes": 5
+    },
+    {
+      "site": 4259496,
+      "target": 4922460,
+      "bytes": 5
+    },
+    {
+      "site": 4259525,
+      "target": 4921980,
+      "bytes": 5
+    },
+    {
+      "site": 4259585,
+      "target": 4922116,
+      "bytes": 5
+    },
+    {
+      "site": 4259703,
+      "target": 4922460,
+      "bytes": 5
+    },
+    {
+      "site": 4259737,
+      "target": 4342456,
+      "bytes": 5
+    },
+    {
+      "site": 4259727,
+      "target": 4922688,
+      "bytes": 5
+    },
+    {
+      "site": 4259815,
+      "target": 4922460,
+      "bytes": 5
+    },
+    {
+      "site": 4259849,
+      "target": 4342456,
+      "bytes": 5
+    },
+    {
+      "site": 4259839,
+      "target": 4922688,
+      "bytes": 5
+    },
+    {
+      "site": 4259933,
+      "target": 4922460,
+      "bytes": 5
+    },
+    {
+      "site": 4259967,
+      "target": 4342456,
+      "bytes": 5
+    },
+    {
+      "site": 4259957,
+      "target": 4922688,
+      "bytes": 5
+    },
+    {
+      "site": 4260045,
+      "target": 4922460,
+      "bytes": 5
+    },
+    {
+      "site": 4260079,
+      "target": 4342456,
+      "bytes": 5
+    },
+    {
+      "site": 4260069,
+      "target": 4922688,
+      "bytes": 5
+    },
+    {
+      "site": 4260163,
+      "target": 4922460,
+      "bytes": 5
+    },
+    {
+      "site": 4260197,
+      "target": 4342456,
+      "bytes": 5
+    },
+    {
+      "site": 4260187,
+      "target": 4922688,
+      "bytes": 5
+    },
+    {
+      "site": 4260279,
+      "target": 4922460,
+      "bytes": 5
+    },
+    {
+      "site": 4260313,
+      "target": 4342456,
+      "bytes": 5
+    },
+    {
+      "site": 4260303,
+      "target": 4922688,
+      "bytes": 5
+    },
+    {
+      "site": 4260401,
+      "target": 4922460,
+      "bytes": 5
+    },
+    {
+      "site": 4260435,
+      "target": 4342456,
+      "bytes": 5
+    },
+    {
+      "site": 4260425,
+      "target": 4922688,
+      "bytes": 5
+    },
+    {
+      "site": 4260517,
+      "target": 4922460,
+      "bytes": 5
+    },
+    {
+      "site": 4260551,
+      "target": 4342456,
+      "bytes": 5
+    },
+    {
+      "site": 4260541,
+      "target": 4922688,
+      "bytes": 5
+    },
+    {
+      "site": 4260639,
+      "target": 4922460,
+      "bytes": 5
+    },
+    {
+      "site": 4260673,
+      "target": 4342456,
+      "bytes": 5
+    },
+    {
+      "site": 4260663,
+      "target": 4922688,
+      "bytes": 5
+    },
+    {
+      "site": 4260755,
+      "target": 4922460,
+      "bytes": 5
+    },
+    {
+      "site": 4260789,
+      "target": 4342456,
+      "bytes": 5
+    },
+    {
+      "site": 4260779,
+      "target": 4922688,
+      "bytes": 5
+    },
+    {
+      "site": 4260906,
+      "target": 4882556,
+      "bytes": 5
+    },
+    {
+      "site": 4260929,
+      "target": 4882252,
+      "bytes": 5
+    },
+    {
+      "site": 4260966,
+      "target": 4921980,
+      "bytes": 5
+    },
+    {
+      "site": 4921988,
+      "target": 4409708,
+      "bytes": 5
+    },
+    {
+      "site": 4922141,
+      "target": 4410048,
+      "bytes": 5
+    },
+    {
+      "site": 4410097,
+      "target": 4402520,
+      "bytes": 5
+    },
+    {
+      "site": 4922488,
+      "target": 4921368,
+      "bytes": 5
+    },
+    {
+      "site": 4922614,
+      "target": 4921512,
+      "bytes": 5
+    },
+    {
+      "site": 4342467,
+      "target": 4403968,
+      "bytes": 5
+    },
+    {
+      "site": 4342500,
+      "target": 4340996,
+      "bytes": 5
+    },
+    {
+      "site": 4341016,
+      "target": 4351588,
+      "bytes": 5
+    },
+    {
+      "site": 4341021,
+      "target": 4407760,
+      "bytes": 5
+    }
+  ],
+  "checked_branches": [
+    {
+      "site": 4259305,
+      "target": 4260887,
+      "bytes": 6
+    },
+    {
+      "site": 4259566,
+      "target": 4260852,
+      "bytes": 6
+    },
+    {
+      "site": 4259638,
+      "target": 4260840,
+      "bytes": 6
+    },
+    {
+      "site": 4260846,
+      "target": 4259629,
+      "bytes": 6
+    },
+    {
+      "site": 4260862,
+      "target": 4260887,
+      "bytes": 2
+    },
+    {
+      "site": 4260885,
+      "target": 4260922,
+      "bytes": 2
+    },
+    {
+      "site": 4260916,
+      "target": 4259409,
+      "bytes": 6
+    },
+    {
+      "site": 4260991,
+      "target": 4261885,
+      "bytes": 6
+    },
+    {
+      "site": 4342478,
+      "target": 4342505,
+      "bytes": 2
+    }
+  ],
+  "embedded_data": {
+    "address": 4259651,
+    "bytes": 20,
+    "bank_targets": [
+      4259671,
+      4259901,
+      4260131,
+      4260369,
+      4260607
+    ],
+    "sha256": "67d434c3856b051fa8f53898bdee0f3de1c8ddef0191d1c52e247fe7d8ed9de2",
+    "counted_as_instructions": false
+  },
+  "private_listings": [
+    {
+      "name": "form-prefix",
+      "start": 4258908,
+      "end_exclusive": 4259651,
+      "instructions": 180,
+      "sha256": "f863d3c00eefcbc55838b26f92272b4fa50c32e8ffd5d86d4b852abacf1c3df2"
+    },
+    {
+      "name": "form-cells-and-write-workflow",
+      "start": 4259671,
+      "end_exclusive": 4262220,
+      "instructions": 665,
+      "sha256": "8e4416fdd886af80e05a6fab13834fcc6c3a71663cf894c54ffa2ead4b6c88ed"
+    },
+    {
+      "name": "string-equality-wrapper",
+      "start": 4921980,
+      "end_exclusive": 4922002,
+      "instructions": 11,
+      "sha256": "734b812d05e03158d9f7188159d8b400c405d6028daaba6de8e3580a39607199"
+    },
+    {
+      "name": "string-byte-comparison",
+      "start": 4409708,
+      "end_exclusive": 4409870,
+      "instructions": 75,
+      "sha256": "c44704eb8217b1dec8590f2cbbe2409e783aede422b8a130c1afb732f0f17536"
+    },
+    {
+      "name": "string-delete-wrapper",
+      "start": 4922116,
+      "end_exclusive": 4922154,
+      "instructions": 16,
+      "sha256": "0f4c1710be365e65f91bbfd68726aaa36a242f414913ac5ce0af16f2a1b4cdb6"
+    },
+    {
+      "name": "string-delete-body",
+      "start": 4410048,
+      "end_exclusive": 4410120,
+      "instructions": 34,
+      "sha256": "eee1568869dd099e856f34530b5bb29102233dee8f34bc210e606107d24fe766"
+    },
+    {
+      "name": "string-substring",
+      "start": 4922460,
+      "end_exclusive": 4922688,
+      "instructions": 77,
+      "sha256": "69bf3fb23843196a91a4c1d58a444203143e1b6f29520732e112e3bfd0e598e2"
+    },
+    {
+      "name": "file-line-reader",
+      "start": 4882556,
+      "end_exclusive": 4882871,
+      "instructions": 129,
+      "sha256": "1e79667bb7a9fe5bb323435a8c386608a659f4bace68cb1b059be77a629b0b1f"
+    },
+    {
+      "name": "numeric-wrapper",
+      "start": 4342456,
+      "end_exclusive": 4342513,
+      "instructions": 21,
+      "sha256": "bed222dd30bcc6cab35fa43be0f17b8aae3e20ab94a8c228841c76c995df851c"
+    },
+    {
+      "name": "conversion-exception-constructor",
+      "start": 4340996,
+      "end_exclusive": 4341030,
+      "instructions": 17,
+      "sha256": "86570d0541e935512a426cbbad3b75edc19eb79c5b8409384d787326590e7613"
+    },
+    {
+      "name": "exception-raiser-prefix",
+      "start": 4407760,
+      "end_exclusive": 4407800,
+      "instructions": 19,
+      "sha256": "a075bfa886c5ad4324b5f2622d37376f3b4a21be27a279055192ffd071e6d247"
+    },
+    {
+      "name": "exception-slot-assignment",
+      "start": 4417680,
+      "end_exclusive": 4417690,
+      "instructions": 1,
+      "sha256": "607cc7002418be1887c779e084d675bda9912097fc8f21f221cc3e56e9370cc4"
+    },
+    {
+      "name": "exception-import-thunk",
+      "start": 4923574,
+      "end_exclusive": 4923580,
+      "instructions": 1,
+      "sha256": "25b11fcba83b78ed41bdf56d7ab71b0bad24ed5997a1acc6852b2a7734a1e954"
+    }
+  ],
+  "numeric_execution": {
+    "summary_sha256": "83b6c4ad9deeafe76e7679098be42e88952b74c3e3d29f329e0f12cb79cebae6",
+    "audit_sha256": "682a5f585e6f7c0b4c3f6c8f039fe1cb5697fbd7e6d2fc68d8f978f83cb823fc",
+    "cases": 65793,
+    "original_instruction_observations": 3026139,
+    "numeric_successes": 528,
+    "checked_RAM_bytes": 538976256,
+    "scope": "Only original x86 leaf433300 with x prefix and every zero/one/two-byte raw half-cell; no file/string/exception/USB execution",
+    "counted_in_camera_USB_catalog": false
+  },
+  "file_reader": {
+    "entry": 4882556,
+    "open_mode": "r",
+    "buffer_limit": 255,
+    "max_bytes_before_terminator": 254,
+    "stops_on": "LF, capacity, EOF or stream error; LF is retained when present",
+    "long_lines": "Each returned fragment is checked separately; no continuation reconstruction in the form",
+    "physical_Windows_text_translation_executed": false
+  },
+  "record": {
+    "marker": "H",
+    "marker_case_sensitive": true,
+    "required_first_position": 1,
+    "prefix_characters_deleted": 5,
+    "row_label_parsed_for_address": false,
+    "headings_used_to_select_banks": false,
+    "non_H_records_skipped": true,
+    "cells_per_record": 16,
+    "first_cell_1_based": 1,
+    "cell_stride": 5,
+    "half_substring_count": 2,
+    "numeric_prefix": "x",
+    "separators_validated": false,
+    "trailing_characters_beyond_cells_ignored": true,
+    "word_order": "Text high half first; low half is parsed/stored first. Text1234 -> RAM3412.",
+    "short_substrings": "Clamped to available characters; empty reaches conversion error, one hex digit can be accepted",
+    "numeric_digit_alphabet": "0123456789ABCDEFabcdef",
+    "numeric_NUL": "C-string terminates at the first NUL; original line-to-string and substring behavior are static, not executed"
+  },
+  "placement": {
+    "banks": [
+      {
+        "bank": 0,
+        "code_start": 4259671,
+        "code_end_exclusive": 4259901,
+        "host_buffer": 5029012,
+        "bytes": 8192,
+        "numeric_calls": [
+          4259737,
+          4259849
+        ],
+        "text_half_order": [
+          "positions cell+2..cell+3 -> low byte",
+          "positions cell..cell+1 -> high byte"
+        ]
+      },
+      {
+        "bank": 1,
+        "code_start": 4259901,
+        "code_end_exclusive": 4260131,
+        "host_buffer": 5037204,
+        "bytes": 8192,
+        "numeric_calls": [
+          4259967,
+          4260079
+        ],
+        "text_half_order": [
+          "positions cell+2..cell+3 -> low byte",
+          "positions cell..cell+1 -> high byte"
+        ]
+      },
+      {
+        "bank": 2,
+        "code_start": 4260131,
+        "code_end_exclusive": 4260369,
+        "host_buffer": 5045396,
+        "bytes": 8192,
+        "numeric_calls": [
+          4260197,
+          4260313
+        ],
+        "text_half_order": [
+          "positions cell+2..cell+3 -> low byte",
+          "positions cell..cell+1 -> high byte"
+        ]
+      },
+      {
+        "bank": 3,
+        "code_start": 4260369,
+        "code_end_exclusive": 4260607,
+        "host_buffer": 5053588,
+        "bytes": 8192,
+        "numeric_calls": [
+          4260435,
+          4260551
+        ],
+        "text_half_order": [
+          "positions cell+2..cell+3 -> low byte",
+          "positions cell..cell+1 -> high byte"
+        ]
+      },
+      {
+        "bank": 4,
+        "code_start": 4260607,
+        "code_end_exclusive": 4260840,
+        "host_buffer": 5061780,
+        "bytes": 8192,
+        "numeric_calls": [
+          4260673,
+          4260789
+        ],
+        "text_half_order": [
+          "positions cell+2..cell+3 -> low byte",
+          "positions cell..cell+1 -> high byte"
+        ]
+      }
+    ],
+    "bytes_per_accepted_record": 32,
+    "records_per_bank": 256,
+    "total_records": 1280,
+    "total_settings_bytes": 40960,
+    "algorithm": "Accepted H record order chooses bank/offset; reset byte offset and advance bank each8192 bytes",
+    "stops_reading_after_five_full_banks": true
+  },
+  "EOF_handling": {
+    "close_site": 4260929,
+    "full_pattern": "**",
+    "full_write_entry": 4260997,
+    "validates_all_banks_parsed": false,
+    "behavior": "NULL read, including EOF/error, proceeds to constructor-pattern selection without a complete-data check; full mode then attempts the five parent transfers",
+    "unfilled_bytes": "Retain existing global-buffer contents; this form has no explicit clearing of those buffers",
+    "empty_or_whole_record_truncated_file": "Statically reaches full write workflow after successful open; physical writes not executed"
+  },
+  "conversion_error": {
+    "wrapper": 4342456,
+    "numeric_leaf": 4403968,
+    "constructor": 4340996,
+    "raiser": 4407760,
+    "runtime_slot": 5071080,
+    "slot_assignment_site": 4417680,
+    "slot_target_thunk": 4923574,
+    "IAT": 5100448,
+    "DLL": "KERNEL32.DLL",
+    "API": "RaiseException",
+    "exception_code": 250477278,
+    "numeric_status_zero_means_success": true,
+    "earlier_host_buffer_byte_stores_rolled_back_in_form": false,
+    "malformed_numeric_cell": "Branches to conversion exception instead of normal five-write path; no full Windows exception/UI execution claim"
+  },
+  "validation_scope": {
+    "form_string_file_exception_paths": "Static original-code checks",
+    "numeric_leaf": "Original x86 instructions executed and independently audited",
+    "checksum_or_model_or_version_or_printed_address_check_in_form": false,
+    "full_file_parser_executed": false,
+    "Windows_OS_or_application_started": false,
+    "driver_or_camera_contacted": false,
+    "newer_model_restore_compatibility_proven": false,
+    "physical_USB_or_storage_result_proven": false
+  }
+}

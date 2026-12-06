@@ -1,0 +1,671 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T17:19:45.959196+00:00",
+  "scope": "Independently audit original GX9 region updates, cache bytes and store provenance.\n\nChecks native operands, a closed-form address/attribute oracle, synchronization,\nan independently reconstructed instruction-cache access stream and all shared\nbytes. Original QEMU table-helper comparisons are replayed. Conditional models\ndo not establish physical region/cache/local-memory options or Dual I.S. 2.\n",
+  "passed": true,
+  "model_cases": 16,
+  "native_table_updates": 192,
+  "audited_index_operations": 3744,
+  "audited_fetch_segments": 7896,
+  "original_instruction_cache_fills": 48,
+  "instruction_cache_hits": 1872,
+  "checked_original_instruction_operands": [
+    {
+      "pc": "0x13e208d5",
+      "opcode": "l32r",
+      "operands": [
+        2,
+        333580340
+      ]
+    },
+    {
+      "pc": "0x13e208d8",
+      "opcode": "l32r",
+      "operands": [
+        5,
+        333580344
+      ]
+    },
+    {
+      "pc": "0x13e208db",
+      "opcode": "l32r",
+      "operands": [
+        6,
+        333580348
+      ]
+    },
+    {
+      "pc": "0x13e208de",
+      "opcode": "movi.n",
+      "operands": [
+        3,
+        0
+      ]
+    },
+    {
+      "pc": "0x13e208e0",
+      "opcode": "mov.n",
+      "operands": [
+        7,
+        2
+      ]
+    },
+    {
+      "pc": "0x13e208e2",
+      "opcode": "and",
+      "operands": [
+        6,
+        6,
+        5
+      ]
+    },
+    {
+      "pc": "0x13e208e5",
+      "opcode": "j",
+      "operands": [
+        333580548
+      ]
+    },
+    {
+      "pc": "0x13e208f0",
+      "opcode": "witlb",
+      "operands": [
+        4,
+        3
+      ]
+    },
+    {
+      "pc": "0x13e208f3",
+      "opcode": "isync",
+      "operands": []
+    },
+    {
+      "pc": "0x13e208fb",
+      "opcode": "sub",
+      "operands": [
+        3,
+        3,
+        5
+      ]
+    },
+    {
+      "pc": "0x13e208fe",
+      "opcode": "bltui",
+      "operands": [
+        3,
+        16,
+        333580577
+      ]
+    },
+    {
+      "pc": "0x13e20901",
+      "opcode": "srli",
+      "operands": [
+        7,
+        7,
+        4
+      ]
+    },
+    {
+      "pc": "0x13e20904",
+      "opcode": "ritlb1",
+      "operands": [
+        8,
+        3
+      ]
+    },
+    {
+      "pc": "0x13e20907",
+      "opcode": "extui",
+      "operands": [
+        4,
+        7,
+        0,
+        4
+      ]
+    },
+    {
+      "pc": "0x13e2090a",
+      "opcode": "srli",
+      "operands": [
+        8,
+        8,
+        4
+      ]
+    },
+    {
+      "pc": "0x13e2090d",
+      "opcode": "slli",
+      "operands": [
+        8,
+        8,
+        4
+      ]
+    },
+    {
+      "pc": "0x13e20910",
+      "opcode": "add.n",
+      "operands": [
+        4,
+        4,
+        8
+      ]
+    },
+    {
+      "pc": "0x13e20912",
+      "opcode": "beq",
+      "operands": [
+        3,
+        6,
+        333580528
+      ]
+    },
+    {
+      "pc": "0x13e20915",
+      "opcode": "witlb",
+      "operands": [
+        4,
+        3
+      ]
+    },
+    {
+      "pc": "0x13e20918",
+      "opcode": "sub",
+      "operands": [
+        3,
+        3,
+        5
+      ]
+    },
+    {
+      "pc": "0x13e2091b",
+      "opcode": "bgeui",
+      "operands": [
+        3,
+        16,
+        333580545
+      ]
+    },
+    {
+      "pc": "0x13e2091e",
+      "opcode": "isync",
+      "operands": []
+    },
+    {
+      "pc": "0x13e20921",
+      "opcode": "l32r",
+      "operands": [
+        5,
+        333580344
+      ]
+    },
+    {
+      "pc": "0x13e20924",
+      "opcode": "movi.n",
+      "operands": [
+        3,
+        0
+      ]
+    },
+    {
+      "pc": "0x13e20926",
+      "opcode": "mov.n",
+      "operands": [
+        7,
+        2
+      ]
+    },
+    {
+      "pc": "0x13e20928",
+      "opcode": "rdtlb1",
+      "operands": [
+        8,
+        3
+      ]
+    },
+    {
+      "pc": "0x13e2092b",
+      "opcode": "extui",
+      "operands": [
+        4,
+        7,
+        0,
+        4
+      ]
+    },
+    {
+      "pc": "0x13e2092e",
+      "opcode": "srli",
+      "operands": [
+        8,
+        8,
+        4
+      ]
+    },
+    {
+      "pc": "0x13e20931",
+      "opcode": "slli",
+      "operands": [
+        8,
+        8,
+        4
+      ]
+    },
+    {
+      "pc": "0x13e20934",
+      "opcode": "add",
+      "operands": [
+        4,
+        4,
+        8
+      ]
+    },
+    {
+      "pc": "0x13e20937",
+      "opcode": "wdtlb",
+      "operands": [
+        4,
+        3
+      ]
+    },
+    {
+      "pc": "0x13e2093a",
+      "opcode": "sub",
+      "operands": [
+        3,
+        3,
+        5
+      ]
+    },
+    {
+      "pc": "0x13e2093d",
+      "opcode": "srli",
+      "operands": [
+        7,
+        7,
+        4
+      ]
+    },
+    {
+      "pc": "0x13e20940",
+      "opcode": "bgeui",
+      "operands": [
+        3,
+        16,
+        333580584
+      ]
+    },
+    {
+      "pc": "0x13e20943",
+      "opcode": "dsync",
+      "operands": []
+    },
+    {
+      "pc": "0x13e20949",
+      "opcode": "wsr.windowstart",
+      "operands": [
+        1
+      ]
+    },
+    {
+      "pc": "0x13e2094c",
+      "opcode": "wsr.windowbase",
+      "operands": [
+        0
+      ]
+    },
+    {
+      "pc": "0x13e20955",
+      "opcode": "call0",
+      "operands": [
+        333587956
+      ]
+    },
+    {
+      "pc": "0x13e225f7",
+      "opcode": "l32r",
+      "operands": [
+        1,
+        333587200
+      ]
+    }
+  ],
+  "original_literals": [
+    "0x22224224",
+    "0xe0000000",
+    "0x13e20904"
+  ],
+  "ARM_instructions": 8163,
+  "interpreted_peer_instructions": 8166,
+  "reconstructed_shared_output_bytes": 2031616,
+  "profile_results": [
+    {
+      "case": "conditional-region-reset",
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "boundary": {
+        "kind": "cacheable_data_access_unimplemented",
+        "pc": 333587959,
+        "address": 333587200,
+        "physical": 333587200,
+        "bytes": 4,
+        "attribute": 4,
+        "access": "r"
+      },
+      "table_updates": 16,
+      "instruction_cache_fills": 4
+    },
+    {
+      "case": "conditional-region-reset",
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "boundary": {
+        "kind": "cacheable_data_access_unimplemented",
+        "pc": 333587959,
+        "address": 333587200,
+        "physical": 333587200,
+        "bytes": 4,
+        "attribute": 4,
+        "access": "r"
+      },
+      "table_updates": 16,
+      "instruction_cache_fills": 4
+    },
+    {
+      "case": "conditional-region-reset",
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "boundary": {
+        "kind": "cacheable_data_access_unimplemented",
+        "pc": 333587959,
+        "address": 333587200,
+        "physical": 333587200,
+        "bytes": 4,
+        "attribute": 4,
+        "access": "r"
+      },
+      "table_updates": 16,
+      "instruction_cache_fills": 4
+    },
+    {
+      "case": "conditional-region-reset",
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "boundary": {
+        "kind": "cacheable_data_access_unimplemented",
+        "pc": 333587959,
+        "address": 333587200,
+        "physical": 333587200,
+        "bytes": 4,
+        "attribute": 4,
+        "access": "r"
+      },
+      "table_updates": 16,
+      "instruction_cache_fills": 4
+    },
+    {
+      "case": "conditional-region-reset",
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "boundary": {
+        "kind": "cacheable_data_access_unimplemented",
+        "pc": 333587959,
+        "address": 333587200,
+        "physical": 333587200,
+        "bytes": 4,
+        "attribute": 4,
+        "access": "r"
+      },
+      "table_updates": 16,
+      "instruction_cache_fills": 4
+    },
+    {
+      "case": "conditional-region-reset",
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "boundary": {
+        "kind": "cacheable_data_access_unimplemented",
+        "pc": 333587959,
+        "address": 333587200,
+        "physical": 333587200,
+        "bytes": 4,
+        "attribute": 4,
+        "access": "r"
+      },
+      "table_updates": 16,
+      "instruction_cache_fills": 4
+    },
+    {
+      "case": "conditional-region-reset",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "boundary": {
+        "kind": "cacheable_data_access_unimplemented",
+        "pc": 333587959,
+        "address": 333587200,
+        "physical": 333587200,
+        "bytes": 4,
+        "attribute": 4,
+        "access": "r"
+      },
+      "table_updates": 16,
+      "instruction_cache_fills": 4
+    },
+    {
+      "case": "conditional-region-reset",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "boundary": {
+        "kind": "cacheable_data_access_unimplemented",
+        "pc": 333587959,
+        "address": 333587200,
+        "physical": 333587200,
+        "bytes": 4,
+        "attribute": 4,
+        "access": "r"
+      },
+      "table_updates": 16,
+      "instruction_cache_fills": 4
+    },
+    {
+      "case": "nonidentity-unaccessed-regions",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "boundary": {
+        "kind": "cacheable_data_access_unimplemented",
+        "pc": 333587959,
+        "address": 333587200,
+        "physical": 333587200,
+        "bytes": 4,
+        "attribute": 4,
+        "access": "r"
+      },
+      "table_updates": 16,
+      "instruction_cache_fills": 4
+    },
+    {
+      "case": "varying-original-attributes",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "boundary": {
+        "kind": "cacheable_data_access_unimplemented",
+        "pc": 333587959,
+        "address": 333587200,
+        "physical": 333587200,
+        "bytes": 4,
+        "attribute": 4,
+        "access": "r"
+      },
+      "table_updates": 16,
+      "instruction_cache_fills": 4
+    },
+    {
+      "case": "direct-mapped-allocation-hypothesis",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "boundary": {
+        "kind": "cacheable_data_access_unimplemented",
+        "pc": 333587959,
+        "address": 333587200,
+        "physical": 333587200,
+        "bytes": 4,
+        "attribute": 4,
+        "access": "r"
+      },
+      "table_updates": 16,
+      "instruction_cache_fills": 4
+    },
+    {
+      "case": "four-way-allocation-hypothesis",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "boundary": {
+        "kind": "cacheable_data_access_unimplemented",
+        "pc": 333587959,
+        "address": 333587200,
+        "physical": 333587200,
+        "bytes": 4,
+        "attribute": 4,
+        "access": "r"
+      },
+      "table_updates": 16,
+      "instruction_cache_fills": 4
+    },
+    {
+      "case": "unresolved-region-option",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "boundary": {
+        "kind": "region_TLB_configuration_unknown",
+        "pc": 333580548,
+        "opcode": "ritlb1"
+      },
+      "table_updates": 0,
+      "instruction_cache_fills": 0
+    },
+    {
+      "case": "unmapped-translated-instruction",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "boundary": {
+        "kind": "undeclared_memory",
+        "pc": 333579272,
+        "address": 870450184,
+        "bytes": 3,
+        "access": "x"
+      },
+      "table_updates": 0,
+      "instruction_cache_fills": 0
+    },
+    {
+      "case": "missing-peer-shared-backing",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "boundary": {
+        "kind": "undeclared_memory",
+        "pc": 333580371,
+        "address": 268173312,
+        "bytes": 4,
+        "access": "w"
+      },
+      "table_updates": 0,
+      "instruction_cache_fills": 0
+    },
+    {
+      "case": "readonly-peer-shared-backing",
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "boundary": {
+        "kind": "protected_memory",
+        "pc": 333580371,
+        "address": 268173312,
+        "bytes": 4,
+        "access": "w"
+      },
+      "table_updates": 0,
+      "instruction_cache_fills": 0
+    }
+  ],
+  "QEMU_reference_replayed": {
+    "read_write_cases": 512,
+    "translations": 384,
+    "reset": 1
+  },
+  "poisoned_reset_control": {
+    "input_words": [
+      1610612751,
+      2147483663,
+      2684354575,
+      3221225487,
+      3758096399,
+      15,
+      536870927,
+      1073741839,
+      2684354567,
+      3221225479,
+      3758096391,
+      7,
+      536870919,
+      1073741831,
+      1610612743,
+      2147483655
+    ],
+    "replaced_by_identity_bypass": true
+  },
+  "conditional_region_reset_and_nonidentity_fixtures": true,
+  "PPNs_preserved_across_all_native_updates": true,
+  "immutable_original_instruction_payloads_verified": true,
+  "region_model_summary_sha256": "b19278f13440b805a70b2f454a009053bc15b39d51afecef8f643702836168fe",
+  "region_reference_summary_sha256": "80d8da5d480ede433806c9ad6e80de941f6e17654f378e0b129aadb3d4f86069",
+  "source_pins": [
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gx9_is_region_tlb_probe.py",
+      "sha256": "2bd87328594ae646985c24e802bbdf9831389e7d6213a09eb6a86632efdb802c"
+    },
+    {
+      "path": "tools/gx9_xtensa_region_tlb.py",
+      "sha256": "855f009e5979e294dd67f1d85569d0f7aed07c11d8ff7c518f5b5fd4388c2d32"
+    },
+    {
+      "path": "tools/gx9_xtensa_region_reference.py",
+      "sha256": "7913a905f8bf47dc49985e3ca963499d7714906da99806e4351f8a13eb3f71e9"
+    },
+    {
+      "path": "tools/gx9_xtensa_cache_index.py",
+      "sha256": "70bd7b75db57a6e03fccfa0389ecdfddb3c857f4a4e9b4cc78a01a1aeb9afdd9"
+    },
+    {
+      "path": "tools/gx9_is_paired_startup_probe.py",
+      "sha256": "85e806cfe3851e8bf05eaa3376f333dbc422904eb4fb8b7dc4d6c97d8ff6d927"
+    },
+    {
+      "path": "tools/gx9_xtensa_execution.py",
+      "sha256": "b4e8e160187ff73fe6f44c1c5e11877d505c3b156968de7d08e21c49b181fe1d"
+    },
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gx9_is_region_tlb_audit.py",
+      "sha256": "d987722159cf8ee493590b379e879e8e55c87f31502f4d43b6a05048d74f0491"
+    }
+  ],
+  "original_runner_and_strict_CPU_and_prior_cache_model_unchanged": true,
+  "data_cache_execution_or_physical_cache_or_TLB_option_verified": false,
+  "local_memory_attachment_or_physical_coherence_verified": false,
+  "full_startup_or_Dual_IS_2_verified": false,
+  "camera_contacted": false
+}

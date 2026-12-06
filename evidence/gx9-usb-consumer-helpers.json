@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "passed": true,
+  "model": "GX9",
+  "native_cases": 201,
+  "observations": 7837,
+  "compiled_C_executions": 402,
+  "compiled_comparison_bytes": 3588096,
+  "optimization_levels": [
+    "-O0",
+    "-O2"
+  ],
+  "phases": {
+    "a9": 140,
+    "b0": 61
+  },
+  "boundaries": {
+    "0x41f1350": 136,
+    "0x409f4a4": 4,
+    "0x4002bfe": 1,
+    "0x42604e6": 37,
+    "0x41f2db6": 10,
+    "0x41f09ce": 2,
+    "0x4170884": 1,
+    "0x417086e": 3,
+    "0x41f0890": 3,
+    "0x4144e0c": 1,
+    "0x41f07ee": 3
+  },
+  "native_summary_sha256": "203be842b1541faa4d09dd3d1ab4b1467a38d5ab6a598a72c1a2734bccb0131a",
+  "journal_sha256": "4f1bc527dc9ba67577cd06e2aa19510d5218548038c6ee5c8d6786306e9ef0b2",
+  "parent_summary_sha256": "41abe0abf0df49693f7c7f1e1e4aaa265aab9a35cd5e6330873b0d90f8f16455",
+  "parent_audit_sha256": "3681be060fb616169df5736fa3eedb7a81cb60578de4d49d341e2f0c40d2ba61",
+  "reviewed_C_sha256": "21308b189b4806c378b5851b8b48604573fb40abcc3d210c41453d948a45d5ba",
+  "memory_adapter_sha256": "ca9a8e25f40c2de47bec59d7f6ff0e916d1e1c7f9a50df0434da471cd811a306",
+  "auditor_sha256": "298c2caf3b3ecc754704437d21d7ad65dc197c8875deead0d2f09f822459711c",
+  "shared_auditor_sha256": "e2381769f6bd7a03a4583bcc6e7510e9607ef8868e50b431fa69bfdba6560d1a",
+  "native_core_sha256": "fe152614716165d73858b3616ba263e1bc0da47b1b5f050552f0d4156d1d92bd",
+  "original_image_hashes": {
+    "0x3e80000": "1ea24a84e5bbc1fa24beef59628a8c0fc13d8de042efbe187730031dc4f263d5",
+    "0x47f0000": "76e071e60e1c2cec98dd8bdda49fa0a02120e218e38ece36f97da3965b3b64ca",
+    "0x53b0000": "ea085c958d0ff4b3bf0bf091f0a885357a65045348513d507acb75c70347f08e"
+  },
+  "distinct_original_instruction_extents": 234,
+  "native_CPU_rerun": false,
+  "camera_contacted": false,
+  "external_API_return_supplied": false,
+  "physical_operations": 0,
+  "physical_completion_proven": false,
+  "scope": "Fresh A9/B0 function-entry ABI with actual caller data and declared request/query changes. Full non-stack data pages and first external action/reply/trace boundaries match reviewed C. A9 full16 count/selector gate and query bytes; B0 local nested modes/control effects. No API return, actual queue delivery or USB completion supplied. B2 stops earlier at synchronization gate and is source-reviewed separately."
+}

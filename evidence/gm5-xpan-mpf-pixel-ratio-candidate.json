@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "date": "2026-12-02",
+  "model": "DMC-GM5",
+  "candidate_revision": 9,
+  "component_manifest": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-mpf-pixel-ratio-build-20261202-1/build.json",
+  "component_manifest_sha256": "19d120c6d6990e5642a96f54e570466697053b4439a96054ee471c67a0141e60",
+  "package_manifest": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-mpf-pixel-ratio-camera-test-20261202-1/package.json",
+  "package_manifest_sha256": "19e69c5604e4bc423f26ab7c130b4716a98fe33e8ef2d6a106f18a797a610b6e",
+  "main_sha256": "691057f4295e0851d04bd7497d15ca84537ce1a5d731dcd049eac3f39bf472af",
+  "firmware_sha256": "91e5be195e0708436e0bfa660d45e423b870204b565a9d4b62fb6aaddcfbf318",
+  "adapter_address": "0x4079f700",
+  "adapter_bytes": 87,
+  "adapter_instructions": 35,
+  "playback_calls": [
+    {
+      "address": "0x401ddcc2",
+      "before": "ddfc76f9fff028",
+      "after": "dd3e1a5c00f028",
+      "original": {
+        "at": 1075698882,
+        "text": "call\t0x401753be,[d2,d3,a2,a3],40",
+        "hex": "ddfc76f9fff028",
+        "size": 7
+      }
+    },
+    {
+      "address": "0x40325f30",
+      "before": "dd8ef4e4fff028",
+      "after": "ddd0974700f028",
+      "original": {
+        "at": 1077042992,
+        "text": "call\t0x401753be,[d2,d3,a2,a3],40",
+        "hex": "dd8ef4e4fff028",
+        "size": 7
+      }
+    }
+  ],
+  "edits": [
+    {
+      "address": 1081734912,
+      "before": "f2e1fcc980fbd77bc80afcc939fcd77bc93ffcc800010080c80afcc800010040c92ff8bd44a500c82886f8c204f8c103e6f8bd46a500c81987f8c306e7abc9112c800742002cc4024204dc062e5d3b81fce1000000f0dc3fc9ffff",
+      "after": "92fad2cc007aaa03c94af80a14facaa005c941f80a18faca3804c938f80a34aa00c831f80e38af00c82af21bf8c710c923f2e3f1eff80a34f80e38f91218f91341abc90c8a04f81a3c8a03f81a40f1dff2fedc6c5c9dffffffffff",
+      "purpose": "Reuse only disconnected91-byte HD override; keep next active module"
+    },
+    {
+      "address": 1075698882,
+      "before": "ddfc76f9fff028",
+      "after": "dd3e1a5c00f028",
+      "purpose": "Playback-only source-record ratio adapter; original CALL frame retained"
+    },
+    {
+      "address": 1077042992,
+      "before": "dd8ef4e4fff028",
+      "after": "ddd0974700f028",
+      "purpose": "Playback-only source-record ratio adapter; original CALL frame retained"
+    }
+  ],
+  "source_sha256": {
+    "research/gm5_xpan_mpf_pixel_ratio.S": "f5bfbb19702cc582235792fa7bb1f75cafa96ab93bcaefa5edd97a471a9ecbc2",
+    "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gm5_xpan_mpf_pixel_ratio.py": "ecfdfdfe5e0b37d71f000e9df7d4c7257c4f343fb22f9fa9d1cb2b113bb8dc52"
+  },
+  "fields_changed": [
+    "third source+0x3c numerator=4",
+    "third source+0x40 denominator=3"
+  ],
+  "predicate": [
+    "source kind3",
+    "physical width1440,height1080",
+    "logical ratio nonzero16-bit numerator/denominator",
+    "logical numerator*24 == denominator*65"
+  ],
+  "native_CALL_register_mask_and_frame_preserved": true,
+  "original_submitter": "0x401753be",
+  "active_adjacent_eligibility_code_unchanged": true,
+  "new_native_function_entry_hooks": 0,
+  "new_RAM_reservation": false,
+  "source_dimensions_strides_and_pointers_unchanged": true,
+  "encoder_decoder_unchanged": true,
+  "saved_JPEG_or_MPF_rewritten": false,
+  "per_pixel_code_added": false,
+  "live_view_geometry_fixed": false,
+  "physical_playback_fix_confirmed": false,
+  "tests_run": false,
+  "target_code_executed": false,
+  "camera_contacted": false,
+  "card_written": false,
+  "published": false
+}

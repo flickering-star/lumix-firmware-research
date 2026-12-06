@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "date": "2026-11-24",
+  "status": "pass",
+  "scope": "Audit conditional copy/peer chronology, original bytes and retained outputs.\n\nReconstructs ordinary ARM objects independently, drives a fresh frozen peer\ninterpreter from actual retained ARM stores, and compares the entire peer\ntrace, cache journal, windows and bridges. A separate byte/LRU oracle checks\nthe resulting backing and cache state. This is not an independent complete\nISA implementation or a physical clock/reset/alias/coprocessor validation.\nNo successful device response or new HiFi2 instruction is substituted.\n",
+  "model_summary_sha256": "6ab0f157abe70f34fa42dbee9594cad4bd8c4a039b60e7dde2c1b0717f3c8416",
+  "audit_report_sha256": "c639e845124e466b6c95f761d0ea6c067e58f22354d64da3d277fd3d4cdd750c",
+  "cases": 40,
+  "case_counts": {
+    "main_boundary": 33,
+    "no-clock-profile": 1,
+    "missing-stage": 1,
+    "absent-initial-gate-profile": 1,
+    "absent-instruction-alias": 1,
+    "missing-header-tail": 1,
+    "readonly-peer-header": 1,
+    "without-BNone-extension": 1
+  },
+  "original_ARM_instruction_observations": 2214992,
+  "original_peer_instruction_observations": 1186402,
+  "original_loader_instructions": 6200,
+  "original_loader_stores": 1360,
+  "actual_native_copy_stores": 107008,
+  "native_ARM_stores": 112884,
+  "bridge_events": 430123,
+  "reconstructed_output_and_mask_bytes": 13812912,
+  "distinct_original_ARM_instruction_extents": 1272,
+  "independent_byte_oracle_events": {
+    "external-ARM-store": 104936,
+    "data-read": 240365,
+    "backing-write": 325787,
+    "data-store": 355909,
+    "data-fill": 2597,
+    "data-hit": 31420,
+    "data-evict": 674,
+    "writeback-request": 600,
+    "instruction-evict": 154,
+    "data-maintenance": 74,
+    "spill-undefined-read": 96
+  },
+  "window_event_checks": {
+    "exception-dispatch": 96,
+    "handler-memory": 704,
+    "exception-return": 96
+  },
+  "byte_oracle_sha256": "28772d7397714f4992b068879d5d17964cba3674298e37aa5c848853e40c48a6",
+  "byte_oracle_adaptation_sha256": "4ec2888a4ec9393894c97dbeb4b16c6b6610b44838149f92537d270377818625",
+  "vector_oracle_sha256": "1d957a5a0490018217f3ef3cc8ab605d0b13fca8c39ff8ff6b4235e44bb06104",
+  "vector_oracle_adaptation_sha256": "ac3f4710bc89e3b7f1f0e7b1ca6a49cc222a290b708bc4ace9351121ab1d3cfc",
+  "model_source_pins": [
+    {
+      "path": "tools/gx9_is_arm_context_probe.py",
+      "sha256": "151c03152daabccc85a74d8f7e4acf2f6cb77ee5bdff41dc72a3e96df05ffa5d"
+    },
+    {
+      "path": "tools/gx9_is_cached_startup_probe.py",
+      "sha256": "4eca6a08a46f3589e5211f60c08ef3b5f6cede764cae414212ff87782e2cbd44"
+    },
+    {
+      "path": "tools/gx9_is_control_probe.py",
+      "sha256": "c1e3223eaec35b7c81f184a7e4616954cad4a3d8033392efcab203291f42770f"
+    },
+    {
+      "path": "tools/gx9_is_controller_init_probe.py",
+      "sha256": "98ae3b2a3f0964cf147ed27e60840fde9fc649a6eb6335a6f7c93e8924ac0ebd"
+    },
+    {
+      "path": "tools/gx9_is_gain_math.py",
+      "sha256": "fba2963bf535eaceb85743bf2b663d55968a9dd85e9ff193ab9c19d7d738dd35"
+    },
+    {
+      "path": "tools/gx9_is_header_producer_probe.py",
+      "sha256": "fab7412bf5be03b8cefd7baf48722e166cc2e04a0786f778e85ff2673871b760"
+    },
+    {
+      "path": "tools/gx9_is_lock_bank_probe.py",
+      "sha256": "679f4bca34e1a8ee92ae282f8cc0442c41e3d647b7ddf1874a73b2576f7e0ae1"
+    },
+    {
+      "path": "tools/gx9_is_native_copy_peer_probe.py",
+      "sha256": "1663356ab44c1ff8db381a5d19f2307ebfc8d6a184b4f4d7f979346e889f6246"
+    },
+    {
+      "path": "tools/gx9_is_negotiation_probe.py",
+      "sha256": "77d3b1b6f9d5665964a73fa032b59623d8d90b986b99826a85c1bd29c36f965e"
+    },
+    {
+      "path": "tools/gx9_is_paired_startup_probe.py",
+      "sha256": "85e806cfe3851e8bf05eaa3376f333dbc422904eb4fb8b7dc4d6c97d8ff6d927"
+    },
+    {
+      "path": "tools/gx9_is_peer_control_inventory.py",
+      "sha256": "a3585be23797645d0ca52aed73f7496c869356ac961a11f43716ea0bc8394d89"
+    },
+    {
+      "path": "tools/gx9_is_peer_expstate_inventory.py",
+      "sha256": "476bd132a1d25c9f3dfdd9af3e67c33541512f9cc0fb52497462ee32d6e247eb"
+    },
+    {
+      "path": "tools/gx9_is_peer_guard_inventory.py",
+      "sha256": "08756bb36a2595a8166d482fe726ad61259ed8e10684389072e6330c76e85fb2"
+    },
+    {
+      "path": "tools/gx9_is_peer_inventory.py",
+      "sha256": "2f91dfc1d0dab20ce427e799e21f8fc68d5db768ddb395b396cbbfa04b7102d7"
+    },
+    {
+      "path": "tools/gx9_is_peer_startup_audit.py",
+      "sha256": "d53835caf71319b196a54ebf5e393540c9e20c6c2974a0e3f041e08184171915"
+    },
+    {
+      "path": "tools/gx9_is_startup_copy_probe.py",
+      "sha256": "07e457e1afc64140d8875c51fdac0244c71f873d4fcaa3c0fcee5d0eeff53dfb"
+    },
+    {
+      "path": "tools/gx9_is_startup_prefix_probe.py",
+      "sha256": "32fc15bd5a79bf2a35e370244b68d6f740905226800a158e80d12cd09957402d"
+    },
+    {
+      "path": "tools/gx9_is_window_vectors_probe.py",
+      "sha256": "94eefd0a3808e4442be49af28fe661c641398c44d5faee31f8fe0ff95da87697"
+    },
+    {
+      "path": "tools/gx9_linux_command_verify.py",
+      "sha256": "405de037df2cf6da9ef0ce894e9f1fc70f298dd551957915e411eaad80f60564"
+    },
+    {
+      "path": "tools/gx9_xtensa_boolean_branches.py",
+      "sha256": "76d29a4e6c4abc26bf982d3f062b797cae44fc30e808a316f4fcc98b69088f43"
+    },
+    {
+      "path": "tools/gx9_xtensa_cache_index.py",
+      "sha256": "70bd7b75db57a6e03fccfa0389ecdfddb3c857f4a4e9b4cc78a01a1aeb9afdd9"
+    },
+    {
+      "path": "tools/gx9_xtensa_data_cache.py",
+      "sha256": "449de77bdfe0509b29930a75364834489cb0e56253827f078668d025bcdfd0e0"
+    },
+    {
+      "path": "tools/gx9_xtensa_execution.py",
+      "sha256": "b4e8e160187ff73fe6f44c1c5e11877d505c3b156968de7d08e21c49b181fe1d"
+    },
+    {
+      "path": "tools/gx9_xtensa_expstate_decoder_build.py",
+      "sha256": "fc671aeadeff34d36c98acb7321429c442a4db238fff0718a491e75a52ec74ba"
+    },
+    {
+      "path": "tools/gx9_xtensa_region_tlb.py",
+      "sha256": "855f009e5979e294dd67f1d85569d0f7aed07c11d8ff7c518f5b5fd4388c2d32"
+    },
+    {
+      "path": "tools/gx9_xtensa_window_spill_values.py",
+      "sha256": "e2c273335fca6749fc2af33cce24b8eaf66e96346d103dbdfd4214211f67f6ef"
+    },
+    {
+      "path": "tools/gx9_xtensa_window_vectors.py",
+      "sha256": "5f7dea1fbdee83cdd1be6dbd9e74e391d768da473330181c6f360c95e4879aea"
+    }
+  ],
+  "auditor_source_pins": [
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gx9_is_native_copy_peer_audit.py",
+      "sha256": "3dcda763c41363b0895c66296a876a529b9270d0bc8ad3940bd4bebf963ba63b"
+    },
+    {
+      "path": "tools/gx9_is_cached_startup_audit.py",
+      "sha256": "ea90c66135dbb6bf9f2f1c0f62570fd62876e2daf7cef09617a2b61cff4fc531"
+    },
+    {
+      "path": "tools/gx9_is_window_vectors_audit.py",
+      "sha256": "1feffe1867bcd9eb78d589547b9347e7bc1128673eb19267fd8f5bd9649bb59f"
+    },
+    {
+      "path": "tools/gx9_is_startup_prefix_audit.py",
+      "sha256": "1118df9be2e93b66edf54ca7dee5ed836f1de6d3d512771c4716f3a62c693e9f"
+    }
+  ],
+  "native_ARM_library_sha256": "fe152614716165d73858b3616ba263e1bc0da47b1b5f050552f0d4156d1d92bd",
+  "matrix": {
+    "firmware_versions": [
+      "1.4",
+      "1.5"
+    ],
+    "physical_AR_hypotheses": [
+      32,
+      64
+    ],
+    "reset_PS_hypotheses": [
+      0,
+      31
+    ],
+    "input_pattern_pairs": [
+      [
+        165,
+        2779096485
+      ],
+      [
+        60,
+        1010580540
+      ]
+    ],
+    "peer_instructions_per_ARM_instruction": [
+      1,
+      4
+    ],
+    "initial_entry_hypotheses": [
+      "0x13e20400",
+      "0x13e20408"
+    ]
+  },
+  "final_peer_boundary": {
+    "pc": "0x13e27226",
+    "kind": "unsupported_encoding",
+    "new_instruction_not_executed": true
+  },
+  "native_header_signature_written_by_peer": true,
+  "signature_still_dirty_cache": true,
+  "ARM_header_backing_signature_zero": true,
+  "missing_alias_case_is_nonuse_evidence_not_a_fault": true,
+  "missing_gate_case_is_bounded_poll_not_hardware_success": true,
+  "limits": {
+    "physical_clock_reset_alias_and_extension_profile_verified": false,
+    "PLL_or_flash_reads_executed": false,
+    "later_reset_device_behavior_modeled": false,
+    "independent_complete_instruction_set_validated": false,
+    "universal_unknown_bit_replay_after_clock_completed": false,
+    "packed_HiFi2_operations_executed": false,
+    "complete_handshake_or_DualIS2_proven": false,
+    "old_CPU_or_firmware_changed": false,
+    "physical_operations": 0
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "passed": true,
+  "model": "GX9",
+  "static_only": true,
+  "queue": 90,
+  "receiver_task": 44,
+  "event": 181265,
+  "post_helper": 88046156,
+  "post_API": 69275688,
+  "receiver_entry": 67860116,
+  "classifier": 67858508,
+  "selector": 268435477,
+  "router": 67858402,
+  "consumer_wrapper": 67309796,
+  "consumer": 67553326,
+  "consumer_mode_argument": 3,
+  "shared_mode_word": 99410200,
+  "shared_pending_word": 99410596,
+  "shared_message_slot": 99410600,
+  "prepare": 67558842,
+  "prepare_context": 99398748,
+  "registry": 99398772,
+  "registry_records": [
+    {
+      "id": 17,
+      "address": 99398772,
+      "prepare": 67559203,
+      "completion": 67558993
+    },
+    {
+      "id": 18,
+      "address": 99398784,
+      "prepare": 67559261,
+      "completion": 0
+    },
+    {
+      "id": 257,
+      "address": 99398796,
+      "prepare": 67559361,
+      "completion": 0
+    },
+    {
+      "id": 258,
+      "address": 99398808,
+      "prepare": 67559391,
+      "completion": 0
+    },
+    {
+      "id": 259,
+      "address": 99398820,
+      "prepare": 67559543,
+      "completion": 0
+    }
+  ],
+  "default_completion": 67558683,
+  "working_TX": 102867800,
+  "default_command": 61650,
+  "special_command": 61907,
+  "worker": 67553886,
+  "prepared_mode2_phase": 6,
+  "prepared_mode3_phase": 9,
+  "local_reply_marker_success_argument": 1,
+  "functions": 43,
+  "new_entries": 9,
+  "instruction_rows": 2005,
+  "views": [
+    "gx9_view_406cc38",
+    "gx9_view_40eb4a2"
+  ],
+  "unresolved": [
+    {
+      "entry": 67558842,
+      "flow": [
+        {
+          "at": 67558958,
+          "reason": "indirect_call",
+          "text": "blx\tr2"
+        }
+      ]
+    },
+    {
+      "entry": 67558980,
+      "flow": [
+        {
+          "at": 67558988,
+          "reason": "indirect_branch",
+          "text": "bx\tr2"
+        }
+      ]
+    }
+  ],
+  "manifest_sha256": "a047a5276de2b2fb5e3cd5b23cb7b07bb255924bb404b75b7d3b1bf1050965da",
+  "initialized_registry_sha256": "7501b9882a0dc1c8b338caf68973d17b113518685c6ecbae09d6e0764fd9019a",
+  "source_sha256": "0091c31d8c79bb2bfbc8dadc3ff9d1797e6b9ed5bdf0bdf72373c737181ae52e",
+  "decoder_sha256": "e5e3911b3f1d79a246819ac2e8161267b8442c467090a4d94353cf947737ef86",
+  "physical_queue_delivery_or_device_completion_proven": false,
+  "camera_contacted": false,
+  "scope": "Recover GX9 state17/class3 queue route, consumer and original registry.\n\nThe wrapper posts event2c411 to queue5a; task2c classifies it as10000015,\nthen calls040310e4 ->0406c82e(mode3,message). Registry records are read from\nthe original initialized-data image, not supplied allocation/worker outputs.\n"
+}

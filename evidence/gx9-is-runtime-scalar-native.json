@@ -1,0 +1,1126 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T14:10:22.984634+00:00",
+  "passed": true,
+  "scope": "Original initialized runtime scalar production; explicitly synthetic status/lens inputs",
+  "runtime_summary_sha256": "d973765597c286ddf3a82c0e7461cfaefc115d26a5bf47b9dd6a2452e4eca745",
+  "native_stages": 52,
+  "returned_runtime_calls": 36,
+  "strict_negative_controls": 16,
+  "native_instructions": 693300,
+  "reconstructed_valid_native_writes": 95308,
+  "all_returned_output_bytes_reconstructed": true,
+  "exact_archived_sources_core_and_compiled_callers_verified": true,
+  "run_and_single_step_equal": true,
+  "scalar_and_gain_matrices_match_independent_arithmetic": true,
+  "native_context_scalar_gain_ready_outputs_supplied": false,
+  "mode_getter_executed": false,
+  "actual_lens_records_or_peer_handshake_proven": false,
+  "physical_Dual_IS_2_verified": false,
+  "new_firmware_patch_or_update_package_produced": false,
+  "firmware_memory_settings_or_keys_included": false,
+  "camera_contacted": false,
+  "auditor_source_sha256": "0104ff7cb49a213ddc2a76996c2751219ba55d1a4c8186df5ff62479ee6ebdf4",
+  "cases": [
+    {
+      "version": "1.4",
+      "case": "status-zero",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13341,
+      "negative": false,
+      "raw_scalar": 0.0,
+      "effective_scalar": 1.0,
+      "coupling": 0.0,
+      "calibration_branch": "status/10",
+      "matrix": [
+        7333860,
+        58670880,
+        255000,
+        14667720,
+        117341760,
+        255000,
+        14667720,
+        117341760,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "status-zero",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13341,
+      "negative": false,
+      "raw_scalar": 0.0,
+      "effective_scalar": 1.0,
+      "coupling": 0.0,
+      "calibration_branch": "status/10",
+      "matrix": [
+        7333860,
+        58670880,
+        255000,
+        14667720,
+        117341760,
+        255000,
+        14667720,
+        117341760,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "status-500",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13340,
+      "negative": false,
+      "raw_scalar": 50.0,
+      "effective_scalar": 50.0,
+      "coupling": 0.0,
+      "calibration_branch": "status/10",
+      "matrix": [
+        146677,
+        1173417,
+        255000,
+        293354,
+        2346835,
+        255000,
+        293354,
+        2346835,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "status-500",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13340,
+      "negative": false,
+      "raw_scalar": 50.0,
+      "effective_scalar": 50.0,
+      "coupling": 0.0,
+      "calibration_branch": "status/10",
+      "matrix": [
+        146677,
+        1173417,
+        255000,
+        293354,
+        2346835,
+        255000,
+        293354,
+        2346835,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-direct",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13552,
+      "negative": false,
+      "raw_scalar": 82.7880859375,
+      "effective_scalar": 82.7880859375,
+      "coupling": 0.3515625,
+      "calibration_branch": "direct",
+      "matrix": [
+        88585,
+        708687,
+        255000,
+        177171,
+        1417374,
+        255000,
+        177171,
+        1417374,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-direct",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13552,
+      "negative": false,
+      "raw_scalar": 82.7880859375,
+      "effective_scalar": 82.7880859375,
+      "coupling": 0.3515625,
+      "calibration_branch": "direct",
+      "matrix": [
+        88585,
+        708687,
+        255000,
+        177171,
+        1417374,
+        255000,
+        177171,
+        1417374,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-first",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13549,
+      "negative": false,
+      "raw_scalar": 51.551513671875,
+      "effective_scalar": 51.551513671875,
+      "coupling": 0.17578125,
+      "calibration_branch": "first",
+      "matrix": [
+        142262,
+        1138102,
+        255000,
+        284525,
+        2276204,
+        255000,
+        284525,
+        2276204,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-first",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13549,
+      "negative": false,
+      "raw_scalar": 51.551513671875,
+      "effective_scalar": 51.551513671875,
+      "coupling": 0.17578125,
+      "calibration_branch": "first",
+      "matrix": [
+        142262,
+        1138102,
+        255000,
+        284525,
+        2276204,
+        255000,
+        284525,
+        2276204,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-left",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13617,
+      "negative": false,
+      "raw_scalar": 74.30534362792969,
+      "effective_scalar": 74.30534362792969,
+      "coupling": 0.3076171875,
+      "calibration_branch": "left",
+      "matrix": [
+        98698,
+        789591,
+        255000,
+        197397,
+        1579183,
+        255000,
+        197397,
+        1579183,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-left",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13617,
+      "negative": false,
+      "raw_scalar": 74.30534362792969,
+      "effective_scalar": 74.30534362792969,
+      "coupling": 0.3076171875,
+      "calibration_branch": "left",
+      "matrix": [
+        98698,
+        789591,
+        255000,
+        197397,
+        1579183,
+        255000,
+        197397,
+        1579183,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-center",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13617,
+      "negative": false,
+      "raw_scalar": 82.7880859375,
+      "effective_scalar": 82.7880859375,
+      "coupling": 0.3515625,
+      "calibration_branch": "left",
+      "matrix": [
+        88585,
+        708687,
+        255000,
+        177171,
+        1417374,
+        255000,
+        177171,
+        1417374,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-center",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13617,
+      "negative": false,
+      "raw_scalar": 82.7880859375,
+      "effective_scalar": 82.7880859375,
+      "coupling": 0.3515625,
+      "calibration_branch": "left",
+      "matrix": [
+        88585,
+        708687,
+        255000,
+        177171,
+        1417374,
+        255000,
+        177171,
+        1417374,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-right",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13618,
+      "negative": false,
+      "raw_scalar": 91.28379821777344,
+      "effective_scalar": 91.28379821777344,
+      "coupling": 0.3955078125,
+      "calibration_branch": "right",
+      "matrix": [
+        80341,
+        642730,
+        255000,
+        160682,
+        1285460,
+        255000,
+        160682,
+        1285460,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-right",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13618,
+      "negative": false,
+      "raw_scalar": 91.28379821777344,
+      "effective_scalar": 91.28379821777344,
+      "coupling": 0.3955078125,
+      "calibration_branch": "right",
+      "matrix": [
+        80341,
+        642730,
+        255000,
+        160682,
+        1285460,
+        255000,
+        160682,
+        1285460,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-last",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13569,
+      "negative": false,
+      "raw_scalar": 162.55859375,
+      "effective_scalar": 162.55859375,
+      "coupling": 0.703125,
+      "calibration_branch": "last",
+      "matrix": [
+        45115,
+        360921,
+        255000,
+        90230,
+        721842,
+        255000,
+        90230,
+        721842,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-last",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13569,
+      "negative": false,
+      "raw_scalar": 162.55859375,
+      "effective_scalar": 162.55859375,
+      "coupling": 0.703125,
+      "calibration_branch": "last",
+      "matrix": [
+        45115,
+        360921,
+        255000,
+        90230,
+        721842,
+        255000,
+        90230,
+        721842,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-nonpositive",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13630,
+      "negative": false,
+      "raw_scalar": 200.0,
+      "effective_scalar": 200.0,
+      "coupling": 0.0,
+      "calibration_branch": "right-fallback",
+      "matrix": [
+        36669,
+        293354,
+        255000,
+        73338,
+        586708,
+        255000,
+        73338,
+        586708,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "lens-nonpositive",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13630,
+      "negative": false,
+      "raw_scalar": 200.0,
+      "effective_scalar": 200.0,
+      "coupling": 0.0,
+      "calibration_branch": "right-fallback",
+      "matrix": [
+        36669,
+        293354,
+        255000,
+        73338,
+        586708,
+        255000,
+        73338,
+        586708,
+        255000
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "missing-status",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12824,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "access": 19,
+          "address": "0x6352e26",
+          "bytes": 2,
+          "pc": "0x41c2756"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "missing-status",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12824,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "access": 19,
+          "address": "0x6352e26",
+          "bytes": 2,
+          "pc": "0x41c2756"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "missing-points",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12917,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x20010300",
+          "bytes": 1,
+          "pc": "0x417f464"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "missing-points",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12917,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x20010300",
+          "bytes": 1,
+          "pc": "0x417f464"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "missing-coefficients",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12947,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "access": 19,
+          "address": "0x20011008",
+          "bytes": 4,
+          "pc": "0x417f6de"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "missing-coefficients",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12947,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "access": 19,
+          "address": "0x20011008",
+          "bytes": 4,
+          "pc": "0x417f6de"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "readonly-runtime",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12804,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5ec5cce",
+          "bytes": 2,
+          "pc": "0x41c273a"
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "case": "readonly-runtime",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12804,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5ec5cce",
+          "bytes": 2,
+          "pc": "0x41c273a"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "status-zero",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13341,
+      "negative": false,
+      "raw_scalar": 0.0,
+      "effective_scalar": 1.0,
+      "coupling": 0.0,
+      "calibration_branch": "status/10",
+      "matrix": [
+        7333860,
+        58670880,
+        255000,
+        14667720,
+        117341760,
+        255000,
+        14667720,
+        117341760,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "status-zero",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13341,
+      "negative": false,
+      "raw_scalar": 0.0,
+      "effective_scalar": 1.0,
+      "coupling": 0.0,
+      "calibration_branch": "status/10",
+      "matrix": [
+        7333860,
+        58670880,
+        255000,
+        14667720,
+        117341760,
+        255000,
+        14667720,
+        117341760,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "status-500",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13340,
+      "negative": false,
+      "raw_scalar": 50.0,
+      "effective_scalar": 50.0,
+      "coupling": 0.0,
+      "calibration_branch": "status/10",
+      "matrix": [
+        146677,
+        1173417,
+        255000,
+        293354,
+        2346835,
+        255000,
+        293354,
+        2346835,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "status-500",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13340,
+      "negative": false,
+      "raw_scalar": 50.0,
+      "effective_scalar": 50.0,
+      "coupling": 0.0,
+      "calibration_branch": "status/10",
+      "matrix": [
+        146677,
+        1173417,
+        255000,
+        293354,
+        2346835,
+        255000,
+        293354,
+        2346835,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-direct",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13552,
+      "negative": false,
+      "raw_scalar": 82.7880859375,
+      "effective_scalar": 82.7880859375,
+      "coupling": 0.3515625,
+      "calibration_branch": "direct",
+      "matrix": [
+        88585,
+        708687,
+        255000,
+        177171,
+        1417374,
+        255000,
+        177171,
+        1417374,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-direct",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13552,
+      "negative": false,
+      "raw_scalar": 82.7880859375,
+      "effective_scalar": 82.7880859375,
+      "coupling": 0.3515625,
+      "calibration_branch": "direct",
+      "matrix": [
+        88585,
+        708687,
+        255000,
+        177171,
+        1417374,
+        255000,
+        177171,
+        1417374,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-first",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13549,
+      "negative": false,
+      "raw_scalar": 51.551513671875,
+      "effective_scalar": 51.551513671875,
+      "coupling": 0.17578125,
+      "calibration_branch": "first",
+      "matrix": [
+        142262,
+        1138102,
+        255000,
+        284525,
+        2276204,
+        255000,
+        284525,
+        2276204,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-first",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13549,
+      "negative": false,
+      "raw_scalar": 51.551513671875,
+      "effective_scalar": 51.551513671875,
+      "coupling": 0.17578125,
+      "calibration_branch": "first",
+      "matrix": [
+        142262,
+        1138102,
+        255000,
+        284525,
+        2276204,
+        255000,
+        284525,
+        2276204,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-left",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13617,
+      "negative": false,
+      "raw_scalar": 74.30534362792969,
+      "effective_scalar": 74.30534362792969,
+      "coupling": 0.3076171875,
+      "calibration_branch": "left",
+      "matrix": [
+        98698,
+        789591,
+        255000,
+        197397,
+        1579183,
+        255000,
+        197397,
+        1579183,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-left",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13617,
+      "negative": false,
+      "raw_scalar": 74.30534362792969,
+      "effective_scalar": 74.30534362792969,
+      "coupling": 0.3076171875,
+      "calibration_branch": "left",
+      "matrix": [
+        98698,
+        789591,
+        255000,
+        197397,
+        1579183,
+        255000,
+        197397,
+        1579183,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-center",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13617,
+      "negative": false,
+      "raw_scalar": 82.7880859375,
+      "effective_scalar": 82.7880859375,
+      "coupling": 0.3515625,
+      "calibration_branch": "left",
+      "matrix": [
+        88585,
+        708687,
+        255000,
+        177171,
+        1417374,
+        255000,
+        177171,
+        1417374,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-center",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13617,
+      "negative": false,
+      "raw_scalar": 82.7880859375,
+      "effective_scalar": 82.7880859375,
+      "coupling": 0.3515625,
+      "calibration_branch": "left",
+      "matrix": [
+        88585,
+        708687,
+        255000,
+        177171,
+        1417374,
+        255000,
+        177171,
+        1417374,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-right",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13618,
+      "negative": false,
+      "raw_scalar": 91.28379821777344,
+      "effective_scalar": 91.28379821777344,
+      "coupling": 0.3955078125,
+      "calibration_branch": "right",
+      "matrix": [
+        80341,
+        642730,
+        255000,
+        160682,
+        1285460,
+        255000,
+        160682,
+        1285460,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-right",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13618,
+      "negative": false,
+      "raw_scalar": 91.28379821777344,
+      "effective_scalar": 91.28379821777344,
+      "coupling": 0.3955078125,
+      "calibration_branch": "right",
+      "matrix": [
+        80341,
+        642730,
+        255000,
+        160682,
+        1285460,
+        255000,
+        160682,
+        1285460,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-last",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13569,
+      "negative": false,
+      "raw_scalar": 162.55859375,
+      "effective_scalar": 162.55859375,
+      "coupling": 0.703125,
+      "calibration_branch": "last",
+      "matrix": [
+        45115,
+        360921,
+        255000,
+        90230,
+        721842,
+        255000,
+        90230,
+        721842,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-last",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13569,
+      "negative": false,
+      "raw_scalar": 162.55859375,
+      "effective_scalar": 162.55859375,
+      "coupling": 0.703125,
+      "calibration_branch": "last",
+      "matrix": [
+        45115,
+        360921,
+        255000,
+        90230,
+        721842,
+        255000,
+        90230,
+        721842,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-nonpositive",
+      "mode": "run",
+      "status": "returned",
+      "instructions": 13630,
+      "negative": false,
+      "raw_scalar": 200.0,
+      "effective_scalar": 200.0,
+      "coupling": 0.0,
+      "calibration_branch": "right-fallback",
+      "matrix": [
+        36669,
+        293354,
+        255000,
+        73338,
+        586708,
+        255000,
+        73338,
+        586708,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "lens-nonpositive",
+      "mode": "step",
+      "status": "returned",
+      "instructions": 13630,
+      "negative": false,
+      "raw_scalar": 200.0,
+      "effective_scalar": 200.0,
+      "coupling": 0.0,
+      "calibration_branch": "right-fallback",
+      "matrix": [
+        36669,
+        293354,
+        255000,
+        73338,
+        586708,
+        255000,
+        73338,
+        586708,
+        255000
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "missing-status",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12824,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "access": 19,
+          "address": "0x6352e26",
+          "bytes": 2,
+          "pc": "0x41c275a"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "missing-status",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12824,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "access": 19,
+          "address": "0x6352e26",
+          "bytes": 2,
+          "pc": "0x41c275a"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "missing-points",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12917,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x20010300",
+          "bytes": 1,
+          "pc": "0x417f468"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "missing-points",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12917,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "r",
+          "address": "0x20010300",
+          "bytes": 1,
+          "pc": "0x417f468"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "missing-coefficients",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12947,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "access": 19,
+          "address": "0x20011008",
+          "bytes": 4,
+          "pc": "0x417f6e2"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "missing-coefficients",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12947,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "unmapped_or_protected",
+          "access": 19,
+          "address": "0x20011008",
+          "bytes": 4,
+          "pc": "0x417f6e2"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "readonly-runtime",
+      "mode": "run",
+      "status": "native_boundary",
+      "instructions": 12804,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5ec5cce",
+          "bytes": 2,
+          "pc": "0x41c273e"
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "case": "readonly-runtime",
+      "mode": "step",
+      "status": "native_boundary",
+      "instructions": 12804,
+      "negative": true,
+      "faults": [
+        {
+          "kind": "undeclared_byte_access",
+          "access": "w",
+          "address": "0x5ec5cce",
+          "bytes": 2,
+          "pc": "0x41c273e"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3750 @@
+{
+  "schema": 1,
+  "model": "GX9",
+  "static_only": true,
+  "internal_operations": 55,
+  "original_dispatch_tables": {
+    "mode1_ready": {
+      "entry": 68276580,
+      "bias": 7,
+      "at": 68276640,
+      "kind": "tbb",
+      "base": 68276644,
+      "count": 62,
+      "compare": 68276632,
+      "guard": 68276638,
+      "targets": [
+        68276708,
+        68276706,
+        68276862,
+        68276862,
+        68276724,
+        68276864,
+        68276876,
+        68276946,
+        68277004,
+        68276862,
+        68277130,
+        68276862,
+        68276862,
+        68276862,
+        68277028,
+        68277128,
+        68277028,
+        68277126,
+        68276862,
+        68276862,
+        68277124,
+        68277122,
+        68277120,
+        68277118,
+        68277116,
+        68277114,
+        68277112,
+        68277110,
+        68277108,
+        68277120,
+        68277106,
+        68277104,
+        68277102,
+        68276862,
+        68277100,
+        68276862,
+        68276862,
+        68277098,
+        68277096,
+        68277094,
+        68277092,
+        68277090,
+        68277088,
+        68277086,
+        68277084,
+        68277082,
+        68277080,
+        68277120,
+        68277120,
+        68276712,
+        68277120,
+        68277078,
+        68277120,
+        68276862,
+        68276862,
+        68276862,
+        68276862,
+        68276862,
+        68276862,
+        68277076,
+        68277074,
+        68277072
+      ],
+      "sha256": "57ac119e3f060b34ae15784db93a65ef251566de0afa81ed3ac7d313d0abe88d"
+    },
+    "mode1_other": {
+      "entry": 68277924,
+      "bias": 7,
+      "at": 68277968,
+      "kind": "tbb",
+      "base": 68277972,
+      "count": 62,
+      "compare": 68277960,
+      "guard": 68277966,
+      "targets": [
+        68278036,
+        68278034,
+        68278168,
+        68278168,
+        68278052,
+        68278464,
+        68278464,
+        68278464,
+        68278464,
+        68278482,
+        68278478,
+        68278168,
+        68278168,
+        68278168,
+        68278056,
+        68278172,
+        68278056,
+        68278152,
+        68278168,
+        68278168,
+        68278458,
+        68278204,
+        68278464,
+        68278456,
+        68278464,
+        68278464,
+        68278464,
+        68278464,
+        68278464,
+        68278464,
+        68278464,
+        68278274,
+        68278278,
+        68278168,
+        68278300,
+        68278168,
+        68278168,
+        68278320,
+        68278324,
+        68278328,
+        68278332,
+        68278336,
+        68278482,
+        68278340,
+        68278372,
+        68278402,
+        68278414,
+        68278454,
+        68278452,
+        68278040,
+        68278474,
+        68278470,
+        68278466,
+        68278168,
+        68278168,
+        68278168,
+        68278168,
+        68278168,
+        68278168,
+        68278464,
+        68278444,
+        68278442
+      ],
+      "sha256": "19515ef06c938cb8bc9c413f5549595aab4c5534b4ab23d50a92dc7812eec260"
+    },
+    "ordinary": {
+      "entry": 68278574,
+      "bias": 7,
+      "at": 68278600,
+      "kind": "tbb",
+      "base": 68278604,
+      "count": 60,
+      "compare": 68278596,
+      "guard": 68278598,
+      "targets": [
+        68278666,
+        68278664,
+        68278822,
+        68278822,
+        68278682,
+        68278786,
+        68278850,
+        68278850,
+        68278850,
+        68278794,
+        68278790,
+        68278822,
+        68278822,
+        68278822,
+        68278850,
+        68278850,
+        68278798,
+        68278686,
+        68278822,
+        68278822,
+        68278830,
+        68278838,
+        68278704,
+        68278850,
+        68278714,
+        68278850,
+        68278850,
+        68278850,
+        68278850,
+        68278718,
+        68278850,
+        68278726,
+        68278730,
+        68278822,
+        68278748,
+        68278822,
+        68278822,
+        68278850,
+        68278850,
+        68278850,
+        68278850,
+        68278850,
+        68278794,
+        68278850,
+        68278850,
+        68278850,
+        68278850,
+        68278850,
+        68278822,
+        68278670,
+        68278782,
+        68278778,
+        68278722,
+        68278822,
+        68278822,
+        68278822,
+        68278822,
+        68278822,
+        68278822,
+        68278850
+      ],
+      "sha256": "a120c2cb3cef7596fbb8ab392c52a42099a092aad5a06f9b2b8347e9f77225e1"
+    },
+    "restricted": {
+      "entry": 68281612,
+      "bias": 7,
+      "at": 68281632,
+      "kind": "tbb",
+      "base": 68281636,
+      "count": 62,
+      "compare": 68281628,
+      "guard": 68281630,
+      "targets": [
+        68281698,
+        68281738,
+        68281746,
+        68281746,
+        68281738,
+        68281738,
+        68281738,
+        68281738,
+        68281738,
+        68281714,
+        68281738,
+        68281746,
+        68281746,
+        68281746,
+        68281738,
+        68281738,
+        68281738,
+        68281738,
+        68281746,
+        68281746,
+        68281738,
+        68281738,
+        68281702,
+        68281738,
+        68281706,
+        68281710,
+        68281738,
+        68281738,
+        68281738,
+        68281738,
+        68281738,
+        68281738,
+        68281738,
+        68281746,
+        68281738,
+        68281746,
+        68281746,
+        68281738,
+        68281738,
+        68281738,
+        68281738,
+        68281738,
+        68281714,
+        68281738,
+        68281738,
+        68281738,
+        68281738,
+        68281738,
+        68281746,
+        68281738,
+        68281738,
+        68281738,
+        68281738,
+        68281746,
+        68281746,
+        68281746,
+        68281746,
+        68281746,
+        68281746,
+        68281738,
+        68281738,
+        68281738
+      ],
+      "sha256": "0ad1a906e328046e9d774e50bf3ee6900a61a4cc1bf53690d40414bdf23c99eb"
+    }
+  },
+  "operations": [
+    {
+      "operation": 6,
+      "record_address": 99398904,
+      "initial_policy_byte": 1,
+      "routes": {
+        "mode1_ready": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "mode1_other": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "ordinary": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "restricted": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        }
+      }
+    },
+    {
+      "operation": 7,
+      "record_address": 99398924,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68276708,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73511768,
+              "callbacks": [
+                67345529,
+                67343095,
+                67347235,
+                68685515
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278036,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73511752,
+              "callbacks": [
+                67343095,
+                67347235,
+                68685515
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278666,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281698,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 1,
+      "record_address": 99398944,
+      "initial_policy_byte": 1,
+      "routes": {
+        "mode1_ready": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "mode1_other": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "ordinary": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "restricted": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        }
+      }
+    },
+    {
+      "operation": 4,
+      "record_address": 99398964,
+      "initial_policy_byte": 1,
+      "routes": {
+        "mode1_ready": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "mode1_other": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "ordinary": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "restricted": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        }
+      }
+    },
+    {
+      "operation": 2,
+      "record_address": 99398984,
+      "initial_policy_byte": 1,
+      "routes": {
+        "mode1_ready": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "mode1_other": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "ordinary": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "restricted": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        }
+      }
+    },
+    {
+      "operation": 3,
+      "record_address": 99399004,
+      "initial_policy_byte": 1,
+      "routes": {
+        "mode1_ready": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "mode1_other": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "ordinary": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "restricted": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        }
+      }
+    },
+    {
+      "operation": 8,
+      "record_address": 99399024,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68276706,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73511768,
+              "callbacks": [
+                67345529,
+                67343095,
+                67347235,
+                68685515
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278034,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73511752,
+              "callbacks": [
+                67343095,
+                67347235,
+                68685515
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278664,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 9,
+      "record_address": 99399044,
+      "initial_policy_byte": 1,
+      "routes": {
+        "mode1_ready": {
+          "target": 68276862,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278168,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278822,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281746,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 56,
+      "record_address": 99399064,
+      "initial_policy_byte": 1,
+      "routes": {
+        "mode1_ready": {
+          "target": 68276712,
+          "tail_entries": [
+            67349568
+          ],
+          "direct_calls": [
+            68680254
+          ],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278040,
+          "tail_entries": [
+            67349568
+          ],
+          "direct_calls": [
+            68680254
+          ],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278670,
+          "tail_entries": [
+            67349568
+          ],
+          "direct_calls": [
+            68680254
+          ],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 29,
+      "record_address": 99399084,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277120,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278464,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278704,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73527952,
+              "callbacks": [
+                68685607,
+                68686271,
+                68685583,
+                68683533,
+                68686493,
+                68686691,
+                68685545,
+                68686467,
+                68685537,
+                68683329,
+                67345121,
+                67344857
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281702,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73527952,
+              "callbacks": [
+                68685607,
+                68686271,
+                68685583,
+                68683533,
+                68686493,
+                68686691,
+                68685545,
+                68686467,
+                68685537,
+                68683329,
+                67345121,
+                67344857
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 16,
+      "record_address": 99399104,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68276862,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278482,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278794,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281714,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 17,
+      "record_address": 99399124,
+      "initial_policy_byte": 1,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277130,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278478,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278790,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 21,
+      "record_address": 99399144,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277028,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [
+            68276400,
+            68276558
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            },
+            {
+              "address": 73528012,
+              "callbacks": [
+                68706295,
+                67348801,
+                68706381,
+                68691389,
+                68706421,
+                68687741,
+                68704091,
+                67347381,
+                67345457
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278056,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68276400
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528012,
+              "callbacks": [
+                68706295,
+                67348801,
+                68706381,
+                68691389,
+                68706421,
+                68687741,
+                68704091,
+                67347381,
+                67345457
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 22,
+      "record_address": 99399164,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277128,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68273764
+          ],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278172,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [
+            68273764
+          ],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 27,
+      "record_address": 99399184,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277124,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68275250,
+            68275500,
+            68275756,
+            68276026,
+            68276400,
+            68687386,
+            68687390
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528156,
+              "callbacks": [
+                68687741,
+                68687411,
+                67345457,
+                68686159
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            },
+            {
+              "address": 73528176,
+              "callbacks": [
+                68703731,
+                68686159,
+                68687017,
+                68683533,
+                68686159,
+                67345529
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278458,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278830,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528132,
+              "callbacks": [
+                68697967,
+                67345163
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 28,
+      "record_address": 99399204,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277122,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68275250,
+            68275500,
+            68275756,
+            68276026,
+            68276400,
+            68687386,
+            68687390
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528156,
+              "callbacks": [
+                68687741,
+                68687411,
+                67345457,
+                68686159
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            },
+            {
+              "address": 73528176,
+              "callbacks": [
+                68703731,
+                68686159,
+                68687017,
+                68683533,
+                68686159,
+                67345529
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278204,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [
+            68275250,
+            68275500,
+            68275756,
+            68276026,
+            68276400
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528156,
+              "callbacks": [
+                68687741,
+                68687411,
+                67345457,
+                68686159
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            },
+            {
+              "address": 73528176,
+              "callbacks": [
+                68703731,
+                68686159,
+                68687017,
+                68683533,
+                68686159,
+                67345529
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278838,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528144,
+              "callbacks": [
+                68698125,
+                67345163
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 23,
+      "record_address": 99399224,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277028,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [
+            68276400,
+            68276558
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            },
+            {
+              "address": 73528012,
+              "callbacks": [
+                68706295,
+                67348801,
+                68706381,
+                68691389,
+                68706421,
+                68687741,
+                68704091,
+                67347381,
+                67345457
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278056,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68276400
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528012,
+              "callbacks": [
+                68706295,
+                67348801,
+                68706381,
+                68691389,
+                68706421,
+                68687741,
+                68704091,
+                67347381,
+                67345457
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278798,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": [
+            {
+              "at": 68278820,
+              "reason": "indirect_call",
+              "text": "blx\tr0"
+            }
+          ]
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 24,
+      "record_address": 99399244,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277126,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [
+            67340584,
+            68276528
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278152,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278686,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 30,
+      "record_address": 99399264,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277118,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68275250,
+            68275500,
+            68275756,
+            68276026
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528204,
+              "callbacks": [
+                68687797,
+                68687539,
+                67345457,
+                68689313,
+                68686159,
+                68689373,
+                68689423,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278456,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528204,
+              "callbacks": [
+                68687797,
+                68687539,
+                67345457,
+                68689313,
+                68686159,
+                68689373,
+                68689423,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 11,
+      "record_address": 99399284,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68276724,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68274908,
+            68275250,
+            68275500,
+            68275756,
+            68276026,
+            68281398,
+            68281538,
+            68680214
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73512392,
+              "callbacks": [
+                68685793,
+                68686271,
+                68685583,
+                68683533,
+                68686493,
+                68686691,
+                68685545,
+                68686467,
+                68685537,
+                68687121,
+                68706051,
+                68706133,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278052,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73512392,
+              "callbacks": [
+                68685793,
+                68686271,
+                68685583,
+                68683533,
+                68686493,
+                68686691,
+                68685545,
+                68686467,
+                68685537,
+                68687121,
+                68706051,
+                68706133,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278682,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73512392,
+              "callbacks": [
+                68685793,
+                68686271,
+                68685583,
+                68683533,
+                68686493,
+                68686691,
+                68685545,
+                68686467,
+                68685537,
+                68687121,
+                68706051,
+                68706133,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 12,
+      "record_address": 99399304,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68276864,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68275500,
+            68276026
+          ],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278464,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278786,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 13,
+      "record_address": 99399324,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68276876,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68275500,
+            68275756,
+            68276026
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278464,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 14,
+      "record_address": 99399344,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68276946,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68275500,
+            68275756,
+            68276026
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278464,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 15,
+      "record_address": 99399364,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277004,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68275500,
+            68275756,
+            68276026,
+            68281398
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278464,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 31,
+      "record_address": 99399384,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277116,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68274728,
+            68275500,
+            68275756,
+            68276026
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278464,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278714,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528504,
+              "callbacks": [
+                67342693
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281706,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528460,
+              "callbacks": [
+                68685607,
+                68686271,
+                68685583,
+                68683533,
+                68686493,
+                68686691,
+                68685545,
+                68686467,
+                68685537,
+                68687259
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 32,
+      "record_address": 99399404,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277114,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68274804,
+            68275500,
+            68275756,
+            68276026
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278464,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281710,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528512,
+              "callbacks": [
+                68685607,
+                68686271,
+                68685583,
+                68683533,
+                68686493,
+                68686691,
+                68685545,
+                68686467,
+                68685537,
+                67344885,
+                68687209,
+                68686415,
+                68687275
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 33,
+      "record_address": 99399424,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277112,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68274582,
+            68275500,
+            68275756,
+            68276026
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278464,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 34,
+      "record_address": 99399444,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277110,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68274634,
+            68275500,
+            68275756,
+            68276026
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278464,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 35,
+      "record_address": 99399464,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277108,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68274856,
+            68275500,
+            68275756,
+            68276026
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278464,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 36,
+      "record_address": 99399484,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277120,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278464,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278718,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528604,
+              "callbacks": [
+                67342593,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 37,
+      "record_address": 99399504,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277106,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68275500,
+            68275756,
+            68276026,
+            68281398
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278464,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 38,
+      "record_address": 99399524,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277104,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68275500,
+            68275756,
+            68281416,
+            68281426
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278274,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528616,
+              "callbacks": [
+                68688455
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278726,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 39,
+      "record_address": 99399544,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277102,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278278,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529012,
+              "callbacks": [
+                67342995
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278730,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529012,
+              "callbacks": [
+                67342995
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 44,
+      "record_address": 99399564,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277098,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68281446
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278320,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529020,
+              "callbacks": [
+                67347959,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 45,
+      "record_address": 99399584,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277096,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68281466
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278324,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529032,
+              "callbacks": [
+                67347979,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 46,
+      "record_address": 99399604,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277094,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68281486
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278328,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529044,
+              "callbacks": [
+                67347999,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 47,
+      "record_address": 99399624,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277092,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68281506
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278332,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529056,
+              "callbacks": [
+                67348019
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 48,
+      "record_address": 99399644,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277090,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68281522
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278336,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529064,
+              "callbacks": [
+                67348035
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 50,
+      "record_address": 99399664,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277086,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68274908,
+            68281398,
+            68281436
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278340,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 51,
+      "record_address": 99399684,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277084,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68274908,
+            68281398,
+            68281436
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278372,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 52,
+      "record_address": 99399704,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277082,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278402,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 53,
+      "record_address": 99399724,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277080,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278414,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 59,
+      "record_address": 99399744,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277120,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278466,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529072,
+              "callbacks": [
+                67342765
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278722,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529072,
+              "callbacks": [
+                67342765
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 66,
+      "record_address": 99399764,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277076,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529080,
+              "callbacks": [
+                68686159,
+                68687017,
+                68683533,
+                68686159,
+                68687017,
+                68683533,
+                68686159,
+                68687017,
+                68683533,
+                68686159,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278464,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 41,
+      "record_address": 99399784,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277100,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [
+            68275500,
+            68275756,
+            68281416
+          ],
+          "candidate_callback_lists": [
+            {
+              "address": 73528568,
+              "callbacks": [
+                68691317,
+                68686415,
+                68687797,
+                68706437,
+                68686159,
+                68689373,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278300,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529132,
+              "callbacks": [
+                68696373,
+                67348381,
+                68688209,
+                67345835,
+                68687825,
+                67343031,
+                68697377,
+                68698289,
+                68689041,
+                67345163
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278748,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 67,
+      "record_address": 99399804,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277074,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529304,
+              "callbacks": [
+                67345577,
+                68687017,
+                67349043,
+                67349013,
+                67345457,
+                68706341
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278444,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529304,
+              "callbacks": [
+                67345577,
+                68687017,
+                67349043,
+                67349013,
+                67345457,
+                68706341
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 68,
+      "record_address": 99399824,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277072,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529332,
+              "callbacks": [
+                67345529,
+                67349069
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278442,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529332,
+              "callbacks": [
+                67345529,
+                67349069
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 57,
+      "record_address": 99399844,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277120,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278474,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529244,
+              "callbacks": [
+                67343759
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278782,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529244,
+              "callbacks": [
+                67343759
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 58,
+      "record_address": 99399864,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277078,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529252,
+              "callbacks": [
+                67348055,
+                68689283,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278470,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529252,
+              "callbacks": [
+                67348055,
+                68689283,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278778,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529252,
+              "callbacks": [
+                67348055,
+                68689283,
+                68687017,
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 19,
+      "record_address": 99399884,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68276862,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278168,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278822,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281746,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 20,
+      "record_address": 99399904,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68276862,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278168,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278822,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281746,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 49,
+      "record_address": 99399924,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277088,
+          "tail_entries": [
+            68274348,
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278482,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278794,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281714,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73528004,
+              "callbacks": [
+                68683533
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 54,
+      "record_address": 99399944,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277120,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278454,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529344,
+              "callbacks": [
+                67348801,
+                68706381,
+                68691389,
+                68706421
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278850,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281738,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 55,
+      "record_address": 99399964,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": 68277120,
+          "tail_entries": [
+            68274494
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "mode1_other": {
+          "target": 68278452,
+          "tail_entries": [
+            68274560
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [
+            {
+              "address": 73529364,
+              "callbacks": [
+                67348841
+              ],
+              "scope": "Candidate original code-pointer list loaded by this branch; not a device-effect claim"
+            }
+          ],
+          "unresolved_flow": []
+        },
+        "ordinary": {
+          "target": 68278822,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        },
+        "restricted": {
+          "target": 68281746,
+          "tail_entries": [
+            68274348
+          ],
+          "direct_calls": [],
+          "candidate_callback_lists": [],
+          "unresolved_flow": []
+        }
+      }
+    },
+    {
+      "operation": 0,
+      "record_address": 99399984,
+      "initial_policy_byte": 0,
+      "routes": {
+        "mode1_ready": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "mode1_other": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "ordinary": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        },
+        "restricted": {
+          "target": null,
+          "scope": "Original preprocess/default path outside this TBB range"
+        }
+      }
+    }
+  ],
+  "source_report_sha256": "222bf7e41fd0eef5f1299e41b0ce7fdfb6f8323fd8267dda2fb097784e24e20c",
+  "source_sha256": "18b0c188b91ab5043278c7afd197f05c161f9c8d8c59962a3b6ded07649bfd93",
+  "native_CPU_executed": false,
+  "counts_as_new_USB_commands": false,
+  "physical_operation_or_completion_proven": false,
+  "camera_contacted": false,
+  "scope": "Map all original GX9 internal operation IDs through four dispatch tables.\n\nThese are downstream operation IDs, not additional USB commands. Static\nbranch destinations and candidate callback lists are kept separate from\ndevice effects, scheduler readiness and physical completion.\n"
+}

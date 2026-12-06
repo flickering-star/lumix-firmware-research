@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "passed": true,
+  "reviewed_C_sha256": "781bbf8076f09a93d0d1f3fc05cf8d1134e56a9600650c4aeefec6f2b55fb654",
+  "auditor_sha256": "c610716fa29b0012e11f4d929f50622530ef7562dd7df099b389eba1b0a2a4be",
+  "native_report_sha256": "10dc48faf0362464a5bd962cef1355f6241ad3b9ba038b89a154854cc4b492ea",
+  "native_audit_sha256": "c6b8582512e22a903f47f4b152b2da7a24fc325e10ec953bd46d8b5ef78d8b54",
+  "retained_native_cases": 192,
+  "compiled_C_executions": 384,
+  "whole_page_bytes": 4194304,
+  "native_CPU_rerun": false,
+  "alternate_return_supplied": false,
+  "camera_contacted": false,
+  "physical_USB_transfer_proven": false,
+  "scope": "Reviewed C matches192 original-native cases at two optimization levels through RET or pre-alternate API. Full pages and API operands agree. Later alternate return handling is source-reviewed, not executed or proven by this test.",
+  "private_audit_sha256": "64ff242fc9eb1e8d30ac7c60b31996ccb6a2becfdcd99e22c7dcf37e4d8bb1eb",
+  "compiler": "Apple clang version 15.0.0 (clang-1500.3.9.4)",
+  "optimization_levels": [
+    "-O0",
+    "-O2"
+  ]
+}

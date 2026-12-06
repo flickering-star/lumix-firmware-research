@@ -174,3 +174,7 @@ The supplied GM5 recipes accept only two exact installed-main hashes and require
 an exact output hash. They are not generic patch offsets for every GM5 build or
 another model. The package reproducer refuses anything except the exact tested
 main and official template. It performs no camera or SD-card operation.
+
+## December 6 research update
+
+[USB coverage, AHX/UPD recovery and stabilization findings](docs/research-update-2026-12-06.md). Dispatch routing is mapped; complete physical USB behavior and a Dual I.S. 2 upgrade remain incomplete. New desktop app builds are held for owner testing; this update publishes research only.

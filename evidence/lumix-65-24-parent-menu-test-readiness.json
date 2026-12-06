@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-25T08:46:46.139786+00:00",
+  "status": "validated-experimental-camera-test",
+  "ready_for_private_camera_test": true,
+  "scope": "65:24 selectable option through native hierarchical parent menus",
+  "owner_correction": {
+    "gm1_never_had_fifth_row_in_tested_builds": true,
+    "gm5_build_before_previous_had_fifth_row": true,
+    "november25_both_candidates_missing_selectable_option": true,
+    "unsupported_gm1_0111_is_different_body": true
+  },
+  "reproduced_cause": "Old lazy expansion handled the direct aspect list and one special Quick Menu parent; normal hierarchical parent binding bypassed it.",
+  "correction": "Invoke the unchanged guarded aspect-list helper for each reviewed native parent, preserving the parent pointer and original binder continuation.",
+  "models": [
+    {
+      "model": "DMC-GM1",
+      "seal": {
+        "path": "/Users/USERNAME/Documents/firmware/test-builds/65-24-2026-11-25-menu-fix/GM1/READY-FOR-CAMERA-TEST.json",
+        "bytes": 3457,
+        "sha256": "9b0a328dbb62fef53319d46987a9ae6a4e84fd26076b40493b99f4e9b0a6e706"
+      },
+      "build": {
+        "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm1-xpan-parent-menu-build-1/build.json",
+        "bytes": 80731,
+        "sha256": "996c1214b2f3c22b9ddea631a01d2393e0aae8e3b62034b70d7b47d22fceb7ba"
+      },
+      "packages": [
+        {
+          "role": "candidate",
+          "path": "/Users/USERNAME/Documents/firmware/test-builds/65-24-2026-11-25-menu-fix/GM1/candidate/GM1__V11.bin",
+          "bytes": 23987712,
+          "sha256": "e478de7b23f7a10b1b9af8cd99aa9ae7993004c9ad53404744f2b397cb46f94a"
+        },
+        {
+          "role": "rollback",
+          "path": "/Users/USERNAME/Documents/firmware/test-builds/65-24-2026-11-25-menu-fix/GM1/rollback/GM1__V11.bin",
+          "bytes": 23987712,
+          "sha256": "c7b195e542d493d33a60ebd71837a87f083c44205056ff73a79560a04c322c4a"
+        }
+      ],
+      "checks": {
+        "native_instructions": 2360573811,
+        "exact_native_prefix_install_and_saved_cell_restore_verified": true,
+        "working_rollback_independently_decodes_to_lut_root": true,
+        "working_rollback_new_native_install_executed": false,
+        "full_cold_boot_or_physical_recovery_proven": false
+      },
+      "native_parent_routes": 3,
+      "changed_main_bytes": 73
+    },
+    {
+      "model": "DMC-GM5",
+      "seal": {
+        "path": "/Users/USERNAME/Documents/firmware/test-builds/65-24-2026-11-25-menu-fix/GM5/READY-FOR-CAMERA-TEST.json",
+        "bytes": 5499,
+        "sha256": "7b69241b1bff9def21767dcddbfe706ca497f7177758b69d5d807cede68648d4"
+      },
+      "build": {
+        "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-parent-menu-build-1/build.json",
+        "bytes": 596776,
+        "sha256": "7da964529843251f6d12e50319c8f367e8888f451516eb099b16cd25af291554"
+      },
+      "packages": [
+        {
+          "role": "candidate",
+          "path": "/Users/USERNAME/Documents/firmware/test-builds/65-24-2026-11-25-menu-fix/GM5/candidate/GM5__V11.bin",
+          "bytes": 24118784,
+          "sha256": "c0b70b19755026ccc8552f8a0a53c986b0a940ca281eead08ecf0f53e2132dd6"
+        },
+        {
+          "role": "rollback",
+          "path": "/Users/USERNAME/Documents/firmware/test-builds/65-24-2026-11-25-menu-fix/GM5/rollback/GM5__V11.bin",
+          "bytes": 24118784,
+          "sha256": "fa17315ef8527dfad4bd72444caac786fe0a2e96d85e4802e26c68995989597d"
+        }
+      ],
+      "checks": {
+        "native_installer_controls": 12,
+        "task8": {
+          "passed": true,
+          "report": {
+            "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-parent-menu-ui-task8-1/summary.json",
+            "bytes": 2360486,
+            "sha256": "bd2d1726b8602d3d8a5a0af05b55cd3f2846d38647a55b19d36e8920a85feb6e"
+          },
+          "stages": 101,
+          "instructions": 10142052,
+          "native_stack_restores": 48,
+          "saved_style_input": 0,
+          "initial_and_final_selection_match_declared_input": true,
+          "dynamic_native_pool_ownership_verified": true,
+          "auditor_source": {
+            "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gm5_lut_startup_icon_ready.py",
+            "bytes": 11080,
+            "sha256": "02701881893e44b3caf3c52c4c1f0ade2cef0f6839b78fdf4728c995dde70925"
+          },
+          "all_ten_native_tables_and_saved_selection_verified": true,
+          "original_task8_pre_receive_order_verified": true,
+          "no_sd_file_access_or_nor_write": true,
+          "explicit_warm_state_and_configuration_inputs": true,
+          "full_cold_boot_physical_board_video_or_lcd_verified": false
+        },
+        "exact_candidate_and_working_rollback_whole_nor_verified": true,
+        "full_cold_boot_or_physical_recovery_proven": false
+      },
+      "native_parent_routes": 4,
+      "changed_main_bytes": 89
+    }
+  ],
+  "independent_native_menu_audit": {
+    "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/work/goal-20261125/xpan-parent-menu-native-audit-1/summary.json",
+    "bytes": 17688,
+    "sha256": "6e037db50590522badf65387d9f24aad1f5c1edcccd3a4446ed1a9867d991360"
+  },
+  "physical_old_candidate_capture_audit": {
+    "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/work/goal-20261125/xpan-menu-capture-audit-1/summary.json",
+    "bytes": 1875,
+    "sha256": "779be9ee35b0d635e1d6530d23977b1adabdfb1d5a3d5ff5aec5ab31fc00b2de"
+  },
+  "native_before_after_navigation_cases": 14,
+  "native_refusal_and_direct_cases": 12,
+  "dimensions_s_m_l": [
+    [
+      2080,
+      768
+    ],
+    [
+      3120,
+      1152
+    ],
+    [
+      4160,
+      1536
+    ]
+  ],
+  "existing_labels_geometry_LUTs_GUI_secondary_retained": true,
+  "physical_new_build_option_visibility_verified": false,
+  "physical_new_build_labels_or_capture_geometry_verified": false,
+  "full_cold_boot_or_independent_recovery_verified": false,
+  "camera_write_performed": false,
+  "sd_card_written": false,
+  "desktop_apps_modified": false,
+  "github_publication_performed": false,
+  "handoff_source_sha256": "91348f28916374e7882221291f7f1f6af651326f5ed5d421d22230956c706044"
+}

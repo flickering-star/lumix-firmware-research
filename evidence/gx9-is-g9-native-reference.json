@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "models": {
+    "GX9-1.5": {
+      "component_sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
+      "functions": {
+        "mode": {
+          "entry": 68960576,
+          "end_exclusive": 68960606,
+          "bytes": 30,
+          "instructions": 15,
+          "sha256": "ffb5ccfa7c5a3be7a35a1adc0aaab78e86f3ace7d0db04bbb481e63cb848e490",
+          "listing_sha256": "4806b63862b9221d072b2752626d07dd530bdf2ea95e889f436a978c0db2b1c7",
+          "literals": [
+            {
+              "instruction": 68960576,
+              "pool": 68961596,
+              "value": 66087396,
+              "role": "ROM_mode"
+            },
+            {
+              "instruction": 68960588,
+              "pool": 68961596,
+              "value": 66087396,
+              "role": "ROM_mode"
+            }
+          ]
+        },
+        "parameter": {
+          "entry": 68703930,
+          "end_exclusive": 68704094,
+          "bytes": 164,
+          "instructions": 64,
+          "sha256": "b37db5852117edc9da627cafb57b588fd35e5a53bdce055961b90ccc9bf6b4d0",
+          "listing_sha256": "c9e07724f395ebbf70790de58bd48cdeb60c5f6847cde32c3b273fd4c09c461e",
+          "literals": [
+            {
+              "instruction": 68703930,
+              "pool": 68704484,
+              "value": 104135864,
+              "role": "state"
+            },
+            {
+              "instruction": 68703968,
+              "pool": 68704504,
+              "value": 66104488,
+              "role": "configuration"
+            },
+            {
+              "instruction": 68703978,
+              "pool": 68704484,
+              "value": 104135864,
+              "role": "state"
+            },
+            {
+              "instruction": 68704016,
+              "pool": 68704484,
+              "value": 104135864,
+              "role": "state"
+            },
+            {
+              "instruction": 68704024,
+              "pool": 68704484,
+              "value": 104135864,
+              "role": "state"
+            },
+            {
+              "instruction": 68704030,
+              "pool": 68704484,
+              "value": 104135864,
+              "role": "state"
+            },
+            {
+              "instruction": 68704062,
+              "pool": 68704484,
+              "value": 104135864,
+              "role": "state"
+            }
+          ]
+        }
+      },
+      "bindings": {
+        "state": 104135864,
+        "configuration": 66104488,
+        "capability_pointer": 1236,
+        "version_pointer": 1232,
+        "first_ready": 3044,
+        "second_ready": 3048
+      },
+      "ROM_flags": 20481,
+      "ROM_override": 0,
+      "ROM_parameter_configuration": 0,
+      "native_default_mode": 1
+    },
+    "G9-2.7": {
+      "component_sha256": "76e83497c7ae11d9b1e1fe56a3bf11be6931709667b454503e272d5e4f8dd324",
+      "functions": {
+        "mode": {
+          "entry": 103329522,
+          "end_exclusive": 103329554,
+          "bytes": 32,
+          "instructions": 16,
+          "sha256": "39272b16a4de97903c5a6c80edecb24066c452641eb8ecafc10c8bfcb708ffcf",
+          "listing_sha256": "ecf013fb79d616d3856991376ae18e4b0eb8f6a4b56a101c82a528febb1ae396",
+          "literals": [
+            {
+              "instruction": 103329522,
+              "pool": 103330068,
+              "value": 101870050,
+              "role": "mode_ROM_base"
+            },
+            {
+              "instruction": 103329536,
+              "pool": 103330068,
+              "value": 101870050,
+              "role": "mode_ROM_base"
+            }
+          ]
+        },
+        "parameter": {
+          "entry": 104532294,
+          "end_exclusive": 104532458,
+          "bytes": 164,
+          "instructions": 64,
+          "sha256": "acdbf8bc95fa3b65cddeef48c2647dd728ecf6aa36e83284e0b3a15fb8eee037",
+          "listing_sha256": "67a72dbac574dbfec264e143f675f8715b8ec69e2d0ef53b272ea478c50c7a06",
+          "literals": [
+            {
+              "instruction": 104532294,
+              "pool": 104533316,
+              "value": 141124456,
+              "role": "state"
+            },
+            {
+              "instruction": 104532332,
+              "pool": 104533320,
+              "value": 101887144,
+              "role": "configuration"
+            },
+            {
+              "instruction": 104532342,
+              "pool": 104533316,
+              "value": 141124456,
+              "role": "state"
+            },
+            {
+              "instruction": 104532380,
+              "pool": 104533316,
+              "value": 141124456,
+              "role": "state"
+            },
+            {
+              "instruction": 104532388,
+              "pool": 104533316,
+              "value": 141124456,
+              "role": "state"
+            },
+            {
+              "instruction": 104532394,
+              "pool": 104533316,
+              "value": 141124456,
+              "role": "state"
+            },
+            {
+              "instruction": 104532426,
+              "pool": 104533316,
+              "value": 141124456,
+              "role": "state"
+            }
+          ]
+        }
+      },
+      "bindings": {
+        "state": 141124456,
+        "configuration": 101887144,
+        "capability_pointer": 1412,
+        "version_pointer": 1408,
+        "first_ready": 3020,
+        "second_ready": 3024
+      },
+      "ROM_flags": 20481,
+      "ROM_override": 0,
+      "ROM_parameter_configuration": 0,
+      "native_default_mode": 2
+    }
+  },
+  "complete_parameter_instruction_sequences_match_after_binding_normalization": true,
+  "parameter_instructions": 64,
+  "native_functions_reconstructed": 4,
+  "C_source": "research/decompiled/lumix_native_is_negotiation.c",
+  "C_source_sha256": "adc62549ac04d60ff5da0c3cad9248a25329f18f2c04431eea38719ac49e02ef",
+  "C_object_sha256": "64c4d0114840461a8ad71c579f4f67b36a8b1e51ee87ec076f79d8cdb23ecc6c",
+  "source_sha256": "9af8fdc436664c9b7a530725eb41c164122ed139a41f9c66ca36f40ba9e3ca09",
+  "new_sensor_sampling_or_filter_algorithm_implemented": false,
+  "function_inputs": "native ROM flags and lens metadata; no pixel buffer input",
+  "hardware_identity_or_DualIS2_compatibility_established": false,
+  "tests_run": false,
+  "emulator_or_native_execution_run": false,
+  "native_C_execution_parity_verified": false,
+  "firmware_modified": false,
+  "camera_contacted": false,
+  "published": false
+}

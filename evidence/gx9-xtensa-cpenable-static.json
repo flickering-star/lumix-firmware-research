@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "scope": "Bound the original peer's standard CPENABLE read/write encodings.\n\nUses exact unchanged HiFi2-table encodings and all sixteen AR selectors. Scans\nboth complete components byte by byte, independently checks the unwind record\ncontaining the sole read-shaped byte sequence, and checks every earlier static\nand executed instruction. No target execution or enabled-state substitution.\nAbsence in this encoding family does not prove a physical CP option/gate value\nor exclude a different custom mechanism or pre-entry hardware initialization.\n",
+  "status": "pass",
+  "components": [
+    {
+      "component": "apu_boot",
+      "sha256": "7e483ed6772e5c27f1c814af33c35f4d912a1f56851cdf9b593b33ea57082263",
+      "bytes": 262144,
+      "identical_between_releases": true
+    },
+    {
+      "component": "apu_inst",
+      "sha256": "1621dc473b3f4f86f565d22281d349df9eb5e702074e99f7fe976effecae5076",
+      "bytes": 11264,
+      "identical_between_releases": true
+    }
+  ],
+  "bytes_scanned_per_release": 273408,
+  "exact_reference_encoding_controls": 48,
+  "standard_read_write_encoding_matches": [
+    {
+      "component": "apu_boot",
+      "address": 333584231,
+      "offset": 4967,
+      "opcode": "rsr.cpenable",
+      "register": 0
+    }
+  ],
+  "unwind_classification": {
+    "record_offset": 4964,
+    "record_bytes": 24,
+    "candidate_offset_in_record": 3,
+    "CIE_reference": 992,
+    "candidate_crosses_length_and_CIE_fields": true
+  },
+  "standard_CPENABLE_write_or_exchange_candidates": 0,
+  "static_instruction_rows_checked": 9748,
+  "prior_executed_instructions_checked": 21200,
+  "prior_distinct_executed_PCs": 343,
+  "source_pins": [
+    {
+      "path": "/Users/USERNAME/Documents/firmware/lumix-firmware-research/tools/gx9_is_peer_cpenable_inventory.py",
+      "sha256": "78bef54d6f94590368fcc0a6dd6f27355826307028f46c7de550459a5f508eaf"
+    }
+  ],
+  "reference_table_sha256": "17838dc3616fa272c187135b17b86b16e37cc11e70d80cd369955b9554039b19",
+  "reference_decoder_sha256": "3bbe4bb5feccf5b5a9cb8e6b82667243b97b1b424a80ac263a4d67cbab57cd87",
+  "original_static_inventory_sha256": "200513ab31e1432fca0634ca4f3b4ae07d070e85ea639d6c0e390b67eaf3a127",
+  "original_survey_sha256": "f4583d55ce00133e65519a718a177b0e4870fab9f287d1f12c6121446f3911f3",
+  "actual_physical_coprocessor_option_or_gate_determined": false,
+  "packed_operations_executed": false,
+  "original_CPU_or_firmware_changed": false,
+  "physical_operations": 0,
+  "private_summary_sha256": "d5aaad990dcab6c9fa36734561ecb9078071819786cbd8d728af1a25592389ce",
+  "independent_full_byte_scan_audit_performed": false
+}

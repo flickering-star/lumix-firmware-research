@@ -1,0 +1,2066 @@
+{
+  "schema": 1,
+  "model": "GX9-1.5",
+  "publisher_entry": "0x13e22988",
+  "publisher_end_exclusive": "0x13e22ed5",
+  "pointer_table_peer": "0xffc68e0",
+  "entries": [
+    {
+      "index": 0,
+      "hex_id": "0x00",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 1,
+      "hex_id": "0x01",
+      "root": "peer14",
+      "offset": "0x18",
+      "expression": "peer14+0x18u",
+      "default_dummy": false
+    },
+    {
+      "index": 2,
+      "hex_id": "0x02",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 3,
+      "hex_id": "0x03",
+      "root": "peer14",
+      "offset": "0x30",
+      "expression": "peer14+0x30u",
+      "default_dummy": false
+    },
+    {
+      "index": 4,
+      "hex_id": "0x04",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 5,
+      "hex_id": "0x05",
+      "root": "peer14",
+      "offset": "0x48",
+      "expression": "peer14+0x48u",
+      "default_dummy": false
+    },
+    {
+      "index": 6,
+      "hex_id": "0x06",
+      "root": "peer14",
+      "offset": "0xb4",
+      "expression": "peer14+0xb4u",
+      "default_dummy": false
+    },
+    {
+      "index": 7,
+      "hex_id": "0x07",
+      "root": "peer14",
+      "offset": "0x78",
+      "expression": "peer14+0x78u",
+      "default_dummy": false
+    },
+    {
+      "index": 8,
+      "hex_id": "0x08",
+      "root": "peer14",
+      "offset": "0x84",
+      "expression": "peer14+0x84u",
+      "default_dummy": false
+    },
+    {
+      "index": 9,
+      "hex_id": "0x09",
+      "root": "peer14",
+      "offset": "0x3c",
+      "expression": "peer14+0x3cu",
+      "default_dummy": false
+    },
+    {
+      "index": 10,
+      "hex_id": "0x0a",
+      "root": "peer14",
+      "offset": "0x24",
+      "expression": "peer14+0x24u",
+      "default_dummy": false
+    },
+    {
+      "index": 11,
+      "hex_id": "0x0b",
+      "root": "peer14",
+      "offset": "0xe4",
+      "expression": "peer14+0xe4u",
+      "default_dummy": false
+    },
+    {
+      "index": 12,
+      "hex_id": "0x0c",
+      "root": "peer14",
+      "offset": "0xa8",
+      "expression": "peer14+0xa8u",
+      "default_dummy": false
+    },
+    {
+      "index": 13,
+      "hex_id": "0x0d",
+      "root": "peer14",
+      "offset": "0x9c",
+      "expression": "peer14+0x9cu",
+      "default_dummy": false
+    },
+    {
+      "index": 14,
+      "hex_id": "0x0e",
+      "root": "peer14",
+      "offset": "0x90",
+      "expression": "peer14+0x90u",
+      "default_dummy": false
+    },
+    {
+      "index": 15,
+      "hex_id": "0x0f",
+      "root": "peer14",
+      "offset": "0xc0",
+      "expression": "peer14+0xc0u",
+      "default_dummy": false
+    },
+    {
+      "index": 16,
+      "hex_id": "0x10",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 17,
+      "hex_id": "0x11",
+      "root": "peer14",
+      "offset": "0x144",
+      "expression": "peer14+0x144u",
+      "default_dummy": false
+    },
+    {
+      "index": 18,
+      "hex_id": "0x12",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 19,
+      "hex_id": "0x13",
+      "root": "peer14",
+      "offset": "0x15c",
+      "expression": "peer14+0x15cu",
+      "default_dummy": false
+    },
+    {
+      "index": 20,
+      "hex_id": "0x14",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 21,
+      "hex_id": "0x15",
+      "root": "peer14",
+      "offset": "0x174",
+      "expression": "peer14+0x174u",
+      "default_dummy": false
+    },
+    {
+      "index": 22,
+      "hex_id": "0x16",
+      "root": "peer14",
+      "offset": "0x1e0",
+      "expression": "peer14+0x1e0u",
+      "default_dummy": false
+    },
+    {
+      "index": 23,
+      "hex_id": "0x17",
+      "root": "peer14",
+      "offset": "0x1a4",
+      "expression": "peer14+0x1a4u",
+      "default_dummy": false
+    },
+    {
+      "index": 24,
+      "hex_id": "0x18",
+      "root": "peer14",
+      "offset": "0x1b0",
+      "expression": "peer14+0x1b0u",
+      "default_dummy": false
+    },
+    {
+      "index": 25,
+      "hex_id": "0x19",
+      "root": "peer14",
+      "offset": "0x168",
+      "expression": "peer14+0x168u",
+      "default_dummy": false
+    },
+    {
+      "index": 26,
+      "hex_id": "0x1a",
+      "root": "peer14",
+      "offset": "0x150",
+      "expression": "peer14+0x150u",
+      "default_dummy": false
+    },
+    {
+      "index": 27,
+      "hex_id": "0x1b",
+      "root": "peer14",
+      "offset": "0x210",
+      "expression": "peer14+0x210u",
+      "default_dummy": false
+    },
+    {
+      "index": 28,
+      "hex_id": "0x1c",
+      "root": "peer14",
+      "offset": "0x1d4",
+      "expression": "peer14+0x1d4u",
+      "default_dummy": false
+    },
+    {
+      "index": 29,
+      "hex_id": "0x1d",
+      "root": "peer14",
+      "offset": "0x1c8",
+      "expression": "peer14+0x1c8u",
+      "default_dummy": false
+    },
+    {
+      "index": 30,
+      "hex_id": "0x1e",
+      "root": "peer14",
+      "offset": "0x1bc",
+      "expression": "peer14+0x1bcu",
+      "default_dummy": false
+    },
+    {
+      "index": 31,
+      "hex_id": "0x1f",
+      "root": "peer14",
+      "offset": "0x1ec",
+      "expression": "peer14+0x1ecu",
+      "default_dummy": false
+    },
+    {
+      "index": 32,
+      "hex_id": "0x20",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 33,
+      "hex_id": "0x21",
+      "root": "peer14",
+      "offset": "0x270",
+      "expression": "peer14+0x270u",
+      "default_dummy": false
+    },
+    {
+      "index": 34,
+      "hex_id": "0x22",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 35,
+      "hex_id": "0x23",
+      "root": "peer14",
+      "offset": "0x288",
+      "expression": "peer14+0x288u",
+      "default_dummy": false
+    },
+    {
+      "index": 36,
+      "hex_id": "0x24",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 37,
+      "hex_id": "0x25",
+      "root": "peer14",
+      "offset": "0x2a0",
+      "expression": "peer14+0x2a0u",
+      "default_dummy": false
+    },
+    {
+      "index": 38,
+      "hex_id": "0x26",
+      "root": "peer14",
+      "offset": "0x30c",
+      "expression": "peer14+0x30cu",
+      "default_dummy": false
+    },
+    {
+      "index": 39,
+      "hex_id": "0x27",
+      "root": "peer14",
+      "offset": "0x2d0",
+      "expression": "peer14+0x2d0u",
+      "default_dummy": false
+    },
+    {
+      "index": 40,
+      "hex_id": "0x28",
+      "root": "peer14",
+      "offset": "0x2dc",
+      "expression": "peer14+0x2dcu",
+      "default_dummy": false
+    },
+    {
+      "index": 41,
+      "hex_id": "0x29",
+      "root": "peer14",
+      "offset": "0x294",
+      "expression": "peer14+0x294u",
+      "default_dummy": false
+    },
+    {
+      "index": 42,
+      "hex_id": "0x2a",
+      "root": "peer14",
+      "offset": "0x27c",
+      "expression": "peer14+0x27cu",
+      "default_dummy": false
+    },
+    {
+      "index": 43,
+      "hex_id": "0x2b",
+      "root": "peer14",
+      "offset": "0x33c",
+      "expression": "peer14+0x33cu",
+      "default_dummy": false
+    },
+    {
+      "index": 44,
+      "hex_id": "0x2c",
+      "root": "peer14",
+      "offset": "0x300",
+      "expression": "peer14+0x300u",
+      "default_dummy": false
+    },
+    {
+      "index": 45,
+      "hex_id": "0x2d",
+      "root": "peer14",
+      "offset": "0x2f4",
+      "expression": "peer14+0x2f4u",
+      "default_dummy": false
+    },
+    {
+      "index": 46,
+      "hex_id": "0x2e",
+      "root": "peer14",
+      "offset": "0x2e8",
+      "expression": "peer14+0x2e8u",
+      "default_dummy": false
+    },
+    {
+      "index": 47,
+      "hex_id": "0x2f",
+      "root": "peer14",
+      "offset": "0x318",
+      "expression": "peer14+0x318u",
+      "default_dummy": false
+    },
+    {
+      "index": 48,
+      "hex_id": "0x30",
+      "root": "peer14",
+      "offset": "0x54",
+      "expression": "peer14+0x54u",
+      "default_dummy": false
+    },
+    {
+      "index": 49,
+      "hex_id": "0x31",
+      "root": "peer14",
+      "offset": "0xf0",
+      "expression": "peer14+0xf0u",
+      "default_dummy": false
+    },
+    {
+      "index": 50,
+      "hex_id": "0x32",
+      "root": "peer14",
+      "offset": "0xfc",
+      "expression": "peer14+0xfcu",
+      "default_dummy": false
+    },
+    {
+      "index": 51,
+      "hex_id": "0x33",
+      "root": "peer14",
+      "offset": "0x108",
+      "expression": "peer14+0x108u",
+      "default_dummy": false
+    },
+    {
+      "index": 52,
+      "hex_id": "0x34",
+      "root": "peer14",
+      "offset": "0x6c",
+      "expression": "peer14+0x6cu",
+      "default_dummy": false
+    },
+    {
+      "index": 53,
+      "hex_id": "0x35",
+      "root": "peer14",
+      "offset": "0xcc",
+      "expression": "peer14+0xccu",
+      "default_dummy": false
+    },
+    {
+      "index": 54,
+      "hex_id": "0x36",
+      "root": "peer14",
+      "offset": "0x114",
+      "expression": "peer14+0x114u",
+      "default_dummy": false
+    },
+    {
+      "index": 55,
+      "hex_id": "0x37",
+      "root": "peer14",
+      "offset": "0x12c",
+      "expression": "peer14+0x12cu",
+      "default_dummy": false
+    },
+    {
+      "index": 56,
+      "hex_id": "0x38",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 57,
+      "hex_id": "0x39",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 58,
+      "hex_id": "0x3a",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 59,
+      "hex_id": "0x3b",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 60,
+      "hex_id": "0x3c",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 61,
+      "hex_id": "0x3d",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 62,
+      "hex_id": "0x3e",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 63,
+      "hex_id": "0x3f",
+      "root": "absolute",
+      "offset": "0xffc00b8",
+      "expression": "0x0ffc00b8u",
+      "default_dummy": false
+    },
+    {
+      "index": 64,
+      "hex_id": "0x40",
+      "root": "peer14",
+      "offset": "0x180",
+      "expression": "peer14+0x180u",
+      "default_dummy": false
+    },
+    {
+      "index": 65,
+      "hex_id": "0x41",
+      "root": "peer14",
+      "offset": "0x21c",
+      "expression": "peer14+0x21cu",
+      "default_dummy": false
+    },
+    {
+      "index": 66,
+      "hex_id": "0x42",
+      "root": "peer14",
+      "offset": "0x228",
+      "expression": "peer14+0x228u",
+      "default_dummy": false
+    },
+    {
+      "index": 67,
+      "hex_id": "0x43",
+      "root": "peer14",
+      "offset": "0x234",
+      "expression": "peer14+0x234u",
+      "default_dummy": false
+    },
+    {
+      "index": 68,
+      "hex_id": "0x44",
+      "root": "peer14",
+      "offset": "0x198",
+      "expression": "peer14+0x198u",
+      "default_dummy": false
+    },
+    {
+      "index": 69,
+      "hex_id": "0x45",
+      "root": "peer14",
+      "offset": "0x1f8",
+      "expression": "peer14+0x1f8u",
+      "default_dummy": false
+    },
+    {
+      "index": 70,
+      "hex_id": "0x46",
+      "root": "peer14",
+      "offset": "0x240",
+      "expression": "peer14+0x240u",
+      "default_dummy": false
+    },
+    {
+      "index": 71,
+      "hex_id": "0x47",
+      "root": "peer14",
+      "offset": "0x258",
+      "expression": "peer14+0x258u",
+      "default_dummy": false
+    },
+    {
+      "index": 72,
+      "hex_id": "0x48",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 73,
+      "hex_id": "0x49",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 74,
+      "hex_id": "0x4a",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 75,
+      "hex_id": "0x4b",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 76,
+      "hex_id": "0x4c",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 77,
+      "hex_id": "0x4d",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 78,
+      "hex_id": "0x4e",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 79,
+      "hex_id": "0x4f",
+      "root": "absolute",
+      "offset": "0xffc00c4",
+      "expression": "0x0ffc00c4u",
+      "default_dummy": false
+    },
+    {
+      "index": 80,
+      "hex_id": "0x50",
+      "root": "peer14",
+      "offset": "0x2ac",
+      "expression": "peer14+0x2acu",
+      "default_dummy": false
+    },
+    {
+      "index": 81,
+      "hex_id": "0x51",
+      "root": "peer14",
+      "offset": "0x348",
+      "expression": "peer14+0x348u",
+      "default_dummy": false
+    },
+    {
+      "index": 82,
+      "hex_id": "0x52",
+      "root": "peer14",
+      "offset": "0x354",
+      "expression": "peer14+0x354u",
+      "default_dummy": false
+    },
+    {
+      "index": 83,
+      "hex_id": "0x53",
+      "root": "peer14",
+      "offset": "0x360",
+      "expression": "peer14+0x360u",
+      "default_dummy": false
+    },
+    {
+      "index": 84,
+      "hex_id": "0x54",
+      "root": "peer14",
+      "offset": "0x2c4",
+      "expression": "peer14+0x2c4u",
+      "default_dummy": false
+    },
+    {
+      "index": 85,
+      "hex_id": "0x55",
+      "root": "peer14",
+      "offset": "0x324",
+      "expression": "peer14+0x324u",
+      "default_dummy": false
+    },
+    {
+      "index": 86,
+      "hex_id": "0x56",
+      "root": "peer14",
+      "offset": "0x36c",
+      "expression": "peer14+0x36cu",
+      "default_dummy": false
+    },
+    {
+      "index": 87,
+      "hex_id": "0x57",
+      "root": "peer14",
+      "offset": "0x384",
+      "expression": "peer14+0x384u",
+      "default_dummy": false
+    },
+    {
+      "index": 88,
+      "hex_id": "0x58",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 89,
+      "hex_id": "0x59",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 90,
+      "hex_id": "0x5a",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 91,
+      "hex_id": "0x5b",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 92,
+      "hex_id": "0x5c",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 93,
+      "hex_id": "0x5d",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 94,
+      "hex_id": "0x5e",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 95,
+      "hex_id": "0x5f",
+      "root": "absolute",
+      "offset": "0xffc00d0",
+      "expression": "0x0ffc00d0u",
+      "default_dummy": false
+    },
+    {
+      "index": 96,
+      "hex_id": "0x60",
+      "root": "peer14",
+      "offset": "0x3b4",
+      "expression": "peer14+0x3b4u",
+      "default_dummy": false
+    },
+    {
+      "index": 97,
+      "hex_id": "0x61",
+      "root": "peer14",
+      "offset": "0x3a8",
+      "expression": "peer14+0x3a8u",
+      "default_dummy": false
+    },
+    {
+      "index": 98,
+      "hex_id": "0x62",
+      "root": "peer14",
+      "offset": "0x3c0",
+      "expression": "peer14+0x3c0u",
+      "default_dummy": false
+    },
+    {
+      "index": 99,
+      "hex_id": "0x63",
+      "root": "peer14",
+      "offset": "0x3c8",
+      "expression": "peer14+0x3c8u",
+      "default_dummy": false
+    },
+    {
+      "index": 100,
+      "hex_id": "0x64",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 101,
+      "hex_id": "0x65",
+      "root": "peer14",
+      "offset": "0x3ec",
+      "expression": "peer14+0x3ecu",
+      "default_dummy": false
+    },
+    {
+      "index": 102,
+      "hex_id": "0x66",
+      "root": "peer14",
+      "offset": "0x404",
+      "expression": "peer14+0x404u",
+      "default_dummy": false
+    },
+    {
+      "index": 103,
+      "hex_id": "0x67",
+      "root": "peer14",
+      "offset": "0x428",
+      "expression": "peer14+0x428u",
+      "default_dummy": false
+    },
+    {
+      "index": 104,
+      "hex_id": "0x68",
+      "root": "peer14",
+      "offset": "0x470",
+      "expression": "peer14+0x470u",
+      "default_dummy": false
+    },
+    {
+      "index": 105,
+      "hex_id": "0x69",
+      "root": "peer14",
+      "offset": "0x458",
+      "expression": "peer14+0x458u",
+      "default_dummy": false
+    },
+    {
+      "index": 106,
+      "hex_id": "0x6a",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 107,
+      "hex_id": "0x6b",
+      "root": "peer14",
+      "offset": "0x3d4",
+      "expression": "peer14+0x3d4u",
+      "default_dummy": false
+    },
+    {
+      "index": 108,
+      "hex_id": "0x6c",
+      "root": "peer14",
+      "offset": "0x3e0",
+      "expression": "peer14+0x3e0u",
+      "default_dummy": false
+    },
+    {
+      "index": 109,
+      "hex_id": "0x6d",
+      "root": "absolute",
+      "offset": "0xffc6870",
+      "expression": "0x0ffc6870u",
+      "default_dummy": false
+    },
+    {
+      "index": 110,
+      "hex_id": "0x6e",
+      "root": "absolute",
+      "offset": "0xffc687c",
+      "expression": "0x0ffc687cu",
+      "default_dummy": false
+    },
+    {
+      "index": 111,
+      "hex_id": "0x6f",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 112,
+      "hex_id": "0x70",
+      "root": "peer14",
+      "offset": "0x44c",
+      "expression": "peer14+0x44cu",
+      "default_dummy": false
+    },
+    {
+      "index": 113,
+      "hex_id": "0x71",
+      "root": "peer14",
+      "offset": "0x880",
+      "expression": "peer14+0x880u",
+      "default_dummy": false
+    },
+    {
+      "index": 114,
+      "hex_id": "0x72",
+      "root": "peer18",
+      "offset": "0x98",
+      "expression": "peer18+0x98u",
+      "default_dummy": false
+    },
+    {
+      "index": 115,
+      "hex_id": "0x73",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 116,
+      "hex_id": "0x74",
+      "root": "peer14",
+      "offset": "0x440",
+      "expression": "peer14+0x440u",
+      "default_dummy": false
+    },
+    {
+      "index": 117,
+      "hex_id": "0x75",
+      "root": "peer14",
+      "offset": "0x41c",
+      "expression": "peer14+0x41cu",
+      "default_dummy": false
+    },
+    {
+      "index": 118,
+      "hex_id": "0x76",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 119,
+      "hex_id": "0x77",
+      "root": "absolute",
+      "offset": "0xffc68a0",
+      "expression": "0x0ffc68a0u",
+      "default_dummy": false
+    },
+    {
+      "index": 120,
+      "hex_id": "0x78",
+      "root": "peer14",
+      "offset": "0x3f8",
+      "expression": "peer14+0x3f8u",
+      "default_dummy": false
+    },
+    {
+      "index": 121,
+      "hex_id": "0x79",
+      "root": "peer14",
+      "offset": "0x410",
+      "expression": "peer14+0x410u",
+      "default_dummy": false
+    },
+    {
+      "index": 122,
+      "hex_id": "0x7a",
+      "root": "peer18",
+      "offset": "0xd4",
+      "expression": "peer18+0xd4u",
+      "default_dummy": false
+    },
+    {
+      "index": 123,
+      "hex_id": "0x7b",
+      "root": "peer18",
+      "offset": "0xe0",
+      "expression": "peer18+0xe0u",
+      "default_dummy": false
+    },
+    {
+      "index": 124,
+      "hex_id": "0x7c",
+      "root": "peer14",
+      "offset": "0x434",
+      "expression": "peer14+0x434u",
+      "default_dummy": false
+    },
+    {
+      "index": 125,
+      "hex_id": "0x7d",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 126,
+      "hex_id": "0x7e",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 127,
+      "hex_id": "0x7f",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 128,
+      "hex_id": "0x80",
+      "root": "peer18",
+      "offset": "0x80",
+      "expression": "peer18+0x80u",
+      "default_dummy": false
+    },
+    {
+      "index": 129,
+      "hex_id": "0x81",
+      "root": "peer18",
+      "offset": "0x78",
+      "expression": "peer18+0x78u",
+      "default_dummy": false
+    },
+    {
+      "index": 130,
+      "hex_id": "0x82",
+      "root": "peer14",
+      "offset": "0x578",
+      "expression": "peer14+0x578u",
+      "default_dummy": false
+    },
+    {
+      "index": 131,
+      "hex_id": "0x83",
+      "root": "peer14",
+      "offset": "0x464",
+      "expression": "peer14+0x464u",
+      "default_dummy": false
+    },
+    {
+      "index": 132,
+      "hex_id": "0x84",
+      "root": "peer14",
+      "offset": "0x47c",
+      "expression": "peer14+0x47cu",
+      "default_dummy": false
+    },
+    {
+      "index": 133,
+      "hex_id": "0x85",
+      "root": "peer14",
+      "offset": "0x488",
+      "expression": "peer14+0x488u",
+      "default_dummy": false
+    },
+    {
+      "index": 134,
+      "hex_id": "0x86",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 135,
+      "hex_id": "0x87",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 136,
+      "hex_id": "0x88",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 137,
+      "hex_id": "0x89",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 138,
+      "hex_id": "0x8a",
+      "root": "peer14",
+      "offset": "0x5f8",
+      "expression": "peer14+0x5f8u",
+      "default_dummy": false
+    },
+    {
+      "index": 139,
+      "hex_id": "0x8b",
+      "root": "peer14",
+      "offset": "0x610",
+      "expression": "peer14+0x610u",
+      "default_dummy": false
+    },
+    {
+      "index": 140,
+      "hex_id": "0x8c",
+      "root": "peer14",
+      "offset": "0x604",
+      "expression": "peer14+0x604u",
+      "default_dummy": false
+    },
+    {
+      "index": 141,
+      "hex_id": "0x8d",
+      "root": "peer18",
+      "offset": "0xa4",
+      "expression": "peer18+0xa4u",
+      "default_dummy": false
+    },
+    {
+      "index": 142,
+      "hex_id": "0x8e",
+      "root": "peer18",
+      "offset": "0xbc",
+      "expression": "peer18+0xbcu",
+      "default_dummy": false
+    },
+    {
+      "index": 143,
+      "hex_id": "0x8f",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 144,
+      "hex_id": "0x90",
+      "root": "absolute",
+      "offset": "0xffc06d0",
+      "expression": "0x0ffc06d0u",
+      "default_dummy": false
+    },
+    {
+      "index": 145,
+      "hex_id": "0x91",
+      "root": "peer14",
+      "offset": "0x4bc",
+      "expression": "peer14+0x4bcu",
+      "default_dummy": false
+    },
+    {
+      "index": 146,
+      "hex_id": "0x92",
+      "root": "peer14",
+      "offset": "0x6dc",
+      "expression": "peer14+0x6dcu",
+      "default_dummy": false
+    },
+    {
+      "index": 147,
+      "hex_id": "0x93",
+      "root": "absolute",
+      "offset": "0xffc06c0",
+      "expression": "0x0ffc06c0u",
+      "default_dummy": false
+    },
+    {
+      "index": 148,
+      "hex_id": "0x94",
+      "root": "peer14",
+      "offset": "0x5c4",
+      "expression": "peer14+0x5c4u",
+      "default_dummy": false
+    },
+    {
+      "index": 149,
+      "hex_id": "0x95",
+      "root": "peer14",
+      "offset": "0x5d0",
+      "expression": "peer14+0x5d0u",
+      "default_dummy": false
+    },
+    {
+      "index": 150,
+      "hex_id": "0x96",
+      "root": "peer14",
+      "offset": "0x5dc",
+      "expression": "peer14+0x5dcu",
+      "default_dummy": false
+    },
+    {
+      "index": 151,
+      "hex_id": "0x97",
+      "root": "peer18",
+      "offset": "0x684",
+      "expression": "peer18+0x684u",
+      "default_dummy": false
+    },
+    {
+      "index": 152,
+      "hex_id": "0x98",
+      "root": "peer18",
+      "offset": "0x120",
+      "expression": "peer18+0x120u",
+      "default_dummy": false
+    },
+    {
+      "index": 153,
+      "hex_id": "0x99",
+      "root": "peer18",
+      "offset": "0x12c",
+      "expression": "peer18+0x12cu",
+      "default_dummy": false
+    },
+    {
+      "index": 154,
+      "hex_id": "0x9a",
+      "root": "peer18",
+      "offset": "0x138",
+      "expression": "peer18+0x138u",
+      "default_dummy": false
+    },
+    {
+      "index": 155,
+      "hex_id": "0x9b",
+      "root": "peer18",
+      "offset": "0x678",
+      "expression": "peer18+0x678u",
+      "default_dummy": false
+    },
+    {
+      "index": 156,
+      "hex_id": "0x9c",
+      "root": "peer14",
+      "offset": "0x550",
+      "expression": "peer14+0x550u",
+      "default_dummy": false
+    },
+    {
+      "index": 157,
+      "hex_id": "0x9d",
+      "root": "peer18",
+      "offset": "0x108",
+      "expression": "peer18+0x108u",
+      "default_dummy": false
+    },
+    {
+      "index": 158,
+      "hex_id": "0x9e",
+      "root": "peer18",
+      "offset": "0x114",
+      "expression": "peer18+0x114u",
+      "default_dummy": false
+    },
+    {
+      "index": 159,
+      "hex_id": "0x9f",
+      "root": "peer14",
+      "offset": "0x5e8",
+      "expression": "peer14+0x5e8u",
+      "default_dummy": false
+    },
+    {
+      "index": 160,
+      "hex_id": "0xa0",
+      "root": "peer14",
+      "offset": "0x4f0",
+      "expression": "peer14+0x4f0u",
+      "default_dummy": false
+    },
+    {
+      "index": 161,
+      "hex_id": "0xa1",
+      "root": "peer14",
+      "offset": "0x4fc",
+      "expression": "peer14+0x4fcu",
+      "default_dummy": false
+    },
+    {
+      "index": 162,
+      "hex_id": "0xa2",
+      "root": "peer14",
+      "offset": "0x508",
+      "expression": "peer14+0x508u",
+      "default_dummy": false
+    },
+    {
+      "index": 163,
+      "hex_id": "0xa3",
+      "root": "peer14",
+      "offset": "0x514",
+      "expression": "peer14+0x514u",
+      "default_dummy": false
+    },
+    {
+      "index": 164,
+      "hex_id": "0xa4",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 165,
+      "hex_id": "0xa5",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 166,
+      "hex_id": "0xa6",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 167,
+      "hex_id": "0xa7",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 168,
+      "hex_id": "0xa8",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 169,
+      "hex_id": "0xa9",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 170,
+      "hex_id": "0xaa",
+      "root": "absolute",
+      "offset": "0xffc06d0",
+      "expression": "0x0ffc06d0u",
+      "default_dummy": false
+    },
+    {
+      "index": 171,
+      "hex_id": "0xab",
+      "root": "peer14",
+      "offset": "0x4c8",
+      "expression": "peer14+0x4c8u",
+      "default_dummy": false
+    },
+    {
+      "index": 172,
+      "hex_id": "0xac",
+      "root": "peer14",
+      "offset": "0x4d4",
+      "expression": "peer14+0x4d4u",
+      "default_dummy": false
+    },
+    {
+      "index": 173,
+      "hex_id": "0xad",
+      "root": "peer14",
+      "offset": "0x4e0",
+      "expression": "peer14+0x4e0u",
+      "default_dummy": false
+    },
+    {
+      "index": 174,
+      "hex_id": "0xae",
+      "root": "peer14",
+      "offset": "0x4b0",
+      "expression": "peer14+0x4b0u",
+      "default_dummy": false
+    },
+    {
+      "index": 175,
+      "hex_id": "0xaf",
+      "root": "peer14",
+      "offset": "0x4ec",
+      "expression": "peer14+0x4ecu",
+      "default_dummy": false
+    },
+    {
+      "index": 176,
+      "hex_id": "0xb0",
+      "root": "peer18",
+      "offset": "0x144",
+      "expression": "peer18+0x144u",
+      "default_dummy": false
+    },
+    {
+      "index": 177,
+      "hex_id": "0xb1",
+      "root": "peer18",
+      "offset": "0x60",
+      "expression": "peer18+0x60u",
+      "default_dummy": false
+    },
+    {
+      "index": 178,
+      "hex_id": "0xb2",
+      "root": "peer18",
+      "offset": "0x640",
+      "expression": "peer18+0x640u",
+      "default_dummy": false
+    },
+    {
+      "index": 179,
+      "hex_id": "0xb3",
+      "root": "absolute",
+      "offset": "0xffc68d0",
+      "expression": "0x0ffc68d0u",
+      "default_dummy": false
+    },
+    {
+      "index": 180,
+      "hex_id": "0xb4",
+      "root": "peer18",
+      "offset": "0xc8",
+      "expression": "peer18+0xc8u",
+      "default_dummy": false
+    },
+    {
+      "index": 181,
+      "hex_id": "0xb5",
+      "root": "peer18",
+      "offset": "0x668",
+      "expression": "peer18+0x668u",
+      "default_dummy": false
+    },
+    {
+      "index": 182,
+      "hex_id": "0xb6",
+      "root": "peer18",
+      "offset": "0x88",
+      "expression": "peer18+0x88u",
+      "default_dummy": false
+    },
+    {
+      "index": 183,
+      "hex_id": "0xb7",
+      "root": "peer18",
+      "offset": "0x690",
+      "expression": "peer18+0x690u",
+      "default_dummy": false
+    },
+    {
+      "index": 184,
+      "hex_id": "0xb8",
+      "root": "peer14",
+      "offset": "0x5f4",
+      "expression": "peer14+0x5f4u",
+      "default_dummy": false
+    },
+    {
+      "index": 185,
+      "hex_id": "0xb9",
+      "root": "peer18",
+      "offset": "0x710",
+      "expression": "peer18+0x710u",
+      "default_dummy": false
+    },
+    {
+      "index": 186,
+      "hex_id": "0xba",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 187,
+      "hex_id": "0xbb",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 188,
+      "hex_id": "0xbc",
+      "root": "peer18",
+      "offset": "0x6f0",
+      "expression": "peer18+0x6f0u",
+      "default_dummy": false
+    },
+    {
+      "index": 189,
+      "hex_id": "0xbd",
+      "root": "peer18",
+      "offset": "0x6f8",
+      "expression": "peer18+0x6f8u",
+      "default_dummy": false
+    },
+    {
+      "index": 190,
+      "hex_id": "0xbe",
+      "root": "peer18",
+      "offset": "0x700",
+      "expression": "peer18+0x700u",
+      "default_dummy": false
+    },
+    {
+      "index": 191,
+      "hex_id": "0xbf",
+      "root": "peer18",
+      "offset": "0x708",
+      "expression": "peer18+0x708u",
+      "default_dummy": false
+    },
+    {
+      "index": 192,
+      "hex_id": "0xc0",
+      "root": "peer14",
+      "offset": "0x538",
+      "expression": "peer14+0x538u",
+      "default_dummy": false
+    },
+    {
+      "index": 193,
+      "hex_id": "0xc1",
+      "root": "peer14",
+      "offset": "0x544",
+      "expression": "peer14+0x544u",
+      "default_dummy": false
+    },
+    {
+      "index": 194,
+      "hex_id": "0xc2",
+      "root": "peer14",
+      "offset": "0x5b8",
+      "expression": "peer14+0x5b8u",
+      "default_dummy": false
+    },
+    {
+      "index": 195,
+      "hex_id": "0xc3",
+      "root": "peer14",
+      "offset": "0x5ac",
+      "expression": "peer14+0x5acu",
+      "default_dummy": false
+    },
+    {
+      "index": 196,
+      "hex_id": "0xc4",
+      "root": "peer14",
+      "offset": "0x594",
+      "expression": "peer14+0x594u",
+      "default_dummy": false
+    },
+    {
+      "index": 197,
+      "hex_id": "0xc5",
+      "root": "peer14",
+      "offset": "0x5a0",
+      "expression": "peer14+0x5a0u",
+      "default_dummy": false
+    },
+    {
+      "index": 198,
+      "hex_id": "0xc6",
+      "root": "peer18",
+      "offset": "0x544",
+      "expression": "peer18+0x544u",
+      "default_dummy": false
+    },
+    {
+      "index": 199,
+      "hex_id": "0xc7",
+      "root": "peer18",
+      "offset": "0x550",
+      "expression": "peer18+0x550u",
+      "default_dummy": false
+    },
+    {
+      "index": 200,
+      "hex_id": "0xc8",
+      "root": "peer18",
+      "offset": "0x55c",
+      "expression": "peer18+0x55cu",
+      "default_dummy": false
+    },
+    {
+      "index": 201,
+      "hex_id": "0xc9",
+      "root": "peer18",
+      "offset": "0x568",
+      "expression": "peer18+0x568u",
+      "default_dummy": false
+    },
+    {
+      "index": 202,
+      "hex_id": "0xca",
+      "root": "peer18",
+      "offset": "0x574",
+      "expression": "peer18+0x574u",
+      "default_dummy": false
+    },
+    {
+      "index": 203,
+      "hex_id": "0xcb",
+      "root": "peer18",
+      "offset": "0x580",
+      "expression": "peer18+0x580u",
+      "default_dummy": false
+    },
+    {
+      "index": 204,
+      "hex_id": "0xcc",
+      "root": "peer18",
+      "offset": "0x58c",
+      "expression": "peer18+0x58cu",
+      "default_dummy": false
+    },
+    {
+      "index": 205,
+      "hex_id": "0xcd",
+      "root": "peer14",
+      "offset": "0x874",
+      "expression": "peer14+0x874u",
+      "default_dummy": false
+    },
+    {
+      "index": 206,
+      "hex_id": "0xce",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 207,
+      "hex_id": "0xcf",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 208,
+      "hex_id": "0xd0",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 209,
+      "hex_id": "0xd1",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 210,
+      "hex_id": "0xd2",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 211,
+      "hex_id": "0xd3",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 212,
+      "hex_id": "0xd4",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 213,
+      "hex_id": "0xd5",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 214,
+      "hex_id": "0xd6",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 215,
+      "hex_id": "0xd7",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 216,
+      "hex_id": "0xd8",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 217,
+      "hex_id": "0xd9",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 218,
+      "hex_id": "0xda",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 219,
+      "hex_id": "0xdb",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 220,
+      "hex_id": "0xdc",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 221,
+      "hex_id": "0xdd",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 222,
+      "hex_id": "0xde",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 223,
+      "hex_id": "0xdf",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 224,
+      "hex_id": "0xe0",
+      "root": "absolute",
+      "offset": "0xffc002c",
+      "expression": "0x0ffc002cu",
+      "default_dummy": false
+    },
+    {
+      "index": 225,
+      "hex_id": "0xe1",
+      "root": "absolute",
+      "offset": "0xffc0038",
+      "expression": "0x0ffc0038u",
+      "default_dummy": false
+    },
+    {
+      "index": 226,
+      "hex_id": "0xe2",
+      "root": "absolute",
+      "offset": "0xffc00ac",
+      "expression": "0x0ffc00acu",
+      "default_dummy": false
+    },
+    {
+      "index": 227,
+      "hex_id": "0xe3",
+      "root": "absolute",
+      "offset": "0xffc00a0",
+      "expression": "0x0ffc00a0u",
+      "default_dummy": false
+    },
+    {
+      "index": 228,
+      "hex_id": "0xe4",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 229,
+      "hex_id": "0xe5",
+      "root": "absolute",
+      "offset": "0xffc008c",
+      "expression": "0x0ffc008cu",
+      "default_dummy": false
+    },
+    {
+      "index": 230,
+      "hex_id": "0xe6",
+      "root": "absolute",
+      "offset": "0xffc00dc",
+      "expression": "0x0ffc00dcu",
+      "default_dummy": false
+    },
+    {
+      "index": 231,
+      "hex_id": "0xe7",
+      "root": "absolute",
+      "offset": "0xffc00b8",
+      "expression": "0x0ffc00b8u",
+      "default_dummy": false
+    },
+    {
+      "index": 232,
+      "hex_id": "0xe8",
+      "root": "absolute",
+      "offset": "0xffc0100",
+      "expression": "0x0ffc0100u",
+      "default_dummy": false
+    },
+    {
+      "index": 233,
+      "hex_id": "0xe9",
+      "root": "peer18",
+      "offset": "0x64c",
+      "expression": "peer18+0x64cu",
+      "default_dummy": false
+    },
+    {
+      "index": 234,
+      "hex_id": "0xea",
+      "root": "absolute",
+      "offset": "0xffc00f4",
+      "expression": "0x0ffc00f4u",
+      "default_dummy": false
+    },
+    {
+      "index": 235,
+      "hex_id": "0xeb",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 236,
+      "hex_id": "0xec",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 237,
+      "hex_id": "0xed",
+      "root": "absolute",
+      "offset": "0xffc00e8",
+      "expression": "0x0ffc00e8u",
+      "default_dummy": false
+    },
+    {
+      "index": 238,
+      "hex_id": "0xee",
+      "root": "absolute",
+      "offset": "0xffc4bac",
+      "expression": "0x0ffc4bacu",
+      "default_dummy": false
+    },
+    {
+      "index": 239,
+      "hex_id": "0xef",
+      "root": "absolute",
+      "offset": "0xffc0738",
+      "expression": "0x0ffc0738u",
+      "default_dummy": false
+    },
+    {
+      "index": 240,
+      "hex_id": "0xf0",
+      "root": "peer14",
+      "offset": "0x568",
+      "expression": "peer14+0x568u",
+      "default_dummy": false
+    },
+    {
+      "index": 241,
+      "hex_id": "0xf1",
+      "root": "peer14",
+      "offset": "0x4ac",
+      "expression": "peer14+0x4acu",
+      "default_dummy": false
+    },
+    {
+      "index": 242,
+      "hex_id": "0xf2",
+      "root": "peer18",
+      "offset": "0x68",
+      "expression": "peer18+0x68u",
+      "default_dummy": false
+    },
+    {
+      "index": 243,
+      "hex_id": "0xf3",
+      "root": "peer14",
+      "offset": "0x55c",
+      "expression": "peer14+0x55cu",
+      "default_dummy": false
+    },
+    {
+      "index": 244,
+      "hex_id": "0xf4",
+      "root": "header",
+      "offset": "0x5c",
+      "expression": "header+0x5cu",
+      "default_dummy": false
+    },
+    {
+      "index": 245,
+      "hex_id": "0xf5",
+      "root": "peer14",
+      "offset": "0x574",
+      "expression": "peer14+0x574u",
+      "default_dummy": false
+    },
+    {
+      "index": 246,
+      "hex_id": "0xf6",
+      "root": "absolute",
+      "offset": "0xffc636c",
+      "expression": "0x0ffc636cu",
+      "default_dummy": false
+    },
+    {
+      "index": 247,
+      "hex_id": "0xf7",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 248,
+      "hex_id": "0xf8",
+      "root": "absolute",
+      "offset": "0x13e27aa0",
+      "expression": "0x13e27aa0u",
+      "default_dummy": true
+    },
+    {
+      "index": 249,
+      "hex_id": "0xf9",
+      "root": "absolute",
+      "offset": "0x13e27b10",
+      "expression": "0x13e27b10u",
+      "default_dummy": false
+    },
+    {
+      "index": 250,
+      "hex_id": "0xfa",
+      "root": "absolute",
+      "offset": "0x13e27b1c",
+      "expression": "0x13e27b1cu",
+      "default_dummy": false
+    },
+    {
+      "index": 251,
+      "hex_id": "0xfb",
+      "root": "absolute",
+      "offset": "0x13e27af0",
+      "expression": "0x13e27af0u",
+      "default_dummy": false
+    },
+    {
+      "index": 252,
+      "hex_id": "0xfc",
+      "root": "absolute",
+      "offset": "0x13e27afc",
+      "expression": "0x13e27afcu",
+      "default_dummy": false
+    },
+    {
+      "index": 253,
+      "hex_id": "0xfd",
+      "root": "peer18",
+      "offset": "0xc",
+      "expression": "peer18+0xcu",
+      "default_dummy": false
+    },
+    {
+      "index": 254,
+      "hex_id": "0xfe",
+      "root": "peer14",
+      "offset": "0x57c",
+      "expression": "peer14+0x57cu",
+      "default_dummy": false
+    },
+    {
+      "index": 255,
+      "hex_id": "0xff",
+      "root": "peer14",
+      "offset": "0x588",
+      "expression": "peer14+0x588u",
+      "default_dummy": false
+    }
+  ],
+  "selector_bits": {
+    "pointer_index": "15..8",
+    "word_index": "7..6",
+    "shift": "5..0"
+  },
+  "peer14": "ARM secondary/workspace+0x5208",
+  "peer18": "ARM primary/workspace+0x46cc",
+  "header": "separate startup header pointer from shared0x0ffc0008, cached at0x13e27ab8",
+  "source_is_static_pointer_publication_not_sensor_identity": true
+}

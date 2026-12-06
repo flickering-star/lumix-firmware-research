@@ -114,6 +114,11 @@ ready-to-use connector pinout. The PDF does not give the flash's manufacturer,
 part number, full ball map or supply-voltage specification. It also does not
 document a CPU reset/bus-isolation arrangement for an external reader.
 
+Page 58's Venus `FR_WP` ball U3 is routed to `S_LCD_CS`, LCD connector FP9006
+pin 36. This was checked visually in the retained diagram. That signal name
+must not be treated as a NOR write-protect connection or evidence of sector
+locks on this board. Its relationship to any controller register is unverified.
+
 This changes the hardware plan: investigate a **parallel-NOR read**, with the
 actual chip identified first. A standard SPI-flash clip or eMMC reader is not a
 match for the shown bus. The actual part marking or a component-level schematic
@@ -158,6 +163,26 @@ of these GPIOs for diagnostics would need separate firmware or hardware evidence
   verified JTAG/debug-pad map in this PDF.
 
 ## What to pursue next
+
+### Programming-specification boundary
+
+The manual's overall block diagram identifies Venus IC6001 as an integrated
+camera/image/JPEG/media/USB/microprocessor/LCD device. It does not provide its
+accelerator programming interface or exact GPU IP revision. The public
+[OpenVG registry](https://registry.khronos.org/OpenVG/) supplies API semantics
+and headers, rather than this camera's command-port/register specification.
+The later [graphics command/event review](gm5-graphics-event-control.md) retains
+the TAKUMI firmware string and public BSP source leads. No matching public GM5
+programming manual was located in that review; this does not prove one never
+existed or establish its vendor access/NDA terms. The current UI graphics
+accelerator investigation should not be equated with having documented the
+whole Venus sensor/image-processing pipeline.
+The original native query now reports [TAKUMI GV210](gm5-arm-renderer-identity.md)
+for the graphics driver. That software identity narrows the search; it does
+not establish the complete physical Venus revision or supply a programming
+manual.
+
+### Earlier acquisition leads
 
 1. **Service software:** obtain the GM5 adjustment package/help or an existing
    capture of its backup operation. Resolve whether it can read program addresses.

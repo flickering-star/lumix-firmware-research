@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "passed": true,
+  "model": "GX9",
+  "native_cases": 2412,
+  "native_instructions_checked": 156975,
+  "logical_cases": 621,
+  "original_positive_constructor_messages": 551,
+  "registry_request_variants": 70,
+  "prepared_transfer_prefixes": 549,
+  "phases": {
+    "post": 621,
+    "classify": 621,
+    "consume": 621,
+    "worker": 549
+  },
+  "queue": 90,
+  "event": 181265,
+  "classifier_result": 268435477,
+  "consumer_wrapper": 67309796,
+  "consumer": 67553326,
+  "registry_records": [
+    {
+      "id": 17,
+      "address": 99398772,
+      "prepare": 67559203,
+      "completion": 67558993
+    },
+    {
+      "id": 18,
+      "address": 99398784,
+      "prepare": 67559261,
+      "completion": 0
+    },
+    {
+      "id": 257,
+      "address": 99398796,
+      "prepare": 67559361,
+      "completion": 0
+    },
+    {
+      "id": 258,
+      "address": 99398808,
+      "prepare": 67559391,
+      "completion": 0
+    },
+    {
+      "id": 259,
+      "address": 99398820,
+      "prepare": 67559543,
+      "completion": 0
+    }
+  ],
+  "original_header_message_and_TX_descriptor_checked": true,
+  "original_instruction_extents_checked": true,
+  "native_summary_sha256": "335171532662216da288185b7cbc57948ef02fda5e9003bee1e1ba791772d344",
+  "journal_sha256": "b351de106bcd8ddf2477092734833c6a2544f19208b6390b9dbd126e78d82e58",
+  "corrected_source_metadata_sha256": "44f80de5964f2aeb1e3f5e2ab59ecc60df451408d29e54ff6d8cc90b0bdf8f13",
+  "original_source_manifest_unchanged": true,
+  "source_sha256": "58f1b5d5db50dc2973994d3696f49e0694980d45b84bd63ab453f57835002235",
+  "native_core_sha256": "fe152614716165d73858b3616ba263e1bc0da47b1b5f050552f0d4156d1d92bd",
+  "original_image_hashes": {
+    "0x3e80000": "1ea24a84e5bbc1fa24beef59628a8c0fc13d8de042efbe187730031dc4f263d5",
+    "0x47f0000": "76e071e60e1c2cec98dd8bdda49fa0a02120e218e38ece36f97da3965b3b64ca",
+    "0x53b0000": "ea085c958d0ff4b3bf0bf091f0a885357a65045348513d507acb75c70347f08e"
+  },
+  "native_CPU_rerun": false,
+  "camera_contacted": false,
+  "external_API_return_supplied": false,
+  "physical_completion_proven": false,
+  "scope": "Original instruction extents, explicit receiver inputs, actual message handoffs and selected original queue/descriptor/action operands. Not an independent CPU, complete scheduler/device or physical USB proof."
+}

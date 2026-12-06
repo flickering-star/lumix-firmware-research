@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "date": "2026-12-02",
+  "owner_authorized_connected_card_JPEG_reads": true,
+  "owner_feedback": {
+    "candidate8_playback_fast": true,
+    "main_menu_label_size_correct": true,
+    "live_view_geometry_correct": false,
+    "playback_geometry_correct": false
+  },
+  "source_inventory": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-card-preview-inspection-20261202-2/inventory.json",
+  "source_inventory_sha256": "f4d6ae394a4dd10efec52c841d99910ba0377e282b6a52325826c4ec7ff82362",
+  "files_with_JPEG_headers": 4,
+  "private_GM5_originals_retained": 3,
+  "selected_files": [
+    {
+      "file": "P9600117.JPG",
+      "model": "DMC-GM5",
+      "main": {
+        "width": 3120,
+        "height": 1152,
+        "SOF": "0xc0"
+      },
+      "original_sha256": "cddcf18e1545dc44b59ead6e43214037054f1e16cab8475bc71afb929dae9cbe",
+      "previews": [
+        {
+          "dimensions": {
+            "width": 1440,
+            "height": 1080,
+            "SOF": "0xc0"
+          },
+          "offset": 1188864,
+          "bytes": 510033,
+          "sha256": "0efc1a678a40f5e025284e0e36e8a5790cd79834c1e0f01e4e5a9787bca86bac"
+        }
+      ]
+    },
+    {
+      "file": "P9600116.JPG",
+      "model": "DMC-GM5",
+      "main": {
+        "width": 4160,
+        "height": 1536,
+        "SOF": "0xc0"
+      },
+      "original_sha256": "9f583c4f6a283336c5a83236d46895a49d3e8c7fc892d1d81ce13f507804fcc8",
+      "previews": [
+        {
+          "dimensions": {
+            "width": 1440,
+            "height": 1080,
+            "SOF": "0xc0"
+          },
+          "offset": 2080256,
+          "bytes": 611941,
+          "sha256": "c5c0a3aaa89c893fe1b47bd2f5c8aa9671e7f839646455c38f25f12693235698"
+        }
+      ]
+    },
+    {
+      "file": "P1650653.JPG",
+      "model": "DMC-GM5",
+      "main": {
+        "width": 2272,
+        "height": 1704,
+        "SOF": "0xc0"
+      },
+      "original_sha256": "6de1848187830527523c9a8597620fe1608620b7b44d1d826e0999b36aff8b92",
+      "previews": [
+        {
+          "dimensions": {
+            "width": 1440,
+            "height": 1080,
+            "SOF": "0xc0"
+          },
+          "offset": 1522176,
+          "bytes": 631270,
+          "sha256": "9157dd1635d718e16d85d692625c588d11a12017672bac86cf7dee7fc4dee962"
+        }
+      ]
+    }
+  ],
+  "host_visual_observations": {
+    "P9600116.JPG": "Correct wide main photograph",
+    "P9600116-MPF1.JPG": "Intact1440x1080 preview containing the complete wide scene squeezed into4:3; no repeated stripes or blank lower area",
+    "P9600117-MPF1.JPG": "Intact1440x1080 preview containing the complete wide scene squeezed into4:3; no repeated stripes or blank lower area"
+  },
+  "photos_kept_private": true,
+  "card_written": false,
+  "existing_JPEGs_rewritten": false,
+  "tests_run": false,
+  "target_code_executed": false,
+  "camera_USB_contacted": false
+}

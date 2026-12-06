@@ -1,0 +1,133 @@
+{
+  "schema": 2,
+  "model": "DMC-GM5",
+  "owner_confirmed_startup_loop_with_and_without_SD": true,
+  "failed_candidate_sha256": "deecb4180fd69862da5a91d0d4a220e34d0ca301697c879cf76f276dba2b5f83",
+  "defect": {
+    "width_start": "0x40798900",
+    "bad_padded_bytes": 768,
+    "bad_end_exclusive": "0x40798c00",
+    "existing_display_callback": "0x40798b80",
+    "callback_end_exclusive": "0x40798bf4",
+    "callback_bytes": 116,
+    "callback_replaced_with": "ff",
+    "native_jump_still_targets_erased_code": true,
+    "erased_opcode_MN10300": "BREAK",
+    "exact_physical_reset_PC_captured": false
+  },
+  "correction": {
+    "padded_bytes": 512,
+    "end_exclusive": "0x40798b00",
+    "callback_sha256": "37920a0faba579d0c5ced9394cfe0c86a1efcecb0da2af17a95f7b912627b711",
+    "callback_byte_exact_to_preceding_booting_build": true,
+    "occupied_padding_is_rejected": true,
+    "shared_size_to_aspect_leaf_restored": true,
+    "secondary_byte_exact_to_preceding_build": true,
+    "new_global_native_overrides_removed": true,
+    "native_routines_relocated": false,
+    "preset_columns": 5,
+    "custom_columns": 4,
+    "physical_boot_and_geometry_repair_confirmed": false
+  },
+  "overwritten_helpers": [
+    {
+      "role": "live_source",
+      "address": "0x40798b00",
+      "bytes": 72,
+      "sha256": "484f6b94a3d2c6cf1bfe76c3fa4718a4f540cb76693ae6011f25d96df3126dd0",
+      "failed_entirely_erased": true,
+      "fixed_byte_exact_to_prior": true
+    },
+    {
+      "role": "camera_plane",
+      "address": "0x40798b80",
+      "bytes": 116,
+      "sha256": "37920a0faba579d0c5ced9394cfe0c86a1efcecb0da2af17a95f7b912627b711",
+      "failed_entirely_erased": true,
+      "fixed_byte_exact_to_prior": true
+    }
+  ],
+  "native_callback_hops": [
+    {
+      "image": "prior",
+      "role": "live_source",
+      "address": "0x7bcf674d",
+      "target": "0x40798b00",
+      "bytes": "dcb323aac470f8"
+    },
+    {
+      "image": "failed",
+      "role": "live_source",
+      "address": "0x7bcf674d",
+      "target": "0x40798b00",
+      "bytes": "dcb323aac470f8"
+    },
+    {
+      "image": "fixed",
+      "role": "live_source",
+      "address": "0x7bcf674d",
+      "target": "0x40798b00",
+      "bytes": "dcb323aac470f8"
+    },
+    {
+      "image": "prior",
+      "role": "camera_plane",
+      "address": "0x7bd9ce03",
+      "target": "0x40798b80",
+      "bytes": "dc7dbd9fc4cbcb"
+    },
+    {
+      "image": "failed",
+      "role": "camera_plane",
+      "address": "0x7bd9ce03",
+      "target": "0x40798b80",
+      "bytes": "dc7dbd9fc4cbcb"
+    },
+    {
+      "image": "fixed",
+      "role": "camera_plane",
+      "address": "0x7bd9ce03",
+      "target": "0x40798b80",
+      "bytes": "dc7dbd9fc4cbcb"
+    }
+  ],
+  "component_sha256": {
+    "prior": {
+      "main": "e09d5c091b2c8d8abc38c2291fc27dc69c15de4a94f2f09d2f778822e1c1cef5",
+      "secondary": "d8aba54ccb4a38940dde38c1fcc164f190854f2a4d48978c1440add84c6b5d11"
+    },
+    "failed": {
+      "main": "a7c5e3b4dcc666d9c3e469456aa5ec03f801cdaf9d50d0d43ed02058b6aefffd",
+      "secondary": "276814e2f767a28b2d32870a377475a9caf4282be3de9076ed040fe0fbe44b44"
+    },
+    "fixed": {
+      "main": "21caf8bdf9be6acf31e80d4856a4b20e31ac4fd7cc427e43c1d56a55628db8da",
+      "secondary": "d8aba54ccb4a38940dde38c1fcc164f190854f2a4d48978c1440add84c6b5d11"
+    }
+  },
+  "source_manifests": [
+    {
+      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-native-badge-families-build-1/build.json",
+      "sha256": "b59011e693490adf1d9a09a148a14ce5bbf1f75f68007a33f816c86519dd8a5a"
+    },
+    {
+      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-preset-size-category-20261130-2/build.json",
+      "sha256": "1f770feb41840f3baa56674b3b8d9e505dc9b6c9243a63f280c7c71e2baf0341"
+    },
+    {
+      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-preset-data-20261201-3/build.json",
+      "sha256": "27eded9097417268a4392f3b0e1e74545eff752a9a9c4100423d598fdcc249ad"
+    }
+  ],
+  "tests_run": false,
+  "native_execution": false,
+  "emulator_execution": false,
+  "camera_contacted": false,
+  "SD_accessed": false,
+  "published": false,
+  "source_sha256": "f683231351a6623fa697177f1d76fc4cba302445fee3c5d71bea4ce093321141",
+  "current_package": {
+    "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm5-xpan-preset-camera-test-20261201-2/delivery",
+    "sha256": "cdbf48e231e473a272df56eb496cc6ca94c9f29a1d7b5314c6ab9acb6950711f"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-25T23:45:36.600530+00:00",
+  "status": "validated-experimental-camera-test",
+  "ready_for_camera_test": true,
+  "scope": "Five main aspects and fifteen Quick Menu ratio/size combinations",
+  "main_aspect_choices": 5,
+  "quick_menu_native_choices": 12,
+  "quick_menu_new_65_24_choices": 3,
+  "quick_menu_total_choices": 15,
+  "ordinary_picture_size_choices": 3,
+  "native_menu_calls": 96,
+  "full_RAM_comparisons": 16,
+  "menu_audit_sha256": "b51328325fd6bc6e925de08b13c5c45caa8eec44e97a4104dc63aefb33811dec",
+  "models": [
+    {
+      "model": "DMC-GM1",
+      "main_sha256": "967c4823ea09cb25b7f5d9bf756b97279e207711b41c6bda62402876843288f8",
+      "packages": [
+        {
+          "role": "candidate",
+          "file": "GM1/candidate/GM1__V11.bin",
+          "bytes": 23987712,
+          "sha256": "dffb7afbdb20b82e3070f45dec38866e84e1a252909c3846bcb0b4f52c26b26c"
+        },
+        {
+          "role": "rollback",
+          "file": "GM1/rollback/GM1__V11.bin",
+          "bytes": 23987712,
+          "sha256": "c7b195e542d493d33a60ebd71837a87f083c44205056ff73a79560a04c322c4a"
+        }
+      ],
+      "seal_sha256": "5247fb44c498ebc8f0d05284cf44b60bea11255ad340be4d1a18681fab88118a",
+      "startup": {
+        "native_instructions": 2360573811,
+        "actual_installed_bank_restored": true
+      }
+    },
+    {
+      "model": "DMC-GM5",
+      "main_sha256": "8477e8717e91ca79c0db9e6f3575c5581aafdcdbae39ef8317ef302c3567f2ae",
+      "packages": [
+        {
+          "role": "candidate",
+          "file": "GM5/candidate/GM5__V11.bin",
+          "bytes": 24118784,
+          "sha256": "523c502cad68b15bbc272a3d086499a9937f98d2939aa5c4a3b174b6c09c7d83"
+        },
+        {
+          "role": "rollback",
+          "file": "GM5/rollback/GM5__V11.bin",
+          "bytes": 24118784,
+          "sha256": "fa17315ef8527dfad4bd72444caac786fe0a2e96d85e4802e26c68995989597d"
+        }
+      ],
+      "seal_sha256": "ac1e19da06301d5ddfe1649606a999bcbee4857a8d925a46a5916c6fb9971e71",
+      "startup": {
+        "stages": 101,
+        "instructions": 10142052,
+        "native_stack_restores": 48,
+        "all_ten_native_tables_and_saved_selection_verified": true,
+        "dynamic_native_pool_ownership_verified": true
+      }
+    }
+  ],
+  "exact_earlier_GM5_many_issues_BIN": "44058d062d5d05709c8cfac5a6784719b8be4c5630e2ce9bfa9026d075da7e1b",
+  "physical_menu_visibility_capture_and_full_cold_boot_verified": false,
+  "camera_contacted": false,
+  "sd_card_written": false,
+  "github_publication_performed": false,
+  "firmware_RAM_settings_or_keys_included_in_this_receipt": false,
+  "finalizer_sha256": "e9c6c469a7af3d80c9606d48e04f2c112745d5e32bd690f217d4c4ff93cc3abd"
+}

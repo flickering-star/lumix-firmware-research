@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "date": "2026-11-27",
+  "scope": "GX8-assisted original GM5 picture-size grid and separate missing caption-table correction; bounded functional rendering only",
+  "original_grid": "0x40319eb4",
+  "original_size_descriptor": "0x406c9a80",
+  "original_owned_list": "0x708a1244",
+  "original_list_entry": "0x70a0fcb8",
+  "explicit_UI_inputs": {
+    "category": 17,
+    "selected_size": "0x510",
+    "direction": 0,
+    "viewport": [
+      360,
+      240
+    ]
+  },
+  "original_caption_table": "0x404fe85c",
+  "original_lookup": "0x402f3062",
+  "original_rows": 24,
+  "correction": {
+    "table_address": "0x40798f00",
+    "table_bytes": 180,
+    "new_rows": 5,
+    "operands": [
+      "0x4031a5af",
+      "0x4031a6cb"
+    ],
+    "operand_bytes_each": 4,
+    "original_body_relocated": false,
+    "new_jump": false,
+    "startup_or_LUT_restore_changed": false,
+    "whole_firmware_created": false,
+    "firmware_package_allowed": false,
+    "ready_for_camera_test": false
+  },
+  "original_and_corrected": {
+    "MN_instructions": [
+      125563,
+      130457
+    ],
+    "MN_draw_records": [
+      104,
+      110
+    ],
+    "ARM_asset_instructions": [
+      97567,
+      99685
+    ],
+    "ARM_assets": [
+      86,
+      92
+    ]
+  },
+  "corrected_replay": {
+    "rectangles": 18,
+    "icons": 47,
+    "borders": 45,
+    "omitted_groups": 0,
+    "skipped": {},
+    "renderer_notes": {},
+    "frame_sha256": "478cedcc27ce46b23c6b3e51ec8cbcf898dc8cc67673983f39d78b8f429d3631",
+    "frame_visually_inspected": true,
+    "automatic_aspect_fit": false
+  },
+  "retained_audit": {
+    "native_reruns": 0,
+    "old_draw_arguments_asset_geometry_preserved": 104,
+    "new_asset_draws": 6,
+    "changed_pixels": 424,
+    "changed_bbox": [
+      307,
+      86,
+      330,
+      157
+    ],
+    "first_four_columns_pixel_identical": true,
+    "all_context_bytes_equal": false,
+    "mixed_size_rows_drawn": false
+  },
+  "accepted_private_receipts": [
+    {
+      "name": "gm5-xpan-quick-badge-component-1/delta.json",
+      "sha256": "bfdd7bd6c6695e24a61a093a0cc99dcae8d1039c6be493cfddb7683653d4e4cb"
+    },
+    {
+      "name": "gm5-gx8-size-display-3/drawing-calls.json",
+      "sha256": "7c4d3ce1dd3d846b0b803d762f0456288c4db83f40a6f73942523fdf0944e8e7"
+    },
+    {
+      "name": "gm5-gx8-size-display-4/drawing-calls.json",
+      "sha256": "779014f458c20525b08254e4df49f57203a585f0deb304ba5eed028164ff8772"
+    },
+    {
+      "name": "gm5-size-menu-palette-3/palette.json",
+      "sha256": "70a01062879308e290f2e5f5bf17c752aa9495c434a2b0c1b04eeb8ee5c9695f"
+    },
+    {
+      "name": "gm5-size-menu-palette-4/palette.json",
+      "sha256": "174fc4e5652f88a15726b5ffd3be0710b5e7e9bec6e59f27b45ed30355f9792c"
+    },
+    {
+      "name": "gm5-size-native-assets-3/border-calls.json",
+      "sha256": "649dfad1f2b427365f6bb916a0fadaaaf13d268806905c59ff06895f21d90e15"
+    },
+    {
+      "name": "gm5-size-native-assets-4/border-calls.json",
+      "sha256": "ff82f3a9039c081775c7906e81244f842c10f52f767bed9c12b47e1d32ad4af8"
+    },
+    {
+      "name": "gm5-gx8-size-frame-4/summary.json",
+      "sha256": "393cd3168bb939ab1128ac33c9f643e0738b175a424d43cb99619b0b111b9a31"
+    },
+    {
+      "name": "gm5-gx8-size-frame-5/summary.json",
+      "sha256": "34a780d773731c88355a2dd2980915467377aba3d3d0dfa7bbe2f4684ed8fe89"
+    },
+    {
+      "name": "gm5-size-display-audit-1/summary.json",
+      "sha256": "48a2fd1e12a1d96e0f578da0f92e63cd50260c4f8ba29e08549cb859f1220db2"
+    },
+    {
+      "name": "gm5-gx8-size-frame-4/frame.png",
+      "sha256": "7efef1406839237ab399e519a84296761d66c44b36dfee05d14a8e65e611c9c8"
+    },
+    {
+      "name": "gm5-gx8-size-frame-5/frame.png",
+      "sha256": "478cedcc27ce46b23c6b3e51ec8cbcf898dc8cc67673983f39d78b8f429d3631"
+    },
+    {
+      "name": "gm5-xpan-quick-badge-component-1/table.data",
+      "sha256": "e2797acbea36a8d950895ae93b826d4adc9cc543dc528092c4fbde8446ff9d31"
+    }
+  ],
+  "sources": [
+    {
+      "path": "tools/gm5_functional_size_capture.py",
+      "sha256": "76bc5a3d569b41b30b0b972d259d1b44fad5c1206f23730c66eee8729e4b11ab"
+    },
+    {
+      "path": "tools/gm5_xpan_quick_badge_component.py",
+      "sha256": "34eb8bb2d99b7a67c25fffca755a236f69d5b4d06d1ab02853d03087bb43a707"
+    },
+    {
+      "path": "tools/gm5_size_display_audit.py",
+      "sha256": "41cbe0a246b4c75789fb3ed487c2bba772d86593eb9a65ab3c4dc3610665510f"
+    },
+    {
+      "path": "tools/gm5_native_menu_palette.py",
+      "sha256": "e2453b30ab51866b3386a2a9fad06b8a3354e7e6aaac32a60f6648adbc74e01c"
+    },
+    {
+      "path": "tools/gm5_native_border_calls.py",
+      "sha256": "e343dc5a0adad74fa90fb2240ece371b5348bbb71b5f2b7cd4afb03c395e947e"
+    },
+    {
+      "path": "tools/lumix_openvg_preview.py",
+      "sha256": "8f666ea4a46644813deb91f53876463da841b14eee42c113eb724bc89597074d"
+    },
+    {
+      "path": "tools/gm5_functional_display_capture.py",
+      "sha256": "7d43a2059c487359300dd9450658d301e1ebce9a440a8f428979991d0eba46ba"
+    },
+    {
+      "path": "tools/gm5_gui_vector_icons.py",
+      "sha256": "abfbec17ab1247d4a0e08b1f3b7a704fd5d561a1024b38b666a182b37125e7f7"
+    },
+    {
+      "path": "third_party/gx8_openvg/vgrender.py",
+      "sha256": "1b3b52423b14ed653a41f72ddc4245de2e63b8e07f03efcecb2feeb10b1cc89e"
+    }
+  ],
+  "physical_LCD_or_live_view_pixels_proven": false,
+  "physical_65_24_geometry_proven": false,
+  "full_boot_proven": false,
+  "failed_23_cell_firmware_withdrawn": true,
+  "camera_contacted": false,
+  "USB_coverage_added": false,
+  "full_firmware_C_coverage_added": false
+}

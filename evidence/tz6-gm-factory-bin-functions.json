@@ -1,0 +1,381 @@
+{
+  "schema": 1,
+  "source_repository": "https://github.com/iampaulc/lumix-tz6-firmware-tools",
+  "source_commit": "176e28a7d949d8fef0fff122948ae46301572f97",
+  "upstream_text_files": {
+    "HANDOFF.md": {
+      "sha256": "056501e6f5fdf3d182da7025e5174224d5198d28b6f91531c14da8afd92971ec",
+      "git_blob_sha1": "58bf4e742ddf2473ebc628341153c0999ac70e94",
+      "bytes": 2643,
+      "filename_mentions": {
+        "FIRMWARE.BIN": 0,
+        "ROMDATA.BIN": 0,
+        "SETUP.ADJ": 0
+      }
+    },
+    "README.md": {
+      "sha256": "d81505f359ea6384799ddeb62889f3dbb303eb82d9db3d55738c80ae97229cd5",
+      "git_blob_sha1": "671d85ee4ab5d59335e7a871ad5b6eab6ed6d6d9",
+      "bytes": 4480,
+      "filename_mentions": {
+        "FIRMWARE.BIN": 1,
+        "ROMDATA.BIN": 1,
+        "SETUP.ADJ": 1
+      }
+    },
+    "TZ6_FIRMWARE_STRUCTURE.md": {
+      "sha256": "9befcc610113d4f4133d3da3d5793e1f063e05fa808f8aa76c11a3a919494ad9",
+      "git_blob_sha1": "6a5f783b3622ccbbe5f9c80f5a9c736c5f4d833e",
+      "bytes": 2415,
+      "filename_mentions": {
+        "FIRMWARE.BIN": 0,
+        "ROMDATA.BIN": 0,
+        "SETUP.ADJ": 0
+      }
+    },
+    "TZ6_MODDING_BLUEPRINT.md": {
+      "sha256": "659b954f8cf386302346621a434f701f44fad37992478a7d702f8b139924e0c8",
+      "git_blob_sha1": "c9e577a420c5eba786ff532314d07e96bb60d122",
+      "bytes": 3128,
+      "filename_mentions": {
+        "FIRMWARE.BIN": 2,
+        "ROMDATA.BIN": 2,
+        "SETUP.ADJ": 2
+      }
+    },
+    "decompiled/functions_index.txt": {
+      "sha256": "2fb430481a4d72328f64dba7db922ea60eee3c85d78716541363f32d3a2f975f",
+      "git_blob_sha1": "7333f6fec120c36405e81e320410fb44073ac3ff",
+      "bytes": 278054,
+      "filename_mentions": {
+        "FIRMWARE.BIN": 0,
+        "ROMDATA.BIN": 0,
+        "SETUP.ADJ": 0
+      }
+    },
+    "decompiled/tz6_program_all.c": {
+      "sha256": "d5ac109828ee11c86bb8b03f500c6178416744800ceb97fec5071235106991db",
+      "git_blob_sha1": "0db21d0ca28357ea14715fc6b78d242fc24cad43",
+      "bytes": 7538990,
+      "filename_mentions": {
+        "FIRMWARE.BIN": 0,
+        "ROMDATA.BIN": 0,
+        "SETUP.ADJ": 0
+      }
+    },
+    "decrypted_partitions/partitions.json": {
+      "sha256": "5a7fc8529314bf2fe5e1f6df18d8d7897e0cc728ac0063cc2a22e26d5c705bb3",
+      "git_blob_sha1": "c70291b79440b78231ed4ed044eeb42fa7a67f11",
+      "bytes": 1613,
+      "filename_mentions": {
+        "FIRMWARE.BIN": 0,
+        "ROMDATA.BIN": 0,
+        "SETUP.ADJ": 0
+      }
+    },
+    "ghidra_scripts/DecompileTargets.java": {
+      "sha256": "0d0268dafafca76a9e124be3c043a86eb4003d92a431d7e2ce54b02a28d1803f",
+      "git_blob_sha1": "8fc29fa764b6bbe77f92e3db43fbfe953aacba1b",
+      "bytes": 2579,
+      "filename_mentions": {
+        "FIRMWARE.BIN": 0,
+        "ROMDATA.BIN": 0,
+        "SETUP.ADJ": 0
+      }
+    },
+    "ghidra_scripts/DumpMn103.java": {
+      "sha256": "69d33c8b7583c8766993174c443e358ad4dde3dadc23b66e38583d32a78b2fa7",
+      "git_blob_sha1": "a18709a238cb5d110beac6cf4285bfd9050c1a37",
+      "bytes": 1431,
+      "filename_mentions": {
+        "FIRMWARE.BIN": 0,
+        "ROMDATA.BIN": 0,
+        "SETUP.ADJ": 0
+      }
+    },
+    "ghidra_scripts/ExportAllC.java": {
+      "sha256": "7947329d9db77f303afacac67d6a879a990de671c42521cb20bf1474ce55e1cf",
+      "git_blob_sha1": "74b4b131d84b178ad11f65c6a806deb8eedb1f4c",
+      "bytes": 2451,
+      "filename_mentions": {
+        "FIRMWARE.BIN": 0,
+        "ROMDATA.BIN": 0,
+        "SETUP.ADJ": 0
+      }
+    },
+    "tz6_fw_tool.mjs": {
+      "sha256": "7680052ab08c92554005d850fcc5edc59abc204b854c9b98fceeb3e80c36805b",
+      "git_blob_sha1": "fe288450209dc49f793195f14a4662dac815c8e3",
+      "bytes": 11084,
+      "filename_mentions": {
+        "FIRMWARE.BIN": 0,
+        "ROMDATA.BIN": 0,
+        "SETUP.ADJ": 0
+      }
+    },
+    "tz6_rea_evidence.json": {
+      "sha256": "3e07011f7572ae7361f16dc6b39225b2dc9ccbafea8fa0a28355199d0accf5bc",
+      "git_blob_sha1": "af2fa26a3443a98a248426fb736dcd45674badf4",
+      "bytes": 132700,
+      "filename_mentions": {
+        "FIRMWARE.BIN": 0,
+        "ROMDATA.BIN": 0,
+        "SETUP.ADJ": 0
+      }
+    }
+  },
+  "C_functions": 6721,
+  "indexed_functions": 6722,
+  "known_TZ6_functions": [
+    {
+      "role": "AHX startup job",
+      "entry": "0x77948ec9",
+      "entry_in_C_export": false,
+      "entry_in_function_index": false
+    },
+    {
+      "role": "UPD startup wrapper",
+      "entry": "0x77949177",
+      "entry_in_C_export": false,
+      "entry_in_function_index": false
+    },
+    {
+      "role": "ordinary update job",
+      "entry": "0x77a717e7",
+      "entry_in_C_export": true,
+      "entry_in_function_index": true
+    }
+  ],
+  "models": [
+    {
+      "model": "TZ6 1.30",
+      "filenames": [
+        {
+          "path": "B:\\SETUP.ADJ",
+          "address": "0x77b6ff78",
+          "references": []
+        },
+        {
+          "path": "A:\\SETUP.ADJ",
+          "address": "0x77b6ff86",
+          "references": []
+        },
+        {
+          "path": "B:\\ROMDATA.BIN",
+          "address": "0x77b6ff94",
+          "references": []
+        },
+        {
+          "path": "A:\\ROMDATA.BIN",
+          "address": "0x77b6ffa3",
+          "references": []
+        },
+        {
+          "path": "B:\\FIRMWARE.BIN",
+          "address": "0x77b6ffb2",
+          "references": []
+        },
+        {
+          "path": "A:\\FIRMWARE.BIN",
+          "address": "0x77b6ffc2",
+          "references": []
+        }
+      ]
+    },
+    {
+      "model": "GM1 0110",
+      "filenames": [
+        {
+          "path": "B:\\ROMDATA.BIN",
+          "address": "0x403bc838",
+          "references": []
+        },
+        {
+          "path": "A:\\ROMDATA.BIN",
+          "address": "0x403bc847",
+          "references": []
+        },
+        {
+          "path": "B:\\FIRMWARE.BIN",
+          "address": "0x403bc856",
+          "references": []
+        },
+        {
+          "path": "A:\\FIRMWARE.BIN",
+          "address": "0x403bc866",
+          "references": []
+        }
+      ]
+    },
+    {
+      "model": "GM1S 0106",
+      "filenames": [
+        {
+          "path": "B:\\ROMDATA.BIN",
+          "address": "0x40442964",
+          "references": []
+        },
+        {
+          "path": "A:\\ROMDATA.BIN",
+          "address": "0x40442973",
+          "references": []
+        },
+        {
+          "path": "B:\\FIRMWARE.BIN",
+          "address": "0x40442982",
+          "references": []
+        },
+        {
+          "path": "A:\\FIRMWARE.BIN",
+          "address": "0x40442992",
+          "references": []
+        }
+      ]
+    },
+    {
+      "model": "GM5 0111",
+      "filenames": [
+        {
+          "path": "B:\\ROMDATA.BIN",
+          "address": "0x40450f1c",
+          "references": []
+        },
+        {
+          "path": "A:\\ROMDATA.BIN",
+          "address": "0x40450f2b",
+          "references": []
+        },
+        {
+          "path": "B:\\FIRMWARE.BIN",
+          "address": "0x40450f3a",
+          "references": []
+        },
+        {
+          "path": "A:\\FIRMWARE.BIN",
+          "address": "0x40450f4a",
+          "references": []
+        }
+      ]
+    }
+  ],
+  "native_regions": [
+    {
+      "label": "TZ6 startup calls",
+      "start": "0x779111c7",
+      "end_exclusive": "0x77911216",
+      "instructions": 20,
+      "native_sha256": "4976de4a292c828d6e35c846f4cbe6fb911fc94a2f21abbc90d72f44bcdaba30",
+      "source_bytes_verified": true
+    },
+    {
+      "label": "TZ6 AHX job",
+      "start": "0x77948ec9",
+      "end_exclusive": "0x7794913d",
+      "instructions": 220,
+      "native_sha256": "ab9cc2999c839a387236534fea5790710db9474095fad65b434b872717e91c09",
+      "source_bytes_verified": true
+    },
+    {
+      "label": "TZ6 UPD wrapper",
+      "start": "0x77949177",
+      "end_exclusive": "0x7794933e",
+      "instructions": 145,
+      "native_sha256": "dfc799dd5087651bc67268e60f007aa5cb0687ff5b439867d23ddd7ba6a01c1c",
+      "source_bytes_verified": true
+    },
+    {
+      "label": "GM1 startup calls",
+      "start": "0x4004ffe1",
+      "end_exclusive": "0x4005002d",
+      "instructions": 21,
+      "native_sha256": "d0a05f75c5104ee963146bce656b5a4a93f278686cfa27a178c98e354b7bac14",
+      "source_bytes_verified": true
+    },
+    {
+      "label": "GM1S startup calls",
+      "start": "0x4001d6c4",
+      "end_exclusive": "0x4001d706",
+      "instructions": 17,
+      "native_sha256": "f4d8f8340af0436ca8fdec6bc49f8df0406a53f5bfaeb2042a33af201ca769e7",
+      "source_bytes_verified": true
+    },
+    {
+      "label": "GM1S UPD wrapper",
+      "start": "0x7bd9daa5",
+      "end_exclusive": "0x7bd9dc93",
+      "instructions": 165,
+      "native_sha256": "36e68f049d79c1f0079d11fd49b98e887d5b2c361d100dc03a49c351499b06f3",
+      "source_bytes_verified": true
+    },
+    {
+      "label": "GM5 startup calls",
+      "start": "0x4001d6c4",
+      "end_exclusive": "0x4001d71d",
+      "instructions": 22,
+      "native_sha256": "43d9e66d483256ec8d2413094b94fb9390afff15653bd1fdd0341d45e72d3222",
+      "source_bytes_verified": true
+    },
+    {
+      "label": "GM5 UPD wrapper",
+      "start": "0x7bda76c8",
+      "end_exclusive": "0x7bda78b6",
+      "instructions": 165,
+      "native_sha256": "6824e3e04a1cc495c3db24d16773f743419b3a76dbbd19f3e94bd195b560c257",
+      "source_bytes_verified": true
+    }
+  ],
+  "verified_startup_counterparts": [
+    {
+      "model": "TZ6",
+      "AHX_call": "0x779111da",
+      "AHX_job": "0x77948ec9",
+      "UPD_call": "0x779111ed",
+      "UPD_wrapper": "0x77949177"
+    },
+    {
+      "model": "GM1",
+      "AHX_call": "0x4005000a",
+      "AHX_job": "0x40158fe8",
+      "UPD_call": "0x40050011",
+      "UPD_wrapper": "0x7bd97b79"
+    },
+    {
+      "model": "GM1S",
+      "AHX_call": "0x4001d6e3",
+      "AHX_job": "0x40132f79",
+      "UPD_call": "0x4001d6ea",
+      "UPD_wrapper": "0x7bd9daa5"
+    },
+    {
+      "model": "GM5 retained",
+      "AHX_call": "0x4001d6fa",
+      "AHX_job": "0x40133485",
+      "UPD_call": "0x4001d701",
+      "UPD_wrapper": "0x7bda76c8"
+    }
+  ],
+  "GM1S_UPD_job": "0x7bd4e76b",
+  "GM1S_UPD_call": "0x7bd9dbef",
+  "identified_FIRMWARE_BIN_import_function": null,
+  "identified_FIRMWARE_BIN_export_function": null,
+  "identified_ROMDATA_BIN_import_function": null,
+  "identified_ROMDATA_BIN_export_function": null,
+  "findings": [
+    "The blueprint supplies filename positions and descriptive roles, not a BIN reader/writer function or code cross-reference.",
+    "No BIN import/export function is identified in the C export, function index, Ghidra target list or repository evidence records.",
+    "The C export/index omit known native AHX and UPD startup function entries; advertised decompilation success is not full firmware coverage.",
+    "Verified native counterparts are AHX and ordinary UPD inputs, not a FIRMWARE.BIN export.",
+    "The GM1S wrapper builds model-based UPD names and reaches its ordinary decoder job, independently of GM1/GM5 addresses."
+  ],
+  "limits": [
+    "No literal address-span references does not exclude computed, copied, aliased or externally supplied filenames.",
+    "Semantic startup counterparts are not byte-identical implementations or proof of identical activation predicates.",
+    "The GM5 startup control uses the explicitly identified retained main with a region change and retained secondary, not an entirely stock image.",
+    "No FIRMWARE.BIN direction, accepted format, trigger, or active/dead-code conclusion is established."
+  ],
+  "source_sha256": "9d60d4fe62d1eb3080989fbeb5dde4945ca941193477a18cb603166bb3bd7a37",
+  "downloaded_code_executed": false,
+  "native_execution_tests_run": false,
+  "camera_contacted": false,
+  "firmware_or_card_written": false
+}

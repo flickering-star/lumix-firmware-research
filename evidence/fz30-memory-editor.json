@@ -1,0 +1,614 @@
+{
+  "schema": 1,
+  "passed": true,
+  "model": "DMC-FZ30",
+  "kind": "Static named memory-editor actions and packet fields",
+  "executable_sha256": "5a5852ebb7f9455f61566634baf1861cec65d4b235032117c3612a93da63da70",
+  "menu_sha256": "c5ef12a04767d04c7295359ba73ad2650b82975444e584342efcfd711810d0d6",
+  "parent_operations_sha256": "e5edf737eaae683a358980d748463e0539fbab51b1e1920fbe5f34ad2cae7c2a",
+  "source_sha256": "95234b7193f27ebbec37d56d441f6e6d80549d38f2bb0416b5d661472e82ca2d",
+  "method_inventory_sha256": "8584b0a640ecbb026ff9047e8d6b0ae512daf2d0b47d3d6ae7435b653e67ce64",
+  "method_bindings": [
+    {
+      "name": "Edit01Click",
+      "address": 4218868,
+      "record_offset": 739818
+    },
+    {
+      "name": "FormActivate",
+      "address": 4204600,
+      "record_offset": 735480
+    },
+    {
+      "name": "RomRadioButtonClick",
+      "address": 4204808,
+      "record_offset": 735499
+    },
+    {
+      "name": "BufferRadioButtonClick",
+      "address": 4204920,
+      "record_offset": 735525
+    },
+    {
+      "name": "Win1ReadButtonClick",
+      "address": 4206672,
+      "record_offset": 735639
+    },
+    {
+      "name": "Win2ReadButtonClick",
+      "address": 4210732,
+      "record_offset": 735862
+    },
+    {
+      "name": "Win1WriteButtonClick",
+      "address": 4207768,
+      "record_offset": 735750
+    },
+    {
+      "name": "Win2WriteButtonClick",
+      "address": 4211828,
+      "record_offset": 735973
+    },
+    {
+      "name": "RomWriteButtonClick",
+      "address": 4214272,
+      "record_offset": 736171
+    },
+    {
+      "name": "UpdateRadioButtonClick",
+      "address": 4214564,
+      "record_offset": 736197
+    },
+    {
+      "name": "AdjustRadioButtonClick",
+      "address": 4214572,
+      "record_offset": 736226
+    },
+    {
+      "name": "SpyUpdateButtonClick",
+      "address": 4214580,
+      "record_offset": 736255
+    },
+    {
+      "name": "SpyAdjustButtonClick",
+      "address": 4214588,
+      "record_offset": 736282
+    }
+  ],
+  "checked_instruction_sites": [
+    {
+      "address": 4204811,
+      "bytes": 8,
+      "sha256": "f6f751994bc3066f79d5572ac5c2b61b10b734dc0dde3026dde0bcbf66abb3e0"
+    },
+    {
+      "address": 4204923,
+      "bytes": 8,
+      "sha256": "1efe9f6f0260f32fa12d98abcfdbe557788bb2b3d37893c7235472e656c2c76d"
+    },
+    {
+      "address": 4204792,
+      "bytes": 14,
+      "sha256": "7bdc1936a9e11a0b71c1d4d6027b61eb3a68084a2d1c4b3fbbcc06253e2b7592"
+    },
+    {
+      "address": 4214564,
+      "bytes": 8,
+      "sha256": "871e24bd38b40cf7aee8a08f6f94f9e77c90a1c1237111bc5523835fb00e0edb"
+    },
+    {
+      "address": 4214572,
+      "bytes": 8,
+      "sha256": "34ab065ffd3b19356083b5f0183ddbcc30a4cc27c5ebaeff9f8f4750ef3540b8"
+    },
+    {
+      "address": 4214580,
+      "bytes": 8,
+      "sha256": "97ec331a80c39d16d4cfcb5982df94ba0a321d690109fe281616654e423bc250"
+    },
+    {
+      "address": 4214588,
+      "bytes": 8,
+      "sha256": "987346bdf23dcdb78a615a6625603e6fff99a3bb1bc47361a9bccd0b8ead3971"
+    },
+    {
+      "address": 4205200,
+      "bytes": 7,
+      "sha256": "40b511d7625a6c06cdeb9dc0d0c87d57c499132d096c29fbd4fff1c1c4b71d3f"
+    },
+    {
+      "address": 4205209,
+      "bytes": 11,
+      "sha256": "9b340b390502ddf767f8503f99084116a09406f5405c963be048bdb2d2793e1d"
+    },
+    {
+      "address": 4205220,
+      "bytes": 11,
+      "sha256": "12a58a059c0f3b815e24f654ded22bc2e30ec58b5fa2affe0233e7d65df0f374"
+    },
+    {
+      "address": 4205231,
+      "bytes": 9,
+      "sha256": "2439a7549bc723d02ee58e7435cd89090ded5b227c02e1d4c872a440904409ca"
+    },
+    {
+      "address": 4205248,
+      "bytes": 9,
+      "sha256": "18a6a20f7388106c4bddb3c6316801df0d2070a541cba39b3b5fe3d60bb44cec"
+    },
+    {
+      "address": 4205271,
+      "bytes": 9,
+      "sha256": "18a6a20f7388106c4bddb3c6316801df0d2070a541cba39b3b5fe3d60bb44cec"
+    },
+    {
+      "address": 4247715,
+      "bytes": 18,
+      "sha256": "d552b8b50b2382e338a1972e286604ee032c363fd6b15cabdd830dd2e6b67d0c"
+    },
+    {
+      "address": 4247738,
+      "bytes": 4,
+      "sha256": "d8434d5fe4b361efed9af584e26d354b6eb1f2abb9fd962684be6bb910b6d178"
+    },
+    {
+      "address": 4247790,
+      "bytes": 11,
+      "sha256": "171e9b70ce6d00a4303a56fc464d6520924a39c432bbf6c5ab27c048733a1eed"
+    },
+    {
+      "address": 4247935,
+      "bytes": 18,
+      "sha256": "d552b8b50b2382e338a1972e286604ee032c363fd6b15cabdd830dd2e6b67d0c"
+    },
+    {
+      "address": 4247958,
+      "bytes": 4,
+      "sha256": "4b4da2b21c283cd2d24848e2a6bbc3a2b2dbdf4927dec2be0b6240826f7bd1c3"
+    },
+    {
+      "address": 4248010,
+      "bytes": 11,
+      "sha256": "171e9b70ce6d00a4303a56fc464d6520924a39c432bbf6c5ab27c048733a1eed"
+    },
+    {
+      "address": 4248472,
+      "bytes": 10,
+      "sha256": "6b4920b55c19d8345157d0a2170d902cb6c6fe27652adf45a2c13cf6bcd887d9"
+    },
+    {
+      "address": 4248163,
+      "bytes": 31,
+      "sha256": "94e399af04a504ef548fab7fc5fb49091810783928ae0254a42a45a925c1ada7"
+    },
+    {
+      "address": 4248194,
+      "bytes": 12,
+      "sha256": "8198f5ca01f6dd443f9b85afff2223c1be3ca991f4e8d5f4956beb01bcfd1736"
+    },
+    {
+      "address": 4208260,
+      "bytes": 6,
+      "sha256": "7f8a405c75eebb621d23634b6b90012076523f765551adb0041710833b29a48d"
+    },
+    {
+      "address": 4208282,
+      "bytes": 6,
+      "sha256": "0cd8c48faaa0e3a509520a3ec50fa55848a68a0d67b2b006c47d39b23c8bd977"
+    },
+    {
+      "address": 4208318,
+      "bytes": 8,
+      "sha256": "03d6360391499505aebbfcef1c3e978e799ca1165f35617ad407655ffc5ec52e"
+    },
+    {
+      "address": 4208331,
+      "bytes": 16,
+      "sha256": "f21f09ee161398b8325d7b438d20ba51ec0ba6d78769b784513d76868359a4b3"
+    },
+    {
+      "address": 4208737,
+      "bytes": 8,
+      "sha256": "f980b24bc040aff60959642bfd1a680ef2316b4601991c73a7f28b773bb271ed"
+    },
+    {
+      "address": 4209240,
+      "bytes": 8,
+      "sha256": "f980b24bc040aff60959642bfd1a680ef2316b4601991c73a7f28b773bb271ed"
+    },
+    {
+      "address": 4212320,
+      "bytes": 6,
+      "sha256": "7f8a405c75eebb621d23634b6b90012076523f765551adb0041710833b29a48d"
+    },
+    {
+      "address": 4212342,
+      "bytes": 6,
+      "sha256": "0cd8c48faaa0e3a509520a3ec50fa55848a68a0d67b2b006c47d39b23c8bd977"
+    },
+    {
+      "address": 4212378,
+      "bytes": 8,
+      "sha256": "03d6360391499505aebbfcef1c3e978e799ca1165f35617ad407655ffc5ec52e"
+    },
+    {
+      "address": 4212391,
+      "bytes": 16,
+      "sha256": "f21f09ee161398b8325d7b438d20ba51ec0ba6d78769b784513d76868359a4b3"
+    },
+    {
+      "address": 4212797,
+      "bytes": 8,
+      "sha256": "f980b24bc040aff60959642bfd1a680ef2316b4601991c73a7f28b773bb271ed"
+    },
+    {
+      "address": 4213300,
+      "bytes": 8,
+      "sha256": "f980b24bc040aff60959642bfd1a680ef2316b4601991c73a7f28b773bb271ed"
+    },
+    {
+      "address": 4214341,
+      "bytes": 6,
+      "sha256": "4c13f4feccc2d2ea1ecd4edfe0cfcd6dbadb25d1025bc52b6ae8fc33a589bc30"
+    },
+    {
+      "address": 4214396,
+      "bytes": 6,
+      "sha256": "415f804747683942acb8924e4e65cf90a8d4a8b851f9c8085729976d450791cf"
+    },
+    {
+      "address": 4214525,
+      "bytes": 4,
+      "sha256": "2ada04839d627070bd7c73181d35fcce3d7398105f565526d515b2eec591c322"
+    },
+    {
+      "address": 4214541,
+      "bytes": 7,
+      "sha256": "1936f0456ea36a977c0e6bef898324032e9b590ed741671ce06630ab16b706c6"
+    },
+    {
+      "address": 4248386,
+      "bytes": 13,
+      "sha256": "b3b9bb8de4992b56d7bfc3868b051e26419fe919c61d36886f4b100edce1eca0"
+    },
+    {
+      "address": 4247606,
+      "bytes": 7,
+      "sha256": "c002c510bb25d154741f597db23d68147d6d627030b0d8080e8b3692b28f73bb"
+    },
+    {
+      "address": 4247622,
+      "bytes": 7,
+      "sha256": "f13622eedc01462cff4a394426378b7fb75c0c32f3c9354dce9670458b597b4c"
+    },
+    {
+      "address": 4247663,
+      "bytes": 7,
+      "sha256": "1203497e8ee11adedbdfd004e3257c7f258d796926c1b904d3aec11499968d3f"
+    },
+    {
+      "address": 4248046,
+      "bytes": 7,
+      "sha256": "c002c510bb25d154741f597db23d68147d6d627030b0d8080e8b3692b28f73bb"
+    },
+    {
+      "address": 4248070,
+      "bytes": 7,
+      "sha256": "f13622eedc01462cff4a394426378b7fb75c0c32f3c9354dce9670458b597b4c"
+    },
+    {
+      "address": 4248111,
+      "bytes": 7,
+      "sha256": "1203497e8ee11adedbdfd004e3257c7f258d796926c1b904d3aec11499968d3f"
+    },
+    {
+      "address": 4248279,
+      "bytes": 7,
+      "sha256": "c002c510bb25d154741f597db23d68147d6d627030b0d8080e8b3692b28f73bb"
+    },
+    {
+      "address": 4248296,
+      "bytes": 7,
+      "sha256": "f13622eedc01462cff4a394426378b7fb75c0c32f3c9354dce9670458b597b4c"
+    },
+    {
+      "address": 4248335,
+      "bytes": 7,
+      "sha256": "1203497e8ee11adedbdfd004e3257c7f258d796926c1b904d3aec11499968d3f"
+    }
+  ],
+  "checked_CALL_links": [
+    {
+      "site": 4218897,
+      "target": 4204464
+    },
+    {
+      "site": 4206972,
+      "target": 4205200
+    },
+    {
+      "site": 4211032,
+      "target": 4205200
+    },
+    {
+      "site": 4205257,
+      "target": 4247600
+    },
+    {
+      "site": 4205280,
+      "target": 4247820
+    },
+    {
+      "site": 4247744,
+      "target": 4246972
+    },
+    {
+      "site": 4247801,
+      "target": 4248464
+    },
+    {
+      "site": 4247964,
+      "target": 4246972
+    },
+    {
+      "site": 4248021,
+      "target": 4248464
+    },
+    {
+      "site": 4248206,
+      "target": 4247240
+    },
+    {
+      "site": 4208326,
+      "target": 4248040
+    },
+    {
+      "site": 4208745,
+      "target": 4247600
+    },
+    {
+      "site": 4209248,
+      "target": 4247600
+    },
+    {
+      "site": 4212386,
+      "target": 4248040
+    },
+    {
+      "site": 4212805,
+      "target": 4247600
+    },
+    {
+      "site": 4213308,
+      "target": 4247600
+    },
+    {
+      "site": 4214376,
+      "target": 4922004
+    },
+    {
+      "site": 4214431,
+      "target": 4922004
+    },
+    {
+      "site": 4214536,
+      "target": 4248276
+    },
+    {
+      "site": 4248399,
+      "target": 4247240
+    }
+  ],
+  "private_listings": [
+    {
+      "name": "editor-menu",
+      "start": 4218868,
+      "end_exclusive": 4218972,
+      "instructions": 38,
+      "sha256": "ea2ca40d10e518bdc17e9da84c043f28d8ba2f9bcab57ca68d372279328bd222"
+    },
+    {
+      "name": "activation",
+      "start": 4204600,
+      "end_exclusive": 4204808,
+      "instructions": 53,
+      "sha256": "ef071e1ac1d4a3cf4742150fe3341baa68331ff6fc74dbd6a517c0045a35193c"
+    },
+    {
+      "name": "ROM-buffer-selection",
+      "start": 4204808,
+      "end_exclusive": 4205032,
+      "instructions": 62,
+      "sha256": "bde858241137ce1b5e53cd30140cad823d821ef5aca79e254c891db1dbc90905"
+    },
+    {
+      "name": "read-routing",
+      "start": 4205200,
+      "end_exclusive": 4205288,
+      "instructions": 28,
+      "sha256": "a521324295139619a1c9c7aeb01f64db90c7109b669101c3c2bfa4efd27b8e39"
+    },
+    {
+      "name": "win1-read",
+      "start": 4206672,
+      "end_exclusive": 4207132,
+      "instructions": 131,
+      "sha256": "c2827de0c67e89bae73e1cd7950a42bc7cffdfc7f1ffe276c027e86611cb9ae0"
+    },
+    {
+      "name": "win2-read",
+      "start": 4210732,
+      "end_exclusive": 4211192,
+      "instructions": 131,
+      "sha256": "9199b168ee1fe824eda97b145d53925825b4f8363a2ee269795ac584f75116a7"
+    },
+    {
+      "name": "win1-write",
+      "start": 4207768,
+      "end_exclusive": 4209348,
+      "instructions": 416,
+      "sha256": "257dd60948a654935290a42a9e3a40260141ff1a3f19ed6b492739a69f3b00d9"
+    },
+    {
+      "name": "win2-write",
+      "start": 4211828,
+      "end_exclusive": 4213408,
+      "instructions": 416,
+      "sha256": "57b79292db32591d0841bcb1897d993e0c61688b9aece2ffc4370966281a4b83"
+    },
+    {
+      "name": "ROM-write",
+      "start": 4214272,
+      "end_exclusive": 4214564,
+      "instructions": 88,
+      "sha256": "ed115e2497caa663e6a82d76fbcb072aba2f868426c0a7fa6211c82de3d35f94"
+    },
+    {
+      "name": "area-selection",
+      "start": 4214564,
+      "end_exclusive": 4214596,
+      "instructions": 8,
+      "sha256": "a03ee4382c2cb5cc396555ccb790317fa0e550cc468e9a93710790e319d4e456"
+    },
+    {
+      "name": "word-readers",
+      "start": 4247600,
+      "end_exclusive": 4248040,
+      "instructions": 130,
+      "sha256": "a5db4a718071a43635c57f6659d38d128324aa27affc6c05892ff8e4dfdaff5f"
+    },
+    {
+      "name": "word-writer",
+      "start": 4248040,
+      "end_exclusive": 4248276,
+      "instructions": 74,
+      "sha256": "19741e057695070b6c8c902b9a269d33af8f611d4f5d57d4106bbf12e48aa514"
+    },
+    {
+      "name": "commit",
+      "start": 4248276,
+      "end_exclusive": 4248464,
+      "instructions": 61,
+      "sha256": "1cdf31f3fb1038f37f509c91019f77aeec454ad4ba1d1ad8f4ac095e25292e22"
+    },
+    {
+      "name": "LE16-result",
+      "start": 4248464,
+      "end_exclusive": 4248488,
+      "instructions": 14,
+      "sha256": "15d40d666b171f9b57fd45534f5a93b512b928fdfd81b6ed44cb40b176f49bb9"
+    }
+  ],
+  "editor_state": {
+    "read_view_offset": 932,
+    "ROM_value": 0,
+    "buffer_value": 1,
+    "busy_offset": 933,
+    "edit_area_offset": 934,
+    "spy_area_offset": 935,
+    "update_area": 16,
+    "adjustment_area": 32,
+    "initial_areas": 16,
+    "initial_read_view": "Copied from existing radio state; not assumed"
+  },
+  "reads": {
+    "handlers": [
+      4206672,
+      4210732
+    ],
+    "routing": 4205200,
+    "buffer": {
+      "opcode": 53,
+      "helper": 4247600
+    },
+    "ROM": {
+      "opcode": 56,
+      "helper": 4247820
+    },
+    "payload_bytes": 3,
+    "fields": [
+      "LE16 word index",
+      "area byte"
+    ],
+    "reply": "LE16 from host response buffer+4",
+    "value_width_bits": 16,
+    "update_upper_index": 4095,
+    "adjustment_upper_index": 16383,
+    "bounds_comparison": "Signed upper-bound comparisons; no complete input-sanitization claim",
+    "too_large_index": "Routing helper returns zero locally before any transport helper call",
+    "arbitrary_program_address_reader": false
+  },
+  "writes": {
+    "windows": [
+      {
+        "window": 1,
+        "handler": 4207768,
+        "write_call": 4208326,
+        "opcode": 52,
+        "direct_camera_helper_sequence": [
+          "34 word write",
+          "conditional35 spy read",
+          "conditional35 spy read"
+        ],
+        "writer_result_checked_by_handler": false,
+        "commit_requested_by_this_handler": false
+      },
+      {
+        "window": 2,
+        "handler": 4211828,
+        "write_call": 4212386,
+        "opcode": 52,
+        "direct_camera_helper_sequence": [
+          "34 word write",
+          "conditional35 spy read",
+          "conditional35 spy read"
+        ],
+        "writer_result_checked_by_handler": false,
+        "commit_requested_by_this_handler": false
+      }
+    ],
+    "helper": 4248040,
+    "opcode": 52,
+    "payload_bytes": 5,
+    "fields": [
+      "LE16 word index",
+      "LE16 value",
+      "area byte"
+    ],
+    "value_width_bits": 16,
+    "uses_edit_area_regardless_of_read_view": true,
+    "spy_reads_use_separate_area": true,
+    "high_index_and_value_bits": "Packet construction retains only low16 of each host integer",
+    "persistent_completion_established": false
+  },
+  "ROM_Write": {
+    "handler": 4214272,
+    "helper": 4248276,
+    "opcode": 55,
+    "host_UI_guard": "Either editor window address text is nonempty, plus shared host busy/ready gates",
+    "address_or_data_passed_to_commit_helper": false,
+    "payload_bytes": 4,
+    "payload_contents": "Uninitialized helper-local stack bytes; not a canonical four-zero payload",
+    "helper_result_checked_by_handler": false,
+    "meaning": "Separate settings-save request",
+    "arbitrary_firmware_programmer_established": false,
+    "separate_physical_ROM_chip_established": false
+  },
+  "host_helper_gates": {
+    "demo_byte": 4945888,
+    "required_ready_dword": 4945892,
+    "busy_dword": 4945896,
+    "required_ready_value": 1,
+    "required_busy_value": 0,
+    "scope": "Historical PC helper guards, not physical USB or camera entry conditions"
+  },
+  "limitations": {
+    "static_primary_code_only": true,
+    "Windows_application_or_driver_started": false,
+    "editor_or_helpers_emulated": false,
+    "camera_contacted": false,
+    "full_UI_error_state_or_physical_save_verified": false,
+    "menu_claims_per_one_byte_but_packets_are_16_bit_words": true,
+    "newer_camera_or_physical_chip_compatibility_proven": false
+  }
+}

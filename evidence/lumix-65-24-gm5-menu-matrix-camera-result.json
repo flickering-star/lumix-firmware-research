@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-26T01:24:32.379596+00:00",
+  "model": "DMC-GM5",
+  "candidate_sha256": "523c502cad68b15bbc272a3d086499a9937f98d2939aa5c4a3b174b6c09c7d83",
+  "user_report": "tested gm5 aspect ratio build. labels work, but quick menu sould be wider to fit 5th column. live-view and playback still stretched to 4:3.",
+  "native_labels_visible_on_camera": true,
+  "additional_options_and_labels_owner_confirmed": true,
+  "quick_menu_fifth_column_requires_wider_layout": true,
+  "live_view_still_stretched_to_4_3": true,
+  "playback_still_stretched_to_4_3": true,
+  "display_geometry_fix_verified": false,
+  "requires_followup": true,
+  "firmware_bytes_changed": false,
+  "new_camera_contacted_by_agent": false
+}

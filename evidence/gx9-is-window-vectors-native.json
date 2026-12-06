@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "time_utc": "2026-11-24T20:41:39.362824+00:00",
+  "scope": "Audit original window vectors, unknown saved values and paired startup.\n\nReplays the original-QEMU return-state oracle, independently interprets all\ndirected handler instructions, checks real exception transitions and extends\nthe frozen cache-byte oracle with explicit spill opcodes/masks. Physical\nprofile, stack reservation, controller behavior and Dual IS2 remain unproved.\n",
+  "passed": true,
+  "original_QEMU_return_comparisons_replayed": 1280,
+  "directed_cases": 78,
+  "paired_cases": 16,
+  "directed_original_instructions": 1450,
+  "directed_original_stores": 604,
+  "paired_ARM_input_stores": 185,
+  "reconstructed_output_and_mask_bytes": 5743616,
+  "paired_ARM_instructions": 206048,
+  "interpreted_peer_instructions": 206040,
+  "vector_event_counts": {
+    "exception-dispatch": 52,
+    "handler-memory": 364,
+    "exception-return": 49
+  },
+  "cache_byte_events": {
+    "data-read": 1695,
+    "backing-write": 140674,
+    "data-store": 153623,
+    "external-ARM-store": 16,
+    "data-fill": 1050,
+    "data-hit": 13082,
+    "data-evict": 218,
+    "writeback-request": 186,
+    "instruction-evict": 45,
+    "spill-undefined-read": 48,
+    "I_bypass": 7968,
+    "I_fill": 348,
+    "I_hit": 198577
+  },
+  "case_results": [
+    {
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "stack_mode": "explicit-uninitialized-512B-hypothesis",
+      "stack_poison": 165,
+      "ARM_pc": "0x41d540e",
+      "peer_fault": null,
+      "window_events": 56
+    },
+    {
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "negative": null,
+      "stack_mode": "explicit-uninitialized-512B-hypothesis",
+      "stack_poison": 165,
+      "ARM_pc": "0x41d540e",
+      "peer_fault": null,
+      "window_events": 56
+    },
+    {
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": null,
+      "stack_mode": "explicit-uninitialized-512B-hypothesis",
+      "stack_poison": 165,
+      "ARM_pc": "0x41d540e",
+      "peer_fault": null,
+      "window_events": 0
+    },
+    {
+      "version": "1.4",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "negative": null,
+      "stack_mode": "explicit-uninitialized-512B-hypothesis",
+      "stack_poison": 165,
+      "ARM_pc": "0x41d540e",
+      "peer_fault": null,
+      "window_events": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "stack_mode": "explicit-uninitialized-512B-hypothesis",
+      "stack_poison": 165,
+      "ARM_pc": "0x41d5412",
+      "peer_fault": null,
+      "window_events": 56
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "peer-first",
+      "negative": null,
+      "stack_mode": "explicit-uninitialized-512B-hypothesis",
+      "stack_poison": 165,
+      "ARM_pc": "0x41d5412",
+      "peer_fault": null,
+      "window_events": 56
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "ARM-first",
+      "negative": null,
+      "stack_mode": "explicit-uninitialized-512B-hypothesis",
+      "stack_poison": 165,
+      "ARM_pc": "0x41d5412",
+      "peer_fault": null,
+      "window_events": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 64,
+      "schedule": "peer-first",
+      "negative": null,
+      "stack_mode": "explicit-uninitialized-512B-hypothesis",
+      "stack_poison": 165,
+      "ARM_pc": "0x41d5412",
+      "peer_fault": null,
+      "window_events": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "stack_mode": "explicit-uninitialized-512B-hypothesis",
+      "stack_poison": 165,
+      "ARM_pc": "0x40e24a2",
+      "peer_fault": {
+        "kind": "window_vector_profile_unknown",
+        "pc": 333599795,
+        "original_fault": "window_overflow",
+        "words": 4
+      },
+      "window_events": 0
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "stack_mode": "absent",
+      "stack_poison": 165,
+      "ARM_pc": "0x40e249e",
+      "peer_fault": {
+        "kind": "undeclared_memory",
+        "pc": 333579776,
+        "address": 333841872,
+        "bytes": 1,
+        "access": "w"
+      },
+      "window_events": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "stack_mode": "readonly",
+      "stack_poison": 165,
+      "ARM_pc": "0x40e249e",
+      "peer_fault": {
+        "kind": "protected_memory",
+        "pc": 333579776,
+        "address": 333841872,
+        "bytes": 1,
+        "access": "w"
+      },
+      "window_events": 1
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "stack_mode": "strict-undefined-spills",
+      "stack_poison": 165,
+      "ARM_pc": "0x40e24a2",
+      "peer_fault": {
+        "kind": "undefined_register",
+        "pc": 333579928,
+        "register": 7,
+        "windowbase": 1
+      },
+      "window_events": 15
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": "missing-context",
+      "stack_mode": "explicit-uninitialized-512B-hypothesis",
+      "stack_poison": 165,
+      "ARM_pc": "0x40e24a8",
+      "peer_fault": null,
+      "window_events": 56
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": "readonly-lock-bank",
+      "stack_mode": "explicit-uninitialized-512B-hypothesis",
+      "stack_poison": 165,
+      "ARM_pc": "0x41d4f56",
+      "peer_fault": null,
+      "window_events": 56
+    },
+    {
+      "version": "1.4",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "stack_mode": "explicit-uninitialized-512B-hypothesis",
+      "stack_poison": 60,
+      "ARM_pc": "0x41d540e",
+      "peer_fault": null,
+      "window_events": 56
+    },
+    {
+      "version": "1.5",
+      "nareg": 32,
+      "schedule": "ARM-first",
+      "negative": null,
+      "stack_mode": "explicit-uninitialized-512B-hypothesis",
+      "stack_poison": 60,
+      "ARM_pc": "0x41d5412",
+      "peer_fault": null,
+      "window_events": 56
+    }
+  ],
+  "source_pins": [
+    {
+      "path": "tools/gx9_is_window_vectors_probe.py",
+      "sha256": "94eefd0a3808e4442be49af28fe661c641398c44d5faee31f8fe0ff95da87697"
+    },
+    {
+      "path": "tools/gx9_xtensa_window_vectors.py",
+      "sha256": "5f7dea1fbdee83cdd1be6dbd9e74e391d768da473330181c6f360c95e4879aea"
+    },
+    {
+      "path": "tools/gx9_xtensa_window_spill_values.py",
+      "sha256": "e2c273335fca6749fc2af33cce24b8eaf66e96346d103dbdfd4214211f67f6ef"
+    },
+    {
+      "path": "tools/gx9_is_window_vectors_audit.py",
+      "sha256": "1feffe1867bcd9eb78d589547b9347e7bc1128673eb19267fd8f5bd9649bb59f"
+    }
+  ],
+  "window_vectors_summary_sha256": "c789afeacb4adb71a6edc03115ef6c984a4d107767cda1eb014ad267fe2ff9a8",
+  "prior_native_bank_summary_sha256": "9eb1d0d51bedbbfc857b506dbc1f9cd54d0b3cd123e82efcf071290933b68e2e",
+  "oracle_adaptation_sha256": "29ada5b0ac23caf01785fa8bdccb70c742160cb85df7e9f6cedc03f6d4b210a4",
+  "adapted_oracle_sha256": "db8804e9655d3230a3d12f3523af7b1a8580fe000af550d66ef317326a1ae985",
+  "unknown_saved_values_remain_undefined": true,
+  "original_sources_changed_or_stopped_CPU_resumed": false,
+  "physical_core_or_vector_layout_or_stack_reservation_or_controller_or_DualIS2_verified": false,
+  "camera_contacted": false
+}
