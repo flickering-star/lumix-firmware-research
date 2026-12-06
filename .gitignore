@@ -1,8 +1,8 @@
 __pycache__/
 *.pyc
-firmware/
-captures/
-work/
+/firmware/
+/captures/
+/work/
 .DS_Store
 PRIVATE.zip
 *.bin

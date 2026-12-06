@@ -4,10 +4,10 @@ The GM1 LUT Opacity blend cache is by **ShawnMayer**:
 [gm1-lut-opacity-cache](https://github.com/ShawnMayer/gm1-lut-opacity-cache),
 commit `52b4b23e93446d36e2024f3b4f59d39724aa55b6`.
 
-Their209-byte add-on caches unchanged blended tables, restoring practical GM1
-Opacity adjustment. It is integrated into the GM1 LUT option in updater0.2.14.
+Their 209-byte add-on caches unchanged blended tables, restoring practical GM1
+Opacity adjustment. It is integrated into the GM1 LUT option in updater 0.2.14.
 The original add-on assembly and recipe are retained in
-[research/gm1-luts/opacity-cache](research/gm1-luts/opacity-cache).
+[GM1 opacity-cache sources](research/code/patches/gm1-luts/opacity-cache).
 The GM5 experiment is excluded; its released LUT implementation is unchanged.
 
 Upstream usage notice for ShawnMayer's add-on, preserved verbatim:
@@ -20,7 +20,7 @@ commit `78bb821a3c7120c05a84668977a6c2d3629ed5e5`, supplied the software
 OpenVG renderer used in our GM5 functional Quick Menu and picture-size previews.
 That integration helped expose missing label drawing and font measurements.
 It produces partial UI previews; complete LCD/live-view emulation remains
-unfinished. See the [display research](docs/gm5-lcd-emulation.md).
+unfinished. See the [display research](docs/development/emulation.md).
 
 **LumiMod**, [s5-emulator](https://github.com/LumiMod/s5-emulator) at
 `974416e4f118ac3fdae8f1a0e3120429f13cfada` and
@@ -28,7 +28,7 @@ unfinished. See the [display research](docs/gm5-lcd-emulation.md).
 `49991333379384b23f5d583580f3484ab2ca7ddb`, provided references for the GX9
 graphics export mapping and native-file plugin loader. GX9 bindings were
 recovered independently; the S5 renderer has not been integrated as a working
-GX9 LCD emulator. See the [reference comparison](docs/gx9-lumimod-reference.md).
+GX9 LCD emulator. See the [reference integration](docs/development/emulation.md).
 
 **LumiMod**, [Lumix_Tool](https://github.com/LumiMod/Lumix_Tool) at
 `aeb7598b465e30aab913601963938fd6a36bd2cb`, supplied the
@@ -42,7 +42,15 @@ The emulator research also benefited from **cmdada**'s
 [om-emu](https://github.com/flatpanda/om-emu): instruction-extension references,
 graphics architecture comparisons and documented SD-loader limitations.
 Their camera addresses and peripheral models are not GM bindings. No OM-Emu
-code was transplanted. See the [source comparison](docs/gm5-olympus-emulator-references.md).
+code was transplanted. See the [source comparison](docs/development/emulation.md).
+
+**flwrgirl**, [lumix-g9-firmware](https://github.com/flwrgirl/lumix-g9-firmware)
+at `34b7cb5beb09e04602cbff3ee67ea0ab4f1314b8`, supplied the component manifest
+and decoder reference for independently checked G9 2.7 inputs. LumiMod's S5
+packaging source at `1d1399bb21b2556cde13de1c39c049b2a9d0dd2c` supplied the
+S5 2.9 container reference. The [stabilization comparison](docs/guides/stabilization.md)
+uses authored reconstructions of original routines; no G9/S5 stabilization
+algorithm has been installed on GX9.
 
 The desktop applications use [Python](https://www.python.org/),
 [Tcl/Tk](https://www.tcl.tk/), [libusb](https://libusb.info/) through

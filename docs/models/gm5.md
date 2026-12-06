@@ -1,0 +1,21 @@
+# DMC-GM5
+
+Public app profiles cover internal `0110` and factory `0111`, displayed as 1.1.
+The NOR window is `40000000..42000000` (32 MiB); its data tail starts at
+`41fa0000`. The manual identifies external NOR IC6003. A separate external
+mask-ROM chip or an accessible processor-ROM recovery protocol is not established.
+
+Modified ordinary updates use policy 0. The reviewed `0111` initializer is at
+`406b1bdc`, with RAM state at `70a68490`. These addresses are not other-model defaults.
+
+Normal Playback uses `GM5__V11.bin`; startup uses `GM5.upd` or `GM5.AHX`.
+Same-body full AHX recovery is owner-confirmed. Normal AHX rewrites calibration;
+application-only mode cannot be selected through the AHX file.
+
+The public LUT implementation has ten cells with opacity/internal storage.
+The failed cache experiment and 23-cell targets are excluded. Later experimental
+exFAT routes froze the camera, and Medium/Large 65:24 playback remains incorrect.
+Neither is a confirmed public repair.
+
+[AHX details](../reference/firmware/ahx.md) · [Formats](../guides/update-formats.md) ·
+[Known issues](../guides/known-issues.md) · [Shutter counter](../reference/firmware/shutter-counter.md)

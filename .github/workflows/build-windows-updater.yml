@@ -40,7 +40,7 @@ jobs:
           Copy-Item -LiteralPath $usb -Destination 'build-native\libusb-1.0.dll'
       - name: Check backup integrity and updater refusals
         shell: pwsh
-        run: python -m unittest tests.test_lumix_backup tests.test_lumix_updater tests.test_lumix_updater_release
+        run: python tools/run.py --module unittest tests.test_lumix_backup tests.test_lumix_updater tests.test_lumix_updater_release
       - name: Build the native Windows app
         shell: pwsh
         run: |
@@ -54,7 +54,7 @@ jobs:
             '@echo off'
             ('call "' + $setup + '" -no_logo -arch=x64 -host_arch=x64')
             'if errorlevel 1 exit /b %errorlevel%'
-            'python tools\lumix_updater_bundle.py --assets apps\lumix_updater\patches --out desktop-build --arch x86_64 --cc cl --usb-library build-native\libusb-1.0.dll --skip-checks'
+            'python tools\run.py lumix_updater_bundle --assets "%GITHUB_WORKSPACE%\apps\lumix_updater\patches" --out "%GITHUB_WORKSPACE%\desktop-build" --arch x86_64 --cc cl --usb-library "%GITHUB_WORKSPACE%\build-native\libusb-1.0.dll" --skip-checks'
             'exit /b %errorlevel%'
           ) | Set-Content -LiteralPath $batch -Encoding ascii
           & cmd.exe /d /c $batch
