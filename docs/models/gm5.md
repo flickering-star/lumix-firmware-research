@@ -19,3 +19,9 @@ Neither is a confirmed public repair.
 
 [AHX details](../reference/firmware/ahx.md) · [Formats](../guides/update-formats.md) ·
 [Known issues](../guides/known-issues.md) · [Shutter counter](../reference/firmware/shutter-counter.md)
+
+Updater 0.2.17 includes the owner-confirmed recording-stop correction. Retained
+LUT storage is a 128 KiB native pool10 child (descriptor `70395398`, bus arena
+`13200000..13400000`). The prior general image-manager backing is removed.
+Native allocator/startup code, settings format and saved LUT banks are unchanged.
+[Repair evidence](../../research/evidence/patches/gm5-lut-recording-pool10.json).

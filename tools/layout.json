@@ -2395,7 +2395,7 @@
     {
       "legacy": "research/gm5-luts/README.md",
       "path": "research/code/patches/gm5-luts/README.md",
-      "sha256": "2898b13b9708585c409f2136e54ef493a9349a0848ce4653d47fc1f99af28d82",
+      "sha256": "4be3f3c8f85bc8506f9418300fc8a78bb61804b301f880b07e36362884dafc9b",
       "mode": "100644",
       "legacy_sha256": "61fd0b14ef816286644a83df904ab1315f2bacc567e4b68902276ddf41963fe4"
     },
@@ -6859,6 +6859,18 @@
       "legacy": "tools/lumix_updater_ui_and_gx9_assets.py",
       "path": "research/scripts/patches/lumix_updater_ui_and_gx9_assets.py",
       "sha256": "01b09ce1cc2ae71b61344493c4d6ec34bf7cc81f8adf0425fac7334b28969ab5",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gm5_lut_pool10_backing.S",
+      "path": "research/code/patches/gm5-luts/gm5_lut_pool10_backing.S",
+      "sha256": "b0a0767228ced8bc3f22facd5642d25cd0c84f6cf9d1782b9581bcdd293abee1",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gm5_lut_release_pool10.py",
+      "path": "research/scripts/patches/gm5_lut_release_pool10.py",
+      "sha256": "77b7eaccbe9e6775179ef669418ef8fd986b4163493dae577f4160265649e5b4",
       "mode": "100644"
     }
   ],

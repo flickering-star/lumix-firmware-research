@@ -1,0 +1,21 @@
+{
+  "main_sha256": "7c9e91d1b64a4dd2521f44b7b40324a2ffc1add1ef7c224de284a39d6722a850",
+  "parent_sha256": "c98668e6f6c6d2db377fede1609e4aa3cb398815af1f53c40707442016b82035",
+  "pool10_descriptor": "0x70395398",
+  "pool10_bus_range": [
+    "0x13200000",
+    "0x13400000"
+  ],
+  "pool10_bytes": 934,
+  "changed_ranges_only_authored_padding": true,
+  "native_functions_startup_Reset_and_settings_layout_unchanged": true,
+  "LUT_saved_banks_unchanged": true,
+  "physical_recording_fix_verified": true,
+  "camera_contacted": false,
+  "unit_emulator_tests_run": false,
+  "candidate_sha256": "68e6dff02075db5c4220c15e17c32ad11e4562cdb7262ef60abad197e00c3f17",
+  "candidate_archive_sha256": "07837111521dc5fb58f86e600f9e4f436598d55b4d388823c8a929bd43de149e",
+  "rollback_sha256": "3ba90798135dda9df1df623264f56ad853b13a071c0628035b512b06d9fc57aa",
+  "physical_verification_basis": "Owner report: GM5 fix worked, update GitHub with it.",
+  "verification_scope": "Reported camera test of the December 6 candidate; not every recording format or long-duration mode."
+}

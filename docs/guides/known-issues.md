@@ -10,7 +10,7 @@
 | GX9 baked LUTs | Quick Menu switching flickers on LCD and viewfinder, including all eleven stock styles; plugin is recommended |
 | GX9 activation | Both deliveries may intermittently fail to activate after power cycling; plugin is not a confirmed fix |
 | GX9 app validation | Mac/Windows apps owner-tested; GX9 camera workflow on Mac and a new flash of app-generated plugin output were not covered |
-| Newer GM5 LUT UI build | Colors reset after video recording; excluded in favor of the exact prior released 0.2.15 LUT payload |
+| GM5 recording reset | Fixed in 0.2.17 by native pool10 backing; owner confirmed the December 6 candidate |
 | GX9 startup UPD | GX7MK3 UP chord owner-confirmed; global GX9 chord remains independently unconfirmed |
 | USB firmware flashing | No complete physically validated host procedure |
 | Faster SCSI E2 backup | Actual 512-byte GM5 reads timed out |

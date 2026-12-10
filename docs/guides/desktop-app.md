@@ -1,6 +1,6 @@
 # Desktop updater
 
-The [public 0.2.16 release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.16)
+The [public 0.2.17 release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.17)
 supports reviewed GM1, GM1S, GM5 and GX9/GX7MK3 builds. It prepares SD update files; it does
 not flash the camera over USB or write the SD card automatically.
 
@@ -8,8 +8,8 @@ GX9/GX7MK3 supports firmware 1.5 with baked and SD-plugin LUT delivery.
 **Use the SD plugin unless you specifically need baked storage.** The plugin
 remains dependent on its SD file and is not a fix for intermittent activation
 across power cycles. GM1/GM1S include carousel/Fn Photo Style UI updates.
-GM5 uses the exact previous released 0.2.15 LUT payload; its newer UI build is
-withheld while post-recording color reset is investigated.
+GM5 includes the owner-confirmed recording-stop fix. Retained LUT storage
+uses a native pool10 child, as on GM1/GM1S with model-specific bindings.
 
 ## Compatibility
 

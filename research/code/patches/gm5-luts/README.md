@@ -14,12 +14,12 @@ bytes. Some final integration choices, fixed addresses, trampolines and
 resource changes are expressed by the guarded byte recipe. Preserve its
 input/output hashes when reproducing the owner-tested package.
 
-The allocator uses `LUT_ADJACENT_POOL` for retained leases and
-`LUT_ADJACENT_UNCACHED` for eligible payload spans. The native manager owns
-one 2 MiB allocation; the subpool exposes 128 KiB minus 512 bytes of root
-metadata. No fixed empty RAM hole or modified video-buffer size is required.
-These software ownership checks do not prove hardware/DMA behavior in every
-camera mode.
+Updater 0.2.17 uses `gm5_lut_pool10_backing.S`: a 128 KiB child of the
+original GM5 pool10 allocator, outside the ordinary movie pool. The previous
+general image-manager backing was overwritten after recording. The owner
+confirmed the replacement on the December 6 candidate. Model bindings,
+parent/child validation and cleanup follow the working GM1/GM1S ownership
+implementation; native allocator functions and settings layout are unchanged.
 
 The recipe writes a 3072-byte session rather than the earlier 2560-byte
 session; its tail owns the touch backup. Exported entry points retain
