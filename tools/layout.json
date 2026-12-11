@@ -6305,7 +6305,7 @@
     {
       "legacy": "research/gx9_lut_core.c",
       "path": "research/code/patches/gx9-luts/gx9_lut_core.c",
-      "sha256": "8815b0d2c2693e18a1c33ec5d79cc5514f4843775298259052a6d2a21f931149",
+      "sha256": "da2aee62ea84b8834493bfbe95bcf9b5c03f029068cf0e08158f3cdf840d7316",
       "mode": "100644"
     },
     {
@@ -6329,7 +6329,7 @@
     {
       "legacy": "research/gx9_lut_firmware_entry.c",
       "path": "research/code/patches/gx9-luts/gx9_lut_firmware_entry.c",
-      "sha256": "174dec11d8361e004c15641994b0a1e5a593d1466bae3922b29cb19ddfad9dd9",
+      "sha256": "6299ca89055f71f692f0ac9f7fd5c244b666d06d90173bb1354c3359113f5e89",
       "mode": "100644"
     },
     {
@@ -6377,7 +6377,7 @@
     {
       "legacy": "research/gx9_lut_internal.c",
       "path": "research/code/patches/gx9-luts/gx9_lut_internal.c",
-      "sha256": "13d39b8a68d3aacef8d6093d3e702726e58f867bcce7603878794e8ffd60a212",
+      "sha256": "4ae64f0c61aea3bef619ea8d298c139224f15ed4bd6341eb789d07aed4dc39fb",
       "mode": "100644"
     },
     {
@@ -6708,7 +6708,7 @@
     {
       "legacy": "tools/gx9_lut_build.py",
       "path": "research/scripts/patches/gx9_lut_build.py",
-      "sha256": "0a5ed87a097c5a22332d808668c31c6cb1245ff53fd839edf7aa37265cba7d7a",
+      "sha256": "328b7516728d645eb5773a8a41d2b5ccc3d7b6ecdb7a91d1aaa53f7defbe5090",
       "mode": "100644"
     },
     {
@@ -6750,7 +6750,7 @@
     {
       "legacy": "tools/gx9_lut_internal_profile.py",
       "path": "research/scripts/patches/gx9_lut_internal_profile.py",
-      "sha256": "aac184c56ac300c16a9e6d35156539a71c182d50a65cb1dd6367b6a31aa2ee9b",
+      "sha256": "e576ac14a37582763fe2f3acbf4ee75ee795943b452633dce7084c5f7eb89fbd",
       "mode": "100644"
     },
     {
@@ -6877,6 +6877,60 @@
       "legacy": "tools/gm5_lut_release_pool10.py",
       "path": "research/scripts/patches/gm5_lut_release_pool10.py",
       "sha256": "77b7eaccbe9e6775179ef669418ef8fd986b4163493dae577f4160265649e5b4",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_feedback_package.py",
+      "path": "research/scripts/patches/gx9_lut_feedback_package.py",
+      "sha256": "41903f3a7ade27dfd77f667c910fa409449b122a494747d1c783c0a5ae043d8c",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_sd_boot_inventory.py",
+      "path": "research/scripts/firmware/gx9_sd_boot_inventory.py",
+      "sha256": "b3d83edab90a68310955864d4b4ff8cfce2f52141ee9643d03e26c1b94854483",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_lut_storage_policy_review.py",
+      "path": "research/scripts/patches/gx9_lut_storage_policy_review.py",
+      "sha256": "84d32fe5e1236314509765ef8fa3664901771d0d26ccfec0815d041c079fc638",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/lumix_upd_delivery.py",
+      "path": "research/scripts/firmware/lumix_upd_delivery.py",
+      "sha256": "9daeb90d2ab7780a895427bf72d31059a1d6c7061c0ab061f4af1f02dfc94035",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_boot_task_dispatch_probe.py",
+      "path": "research/scripts/firmware/gx9_boot_task_dispatch_probe.py",
+      "sha256": "0be35dda196afeb70c79c8dedda6ac1e232bac03a1dc73e26ce8dcfe8ccbda48",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_sd_boot_handoff_probe.py",
+      "path": "research/scripts/firmware/gx9_sd_boot_handoff_probe.py",
+      "sha256": "d1204de3b23f73e2bc330ec14cc17ae75e53d08a4ea83c67f102c87c6ef1efe2",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_sd_command_probe.py",
+      "path": "research/scripts/firmware/gx9_sd_command_probe.py",
+      "sha256": "4d4ab90ae11fa4e1cfd1a69a12776db47c4bb12e400896f53a05758090f462de",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gx9_plugin_platform_probe.py",
+      "path": "research/scripts/firmware/gx9_plugin_platform_probe.py",
+      "sha256": "3b7e0004b9112f462921230bb64fc0a32cac1370664b090ceb00e4939d5c803f",
+      "mode": "100644"
+    },
+    {
+      "legacy": "evidence/gx9-native-LUT-cache-ownership.json",
+      "path": "research/evidence/gx9-native-LUT-cache-ownership.json",
+      "sha256": "bbb82bbd4bbed13e44a986c8a7b63490f900c145d702015150eff6098f67def0",
       "mode": "100644"
     }
   ],
