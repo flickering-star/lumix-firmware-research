@@ -185,8 +185,8 @@
   "model_catalog_sha256": {
     "DMC-GM1": "fc2728839ffe6c4dc98365b37d54722362ece105ff2af48cb73cd8e80eb92e1d",
     "DMC-GM1S": "1b697c6c8ab3aa341b18dccd96466b41d3f237179d83f19674ef70457809206f",
-    "DC-GX9": "b155b9574b011e3dbc9dc76921516cf07a1e92c2c2c5ffc28fa34211a552cb4a",
-    "DC-GX7MK3": "b155b9574b011e3dbc9dc76921516cf07a1e92c2c2c5ffc28fa34211a552cb4a"
+    "DC-GX9": "95170bb21fd81b57895151c2676d5a24348bc2b92fa33a5bc9c8d6b27c46ce48",
+    "DC-GX7MK3": "95170bb21fd81b57895151c2676d5a24348bc2b92fa33a5bc9c8d6b27c46ce48"
   },
   "recording_limit_patch_withdrawn": true,
   "recognized_installed_components": [

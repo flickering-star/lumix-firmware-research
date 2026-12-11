@@ -30,7 +30,7 @@ reported corrupt. Use firmware with native recording limits.
 | --- | --- | --- |
 | GM1 / GM1S / GM5 | Updater 0.2.17; ten-cell LUTs; GM5 includes the confirmed recording-stop fix | Exact profile required; [known issues](docs/guides/known-issues.md) |
 | GM recovery | GM1S AHX installation, GM5 same-body AHX recovery, GM1 startup UPD installation | Existing startup/card/updater code must survive; no independent ROM recovery |
-| GX9 / Japanese GX7MK3 | Updater 0.2.17; plugin recommended; GX7MK3 startup UPD confirmed | Quick Menu flicker and intermittent activation; global GX9 chord unconfirmed |
+| GX9 / Japanese GX7MK3 | Updater 0.2.17; plugin recommended; GX7MK3 startup UPD confirmed | Prepared0.2.18 uses the working LUT update; brief profile-switch pause; global GX9 chord unconfirmed |
 | USB | Routing for 481 active model/command entries, command fields, reviewed C | Complete asynchronous behavior and physical completion remain incomplete |
 | 65:24 / Dual I.S. 2 | Experimental code and interface research | No completed 65:24 release or validated Dual I.S. 2 upgrade |
 | Emulation | Bounded CPU, RTOS, flash and rendering experiments | No complete camera or LCD emulation |

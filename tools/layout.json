@@ -6932,6 +6932,12 @@
       "path": "research/evidence/gx9-native-LUT-cache-ownership.json",
       "sha256": "bbb82bbd4bbed13e44a986c8a7b63490f900c145d702015150eff6098f67def0",
       "mode": "100644"
+    },
+    {
+      "legacy": "evidence/gx9-owner-working-feedback-20261211.json",
+      "path": "research/evidence/gx9-owner-working-feedback-20261211.json",
+      "sha256": "7553644e21d183fde854d976cd824b619d9726db0029a3d48388946cc2f8c56b",
+      "mode": "100644"
     }
   ],
   "historical_docs": [

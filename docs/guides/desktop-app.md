@@ -67,9 +67,11 @@ Completed backups are checked locally and against available USB identity and
 The plugin output includes `GX9V15.PLG` and the minimal loader update. Keep the
 matching PLG at the SD root. It stores LUT tables, opacity and tuning on SD;
 baked firmware uses internal B: storage. There is no store migration.
-Baked Quick Menu switching can flicker, including the native eleven styles;
-The viewfinder also flickers when switching through Quick Menu; the Photo Style menu was reported unaffected. Both deliveries may
-intermittently fail to activate after a power cycle.
+Prepared0.2.18 includes the owner-reported working baked22/plugin8 LUT
+implementation. Switching profiles can briefly pause live view, so it is a
+little slower than native style switching. Plugin delivery is recommended.
+Baked uses internal B: for custom tables/tuning; plugin uses SD only. The
+existing minimal plugin-loader firmware is unchanged.
 
 On Japanese GX7MK3, startup `MC282.upd` is owner-confirmed with **Playback +
 AF/AE LOCK + UP while powering on**, the service chord with UP in

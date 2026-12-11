@@ -9,8 +9,6 @@
       "label": "Custom-update access",
       "description": "Original GX9 1.5 with policy1; native language behavior.",
       "limitations": [
-        "GX9 / Japanese GX7MK3 firmware 1.5 only. Native Reset, identity preservation and recording limits retain the existing baked19 implementation.",
-        "Ten imported LUTs use the existing native internal B: filesystem. Per-LUT opacity and four tuning values are stored internally; intermittent activation failures remain. No SD plugin is installed.",
         "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
         "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
         "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only."
@@ -34,22 +32,22 @@
     },
     "luts": {
       "label": "LUT library \u2014 ten cells",
-      "description": "Ten LUT cells. SD plugin is recommended; baked firmware remains available with reported Quick Menu flicker and intermittent power-cycle activation issues.",
+      "description": "Ten LUT cells with per-cell opacity and tuning. SD plugin is recommended; baked firmware is also available.",
       "limitations": [
-        "GX9 / Japanese GX7MK3 firmware 1.5 only. Native Reset, identity preservation and recording limits retain the existing baked19 implementation.",
-        "Ten imported LUTs use the existing native internal B: filesystem. Per-LUT opacity and four tuning values are stored internally; intermittent activation failures remain. No SD plugin is installed.",
+        "GX9 / Japanese GX7MK3 firmware 1.5 only. Native Reset, identity preservation and recording limits are unchanged.",
+        "Baked LUT tables, opacity and per-cell contrast, sharpness, noise reduction and saturation use the camera\u2019s native internal B: filesystem. No SD plugin is installed.",
+        "Switching profiles can briefly pause live view. It is a little slower than native style switching; the owner reports the current build works properly.",
         "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
         "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
-        "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only.",
-        "Known issues: Quick Menu switching can flicker on LCD and viewfinder, including native styles; both deliveries may intermittently fail to activate after power cycling. SD plugin is recommended, but is not a persistence fix."
+        "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only."
       ],
       "components": {
         "program": {
           "source_sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
-          "target_sha256": "bf32b715c4455c693d1002ff763e0068b5c29039c927bfc0a131ec601ea8cfb4",
+          "target_sha256": "a1da40f700bbbe9728e4217930c33707f7199c51d0db3e75b6f3ecb5d66f26c5",
           "write_bytes": 9895936,
           "file": "luts-program.lxdp",
-          "patch_sha256": "0b1574c3fc48d947669f91e79d68c039b8d2e89d143dcd5fe1821084e99d09db"
+          "patch_sha256": "bf339de1714bf280d9198e970ea18c1cd40b915957dc04b293060ef5f711bd78"
         },
         "eep_fix": {
           "source_sha256": "e1a6a8d65902cdc8755aa38562411e9b33e4c2234c028182881883e1b4bf3fa2",
@@ -62,14 +60,14 @@
       "deliveries": {
         "plugin": {
           "label": "LUT library \u2014 SD plugin (recommended)",
-          "description": "Recommended delivery: minimal named loader plus GX9V15.PLG, with library and tuning on SD. Intermittent power-cycle activation remains unresolved.",
+          "description": "Recommended: load the same LUT implementation from the model/version-bound SD plugin.",
           "limitations": [
-            "GX9 / Japanese GX7MK3 firmware 1.5 only. Native Reset, identity preservation and recording limits retain the existing baked19 implementation.",
+            "GX9 / Japanese GX7MK3 firmware 1.5 only. Native Reset, identity preservation and recording limits are unchanged.",
+            "Keep GX9V15.PLG at the SD root. Plugin LUT tables, opacity and tuning use SD only. Without the plugin, the loader follows standard startup. Baked storage is not migrated.",
+            "Switching profiles can briefly pause live view. It is a little slower than native style switching; the owner reports the current build works properly.",
             "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
             "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
-            "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only.",
-            "Keep GX9V15.PLG at the SD root. Plugin LUT tables, opacity and tuning use SD only; internal baked storage is not migrated. Without the plugin file the loader uses standard startup.",
-            "Known issues: Quick Menu switching can flicker on LCD and viewfinder, including native styles; both deliveries may intermittently fail to activate after power cycling. SD plugin is recommended, but is not a persistence fix."
+            "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only."
           ],
           "components": {
             "program": {
@@ -90,8 +88,8 @@
           "extra_files": [
             {
               "file": "GX9V15.PLG",
-              "bytes": 36564,
-              "sha256": "f1f4608505491d85781b34b5a719c2f8edace931bf9891eb8b2545590ae5263a"
+              "bytes": 36560,
+              "sha256": "cfc5528194759143ff2e2d3066da60941d74eab249f0e17c03d0ac1da1f61876"
             }
           ]
         }
@@ -102,8 +100,6 @@
       "label": "Official firmware restore",
       "description": "The original complete Panasonic 1.5 update.",
       "limitations": [
-        "GX9 / Japanese GX7MK3 firmware 1.5 only. Native Reset, identity preservation and recording limits retain the existing baked19 implementation.",
-        "Ten imported LUTs use the existing native internal B: filesystem. Per-LUT opacity and four tuning values are stored internally; intermittent activation failures remain. No SD plugin is installed.",
         "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
         "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
         "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only."
@@ -126,7 +122,17 @@
       }
     }
   },
-  "retained_baked19_UPD_sha256": "6ce0e2ad91ad37d6c80054b1de9324d060466f4c1f66ff605e0a2e76d702de57",
   "firmware_binaries_included": false,
-  "encryption_key_included": false
+  "encryption_key_included": false,
+  "LUT_implementation": {
+    "shared_build": 120,
+    "baked_candidate": 22,
+    "plugin_candidate": 8,
+    "shared_patch_sha256": "c67c304fdc8290d92f03f33cee20584ca1b1381d81179b3407a8cc55fd350d16",
+    "owner_reports_current_package_working": true,
+    "individually_tested_delivery_unspecified": true,
+    "known_profile_switch_pause": true,
+    "plugin_loader_UPD_unchanged": true,
+    "new_original_native_function_body_changes": false
+  }
 }

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "owner_report": "GX9 appears to work properly; prepare for app bundling. Document microfreeze when switching profiles.",
+  "associated_package": "baked22/plugin8",
+  "tested_delivery_not_specified": true,
+  "package_archive_sha256": "27e975e4fcd4cbbe2c30e87c2987b2b83fdc86a80e188d1aa19a9b679cf87880",
+  "switching_pause_documented": true,
+  "earlier_black_frame_cause_not_proven": true,
+  "firmware_and_plugin_code_shared": true,
+  "bundled_in_prepared_source": true,
+  "desktop_builds_completed": false,
+  "published": false
+}
