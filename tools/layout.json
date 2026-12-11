@@ -5893,6 +5893,12 @@
       "mode": "100644"
     },
     {
+      "legacy": "tools/lumix_updater_publish_bundle.py",
+      "path": "research/scripts/development/lumix_updater_publish_bundle.py",
+      "sha256": "91a85c41df007db086a2cbe6a1a4d37926be5bedafc1df206783d492dd71e3ef",
+      "mode": "100644"
+    },
+    {
       "legacy": "tools/lumix_updater_release_check.py",
       "path": "research/scripts/development/lumix_updater_release_check.py",
       "sha256": "bd6f3cfadc97bfe63fc883adda856389e5f0a8ff498f0ff8dbd7454622e0236a",
