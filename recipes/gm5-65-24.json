@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "gm5-0111-65-24-confirmed",
+  "model": "DMC-GM5",
+  "app_version": "0.2.19",
+  "required_features": [
+    "stable",
+    "luts",
+    "xpan"
+  ],
+  "confirmation": "Owner accepted the final inset candidate and requested desktop release.",
+  "confirmed_components": {
+    "program": "8ab3e040751c2240bc5588a3549e8d39f398d08bd3ec7f03d0dc5bc51312a57a",
+    "guires": "8a651902c0647a5659d6a891f782c9335abef6b51d0bdf49e8975e1e87a39d02",
+    "program2": "13cb130b0bbd993684f05667c33057bd4f29b2998749828e601eb7e38a37a461"
+  },
+  "component_write_bytes": {
+    "program": 7995392,
+    "guires": 12582912,
+    "program2": 3538944
+  },
+  "full_same_body_backup_recommended": true,
+  "shared_components_included_as_complete_recipe": true,
+  "original_native_sampling_and_SD_bodies_retained": true,
+  "LUT_pool10_recording_repair_spans": 13,
+  "saved_LUT_banks_excluded": true,
+  "experimental_exfat_import_included": false,
+  "source_reference": "docs/reference/firmware/gm5-65-24.md"
+}

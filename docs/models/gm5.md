@@ -14,8 +14,10 @@ application-only mode cannot be selected through the AHX file.
 
 The public LUT implementation has ten cells with opacity/internal storage.
 The failed cache experiment and 23-cell targets are excluded. Later experimental
-exFAT routes froze the camera, and Medium/Large 65:24 playback remains incorrect.
-Neither is a confirmed public repair.
+exFAT routes froze the camera and remain excluded. Updater 0.2.19 offers the
+owner-confirmed 65:24 recipe, including fast Medium/Large playback and corrected
+inset focus magnification. Its checkbox also includes required LUT support;
+LUT-only retains the existing separately tested payload.
 
 [AHX details](../reference/firmware/ahx.md) · [Formats](../guides/update-formats.md) ·
 [Known issues](../guides/known-issues.md) · [Shutter counter](../reference/firmware/shutter-counter.md)

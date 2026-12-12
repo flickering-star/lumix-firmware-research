@@ -12,6 +12,7 @@ from .models import model_spec
 from .preservation import check_preserved
 from .languages import apply_languages
 from .backup_languages import SOURCES as LANGUAGE_SOURCES
+from .selection import resolve_selection
 
 
 def component_source(blob,name,manifest,root,spec):
@@ -58,7 +59,8 @@ def component_source(blob,name,manifest,root,spec):
 
 def build(backup,key,codec,choice,*,model,camera_profile,assets=None,progress=lambda *_:None):
     spec=model_spec(model);root,manifest=catalog(assets,model=model)
-    if len(backup)!=0x2000000 or choice not in manifest['choices']:
+    selection=resolve_selection(choice,manifest);choice=selection.choice
+    if len(backup)!=0x2000000:
         raise ValueError('A completed32MiB backup and supported patch choice are required')
     if camera_profile not in manifest['supported_camera_profiles'] or sha(key)!=spec['key_sha']:
         raise ValueError('Connected camera profile/key does not match this backup patch model')
@@ -90,7 +92,7 @@ def build(backup,key,codec,choice,*,model,camera_profile,assets=None,progress=la
                 raise ValueError('Reconstructed update policy differs from the selected patch')
             if choice=='restore' and target_revision!=backup_revision:
                 raise ValueError('Stock restore does not reproduce the backup’s original firmware profile')
-            if choice=='luts' and (metadata['write_bytes']!=spec['lut_program_bytes'] or
+            if 'luts' in selection.included and (metadata['write_bytes']!=spec['lut_program_bytes'] or
                     plain[metadata['write_bytes']:]!=b'\xff'*(len(plain)-metadata['write_bytes'])):
                 raise ValueError('LUT update range differs from the reviewed bank boundary')
         if choice!='restore' and name in ('program','program2') and model!='DMC-GM1S':
@@ -127,12 +129,12 @@ def build(backup,key,codec,choice,*,model,camera_profile,assets=None,progress=la
             raise ValueError('Backup-derived UPD directory differs from intended components')
     limitations=list(plan['limitations'])
     if choice=='restore':limitations.insert(0,STOCK_RESTORE_RESET)
-    report=dict(model=model,choice=choice,bytes=len(output),sha256=sha(output),camera_profile=camera_profile,
+    report=dict(model=model,choice=choice,patch_selection=selection.report(),bytes=len(output),sha256=sha(output),camera_profile=camera_profile,
         source='verified same-body full backup',backup_internal_revision=f'{backup_revision:04x}',
         source_internal_revision=f'{backup_revision:04x}',target_internal_revision=f'{target_revision:04x}',
         advertised_header_revision=f'{advertised:04x}',native_preservation=preserved,
         components=[dict(name=n,destination=at,bytes=len(p),sha256=sha(p)) for n,at,p in parts],
         full_image_sha256=sha(image),body_calibration_bytes_preserved=True,
         unsigned_UPD_excludes_settings_and_calibration=True,language_unlock_applied=model!='DMC-GM1S' and choice!='restore',
-        existing_GM1_GM5_LUT_targets_unchanged=True,limitations=limitations)
+        limitations=limitations)
     return bytes(image),bytes(output),report

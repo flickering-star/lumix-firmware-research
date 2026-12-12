@@ -10,6 +10,7 @@ import zlib
 from .models import GX9_MODELS,model_spec
 from .protocol import Service,check_frame,checksum
 from .download import checked_firmware,sha
+from .selection import resolve_selection
 
 READ_PAGES=frozenset((0x84027800,0x84200400,0x83f18000,0x84750000))
 GUARDS={0x84027800:'a9ec9274ad4a579011d2f9d4fcd70376e9deb7e5ad29adfedb49fab824c4ffc3',
@@ -96,7 +97,7 @@ def build(raw,key,codec,choice,*,assets,progress,camera_profile,model,delivery='
     from .firmware import catalog,apply_delta
     if model not in GX9_MODELS or camera_profile!='gx9-v15':raise ValueError('Reviewed GX9 1.5 profile required')
     raw=checked_firmware(raw,model);directory=components(raw);root,manifest=catalog(assets,model=model)
-    if choice not in manifest['choices']:raise ValueError('Choose a supported GX9 patch')
+    selection=resolve_selection(choice,manifest);choice=selection.choice
     if delivery not in ('baked','plugin'):raise ValueError('Choose baked firmware or SD plugin')
     plan=manifest['choices'][choice]
     if choice=='luts' and delivery=='plugin':plan=plan['deliveries']['plugin']
@@ -134,7 +135,7 @@ def build(raw,key,codec,choice,*,assets,progress,camera_profile,model,delivery='
         start=entry['offset'];end=start+entry['size']
         if image[start:end]!=raw[start:end] or final[name]!=entry:
             raise ValueError('An unrelated GX9 component changed')
-    return bytes(image),dict(model=model,choice=choice,bytes=len(image),sha256=sha(image),
+    return bytes(image),dict(model=model,choice=choice,patch_selection=selection.report(),bytes=len(image),sha256=sha(image),
         camera_profile=camera_profile,source_internal_revision='0151',target_internal_revision='0151',
         advertised_version='1.5 (update header 0152)' if choice!='restore' else '1.5 official',
         modified_components=changed,official_other_components_unchanged=True,

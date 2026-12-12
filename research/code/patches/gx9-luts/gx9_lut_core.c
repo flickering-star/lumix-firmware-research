@@ -71,8 +71,8 @@ u32 gx9_lut_native_hook(void *request) {
     u8 *r=request;
     u32 index,channel,percent,key,old_id,old_flags,result,i;
     u8 old_stamp[8];
-    volatile u32 *cached_id=(void *)0x05ece76cu;
-    volatile u8 *cached_stamp=(void *)0x06359738u;
+    const volatile u32 *cached_id=(void *)0x05ece76cu;
+    const volatile u8 *cached_stamp=(void *)0x06359738u;
     /* This native ABI already loads/stores request words directly. Its
      * request and per-channel stamp are word aligned; bytewise decoding is
      * needed for file payloads, not these original native fields.
@@ -109,7 +109,11 @@ u32 gx9_lut_native_hook(void *request) {
         cached_stamp[1]!=(u8)(key>>8) || cached_stamp[2]!=(u8)(key>>16) ||
         *(const volatile u32 *)(cached_stamp+4)!=(lease.control>>2)) {
         expand((u16 *)(r+12),c->payload[lease.index],percent);++c->cache_builds;
-        if (c->channel_epoch[channel]!=lease.control) cached_id[channel]=78u;
+        /* The publication epoch is already part of the native compared stamp.
+         * Its original loader detects that change and reloads the banks. Do
+         * not reset the shared native cache to its empty sentinel before the
+         * original control/staging transaction has even started.
+         */
     } else ++c->cache_hits;
     ((void (*)(struct gx9_lut_snapshot_state *,u32))GX9_LUT_SNAPSHOT_RELEASE_ENTRY)(state,lease.index);
     old_flags=*(const u32 *)(r+4);

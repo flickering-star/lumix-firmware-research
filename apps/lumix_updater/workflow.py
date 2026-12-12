@@ -16,6 +16,7 @@ from .models import model_spec
 from .backup import copy_flash,verify_for_camera
 from .backup_firmware import build as build_from_backup
 from .formats import FORMATS,filename as output_filename,write_ahx,route_instructions
+from .selection import resolve_selection
 
 
 class Workflow:
@@ -35,6 +36,8 @@ class Workflow:
         # Invalidate old readiness before any attempted replacement build.
         self.output=None;self.manifest=None;self.enabled=False
         model=self.inspection.model;spec=model_spec(model)
+        _,manifest=catalog(self.assets,model=model)
+        selection=resolve_selection(choice,manifest);choice=selection.choice
         gx9=spec.get('family')=='gx9'
         if delivery is None:delivery='plugin' if gx9 else 'baked'
         if delivery not in ('baked','plugin') or delivery=='plugin' and not gx9:
@@ -82,6 +85,7 @@ class Workflow:
             restore,restore_report=(candidate,report) if choice=='restore' else build(
                 raw,self.inspection.key,codec,'restore',assets=self.assets,progress=progress,
                 camera_profile=self.inspection.profile,model=model)
+        report['patch_selection']=selection.report()
         root.parent.mkdir(parents=True,exist_ok=True)
         # Publish the complete folder only after both firmware files and all
         # instructions are saved. A failed save must not leave a plausible

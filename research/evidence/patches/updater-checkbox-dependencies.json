@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "passed": true,
+  "checkbox_combinations": 24,
+  "GM5_confirmed_targets": {
+    "program": {
+      "bytes": 8388608,
+      "sha256": "8ab3e040751c2240bc5588a3549e8d39f398d08bd3ec7f03d0dc5bc51312a57a",
+      "write_bytes": 7995392
+    },
+    "guires": {
+      "bytes": 12582912,
+      "sha256": "8a651902c0647a5659d6a891f782c9335abef6b51d0bdf49e8975e1e87a39d02",
+      "write_bytes": 12582912
+    },
+    "program2": {
+      "bytes": 3538944,
+      "sha256": "13cb130b0bbd993684f05667c33057bd4f29b2998749828e601eb7e38a37a461",
+      "write_bytes": 3538944
+    }
+  },
+  "all_previous_recipes_byte_exact": true,
+  "GM1_GM1S_GX9_baked_and_plugin_targets_unchanged": true,
+  "GM5_LUT_only_recording_repair_unchanged": true,
+  "stock_restores_unchanged": true,
+  "native_preservation_and_model_profiles_unchanged": true,
+  "backup_raw_and_language_overlay_recognition": true,
+  "independent_delta_stacking": false,
+  "camera_contacted": false,
+  "target_execution": false,
+  "emulator_execution": false,
+  "selection_recipes": {
+    "DMC-GM1S": [
+      "luts",
+      "restore",
+      "stable"
+    ],
+    "DMC-GM5": [
+      "luts",
+      "restore",
+      "stable",
+      "xpan"
+    ],
+    "DC-GX7MK3": [
+      "luts",
+      "restore",
+      "stable"
+    ],
+    "DMC-GM1": [
+      "luts",
+      "restore",
+      "stable"
+    ],
+    "DC-GX9": [
+      "luts",
+      "restore",
+      "stable"
+    ]
+  }
+}

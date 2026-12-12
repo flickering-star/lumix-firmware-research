@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "model": "GX9 / GX7MK3",
+  "firmware": "1.5",
+  "source_before_sha256": "8815b0d2c2693e18a1c33ec5d79cc5514f4843775298259052a6d2a21f931149",
+  "source_after_sha256": "da2aee62ea84b8834493bfbe95bcf9b5c03f029068cf0e08158f3cdf840d7316",
+  "removed_authored_operation": "cached_id[channel]=78",
+  "native_cache_ID": "0x05ece76c",
+  "native_cached_stamp": "0x06359738",
+  "native_stamp_compared_fields": [
+    "bytes0..2",
+    "halfword4",
+    "halfword6"
+  ],
+  "publication_epoch_in_stamp": "lease.control >> 2",
+  "publication_epoch_advances_on_every_snapshot_commit": true,
+  "native_cache_pointers_now_readonly_in_adapter": true,
+  "qualified_native_spans": [
+    {
+      "name": "native_LUT_loader",
+      "start": "0x403e87e",
+      "end_exclusive": "0x403e990",
+      "sha256": "3160a0ef884b8894d923f248b1f56b6acd8ff3973f048d76d3ee1c5eb26d418b",
+      "unchanged_in_new_program": true
+    },
+    {
+      "name": "native_stamp_comparator",
+      "start": "0x423c628",
+      "end_exclusive": "0x423c662",
+      "sha256": "f78726167901a4d51f01f4d853b1b6fad457c03912382295be73f00090d787b3",
+      "unchanged_in_new_program": true
+    },
+    {
+      "name": "native_bank_stager",
+      "start": "0x4046828",
+      "end_exclusive": "0x40468da",
+      "sha256": "922eae5afd1cb3f36799c62af88b2fefcec8886b34325c7150eab63bd34b99aa",
+      "unchanged_in_new_program": true
+    },
+    {
+      "name": "native_cache_literals",
+      "start": "0x403ec98",
+      "end_exclusive": "0x403eca0",
+      "sha256": "2fe119d5b64cc26c6070176d16ef847a54b110c8bae5298e8603b0070572c637",
+      "unchanged_in_new_program": true
+    },
+    {
+      "name": "native_style_apply",
+      "start": "0x427f270",
+      "end_exclusive": "0x427f302",
+      "sha256": "120f3ea39085b1cacd85d99312dbc40e6764c09bd6c3594391fe7e92855e1062",
+      "unchanged_in_new_program": true
+    }
+  ],
+  "shared_build": 120,
+  "linked_common_bytes": 32224,
+  "linked_common_sha256": "c67c304fdc8290d92f03f33cee20584ca1b1381d81179b3407a8cc55fd350d16",
+  "native_bindings": 106,
+  "binding_sites_and_roles_unchanged": true,
+  "new_mutable_reservation": false,
+  "native_Reset_or_settings_layout_changed": false,
+  "native_style_apply_and_save_retained": true,
+  "failed_authored_native_style_shortcut_removed": true,
+  "deliveries": {
+    "baked": {
+      "candidate": 22,
+      "UPD_sha256": "03f6165dbbb0f94722cbee758c45a841142182fcc5e6924dea429424cb7fcdd8"
+    },
+    "plugin": {
+      "candidate": 8,
+      "UPD_sha256": "5907e2c4c13d519f9833bc97ee02443992a48a853cc4c17f9f75e52dc5662a8d"
+    }
+  },
+  "plugin_file_sha256": "cfc5528194759143ff2e2d3066da60941d74eab249f0e17c03d0ac1da1f61876",
+  "plugin_loader_UPD_unchanged": true,
+  "archive_sha256": "27e975e4fcd4cbbe2c30e87c2987b2b83fdc86a80e188d1aa19a9b679cf87880",
+  "owner_symptom": "Intermittent black screen of about a quarter second during Quick Menu style changes; full-screen versus live-view-only not recalled.",
+  "owner_suggested_table_zeroing_or_memory_corruption_not_ruled_out": true,
+  "physical_flicker_fix_confirmed": false,
+  "root_cause_confirmed": false,
+  "tests_run": false,
+  "target_or_C_execution": false,
+  "new_camera_or_card_access": false,
+  "publication_performed": false,
+  "USB_mapping_coverage_added": 0,
+  "reviewed_C_functions_added": 0
+}

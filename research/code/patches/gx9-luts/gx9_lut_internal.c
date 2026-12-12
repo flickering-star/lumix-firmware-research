@@ -10,7 +10,12 @@
 #define IO ((u8 *)GX9_LUT_IO_ADDRESS)
 int gx9_lut_internal_available(void) {
     u32 drive=0;
-    return !((u32 (*)(u32,u32 *))0x04179b29u)(1u,&drive) && drive;
+    /* Registration can survive while the native volume is no longer ready.
+     * Use the same SDK readiness check as the original startup media path;
+     * a nonzero retained drive pointer alone does not permit file access.
+     */
+    return !((u32 (*)(u32,u32 *))0x04179b29u)(1u,&drive) && drive &&
+        !((u32 (*)(u32,u32))0x04177b0fu)(drive,1u);
 }
 static u32 le16(const u8 *p) {return (u32)p[0]|((u32)p[1]<<8);}
 static u32 le32(const u8 *p) {return le16(p)|(le16(p+2)<<16);}
@@ -45,5 +50,5 @@ int gx9_lut_internal_prepare(void) {
      * SDK release unmounts the whole drive; never release it behind another
      * original file client. Future opens recheck native registration.
      */
-    return registered==drive;
+    return registered==drive && !((u32 (*)(u32,u32))0x04177b0fu)(registered,1u);
 }

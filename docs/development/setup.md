@@ -49,9 +49,9 @@ retains its tested DLL hash check and creates an artifact, not a release.
 
 The builder normally runs its frozen-app checks. `--skip-checks` is available
 for an explicitly requested packaging-only build. Neither choice establishes
-that a camera update works. The 0.2.16 app release uses the owner-tested candidates with the
-previous GM5 LUT target and a recommended plugin default. Future payload
-changes still need camera testing.
+that a camera update works. Updater 0.2.19 includes the owner-confirmed GM5 65:24 recipe and working GX9
+baked/plugin LUT delivery. Its checkbox dependency audit checks complete
+recipes; new firmware payloads still require camera testing.
 
 ## Existing checks
 
