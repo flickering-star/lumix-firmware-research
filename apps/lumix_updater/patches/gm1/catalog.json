@@ -238,5 +238,33 @@
     ],
     "new_filesystem_or_boot_changes": false,
     "xpan_included": false
+  },
+  "patch_selection": {
+    "schema": 1,
+    "features": {
+      "stable": {
+        "label": "Language unlock + update access",
+        "description": "Unlock existing menu languages and permanent custom-update access.",
+        "requires": []
+      },
+      "luts": {
+        "label": "LUT library \u2014 ten cells",
+        "description": "Ten LUT cells with carousel redraw and Fn Photo Style rows; native aspect ratios.",
+        "requires": [
+          "stable"
+        ]
+      }
+    },
+    "recipes": {
+      "restore": [],
+      "stable": [
+        "stable"
+      ],
+      "luts": [
+        "stable",
+        "luts"
+      ]
+    },
+    "resolution": "Complete hash-pinned recipe; no independent delta stacking"
   }
 }

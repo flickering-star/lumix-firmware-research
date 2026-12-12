@@ -20,6 +20,7 @@ from .workflow import Workflow
 from .models import model_spec
 from .formats import FORMATS
 from .scrolling import bind_scrolling
+from .selection import feature_definitions,resolve_selection,toggle_feature
 
 
 class App:
@@ -66,15 +67,14 @@ class App:
         page=ttk.Frame(canvas);window=canvas.create_window(0,0,window=page,anchor='nw')
         page.bind('<Configure>',lambda e:canvas.configure(scrollregion=canvas.bbox('all')))
         canvas.bind('<Configure>',lambda e:canvas.itemconfigure(window,width=e.width))
-        ttk.Label(page,text='Choose the firmware',font=('TkDefaultFont',13,'bold')).pack(anchor='w')
+        ttk.Label(page,text='Choose patches',font=('TkDefaultFont',13,'bold')).pack(anchor='w')
         self.choice=tk.StringVar(value='stable')
-        self.choice_buttons=[]
-        self.choice_descriptions=[]
-        for key in ('stable','luts','restore'):
-            item=self.catalog['choices'][key]
-            b=ttk.Radiobutton(page,text=item['label'],variable=self.choice,value=key);b.pack(anchor='w',pady=(13,0));self.choice_buttons.append(b)
-            label=ttk.Label(page,text=item['description'],wraplength=620)
-            label.pack(anchor='w',padx=23,pady=(2,0));self.choice_descriptions.append(label)
+        self.patch_frame=ttk.Frame(page);self.patch_frame.pack(fill='x')
+        self.patch_notice=tk.StringVar()
+        self.rebuild_patch_controls()
+        ttk.Label(page,textvariable=self.patch_notice,wraplength=620).pack(anchor='w',pady=(12,0))
+        ttk.Label(page,text='Required patches are checked automatically. Unchecking a requirement also removes patches that need it. '
+            'Leave every patch unchecked to prepare stock restore.',wraplength=620).pack(anchor='w',pady=(6,0))
         self.delivery=tk.StringVar(value='plugin')
         self.delivery_frame=ttk.Frame(page)
         ttk.Label(self.delivery_frame,text='GX9 LUT delivery:').pack(side='left')
@@ -113,7 +113,7 @@ class App:
             'GM1S always uses a backup and does not receive a language unlock.',wraplength=610).pack(anchor='w',pady=(12,0))
         self.build_button=ttk.Button(page,text='Prepare update and stock restore…',command=self.on_prepare,state='disabled')
         self.build_button.pack(anchor='w',pady=(18,0))
-        bind_scrolling(self.pages[1],canvas)
+        self.attach_firmware_scroll=bind_scrolling(self.pages[1],canvas)
         page=self.pages[2]
         instructions=ttk.Frame(page);instructions.pack(fill='both',expand=True)
         self.steps=tk.Text(instructions,width=1,height=9,wrap='word',relief='flat',font=('TkDefaultFont',11))
@@ -147,6 +147,43 @@ class App:
             self.help_window.lift();return
         self.help_window=show_help(self.root)
 
+    def rebuild_patch_controls(self):
+        for child in self.patch_frame.winfo_children():child.destroy()
+        self.patch_requested={'stable'};self.patch_vars={};self.choice_buttons=[]
+        for key,item in feature_definitions(self.catalog).items():
+            variable=tk.BooleanVar();self.patch_vars[key]=variable
+            button=ttk.Checkbutton(self.patch_frame,text=item['label'],variable=variable,
+                command=lambda key=key:self.patch_changed(key))
+            button.pack(anchor='w',pady=(13,0));self.choice_buttons.append(button)
+            ttk.Label(self.patch_frame,text=item['description'],wraplength=620).pack(anchor='w',padx=23,pady=(2,0))
+        self.apply_patch_selection(invalidate=False)
+        if hasattr(self,'attach_firmware_scroll'):self.attach_firmware_scroll(self.patch_frame)
+
+    def apply_patch_selection(self,*,invalidate=True):
+        selection=resolve_selection(self.patch_requested,self.catalog)
+        self.patch_requested=set(selection.requested);self.choice.set(selection.choice)
+        for key,variable in self.patch_vars.items():variable.set(key in selection.included)
+        features=feature_definitions(self.catalog)
+        added=selection.report()['dependencies_added']
+        self.patch_notice.set('Stock restore selected: the prepared update removes the research patches.' if not selection.included else
+            ('Automatically included: '+', '.join(features[key]['label'] for key in added)+'.' if added else
+             'Selected patches: '+', '.join(features[key]['label'] for key in selection.included)+'.'))
+        if hasattr(self,'delivery_frame'):
+            gx9=bool(self.workflow.inspection and model_spec(self.workflow.inspection.model).get('family')=='gx9')
+            if gx9 and 'luts' in selection.included:
+                self.delivery_frame.pack(before=self.delivery_anchor,fill='x',pady=(12,0))
+            else:self.delivery_frame.pack_forget()
+        if invalidate and self.workflow.output is not None:
+            self.workflow.output=None;self.workflow.manifest=None;self.workflow.enabled=False
+            self.card.set(False);self.open_button.configure(state='disabled');self.enable_button.configure(state='disabled')
+            self.card_check.configure(state='disabled');self.set_limitations([])
+            self.set_steps('Patch selection changed. Prepare new firmware files before installation.')
+
+    def patch_changed(self,key):
+        if self.busy:return
+        selection=toggle_feature(self.patch_requested,key,self.patch_vars[key].get(),self.catalog)
+        self.patch_requested=set(selection.requested);self.apply_patch_selection()
+
     def set_steps(self,text):
         self.steps.configure(state='normal');self.steps.delete('1.0','end');self.steps.insert('1.0',text);self.steps.configure(state='disabled')
 
@@ -159,6 +196,7 @@ class App:
         if self.busy:return
         self.busy=action;self.status.set('Working…')
         for button in (self.read_button,self.build_button,self.enable_button,self.open_button,self.backup_button):button.configure(state='disabled')
+        for button in self.choice_buttons:button.configure(state='disabled')
         if self.driver_button:self.driver_button.configure(state='disabled')
         if self.driver_install_button:self.driver_install_button.configure(state='disabled')
         if action=='backup' or action=='prepare' and self.source.get()=='backup':
@@ -180,6 +218,7 @@ class App:
                     self.bar.configure(maximum=max(1,total),value=done)
                     continue
                 action,result=payload;self.busy=None;self.read_button.configure(state='normal')
+                for button in self.choice_buttons:button.configure(state='normal')
                 if self.driver_button:self.driver_button.configure(state='normal')
                 if self.driver_install_button:self.driver_install_button.configure(state='normal')
                 self.backup_button.configure(state='normal',text='Data backup / Resume…')
@@ -218,16 +257,14 @@ class App:
                 elif action=='inspect':
                     enabled=result['modified_updates_enabled']
                     _,self.catalog=catalog(self.assets,model=result['model'])
-                    for i,key in enumerate(('stable','luts','restore')):
-                        self.choice_buttons[i].configure(text=self.catalog['choices'][key]['label'])
-                        self.choice_descriptions[i].configure(text=self.catalog['choices'][key]['description'])
+                    self.rebuild_patch_controls()
                     spec=model_spec(result['model']);official=spec.get('official_firmware_available',True)
                     gx9=spec.get('family')=='gx9'
                     if gx9:
-                        self.delivery_frame.pack(before=self.delivery_anchor,fill='x',pady=(12,0))
                         self.delivery.set('plugin');self.delivery_menu.current(1)
                     else:
                         self.delivery_frame.pack_forget();self.delivery.set('baked');self.delivery_menu.current(0)
+                    self.apply_patch_selection(invalidate=False)
                     self.backup_source_button.configure(state='disabled' if gx9 else 'normal')
                     self.backup_button.configure(state='disabled' if gx9 else 'normal')
                     if gx9:
@@ -330,14 +367,16 @@ class App:
         if self.source.get()=='local' and not self.local.get():return
         parent=filedialog.askdirectory(parent=self.root,title='Choose where to save the prepared firmware')
         if not parent:return
-        choice=self.choice.get();local=self.local.get() if self.source.get()=='local' else None
+        selection=resolve_selection(self.patch_requested,self.catalog)
+        choice=selection.choice;requested=selection.requested
+        local=self.local.get() if self.source.get()=='local' else None
         backup=self.backup_source.get() if self.source.get()=='backup' else None
         output_format=self.format.get();self.backup_cancel.clear()
         delivery=self.delivery.get() if choice=='luts' else 'baked'
         model=self.workflow.inspection.model
         destination=Path(parent)/(model_spec(model)['token']+'-'+choice+'-'+datetime.now().strftime('%Y%m%d-%H%M%S'))
         self.open_button.configure(state='disabled');self.enable_button.configure(state='disabled')
-        self.start('prepare',lambda p:self.workflow.prepare(choice,destination,local_firmware=local,
+        self.start('prepare',lambda p:self.workflow.prepare(requested,destination,local_firmware=local,
             backup_folder=backup,output_format=output_format,delivery=delivery,progress=p,cancel=self.backup_cancel))
 
     def on_enable(self):

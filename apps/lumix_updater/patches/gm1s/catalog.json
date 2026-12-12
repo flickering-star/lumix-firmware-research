@@ -221,5 +221,33 @@
     ],
     "new_filesystem_or_boot_changes": false,
     "xpan_included": false
+  },
+  "patch_selection": {
+    "schema": 1,
+    "features": {
+      "stable": {
+        "label": "Custom-update access",
+        "description": "Original GM1S application with stored update policy0; no language changes.",
+        "requires": []
+      },
+      "luts": {
+        "label": "LUT library \u2014 ten cells",
+        "description": "Ten LUT cells with carousel redraw and Fn Photo Style rows; native aspect ratios.",
+        "requires": [
+          "stable"
+        ]
+      }
+    },
+    "recipes": {
+      "restore": [],
+      "stable": [
+        "stable"
+      ],
+      "luts": [
+        "stable",
+        "luts"
+      ]
+    },
+    "resolution": "Complete hash-pinned recipe; no independent delta stacking"
   }
 }

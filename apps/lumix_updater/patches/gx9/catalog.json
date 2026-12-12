@@ -134,5 +134,33 @@
     "known_profile_switch_pause": true,
     "plugin_loader_UPD_unchanged": true,
     "new_original_native_function_body_changes": false
+  },
+  "patch_selection": {
+    "schema": 1,
+    "features": {
+      "stable": {
+        "label": "Custom-update access",
+        "description": "Original GX9 1.5 with policy1; native language behavior.",
+        "requires": []
+      },
+      "luts": {
+        "label": "LUT library \u2014 ten cells",
+        "description": "Ten LUT cells with per-cell opacity and tuning. SD plugin is recommended; baked firmware is also available.",
+        "requires": [
+          "stable"
+        ]
+      }
+    },
+    "recipes": {
+      "restore": [],
+      "stable": [
+        "stable"
+      ],
+      "luts": [
+        "stable",
+        "luts"
+      ]
+    },
+    "resolution": "Complete hash-pinned recipe; no independent delta stacking"
   }
 }

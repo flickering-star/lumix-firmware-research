@@ -15,6 +15,7 @@ from .download import checked_firmware, sha
 from .models import model_spec
 from .languages import apply_languages
 from .preservation import check_preserved
+from .selection import feature_definitions,resolve_selection
 
 START, DIRECTORY, ENTRY = 0x600, 0x2EC, 92
 DESTINATIONS = {'program': 0, 'guires': 0x800000, 'program2': 0x1400000}
@@ -110,8 +111,10 @@ def catalog(root=None,*,model='DMC-GM5'):
         raw=(root/'catalog.json').read_bytes()
         if expected is None or sha(raw)!=expected:raise ValueError('The model-specific catalog hash differs')
         value=json.loads(raw)
-    if value.get('schema')!=1 or value.get('model')!=model_spec(model).get('catalog_model',model) or set(value['choices'])!={'stable','luts','restore'}:
+    allowed={'stable','luts','restore'}|({'xpan'} if model=='DMC-GM5' else set())
+    if value.get('schema')!=1 or value.get('model')!=model_spec(model).get('catalog_model',model) or set(value['choices'])!=allowed:
         raise ValueError('Unsupported bundled patch catalog')
+    feature_definitions(value)
     return root,value
 
 
@@ -161,7 +164,7 @@ def build(raw, key, codec, choice, *, assets=None, progress=lambda *_:None,camer
     spec=model_spec(model);destinations=spec['destinations']
     raw=checked_firmware(raw,model)
     root,manifest=catalog(assets,model=model)
-    if choice not in manifest['choices']:raise ValueError('Choose a supported patch or stock restore')
+    selection=resolve_selection(choice,manifest);choice=selection.choice
     plan=manifest['choices'][choice]
     if camera_profile not in spec['profiles'].values() or camera_profile not in manifest['supported_camera_profiles']:
         raise ValueError('Unsupported camera profile for firmware preparation')
@@ -201,7 +204,7 @@ def build(raw, key, codec, choice, *, assets=None, progress=lambda *_:None,camer
             policy=target_spec['policy_rom']-0x40000000+target_spec['policy_rom_offset']
             if plain[policy:policy+2]!=(1 if choice=='restore' else 0).to_bytes(2,'little'):
                 raise ValueError('Reconstructed update policy differs from the selected patch')
-            if choice=='luts' and (length!=spec['lut_program_bytes']
+            if 'luts' in selection.included and (length!=spec['lut_program_bytes']
                     or plain[length:]!=b'\xff'*(len(plain)-length)):
                 raise ValueError('LUT update would overwrite or omit undeclared flash data')
         if name=='program' and choice!='restore':
@@ -249,7 +252,7 @@ def build(raw, key, codec, choice, *, assets=None, progress=lambda *_:None,camer
         limitations.append('The camera still displays firmware 1.1; its internal program revision changes from '
             f'{source_revision:04x} to the reviewed {target_revision:04x} patch base. '
             'The separately prepared stock restore matches the detected starting profile.')
-    report=dict(model=model,choice=choice,bytes=len(output),sha256=sha(output),camera_profile=camera_profile,
+    report=dict(model=model,choice=choice,patch_selection=selection.report(),bytes=len(output),sha256=sha(output),camera_profile=camera_profile,
         components=[dict(name=n,destination=d,bytes=len(p),sha256=sha(p)) for n,d,p in parts],
         advertised_version='1.1f' if model=='DMC-GM5' else '1.1 (header 0111)',installed_version_preserved=source_revision==target_revision,
         duration_policy_removed=False,recording_limits_preserved=True,

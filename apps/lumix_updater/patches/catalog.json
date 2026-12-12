@@ -111,6 +111,46 @@
           "patch_sha256": "89c2c572ffc470f85abd00bf8c5297ce064729c4dbf5816b413909020325fd6d"
         }
       }
+    },
+    "xpan": {
+      "label": "65:24 + LUT library",
+      "description": "Owner-confirmed GM5 65:24 crop, fast playback, focus magnifiers and ten-cell LUT library.",
+      "limitations": [
+        "All patch code was written by a chatbot. Flashing Panasonic cameras is risky because independent recovery options are unproven.",
+        "Only the exact reviewed model/revision and compatible research patches are supported. Settings/body calibration are excluded.",
+        "The app prepares SD updates. It never flashes the camera over USB or installs a recovery loader.",
+        "LUT import requires a FAT32 card. exFAT import is unavailable. Put compatible VLT/CUBE files with short ASCII names in the card root.",
+        "LUTs are reduced to a 9 \u00d7 9 \u00d7 9 hardware table with 6-bit values. The update preserves existing saved LUT banks.",
+        "GM5 LUT video, Library and Playback operation were tested on the camera.",
+        "Native recording limits are preserved. The withdrawn limit-removal patch can corrupt video files beyond30 minutes; install a newly prepared update to restore native limits if it was previously used.",
+        "Retained LUT data uses a 128 KiB child of native pool10. The owner confirmed the December 6 candidate keeps colors after video recording. Saved LUT banks, settings format, native allocators and boot/startup are unchanged.",
+        "65:24 uses the complete tested LUT-support recipe. The required update-access and LUT patches are included automatically.",
+        "The owner confirmed the final inset magnifier candidate. Original native instructions, SD library, kernel, startup and task descriptors are unchanged.",
+        "LUT import remains FAT32-only; the unconfirmed exFAT importer is excluded."
+      ],
+      "components": {
+        "program": {
+          "source_sha256": "e6ce3a0764fd56e0f255d4412d30b1f9f73b5282b333c0fe80f16dc11833078c",
+          "target_sha256": "8ab3e040751c2240bc5588a3549e8d39f398d08bd3ec7f03d0dc5bc51312a57a",
+          "write_bytes": 7995392,
+          "file": "xpan-program.lxdp",
+          "patch_sha256": "2ad4a5857c0ded50a0f4ddfcf8c3aabf5c601c5eec56e837c402b75e8722b4d8"
+        },
+        "guires": {
+          "source_sha256": "5e59a45117179101881b5be459056faa86759524a3a60f570787d138b35305c2",
+          "target_sha256": "8a651902c0647a5659d6a891f782c9335abef6b51d0bdf49e8975e1e87a39d02",
+          "write_bytes": 12582912,
+          "file": "xpan-guires.lxdp",
+          "patch_sha256": "332f0f404d1645023dea2ec7935914ff54150ceaa0da7e04f641983228e4bd14"
+        },
+        "program2": {
+          "source_sha256": "90dd3e4a19c6008571f1623e4d849f245b279473f43e3b13f8b763e6c94a53a5",
+          "target_sha256": "13cb130b0bbd993684f05667c33057bd4f29b2998749828e601eb7e38a37a461",
+          "write_bytes": 3538944,
+          "file": "xpan-program2.lxdp",
+          "patch_sha256": "f125d6fb0f799e0b805c739076d53da8595de3e3c8e7ca73e082df337aeea576"
+        }
+      }
     }
   },
   "lut_build_sha256": "ebd20505b8aaeac2a11d8f0e5aff17a2f1d5bf9970c4d574d5e1fbff7b75249e",
@@ -149,7 +189,7 @@
   "encryption_key_included": false,
   "exfat_overlay_withdrawn": true,
   "native_startup_edits_forbidden": true,
-  "xpan_overlay_included": false,
+  "xpan_overlay_included": true,
   "restore_components_by_profile": {
     "gm5-official-0110": {
       "program": {
@@ -183,10 +223,10 @@
     "DC-GX7MK3": "gx9"
   },
   "model_catalog_sha256": {
-    "DMC-GM1": "fc2728839ffe6c4dc98365b37d54722362ece105ff2af48cb73cd8e80eb92e1d",
-    "DMC-GM1S": "1b697c6c8ab3aa341b18dccd96466b41d3f237179d83f19674ef70457809206f",
-    "DC-GX9": "95170bb21fd81b57895151c2676d5a24348bc2b92fa33a5bc9c8d6b27c46ce48",
-    "DC-GX7MK3": "95170bb21fd81b57895151c2676d5a24348bc2b92fa33a5bc9c8d6b27c46ce48"
+    "DMC-GM1": "92363b83a071ae32cef01a1ce6e31cd3d5b575115a9ee85804b772a5be1f0ff3",
+    "DMC-GM1S": "c97cb4cb1a3443b11a8cfbd4da9a615fea293bcdc3921c4a7cf5cd934f3416a5",
+    "DC-GX9": "eab4879a59ee01a05de535b30982067e24082cc407b7bc98735034df098f4c92",
+    "DC-GX7MK3": "eab4879a59ee01a05de535b30982067e24082cc407b7bc98735034df098f4c92"
   },
   "recording_limit_patch_withdrawn": true,
   "recognized_installed_components": [
@@ -276,5 +316,52 @@
       "0x13400000"
     ],
     "retained_bytes": 131072
+  },
+  "xpan_confirmed_component_sha256": {
+    "program": "8ab3e040751c2240bc5588a3549e8d39f398d08bd3ec7f03d0dc5bc51312a57a",
+    "program2": "13cb130b0bbd993684f05667c33057bd4f29b2998749828e601eb7e38a37a461",
+    "guires": "8a651902c0647a5659d6a891f782c9335abef6b51d0bdf49e8975e1e87a39d02"
+  },
+  "xpan_confirmation": "Owner confirmed GM5 candidate39; desktop integration uses those exact components before the existing language overlay.",
+  "patch_selection": {
+    "schema": 1,
+    "features": {
+      "stable": {
+        "label": "Language unlock + update access",
+        "description": "Unlock existing menu languages and permanent custom-update access.",
+        "requires": []
+      },
+      "luts": {
+        "label": "LUT library \u2014 ten cells",
+        "description": "Ten saved LUT cells with the owner-confirmed recording-stop memory fix, carousel redraw and Fn Photo Style rows.",
+        "requires": [
+          "stable"
+        ]
+      },
+      "xpan": {
+        "label": "65:24 aspect ratio",
+        "description": "Includes the required LUT library and custom-update access. Uses the confirmed GM5 crop, playback and focus magnifiers.",
+        "requires": [
+          "stable",
+          "luts"
+        ]
+      }
+    },
+    "recipes": {
+      "restore": [],
+      "stable": [
+        "stable"
+      ],
+      "luts": [
+        "stable",
+        "luts"
+      ],
+      "xpan": [
+        "stable",
+        "luts",
+        "xpan"
+      ]
+    },
+    "resolution": "Complete hash-pinned recipe; no independent delta stacking"
   }
 }

@@ -6,8 +6,8 @@
 | GM1 LUTs | Brief colored lines after Import/No LUT remain; opacity cache has some overhead |
 | GM5 cache / 23-cell experiments | Excluded from released app payloads |
 | Experimental GM exFAT import | No confirmed repair; later experimental routes froze the camera |
-| 65:24 | Experimental; GM5 candidate33 playback is owner-confirmed fixed; current35 first-screen Pinpoint no longer sticks. Magnified Pinpoint geometry and exFAT import still require repairs |
-| GX9 profile switching | Prepared0.2.18 uses the owner-reported working build; profile changes can briefly pause live view and are a little slower than native switching. Plugin is recommended |
+| 65:24 | The confirmed GM5 recipe is included in 0.2.19 with required LUT support. Other-model builds remain experimental; GM exFAT import is still unavailable |
+| GX9 profile switching | 0.2.19 includes the owner-reported working build; profile changes can briefly pause live view and are a little slower than native switching. Plugin is recommended |
 | GX9 delivery coverage | The latest matching package is reported working; the owner did not specify which delivery was retested. Baked and plugin share LUT code, with different storage policies |
 | GX9 app validation | Mac/Windows apps owner-tested; GX9 camera workflow on Mac and a new flash of app-generated plugin output were not covered |
 | GM5 recording reset | Fixed in 0.2.17 by native pool10 backing; owner confirmed the December 6 candidate |

@@ -1,6 +1,6 @@
 # Desktop updater
 
-The [public 0.2.17 release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.17)
+The [public 0.2.19 release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.19)
 supports reviewed GM1, GM1S, GM5 and GX9/GX7MK3 builds. It prepares SD update files; it does
 not flash the camera over USB or write the SD card automatically.
 
@@ -31,7 +31,7 @@ receives no language unlock.
 ## Prepare and install
 
 1. Connect one awake camera in its model-specific service mode.
-2. Use **Read camera**, select a patch or stock restore, and choose its source.
+2. Use **Read camera**, check the desired patches, and choose the firmware source.
 3. Select the output format and prepare a new destination folder.
 4. Follow the generated instructions for that exact file. Candidate and stock
    restore are alternatives; copy one intended update to the card.
@@ -39,6 +39,25 @@ receives no language unlock.
 For GM stock restore, reset settings while patched firmware is still running,
 as directed by the app. Read [format differences](update-formats.md),
 [backup/recovery](backup-recovery.md) and [known issues](known-issues.md).
+
+## Patch checkboxes
+
+Custom-update access is required by LUTs. The GM5 65:24 build also requires LUT
+support; selecting it checks both requirements automatically. Removing a
+requirement removes its dependent patches. No boxes checked means stock restore.
+GM1/GM5 update access includes the existing language unlock; GM1S and GX9 retain
+their model-specific language behavior.
+
+Each combination selects a complete hash-pinned recipe, including matching
+program, graphics and processor components. The app does not stack separate
+feature deltas. The official-file and same-body-backup routes enforce the same
+dependency rules. Changing checkboxes requires preparing new firmware before
+the app can enable its installation.
+
+The GM5 65:24 recipe includes the confirmed live-view, fast Medium/Large playback,
+labels, Quick Menu, AF movement and inset magnifier fixes. LUT-only retains its
+separately tested recording-stop repair. GM1/GM1S 65:24 remains unavailable in
+the app, and the unconfirmed GM exFAT importer is excluded.
 
 ## Windows USB
 
@@ -67,7 +86,7 @@ Completed backups are checked locally and against available USB identity and
 The plugin output includes `GX9V15.PLG` and the minimal loader update. Keep the
 matching PLG at the SD root. It stores LUT tables, opacity and tuning on SD;
 baked firmware uses internal B: storage. There is no store migration.
-Prepared0.2.18 includes the owner-reported working baked22/plugin8 LUT
+Updater 0.2.19 includes the owner-reported working baked22/plugin8 LUT
 implementation. Switching profiles can briefly pause live view, so it is a
 little slower than native style switching. Plugin delivery is recommended.
 Baked uses internal B: for custom tables/tuning; plugin uses SD only. The

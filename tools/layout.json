@@ -6938,6 +6938,60 @@
       "path": "research/evidence/gx9-owner-working-feedback-20261211.json",
       "sha256": "7553644e21d183fde854d976cd824b619d9726db0029a3d48388946cc2f8c56b",
       "mode": "100644"
+    },
+    {
+      "legacy": "research/gm5_xpan_pip_dimensions.S",
+      "path": "research/code/patches/gm5_xpan_pip_dimensions.S",
+      "sha256": "2cdab96a57b8244c61a42486edf65bb3eab3a9af9cf221defcd1edf7c788f707",
+      "mode": "100644"
+    },
+    {
+      "legacy": "research/gm5_xpan_pip_route.S",
+      "path": "research/code/patches/gm5_xpan_pip_route.S",
+      "sha256": "f3da3f1cb2d473962b8a703ebc3752094fe1678f782474433dfea3d6c385a3b2",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/lumix_updater_confirmed_gm5.py",
+      "path": "research/scripts/development/lumix_updater_confirmed_gm5.py",
+      "sha256": "6863d45520993209c72e8e687b76d60f8ba64531b92c9672a4931369539bdc71",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/lumix_updater_selection_audit.py",
+      "path": "research/scripts/development/lumix_updater_selection_audit.py",
+      "sha256": "cb7fb260aba544df797e24d4e65223fdc2468d9471a606a6d129ed3902c7cd83",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gm5_display_routes.py",
+      "path": "research/scripts/emulation/gm5_display_routes.py",
+      "sha256": "ed3298904dc2a719fef6d3e0969575d7b98f1756f98a3ebb4bcd7f59573392f5",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gm5_viewer_source.py",
+      "path": "research/scripts/emulation/gm5_viewer_source.py",
+      "sha256": "b81d69ecf22d13faf63b2fa00680772f05ba1cde9f3f04affc2ae636dec5b890",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gm5_xpan_pip_sampling.py",
+      "path": "research/scripts/patches/gm5_xpan_pip_sampling.py",
+      "sha256": "a041ee7734e170bc3f9c85f73288eda8abcff7a6335f8ae347c645fdd62fe0e4",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gm_usb_maintenance_map.py",
+      "path": "research/scripts/usb/gm_usb_maintenance_map.py",
+      "sha256": "04150799c03ae1d530adc3baf0c798aade38bdc4df1151f51120c5bcb5bececc",
+      "mode": "100644"
+    },
+    {
+      "legacy": "tools/gm_usb_protocol_map.py",
+      "path": "research/scripts/usb/gm_usb_protocol_map.py",
+      "sha256": "d3a4a15fcea89624595a4559d7be85881aabe97013116504ab66464340b9d997",
+      "mode": "100644"
     }
   ],
   "historical_docs": [
