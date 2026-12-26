@@ -38,22 +38,23 @@
   "choices": {
     "stable": {
       "label": "Language unlock + update access",
-      "description": "Unlock existing menu languages and permanent custom-update access.",
+      "description": "Unlock existing menu languages, permanent custom-update access, and firmware version-check bypass (accepts equal/older unmodified official Panasonic stock .bin files directly).",
       "limitations": [
         "All patch code was written by a chatbot. Flashing Panasonic cameras is risky because independent recovery options are unproven.",
         "Only the exact reviewed model/revision and compatible research patches are supported. Settings/body calibration are excluded.",
         "The app prepares SD updates. It never flashes the camera over USB or installs a recovery loader.",
         "Existing language choices are exposed; the camera region and video standards are unchanged.",
         "The camera will accept unsigned custom updates. Saved experimental LUT cells are cleared.",
-        "Native recording limits are preserved. The withdrawn limit-removal patch can corrupt video files beyond30 minutes; install a newly prepared update to restore native limits if it was previously used."
+        "Native recording limits are preserved. The withdrawn limit-removal patch can corrupt video files beyond30 minutes; install a newly prepared update to restore native limits if it was previously used.",
+        "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
       ],
       "components": {
         "program": {
           "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
-          "target_sha256": "d2bec4689b014408a204e06095c65978eb36c67c81f9250059612678a28a4a25",
+          "target_sha256": "5cc1d4883ced6b048f4ef71eb0125adcf82e7ebfca93703fb7206282c42c5e29",
           "write_bytes": 9437184,
-          "file": "stable-program.lxdp",
-          "patch_sha256": "c82a82a3c6da00583a8e0614db6c86ee53c6731941d3cee303665812bc8886ed"
+          "file": "v4-stable-program.lxdp",
+          "patch_sha256": "d4fcd5a44426b1271a9429c8b483fb606d04fcd0606b8a774949fa6c17b3bfb5"
         },
         "guires": {
           "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
@@ -64,10 +65,10 @@
         },
         "program2": {
           "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
-          "target_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+          "target_sha256": "5361dac0451915684f3a1981b8507fe5f78924586c6dd190f45d983ce582e3e8",
           "write_bytes": 3538944,
-          "file": null,
-          "patch_sha256": null
+          "file": "v4-stable-program2.lxdp",
+          "patch_sha256": "8f0f1942ba203f9d1d12022ac484293a7a37d0cf98c26c4239ba775e9dd51161"
         }
       }
     },
@@ -114,15 +115,16 @@
         "Owner-confirmed on physical camera hardware. Native startup, kernel, SD drivers and recording limits are preserved.",
         "Supports FAT32 and exFAT SD cards for direct LUT import. Put compatible .VLT/.CUBE files in the card root.",
         "Preserves saved LUT bank sectors, settings and calibration. The 21-cell bank format differs from older 10-cell libraries; keep a backup and your original LUT files.",
-        "GM1 Opacity uses the blend cache by ShawnMayer (credited in Help & credits)."
+        "GM1 Opacity uses the blend cache by ShawnMayer (credited in Help & credits).",
+        "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
       ],
       "components": {
         "program": {
           "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
-          "target_sha256": "addce39ad47c8ec8ecb8ec683cd8e387a719d8388031d0041bb9288faa799319",
+          "target_sha256": "d2ac34f4744177452631494b5443bd7db79a96f231a2e37143197fa10847e513",
           "write_bytes": 8912896,
-          "file": "v3-luts-program.lxdp",
-          "patch_sha256": "6fd404277461beeb4b4c741b1825bbcef12d37a13ef1a4712a9b33e58895fe63"
+          "file": "v4-luts-program.lxdp",
+          "patch_sha256": "c5faa18b9f6300175204ae5f19ef56edbf2d675cf7db96724788b1a5ba4d85e5"
         },
         "guires": {
           "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
@@ -133,10 +135,10 @@
         },
         "program2": {
           "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
-          "target_sha256": "961c0e0983f51b77c49e1083624c5e50d96add7b71088b246a2b185cb57b20c1",
+          "target_sha256": "35f4f11d9fb47e10c6ccfdbd4c3670dbb837972e698018148f3ffe00ed4bbab3",
           "write_bytes": 3538944,
-          "file": "v3-luts-program2.lxdp",
-          "patch_sha256": "9232a5d3fc412d42394d3d504cd96317e4fe1a059b3397433a20b37554896f70"
+          "file": "v4-luts-program2.lxdp",
+          "patch_sha256": "05716fc229a5c818b052091272084a74eb2cfb6582aff6d4e1ab3e7afee882f6"
         }
       }
     },
@@ -150,15 +152,16 @@
         "Owner-confirmed on physical camera hardware. Native startup, kernel, SD drivers and recording limits are preserved.",
         "Supports FAT32 and exFAT SD cards for direct LUT import. Put compatible .VLT/.CUBE files in the card root.",
         "Preserves saved LUT bank sectors, settings and calibration. The 21-cell bank format differs from older 10-cell libraries; keep a backup and your original LUT files.",
-        "GM1 Opacity uses the blend cache by ShawnMayer (credited in Help & credits)."
+        "GM1 Opacity uses the blend cache by ShawnMayer (credited in Help & credits).",
+        "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
       ],
       "components": {
         "program": {
           "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
-          "target_sha256": "001eeea7a761781c635699ca32618302cef7f554bf66ad6f7df3924a39748e9e",
+          "target_sha256": "c4ad3fa1ebdf5668de6f73a9f6e91d72609e05d7622c88abe1ed8ed26de96838",
           "write_bytes": 8912896,
-          "file": "v3-xpan-program.lxdp",
-          "patch_sha256": "533545aa2b3975c4b78931fa1aebc961d6f9fd72747dc73854f02315aaa548dc"
+          "file": "v4-xpan-program.lxdp",
+          "patch_sha256": "186ad2ccc79ec4778f1791a79620224c0d08aaf6edf75538476682e6ea58631f"
         },
         "guires": {
           "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
@@ -169,10 +172,10 @@
         },
         "program2": {
           "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
-          "target_sha256": "28a29e4c9d05fcd18d1ccb4096a4e0374fc21db8f9d7fcefd4baaebbffda9ec2",
+          "target_sha256": "b44c80d4376c92cde383c8cc1159a7ad7fa362686729ebf897a5a08215cf584e",
           "write_bytes": 3538944,
-          "file": "v3-xpan-program2.lxdp",
-          "patch_sha256": "6935a34af468e290b72816495d9df03e1292248cffbaea97c0b5ab151af749d4"
+          "file": "v4-xpan-program2.lxdp",
+          "patch_sha256": "7790034fff2b377f0990961a8d56098dc793fd88046b77ca1ffaad43e8e6d249"
         }
       }
     }
@@ -269,9 +272,147 @@
         "file": "v3-xpan-program2.lxdp",
         "patch_sha256": "6935a34af468e290b72816495d9df03e1292248cffbaea97c0b5ab151af749d4"
       }
+    },
+    {
+      "program": {
+        "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+        "target_sha256": "d2bec4689b014408a204e06095c65978eb36c67c81f9250059612678a28a4a25",
+        "write_bytes": 9437184,
+        "file": "stable-program.lxdp",
+        "patch_sha256": "c82a82a3c6da00583a8e0614db6c86ee53c6731941d3cee303665812bc8886ed"
+      },
+      "guires": {
+        "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "target_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "write_bytes": 11534336,
+        "file": null,
+        "patch_sha256": null
+      },
+      "program2": {
+        "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+        "target_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+        "write_bytes": 3538944,
+        "file": null,
+        "patch_sha256": null
+      }
+    },
+    {
+      "program": {
+        "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+        "target_sha256": "addce39ad47c8ec8ecb8ec683cd8e387a719d8388031d0041bb9288faa799319",
+        "write_bytes": 8912896,
+        "file": "v3-luts-program.lxdp",
+        "patch_sha256": "6fd404277461beeb4b4c741b1825bbcef12d37a13ef1a4712a9b33e58895fe63"
+      },
+      "guires": {
+        "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "target_sha256": "60be5b5cff9c0f1f8f0bfc1be139c961fb00831500f3e767ea7f029315c35465",
+        "write_bytes": 11534336,
+        "file": "luts-guires.lxdp",
+        "patch_sha256": "95f68034409da9897f4a7daf4fa1098d5d56f34db86b9bd274a39ba86490e78c"
+      },
+      "program2": {
+        "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+        "target_sha256": "961c0e0983f51b77c49e1083624c5e50d96add7b71088b246a2b185cb57b20c1",
+        "write_bytes": 3538944,
+        "file": "v3-luts-program2.lxdp",
+        "patch_sha256": "9232a5d3fc412d42394d3d504cd96317e4fe1a059b3397433a20b37554896f70"
+      }
+    },
+    {
+      "program": {
+        "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+        "target_sha256": "001eeea7a761781c635699ca32618302cef7f554bf66ad6f7df3924a39748e9e",
+        "write_bytes": 8912896,
+        "file": "v3-xpan-program.lxdp",
+        "patch_sha256": "533545aa2b3975c4b78931fa1aebc961d6f9fd72747dc73854f02315aaa548dc"
+      },
+      "guires": {
+        "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "target_sha256": "5ed5a532e664083267e7c374513e28fba466322d48668e095702ea513853c1b5",
+        "write_bytes": 11534336,
+        "file": "v3-xpan-guires.lxdp",
+        "patch_sha256": "468027feb2738c9030163fe5d78f83aa4c28b131a4edcfbf4ffcd711f6272a2b"
+      },
+      "program2": {
+        "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+        "target_sha256": "28a29e4c9d05fcd18d1ccb4096a4e0374fc21db8f9d7fcefd4baaebbffda9ec2",
+        "write_bytes": 3538944,
+        "file": "v3-xpan-program2.lxdp",
+        "patch_sha256": "6935a34af468e290b72816495d9df03e1292248cffbaea97c0b5ab151af749d4"
+      }
+    },
+    {
+      "program": {
+        "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+        "target_sha256": "4db1482bd0434556b1c20de1a2a808e42e23819938d4a5b31f6a08ce87394449",
+        "write_bytes": 9437184,
+        "file": "v4-stable-languages-program.lxdp",
+        "patch_sha256": "b366e9fb36fcffcc7afbf2b6bb44e7fa212fe7f9c833bda60f1edb73164349d7"
+      },
+      "guires": {
+        "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "target_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "write_bytes": 11534336,
+        "file": null,
+        "patch_sha256": null
+      },
+      "program2": {
+        "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+        "target_sha256": "5361dac0451915684f3a1981b8507fe5f78924586c6dd190f45d983ce582e3e8",
+        "write_bytes": 3538944,
+        "file": "v4-stable-program2.lxdp",
+        "patch_sha256": "8f0f1942ba203f9d1d12022ac484293a7a37d0cf98c26c4239ba775e9dd51161"
+      }
+    },
+    {
+      "program": {
+        "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+        "target_sha256": "e66886856dc58f79fb092df5d82d30de310f1f3c37fe6c1b64d67f214554e643",
+        "write_bytes": 8912896,
+        "file": "v4-luts-languages-program.lxdp",
+        "patch_sha256": "43561932aff93d3ff5755d728710c1c4509b9a8545de38b0337e2abf1baab2ce"
+      },
+      "guires": {
+        "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "target_sha256": "60be5b5cff9c0f1f8f0bfc1be139c961fb00831500f3e767ea7f029315c35465",
+        "write_bytes": 11534336,
+        "file": "luts-guires.lxdp",
+        "patch_sha256": "95f68034409da9897f4a7daf4fa1098d5d56f34db86b9bd274a39ba86490e78c"
+      },
+      "program2": {
+        "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+        "target_sha256": "35f4f11d9fb47e10c6ccfdbd4c3670dbb837972e698018148f3ffe00ed4bbab3",
+        "write_bytes": 3538944,
+        "file": "v4-luts-program2.lxdp",
+        "patch_sha256": "05716fc229a5c818b052091272084a74eb2cfb6582aff6d4e1ab3e7afee882f6"
+      }
+    },
+    {
+      "program": {
+        "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+        "target_sha256": "3d0098470a8aeed11c2d2f1a17e8acf5f624f27b6e600f89103200ea29853bd2",
+        "write_bytes": 8912896,
+        "file": "v4-xpan-languages-program.lxdp",
+        "patch_sha256": "1d4650dfd0919e01d8404f77118a9a7c61cb83c15f20b91a9ea0f874cd9c0c25"
+      },
+      "guires": {
+        "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "target_sha256": "5ed5a532e664083267e7c374513e28fba466322d48668e095702ea513853c1b5",
+        "write_bytes": 11534336,
+        "file": "v3-xpan-guires.lxdp",
+        "patch_sha256": "468027feb2738c9030163fe5d78f83aa4c28b131a4edcfbf4ffcd711f6272a2b"
+      },
+      "program2": {
+        "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+        "target_sha256": "b44c80d4376c92cde383c8cc1159a7ad7fa362686729ebf897a5a08215cf584e",
+        "write_bytes": 3538944,
+        "file": "v4-xpan-program2.lxdp",
+        "patch_sha256": "7790034fff2b377f0990961a8d56098dc793fd88046b77ca1ffaad43e8e6d249"
+      }
     }
   ],
-  "time_utc": "2026-12-26T13:59:45.194671+00:00",
+  "time_utc": "2026-12-26T15:50:39.296324+00:00",
   "firmware_binaries_included": false,
   "encryption_key_included": false,
   "recording_limit_patch_withdrawn": true,
@@ -324,7 +465,7 @@
     "features": {
       "stable": {
         "label": "Language unlock + update access",
-        "description": "Unlock existing menu languages and permanent custom-update access.",
+        "description": "Unlock existing menu languages, permanent custom-update access, and firmware version-check bypass (accepts equal/older unmodified official Panasonic stock .bin files directly).",
         "requires": []
       },
       "luts": {
@@ -359,5 +500,30 @@
       ]
     },
     "resolution": "Complete hash-pinned recipe; no independent delta stacking"
+  },
+  "version_check_bypass": {
+    "profile": "gm1-0110",
+    "scope": "policy_patch_all_non_restore_choices",
+    "first_flash_ram_unlock_modified": false,
+    "restore_modified": false,
+    "sites": {
+      "program": [
+        {
+          "offset": "0x251c7a",
+          "va": "0x40251c7a",
+          "before": "c917",
+          "after": "ca17"
+        }
+      ],
+      "program2": [
+        {
+          "offset": "0x14a122",
+          "va": "0x7bd4a122",
+          "before": "c921",
+          "after": "ca21"
+        }
+      ]
+    },
+    "updated_utc": "2026-12-26T15:50:39.296324+00:00"
   }
 }

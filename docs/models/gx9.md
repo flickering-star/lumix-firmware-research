@@ -30,7 +30,12 @@ tree exposes CPU3 and a 47 MiB region; that does not identify every RTOS task/co
   share an implementation and differ in storage policy (internal `B:` vs SD-only
   `GX9V15.PLG`). SD plugin delivery is recommended. Switching profiles can briefly
   pause live view.
-- **Dual I.S. 2 (Experimental):** Updater 0.2.20 adds an opt-in **Experimental**
+- **Persistent policy-patch version-check bypass:** Updater 0.2.21 disables
+  Stage 1 (`0x03f6d9de`) and Stage 2 (`0x040157a2`) version/build-ID rejection in
+  every non-restore recipe so unmodified official `GX9__V15.bin` / `GX7M3V15.bin`
+  can be flashed directly once patched (first-flash USB RAM unlock stays policy-only;
+  see [version-check.md](../reference/firmware/version-check.md)).
+- **Dual I.S. 2 (Experimental):** Updater 0.2.21 includes an opt-in **Experimental**
   checkbox applying a 1-byte change in `body_mode_getter` (`0x041c415a`: `1 → 2`),
   combinable with stock Policy 1, baked LUTs, or the SD plugin loader (`GX9V15.PLG`).
   It enables native gyro/accelerometer Dual I.S. 2 lens negotiation (`0xe0fd`/`0x81ee`,

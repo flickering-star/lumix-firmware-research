@@ -38,10 +38,10 @@ def read_reply(data: bytes) -> bytes:
     return data[4:-2]
 
 
-def policy_packet(value: int, model='DMC-GM5') -> bytes:
+def policy_packet(value: int, model='DMC-GM5', revision=None) -> bytes:
     if type(value) is not int or value not in (0, 1):
         raise ProtocolError("Only the reviewed policy values are supported")
-    spec=model_spec(model)
+    spec=model_spec(model, revision)
     result = bytearray(16)
     result[:4] = b"\x08\0\xff\x9c"
     struct.pack_into("<IH", result, 4, spec['policy_ram']+spec['policy_ram_offset'], value)
@@ -73,5 +73,5 @@ class Service:
             raise ProtocolError('The service buffer was not replaced with camera memory')
         return payload
 
-    def set_policy(self, value):
-        policy_ack(self.transport.exchange(policy_packet(value,self.model), 8, 16))
+    def set_policy(self, value, revision=None):
+        policy_ack(self.transport.exchange(policy_packet(value,self.model,revision), 8, 16))

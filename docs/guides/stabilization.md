@@ -30,7 +30,7 @@ sample transport, and parameter/gain publication with pinned **GX9 1.5**,
 
 ## Experimental GX9 1.5 Dual I.S. 2 patch
 
-Updater 0.2.20 includes an opt-in **Dual I.S. 2 (Experimental)** checkbox for
+Updater 0.2.21 includes an opt-in **Dual I.S. 2 (Experimental)** checkbox for
 GX9 / Japanese GX7MK3 firmware 1.5, built by
 [gx9_dualis2_patch_build.py](../../research/scripts/stabilization/gx9_dualis2_patch_build.py):
 
@@ -53,4 +53,4 @@ remain outside static software mapping.
 Use the [complete Rev 4 ABI](../reference/stabilization/abi.md),
 [machine-readable bindings](../../research/protocols/lumix-dualis2.json), and
 [protocol evidence](../../research/evidence/stabilization/lumix-dualis2-protocol.json).
-Unknown bindings remain `null`. See [credits](../../CREDITS.md) for G9 and S5 references.
+Unknown bindings remain `null`. See [credits](../../CREDITS.md) for G9, S5, and `elenhinan/em1-mft-dual-is` references.

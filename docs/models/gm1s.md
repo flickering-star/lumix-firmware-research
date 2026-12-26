@@ -1,9 +1,14 @@
 # DMC-GM1S
 
-The retained factory build is internal `0106`. It is a separate build, not a
-GM1 model-name alias. The app reconstructs its patch from a verified complete
-same-body backup; no official GM1S update download is used. No language unlock
-is applied.
+Reviewed factory builds are internal **`0100`** (`gm1s-factory-0100`) and
+**`0106`** (`gm1s-factory-0106`), both displayed as firmware 1.0. They are
+separate GM1S builds, not GM1 model-name aliases. `guires` (12 MiB), the ARM
+companion firmware, DSP/Venus tables, EEPROM/calibration schema, and the
+firmware AES-128 key are shared between `0100` and `0106`. The app fingerprints
+each revision independently, builds patches on the reviewed `0106` base from a
+verified complete same-body backup (no official GM1S download is used), and
+generates a stock restore matching the starting revision (`0100` or `0106`). No
+language unlock is applied.
 
 | Property | GM1 | GM1S |
 | --- | --- | --- |
@@ -12,11 +17,16 @@ is applied.
 | Secondary source | `41400000..41760000` | Same bounds; different bytes |
 | Initialized-data extent | `70000000..70007cc8` | `70000000..70007a3c` |
 
-Stored policy is at `40692634`, loaded to RAM `70a4ebc4`; modified ordinary
-updates use 0. Filenames are `GM1S.AHX`, `GM1S.upd` and normal `GM1S__V10.bin`.
-AHX installation and policy readback are confirmed.
+Stored policy is at `406923a0` (`0100`, RAM `70a4eb70`, mode `702ee385`) or
+`40692634` (`0106`, RAM `70a4ebc4`, mode `702ee389`); modified ordinary updates
+use 0. Filenames are `GM1S.AHX`, `GM1S.upd` and normal `GM1S__V10.bin`.
+AHX installation and policy readback are confirmed on `0106`; `0100` USB
+inspection, RAM unlock (`70a4eb70`), backup/restore round-trip, and MN10300
+update-header acceptance are verified offline (pending physical camera test).
 
-Updater 0.2.20 includes the owner-confirmed v3 recipes:
+Updater 0.2.21 includes the persistent policy-patch version-check bypass
+([version-check.md](../reference/firmware/version-check.md)) and the owner-confirmed
+v3 recipes:
 - **21-cell LUT library** with per-cell calibration (Contrast, Sharpness, NR,
   Saturation, Filter Effect Grain/Mist, Opacity 0–10), 7-column Preset Quick
   Menu, direct FAT32/exFAT import, `DISP.` Clear, and native pool10 backing.

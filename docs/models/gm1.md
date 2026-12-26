@@ -17,11 +17,15 @@ Modified ordinary updates use policy 0. Startup filenames are `GM1.AHX` and
 `GM1.upd`; normal Playback uses `GM1__V11.bin`. Startup UPD installation is
 owner-confirmed. It still requires executable startup/card/decoder code.
 
-Updater 0.2.20 includes the owner-confirmed v3 recipes:
+Updater 0.2.21 includes the persistent policy-patch version-check bypass
+([version-check.md](../reference/firmware/version-check.md), allowing unmodified
+official `GM1__V11.bin` to be flashed directly once patched) and the owner-confirmed
+v3 recipes:
 - **21-cell LUT library** with per-cell calibration (Contrast, Sharpness, NR,
-  Saturation, Filter Effect Grain/Mist, Opacity 0–10 using the credited
-  ShawnMayer blend cache), 7-column Preset Quick Menu, direct FAT32/exFAT root
-  import, and `DISP.` Clear.
+  Saturation, Filter Effect Grain/Mist, Opacity 0–10; adapting ShawnMayer's
+  opacity blend cache, extensionless/CUBE-TITLE naming, and still-capture grain
+  architecture — see [CREDITS.md](../../CREDITS.md)), 7-column Preset Quick Menu,
+  direct FAT32/exFAT root import, and `DISP.` Clear.
 - **Optional 65:24 aspect ratio** (requires LUTs + update access) with confirmed
   live view, Auto Review post-shot guidelines, 23-area AF bounds, playback labels,
   16:9 movie isolation, and non-sticking MF/Pinpoint magnifiers.

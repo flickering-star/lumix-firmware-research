@@ -52,12 +52,20 @@ GM1S_GUARDS={
     0x40360000:'618e55722a8c4ee2b6bb877623ddbee5765549439f16f1d1ef115c4927695e5a',
     0x40692400:'a800f6513e364e8946360932924c62f3329c0cd38008fafc87c58b3f513d0637',
     0x4154E400:'29545cae3155e817ce44a3b95dee58f276f9703f4d1f2892e17cd01adea2c41d'}
+GM1S_0100_GUARDS={
+    0x40000400:'5584eaca6408327567302de0a15b7cf70b9793fa2f11d5a8baa0e57c9e7f3839',
+    0x40631400:'229d2d09fd3837622b0bf4f48a82cae79cbe722bddcf290a9be02d1dad591716',
+    0x40604800:'fcc8ed5805210256f98b58a1e9d50de9c8ad95dceee61ae6e8e2ccf8ac165795',
+    0x4035EC00:'d666b29e270ab0898293f6271bcc48632e361b51903a38adae1f58b565ce0028',
+    0x40360000:'08d2bb16ce30a71444b485a10a207c597a20402c3b6b52f804900b56fe410f92',
+    0x40692000:'34ea665dfd435bab0c1355dd2813c8905415f3b48b825f2ad0cffb998033ea85',
+    0x4154E400:'59d1a4dcf9b6001c7ed67feabfabb721c7f732307034a39842c99429d09cbc8a'}
 
 
 def profile_guards(model):
     model_spec(model)
     return {'DMC-GM5':PROFILE_GUARDS,'DMC-GM1':{0x0110:GM1_GUARDS,0x0111:GM1_FACTORY_GUARDS},
-            'DMC-GM1S':{0x0106:GM1S_GUARDS}}[model]
+            'DMC-GM1S':{0x0100:GM1S_0100_GUARDS,0x0106:GM1S_GUARDS}}[model]
 
 
 def profile_pages(model):
@@ -65,8 +73,12 @@ def profile_pages(model):
         from .gx9 import READ_PAGES
         return READ_PAGES
     spec=model_spec(model)
-    rom_pages=frozenset(next(iter(profile_guards(model).values())))
-    return rom_pages|{spec['policy_ram'],spec['mode']}
+    rom_pages=frozenset().union(*profile_guards(model).values())
+    extra={spec['policy_ram'],spec['mode']}
+    for rev in spec['profiles']:
+        rev_spec=model_spec(model,rev)
+        extra|={rev_spec['policy_ram'],rev_spec['mode']}
+    return rom_pages|extra
 
 
 def selected_service(transport):
@@ -135,6 +147,8 @@ def inspect_service(service,identity,progress=lambda *_:None):
     versions=profile_guards(model);allowed=profile_pages(model)
     pages={};guards=None;version=None
     for i,address in enumerate(sorted(allowed)):
+        if guards is not None and address not in guards and address not in (spec['policy_ram'],spec['mode']):
+            continue
         progress('Checking camera firmware',i,len(allowed))
         raw=service.read(address)
         if len(raw)!=1024:raise CameraError('Camera memory reply is incomplete')
@@ -158,6 +172,8 @@ def inspect_service(service,identity,progress=lambda *_:None):
                 value=struct.unpack_from('<H',checked,offset)[0]
                 if value not in (0,1):raise CameraError('The update policy is not in a reviewed state')
                 checked[offset:offset+2]=b'\x01\0'
+            if model=='DMC-GM1S' and version[0]==0x0106 and address==0x4154E400 and checked[0x239:0x23B]==b'\xca\x21':
+                checked[0x239]=0xc9
             if hashlib.sha256(checked).hexdigest()!=guards[address]:
                 raise UnreviewedFirmwareError('The firmware build differs from the reviewed '+spec['token']+
                     f' profile (detected internal revision 0x{version[0]:04x}). No camera change was made. '
@@ -206,7 +222,7 @@ def enable_update(previous,transport_factory=None,progress=lambda *_:None):
         if service.read(spec['mode'])[spec['mode_offset']]!=0:raise CameraError('Camera service state changed; no write sent')
         page=service.read(spec['policy_ram']);offset=spec['policy_ram_offset']
         if struct.unpack_from('<H',page,offset)[0]!=1:raise CameraError('Camera policy changed; read the camera again')
-        service.set_policy(0)
+        service.set_policy(0,current.version)
         wanted=bytearray(page);wanted[offset:offset+2]=bytes(2)
         if service.read(spec['policy_ram'])!=wanted:
             raise CameraError('The temporary flag write could not be verified. Reconnect and read the camera before proceeding.')

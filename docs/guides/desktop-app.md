@@ -1,8 +1,15 @@
 # Desktop updater
 
-The [public 0.2.20 release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.20)
+The [public 0.2.21 release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.21) (see [RELEASE-NOTES.md](../../RELEASE-NOTES.md))
 supports reviewed GM1, GM1S, GM5 and GX9/GX7MK3 builds. It prepares SD update files; it does
 not flash the camera over USB or write the SD card automatically.
+
+- **Persistent policy patch + version-check bypass (all 4 firmwares):** every non-restore
+  recipe (`stable` and every checkbox requiring it) now disables Stage 1 and Stage 2 firmware
+  version/build-ID rejection so unmodified official Panasonic stock `.bin` files of equal or
+  older version can be flashed directly without editing the stock binary. First-flash USB RAM
+  unlock remains policy-only, and Stock Program Restore (`restore`) stays untouched stock.
+  See [version-check.md](../reference/firmware/version-check.md).
 
 - **GM1, GM1S and GM5** include the owner-confirmed v3 patches: 21-cell LUT library, per-cell
   calibration (Contrast, Sharpness, NR, Saturation, Filter Effect Grain/Mist, Opacity 0–10),
@@ -18,7 +25,7 @@ not flash the camera over USB or write the SD card automatically.
 | Camera | Internal revision | Input |
 | --- | --- | --- |
 | GM1 | `0110`, `0111` | Pinned official 1.1 file or verified same-body backup |
-| GM1S | `0106` | Complete same-body backup; no official download is used |
+| GM1S | `0100`, `0106` | Complete same-body backup; no official download is used |
 | GM5 | `0110`, `0111` | Pinned official 1.1 file or verified same-body backup |
 | GX9 / Japanese GX7MK3 | `0151` (firmware 1.5) | Pinned regional official ZIP/BIN; full GM backup/AHX is not supported |
 
@@ -27,8 +34,10 @@ code fingerprints must match. A refusal does not enable a build/version skip;
 read-only GM backup remains available.
 
 GM1 `0111` is recognized independently, while its patch is constructed on the
-reviewed `0110` base. The stock restore matches the starting profile. GM1S
-receives no language unlock.
+reviewed `0110` base. GM1S `0100` is recognized independently with its own
+guard pages and RAM policy address (`0x70a4eb70`), while its patch is
+constructed on the reviewed `0106` base. In both cases the stock restore
+matches the starting profile. GM1S receives no language unlock.
 
 ## Prepare and install
 
@@ -53,7 +62,9 @@ or baked LUT delivery). Removing a requirement removes its dependent patches.
 No boxes checked means stock restore.
 
 GM1/GM5 update access includes the existing language unlock; GM1S and GX9 retain
-their model-specific language behavior.
+their model-specific language behavior. On all four firmwares, custom-update access
+also includes the persistent version-check bypass (accepting equal or older unmodified
+official stock `.bin` files directly once flashed).
 
 Each combination selects a complete hash-pinned recipe, including matching
 program, graphics and processor components. The app does not stack separate

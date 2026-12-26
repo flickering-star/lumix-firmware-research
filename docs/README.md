@@ -22,7 +22,7 @@ separate from user instructions.
 ## Technical references
 
 - USB: [command fields](reference/usb/commands.md), [opcode routes](reference/usb/opcodes.md), [internals](reference/usb/internals.md), [DIAS/TATSUJIN](reference/usb/service-software.md)
-- Firmware: [AHX](reference/firmware/ahx.md), [GX9 authentication](reference/firmware/authentication.md), [EEPROM exports](reference/firmware/eeprom.md), [factory BIN investigation](reference/firmware/factory-files.md), [shutter counters](reference/firmware/shutter-counter.md)
+- Firmware: [AHX](reference/firmware/ahx.md), [GX9 authentication](reference/firmware/authentication.md), [version enforcement & bypass](reference/firmware/version-check.md), [EEPROM exports](reference/firmware/eeprom.md), [factory BIN investigation](reference/firmware/factory-files.md), [shutter counters](reference/firmware/shutter-counter.md)
 - Stabilization: [descriptor, mailbox and routing ABI](reference/stabilization/abi.md)
 
 ## Development

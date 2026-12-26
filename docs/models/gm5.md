@@ -12,7 +12,10 @@ Normal Playback uses `GM5__V11.bin`; startup uses `GM5.upd` or `GM5.AHX`.
 Same-body full AHX recovery is owner-confirmed. Normal AHX rewrites calibration;
 application-only mode cannot be selected through the AHX file.
 
-Updater 0.2.20 includes the owner-confirmed combined **21 LUTs + 65:24** recipe:
+Updater 0.2.21 includes the persistent policy-patch version-check bypass
+([version-check.md](../reference/firmware/version-check.md), allowing unmodified
+official `GM5__V11.bin` to be flashed directly once patched) and the owner-confirmed
+combined **21 LUTs + 65:24** recipe:
 - 21 LUT cells with per-cell calibration (Contrast, Sharpness, NR, Saturation,
   Filter Effect Grain/Mist, Opacity 0–10), 7-column Preset Quick Menu, direct
   FAT32/exFAT root import, `DISP.` Clear, and the native pool10 recording-stop

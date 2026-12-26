@@ -1,0 +1,863 @@
+{
+  "schema": 1,
+  "version": "0.2.21",
+  "passed": true,
+  "camera_contacted": false,
+  "patch_assets_checked": 76,
+  "checkbox_combinations_checked": 36,
+  "gm1s_inspect_guard": {
+    "stock_accepted": true,
+    "patched_0221_accepted": true,
+    "bad_opcode_refused": true,
+    "unrelated_byte_refused": true
+  },
+  "gm1s_0100": {
+    "usb_inspect": true,
+    "usb_enable_addr": "0x70a4eb70",
+    "bad_0106_patch_refused": true,
+    "cases": {
+      "stable": {
+        "upd_sha256": "c53a91767636c797e0213f6ea9e3680c8ba77a3994f5c09f7e1cf0bb42ba026e",
+        "target_rev": "0106",
+        "passed": true
+      },
+      "luts": {
+        "upd_sha256": "e725144fa0c28bd85ffa4914c3a5116668f4c7af879db252f91119a4a06d7a1b",
+        "target_rev": "0106",
+        "passed": true
+      },
+      "xpan": {
+        "upd_sha256": "42d95b562c91ffddb6bc91d8307b6de11765786d092ccdddbc14585d5ec4febe",
+        "target_rev": "0106",
+        "passed": true
+      },
+      "restore": {
+        "upd_sha256": "421080e35df2ed250f17c4d8db4c797456595f9317fe1f33bd0194a8a428e4b2",
+        "target_rev": "0100",
+        "passed": true
+      }
+    },
+    "emulation": {
+      "s1_0107_policy0": "0x33",
+      "s2_0107_policy0": "0x0"
+    }
+  },
+  "refusals": [
+    "DMC-GM1/stable/native-instruction-change",
+    "DMC-GM1/stable/unknown-installed-program",
+    "DMC-GM1/luts/native-instruction-change",
+    "DMC-GM1/luts/partial-data-table",
+    "DMC-GM1/luts/unknown-data-pointer",
+    "DMC-GM1/luts/unknown-installed-program",
+    "DMC-GM1/xpan/native-instruction-change",
+    "DMC-GM1/xpan/partial-data-table",
+    "DMC-GM1/xpan/unknown-data-pointer",
+    "DMC-GM1/xpan/unknown-installed-program",
+    "DMC-GM1S/stable/native-instruction-change",
+    "DMC-GM1S/stable/unknown-installed-program",
+    "DMC-GM1S/luts/native-instruction-change",
+    "DMC-GM1S/luts/partial-data-table",
+    "DMC-GM1S/luts/unknown-data-pointer",
+    "DMC-GM1S/luts/unknown-installed-program",
+    "DMC-GM1S/xpan/native-instruction-change",
+    "DMC-GM1S/xpan/partial-data-table",
+    "DMC-GM1S/xpan/unknown-data-pointer",
+    "DMC-GM1S/xpan/unknown-installed-program",
+    "DMC-GM5/stable/native-instruction-change",
+    "DMC-GM5/stable/unknown-installed-program",
+    "DMC-GM5/luts/native-instruction-change",
+    "DMC-GM5/luts/partial-data-table",
+    "DMC-GM5/luts/unknown-data-pointer",
+    "DMC-GM5/luts/unknown-installed-program"
+  ],
+  "emulation_executed": true,
+  "stock_vs_patched_profiles_verified": {
+    "gx9-v15": {
+      "stage1_preflight": {
+        "official_stock_v15_mask2": {
+          "stock": "0xe0",
+          "patched": "0x33"
+        },
+        "official_stock_v15_mask1_samebuild": {
+          "stock": "0xe0",
+          "patched": "0x33"
+        },
+        "official_stock_v15_mask1_strict": {
+          "stock": "0xe0",
+          "patched": "0x33"
+        },
+        "older_stock_v14_mask2": {
+          "stock": "0xe0",
+          "patched": "0x33"
+        },
+        "newer_v16_mask2": {
+          "stock": "0x33",
+          "patched": "0x33"
+        },
+        "wrong_model_rejected": {
+          "stock": "0x80",
+          "patched": "0x80"
+        },
+        "zero_version_rejected": {
+          "stock": "0xe0",
+          "patched": "0xe0"
+        }
+      },
+      "stage2_install_header": {
+        "official_stock_v15_floor0_mode2": {
+          "stock": "0x0",
+          "patched": "0x0"
+        },
+        "official_stock_v15_cur0151_mode2": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "official_stock_v15_floor0_mode3_upd": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "older_stock_v14_cur0151_mode2": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "newer_v16_cur0151_mode2": {
+          "stock": "0x0",
+          "patched": "0x0"
+        },
+        "wrong_model_rejected": {
+          "stock": "0x80000064",
+          "patched": "0x80000064"
+        },
+        "bad_digest_rejected": {
+          "stock": "0x80000006",
+          "patched": "0x80000006"
+        }
+      }
+    },
+    "gm1-0110": {
+      "current_ver": "0x110",
+      "build_id": "0x4161246",
+      "stage1_preflight": {
+        "same_ver_same_build_policy0": {
+          "stock": "0x10",
+          "patched": "0x33"
+        },
+        "same_ver_same_build_policy1": {
+          "stock": "0x10",
+          "patched": "0x33"
+        },
+        "older_ver_policy1": {
+          "stock": "0x33",
+          "patched": "0x33"
+        },
+        "newer_ver_policy1": {
+          "stock": "0x33",
+          "patched": "0x33"
+        },
+        "zero_ver_rejected": {
+          "stock": "0xe0",
+          "patched": "0xe0"
+        }
+      },
+      "stage2_install_header": {
+        "same_ver_floor0_mode2": {
+          "stock": "0x0",
+          "patched": "0x0"
+        },
+        "same_ver_curver_mode2": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "same_ver_floor0_mode3_ahx": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "older_ver_curver_mode2": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "newer_ver_curver_mode2": {
+          "stock": "0x0",
+          "patched": "0x0"
+        },
+        "wrong_model_rejected": {
+          "stock": "0x80000064",
+          "patched": "0x80000064"
+        },
+        "bad_digest_rejected": {
+          "stock": "0x80000006",
+          "patched": "0x80000006"
+        }
+      }
+    },
+    "gm1-0111": {
+      "current_ver": "0x111",
+      "build_id": "0x5271841",
+      "stage1_preflight": {
+        "same_ver_same_build_policy0": {
+          "stock": "0x10",
+          "patched": "0x33"
+        },
+        "same_ver_same_build_policy1": {
+          "stock": "0x10",
+          "patched": "0x33"
+        },
+        "older_ver_policy1": {
+          "stock": "0x33",
+          "patched": "0x33"
+        },
+        "newer_ver_policy1": {
+          "stock": "0x33",
+          "patched": "0x33"
+        },
+        "zero_ver_rejected": {
+          "stock": "0xe0",
+          "patched": "0xe0"
+        }
+      },
+      "stage2_install_header": {
+        "same_ver_floor0_mode2": {
+          "stock": "0x0",
+          "patched": "0x0"
+        },
+        "same_ver_curver_mode2": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "same_ver_floor0_mode3_ahx": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "older_ver_curver_mode2": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "newer_ver_curver_mode2": {
+          "stock": "0x0",
+          "patched": "0x0"
+        },
+        "wrong_model_rejected": {
+          "stock": "0x80000064",
+          "patched": "0x80000064"
+        },
+        "bad_digest_rejected": {
+          "stock": "0x80000006",
+          "patched": "0x80000006"
+        }
+      }
+    },
+    "gm1s-0106": {
+      "current_ver": "0x106",
+      "build_id": "0x3301027",
+      "stage1_preflight": {
+        "same_ver_same_build_policy0": {
+          "stock": "0x10",
+          "patched": "0x33"
+        },
+        "same_ver_same_build_policy1": {
+          "stock": "0x10",
+          "patched": "0x33"
+        },
+        "older_ver_policy1": {
+          "stock": "0x33",
+          "patched": "0x33"
+        },
+        "newer_ver_policy1": {
+          "stock": "0x33",
+          "patched": "0x33"
+        },
+        "zero_ver_rejected": {
+          "stock": "0xe0",
+          "patched": "0xe0"
+        }
+      },
+      "stage2_install_header": {
+        "same_ver_floor0_mode2": {
+          "stock": "0x0",
+          "patched": "0x0"
+        },
+        "same_ver_curver_mode2": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "same_ver_floor0_mode3_ahx": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "older_ver_curver_mode2": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "newer_ver_curver_mode2": {
+          "stock": "0x0",
+          "patched": "0x0"
+        },
+        "wrong_model_rejected": {
+          "stock": "0x80000064",
+          "patched": "0x80000064"
+        },
+        "bad_digest_rejected": {
+          "stock": "0x80000006",
+          "patched": "0x80000006"
+        }
+      }
+    },
+    "gm5-0110": {
+      "current_ver": "0x110",
+      "build_id": "0x1271748",
+      "stage1_preflight": {
+        "same_ver_same_build_policy0": {
+          "stock": "0x10",
+          "patched": "0x33"
+        },
+        "same_ver_same_build_policy1": {
+          "stock": "0x10",
+          "patched": "0x33"
+        },
+        "older_ver_policy1": {
+          "stock": "0x33",
+          "patched": "0x33"
+        },
+        "newer_ver_policy1": {
+          "stock": "0x33",
+          "patched": "0x33"
+        },
+        "zero_ver_rejected": {
+          "stock": "0xe0",
+          "patched": "0xe0"
+        }
+      },
+      "stage2_install_header": {
+        "same_ver_floor0_mode2": {
+          "stock": "0x0",
+          "patched": "0x0"
+        },
+        "same_ver_curver_mode2": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "same_ver_floor0_mode3_ahx": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "older_ver_curver_mode2": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "newer_ver_curver_mode2": {
+          "stock": "0x0",
+          "patched": "0x0"
+        },
+        "wrong_model_rejected": {
+          "stock": "0x80000064",
+          "patched": "0x80000064"
+        },
+        "bad_digest_rejected": {
+          "stock": "0x80000006",
+          "patched": "0x80000006"
+        }
+      }
+    },
+    "gm5-0111": {
+      "current_ver": "0x111",
+      "build_id": "0x2091444",
+      "stage1_preflight": {
+        "same_ver_same_build_policy0": {
+          "stock": "0x10",
+          "patched": "0x33"
+        },
+        "same_ver_same_build_policy1": {
+          "stock": "0x10",
+          "patched": "0x33"
+        },
+        "older_ver_policy1": {
+          "stock": "0x33",
+          "patched": "0x33"
+        },
+        "newer_ver_policy1": {
+          "stock": "0x33",
+          "patched": "0x33"
+        },
+        "zero_ver_rejected": {
+          "stock": "0xe0",
+          "patched": "0xe0"
+        }
+      },
+      "stage2_install_header": {
+        "same_ver_floor0_mode2": {
+          "stock": "0x0",
+          "patched": "0x0"
+        },
+        "same_ver_curver_mode2": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "same_ver_floor0_mode3_ahx": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "older_ver_curver_mode2": {
+          "stock": "0x80000064",
+          "patched": "0x0"
+        },
+        "newer_ver_curver_mode2": {
+          "stock": "0x0",
+          "patched": "0x0"
+        },
+        "wrong_model_rejected": {
+          "stock": "0x80000064",
+          "patched": "0x80000064"
+        },
+        "bad_digest_rejected": {
+          "stock": "0x80000006",
+          "patched": "0x80000006"
+        }
+      }
+    }
+  },
+  "assembled_0221_gm_targets": [
+    {
+      "model": "DMC-GM1",
+      "choice": "stable",
+      "upd_sha256": "f720880b260413624de08c3f81900c7b3b7d41bc21c2436ce8404641de8354b4",
+      "restore_sha256": "633b0fcf87b5baa591c61f5cb8ee5a9c713fd35daa7f1f45dfc4ea0382839c42",
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s2_same": "0x0",
+        "s2_older": "0x0",
+        "s2_mode3": "0x0",
+        "s2_wrong_model": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DMC-GM1",
+      "choice": "luts",
+      "upd_sha256": "b5f57c6a0eefcbe2fb58c7c06e4c31462076004d274f4f8f9019b9e6182f41c2",
+      "restore_sha256": "633b0fcf87b5baa591c61f5cb8ee5a9c713fd35daa7f1f45dfc4ea0382839c42",
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s2_same": "0x0",
+        "s2_older": "0x0",
+        "s2_mode3": "0x0",
+        "s2_wrong_model": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DMC-GM1",
+      "choice": "xpan",
+      "upd_sha256": "132d0da77c5bbe5f121a2cd6670626a279e73c68fb1667a175bee31d90061528",
+      "restore_sha256": "633b0fcf87b5baa591c61f5cb8ee5a9c713fd35daa7f1f45dfc4ea0382839c42",
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s2_same": "0x0",
+        "s2_older": "0x0",
+        "s2_mode3": "0x0",
+        "s2_wrong_model": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DMC-GM1S",
+      "choice": "stable",
+      "upd_sha256": "c53a91767636c797e0213f6ea9e3680c8ba77a3994f5c09f7e1cf0bb42ba026e",
+      "restore_sha256": "ccaa91c76e5b5fd8e5624950777e37ed9e4f87dec27d8919c75bc8a91feaaae7",
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s2_same": "0x0",
+        "s2_older": "0x0",
+        "s2_mode3": "0x0",
+        "s2_wrong_model": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DMC-GM1S",
+      "choice": "luts",
+      "upd_sha256": "e725144fa0c28bd85ffa4914c3a5116668f4c7af879db252f91119a4a06d7a1b",
+      "restore_sha256": "ccaa91c76e5b5fd8e5624950777e37ed9e4f87dec27d8919c75bc8a91feaaae7",
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s2_same": "0x0",
+        "s2_older": "0x0",
+        "s2_mode3": "0x0",
+        "s2_wrong_model": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DMC-GM1S",
+      "choice": "xpan",
+      "upd_sha256": "42d95b562c91ffddb6bc91d8307b6de11765786d092ccdddbc14585d5ec4febe",
+      "restore_sha256": "ccaa91c76e5b5fd8e5624950777e37ed9e4f87dec27d8919c75bc8a91feaaae7",
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s2_same": "0x0",
+        "s2_older": "0x0",
+        "s2_mode3": "0x0",
+        "s2_wrong_model": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DMC-GM5",
+      "choice": "stable",
+      "upd_sha256": "89fa718f984d6ee81f301b78d26b866d8afa4467d76a248d5bd0cee35251503c",
+      "restore_sha256": "e29c19e59039757af4e2867c940b5896b78048e79378637e999b08bd930b7a7a",
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s2_same": "0x0",
+        "s2_older": "0x0",
+        "s2_mode3": "0x0",
+        "s2_wrong_model": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DMC-GM5",
+      "choice": "luts",
+      "upd_sha256": "804e85bf721ce1558974a2134213ee75d1a01823f815b471688a357cb9d5e926",
+      "restore_sha256": "e29c19e59039757af4e2867c940b5896b78048e79378637e999b08bd930b7a7a",
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s2_same": "0x0",
+        "s2_older": "0x0",
+        "s2_mode3": "0x0",
+        "s2_wrong_model": "0x80000064"
+      },
+      "passed": true
+    }
+  ],
+  "assembled_0221_gm_0220_upgrades": [
+    {
+      "model": "DMC-GM1",
+      "choice": "stable",
+      "passed": true
+    },
+    {
+      "model": "DMC-GM1",
+      "choice": "luts",
+      "passed": true
+    },
+    {
+      "model": "DMC-GM1",
+      "choice": "xpan",
+      "passed": true
+    },
+    {
+      "model": "DMC-GM1S",
+      "choice": "stable",
+      "passed": true
+    },
+    {
+      "model": "DMC-GM1S",
+      "choice": "luts",
+      "passed": true
+    },
+    {
+      "model": "DMC-GM1S",
+      "choice": "xpan",
+      "passed": true
+    },
+    {
+      "model": "DMC-GM5",
+      "choice": "stable",
+      "passed": true
+    },
+    {
+      "model": "DMC-GM5",
+      "choice": "luts",
+      "passed": true
+    }
+  ],
+  "assembled_0221_gm_official_builds": [
+    {
+      "model": "DMC-GM1",
+      "choice": "stable",
+      "upd_sha256": "59e6c153fccb28a1dd1abcdbe3f8c56c0fcad01874d26bf6bc7b173b22740696",
+      "passed": true
+    },
+    {
+      "model": "DMC-GM1",
+      "choice": "restore",
+      "upd_sha256": "cad4ea2739407f3d59d919e87830fde4e1bad03cb3c26d87c53f7e734a45c007",
+      "passed": true
+    },
+    {
+      "model": "DMC-GM1",
+      "choice": "luts",
+      "upd_sha256": "5f62145ab7d9a737a241478dc22df122e16888be7c3cc521ca4cfcc35d2ffed6",
+      "passed": true
+    },
+    {
+      "model": "DMC-GM1",
+      "choice": "xpan",
+      "upd_sha256": "cb5b144218783ee3939ea7b3b19786e2a79601aedc8eba85359a1fa9cb795c8c",
+      "passed": true
+    },
+    {
+      "model": "DMC-GM5",
+      "choice": "stable",
+      "upd_sha256": "390c0be546b661aaf267c34b2ce7b57e565ad6031fe2dc8d2e38fd37d09ce27d",
+      "passed": true
+    },
+    {
+      "model": "DMC-GM5",
+      "choice": "restore",
+      "upd_sha256": "9edf5b03aa4bb2b02ad25ae4702a65dceba94770d7f8b424783775050d9fd15e",
+      "passed": true
+    },
+    {
+      "model": "DMC-GM5",
+      "choice": "luts",
+      "upd_sha256": "85eca680815fc3d5cd7568837b6ca5fb757b7c350a080e2174895a95e905bbac",
+      "passed": true
+    }
+  ],
+  "assembled_0221_gx9_targets": [
+    {
+      "model": "DC-GX9",
+      "requested": [],
+      "delivery": "baked",
+      "choice": "restore",
+      "program_sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
+      "upd_sha256": "c08354c91d083d74b274c4884ab4f06d3f72e47ea289ea80c9685f2292f5b801",
+      "extra_files": [],
+      "emulation": null,
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "stable"
+      ],
+      "delivery": "baked",
+      "choice": "stable",
+      "program_sha256": "730dbad920376dc3bfe364ec5b0edf2630f2f5711dd4ae5d51c2e2a262409ab2",
+      "upd_sha256": "424d5813c0d8c78ed9f7cadaab24fbcb6a737477607599876b8bc6e2f5defd31",
+      "extra_files": [],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "luts"
+      ],
+      "delivery": "baked",
+      "choice": "luts",
+      "program_sha256": "8b732221fa3da4041f0018c047f8d395b3e510f0641e114104986137bf1a9d02",
+      "upd_sha256": "3155761919c55438bd1d75f3256fe459e4ea9c1d3e4576892a630fd89dba4d42",
+      "extra_files": [],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "luts"
+      ],
+      "delivery": "plugin",
+      "choice": "luts",
+      "program_sha256": "35c5f0970aea546f416bd3ca4924ab51705de0b2ff77d71e99f9d853201bf03f",
+      "upd_sha256": "02e300e6a591073795661a6dbc6159029df9591c3742025544a5a167ee94b136",
+      "extra_files": [
+        "GX9V15.PLG"
+      ],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "dualis2"
+      ],
+      "delivery": "baked",
+      "choice": "dualis2",
+      "program_sha256": "8674075749fc69a823a6cd8349c863c3bea6f16e8234287f0ca70355785966be",
+      "upd_sha256": "81fb1856d7043aaaddc00d0fb412b0520f391564212e46bd3bbfcdf4f9894671",
+      "extra_files": [],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "dualis2"
+      ],
+      "delivery": "baked",
+      "choice": "dualis2",
+      "program_sha256": "8674075749fc69a823a6cd8349c863c3bea6f16e8234287f0ca70355785966be",
+      "upd_sha256": "81fb1856d7043aaaddc00d0fb412b0520f391564212e46bd3bbfcdf4f9894671",
+      "extra_files": [],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "luts",
+        "dualis2"
+      ],
+      "delivery": "baked",
+      "choice": "luts_dualis2",
+      "program_sha256": "20e457de43f635c8c91b5f751ff533938efbc49c5bb53aa9e545bcc513e76b38",
+      "upd_sha256": "ab4d7676922b84485133348956765d0a0f8b22df2a0478fd39292660fa1757f6",
+      "extra_files": [],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "luts",
+        "dualis2"
+      ],
+      "delivery": "plugin",
+      "choice": "luts_dualis2",
+      "program_sha256": "75e84ee1d639f853884815dca526972b1f1f36dccab93af7f87df468199f7668",
+      "upd_sha256": "567de53028ce8d025f60cdf9e9763c3a8f408a87a5838997b5439a6cf4d39feb",
+      "extra_files": [
+        "GX9V15.PLG"
+      ],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX7MK3",
+      "requested": [
+        "luts",
+        "dualis2"
+      ],
+      "delivery": "plugin",
+      "choice": "luts_dualis2",
+      "program_sha256": "75e84ee1d639f853884815dca526972b1f1f36dccab93af7f87df468199f7668",
+      "upd_sha256": "567de53028ce8d025f60cdf9e9763c3a8f408a87a5838997b5439a6cf4d39feb",
+      "extra_files": [
+        "GX9V15.PLG"
+      ],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX7MK3",
+      "requested": [
+        "dualis2"
+      ],
+      "delivery": "baked",
+      "choice": "dualis2",
+      "program_sha256": "8674075749fc69a823a6cd8349c863c3bea6f16e8234287f0ca70355785966be",
+      "upd_sha256": "81fb1856d7043aaaddc00d0fb412b0520f391564212e46bd3bbfcdf4f9894671",
+      "extra_files": [],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    }
+  ]
+}

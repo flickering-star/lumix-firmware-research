@@ -38,30 +38,31 @@
     "DC-GX7MK3": "gx9"
   },
   "model_catalog_sha256": {
-    "DMC-GM1": "a68bb7e6a85fda970658e5c9eec459ae47ba99a3a21e6c77659d0ac1104cfe02",
-    "DMC-GM1S": "b601bca149fbda046a53a2a4d80cc9c0adfcd39849457be620d731ad056337d0",
-    "DC-GX9": "caeb13b2f0aeae8438fe5d54598ad8bb90a8fd3911cd2fec187b4827f4110d15",
-    "DC-GX7MK3": "caeb13b2f0aeae8438fe5d54598ad8bb90a8fd3911cd2fec187b4827f4110d15"
+    "DMC-GM1": "bca0767b5449c3d717c6481ff773d99ed9eaf4d8a939053130a6ba35fa602ece",
+    "DMC-GM1S": "ad3ed69b8ea85fb28514f27b62de1ed15de3f9d8adcd069ca2f344156a5e5f56",
+    "DC-GX9": "df1dc833ee4895b9d3cda34e93a4fcafdf59b737cf69d5b440fc21994617ed17",
+    "DC-GX7MK3": "df1dc833ee4895b9d3cda34e93a4fcafdf59b737cf69d5b440fc21994617ed17"
   },
   "choices": {
     "stable": {
       "label": "Language unlock + update access",
-      "description": "Unlock existing menu languages and permanent custom-update access.",
+      "description": "Unlock existing menu languages, permanent custom-update access, and firmware version-check bypass (accepts equal/older unmodified official Panasonic stock .bin files directly).",
       "limitations": [
         "All patch code was written by a chatbot. Flashing Panasonic cameras is risky because independent recovery options are unproven.",
         "Only the exact reviewed model/revision and compatible research patches are supported. Settings/body calibration are excluded.",
         "The app prepares SD updates. It never flashes the camera over USB or installs a recovery loader.",
         "Existing language choices are exposed; the camera region and video standards are unchanged.",
         "The camera will accept unsigned custom updates. Saved experimental LUT cells are cleared.",
-        "Native recording limits are preserved. The withdrawn limit-removal patch can corrupt video files beyond30 minutes; install a newly prepared update to restore native limits if it was previously used."
+        "Native recording limits are preserved. The withdrawn limit-removal patch can corrupt video files beyond30 minutes; install a newly prepared update to restore native limits if it was previously used.",
+        "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
       ],
       "components": {
         "program": {
           "source_sha256": "e6ce3a0764fd56e0f255d4412d30b1f9f73b5282b333c0fe80f16dc11833078c",
-          "target_sha256": "5364cde77a78a40fce270bf1c24642a9fbd2e6d7d3501bb38d8b806548a48d67",
+          "target_sha256": "536153eeb7e7763e41f139912b4e82b6c6c15b5b589cb4b6ed44d8ddbcbcb14a",
           "write_bytes": 8388608,
-          "file": "stable-program.lxdp",
-          "patch_sha256": "513b86e93cf9ad92754df80ef42d8c49130a79783e2fa80a8095c68b04775c1b"
+          "file": "v4-stable-program.lxdp",
+          "patch_sha256": "1743431b49a942161398d75746b25347994684a2d7bf72193ae20ca869f9d14f"
         },
         "guires": {
           "source_sha256": "5e59a45117179101881b5be459056faa86759524a3a60f570787d138b35305c2",
@@ -72,10 +73,10 @@
         },
         "program2": {
           "source_sha256": "90dd3e4a19c6008571f1623e4d849f245b279473f43e3b13f8b763e6c94a53a5",
-          "target_sha256": "d3953f29553723e7375c537f2cf8e673ade4924e6c0de161243cf106575a74e7",
+          "target_sha256": "5e8944ce1de8724066246002bb067fc93a76291ba7824e9515e5d4c9c6f31137",
           "write_bytes": 3538944,
-          "file": "stable-program2.lxdp",
-          "patch_sha256": "89c2c572ffc470f85abd00bf8c5297ce064729c4dbf5816b413909020325fd6d"
+          "file": "v4-stable-program2.lxdp",
+          "patch_sha256": "f97627ebaa96131a3fedf89002678b805265dd2f8425addac0cb20963dad792b"
         }
       }
     },
@@ -122,15 +123,16 @@
         "Owner-confirmed on physical camera hardware. Native startup, kernel, SD drivers and recording limits are preserved.",
         "Supports FAT32 and exFAT SD cards for direct LUT import. Put compatible .VLT/.CUBE files in the card root.",
         "Preserves saved LUT bank sectors, settings and calibration. The 21-cell bank format differs from older 10-cell libraries; keep a backup and your original LUT files.",
-        "The GM5 v3 recipe includes 65:24 together with the 21-cell LUT library and MF/Pinpoint magnifier fix."
+        "The GM5 v3 recipe includes 65:24 together with the 21-cell LUT library and MF/Pinpoint magnifier fix.",
+        "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
       ],
       "components": {
         "program": {
           "source_sha256": "e6ce3a0764fd56e0f255d4412d30b1f9f73b5282b333c0fe80f16dc11833078c",
-          "target_sha256": "bfd7fc6f61165bec3aaee4dd488db70c03f66a906437df08e3ebc102c80cc12d",
+          "target_sha256": "e3d4a38ae249635b7de4d1d190dc071153c83ac78fa1031d9a4f78cc2822034e",
           "write_bytes": 7995392,
-          "file": "v3-luts-program.lxdp",
-          "patch_sha256": "2737246ecc1a98162d12f49ecf9e4ec8627fdb9005c2bd32b119ecf9cf872a4f"
+          "file": "v4-luts-program.lxdp",
+          "patch_sha256": "654a1a1802eeb0cebe5a48e6512e1fa497c333a3f16455775a07ffd72f804d13"
         },
         "guires": {
           "source_sha256": "5e59a45117179101881b5be459056faa86759524a3a60f570787d138b35305c2",
@@ -141,10 +143,10 @@
         },
         "program2": {
           "source_sha256": "90dd3e4a19c6008571f1623e4d849f245b279473f43e3b13f8b763e6c94a53a5",
-          "target_sha256": "644af01acb57b4b58495d8c1989184bd7ed852cb89f1958b4ee91dcb35aec7bb",
+          "target_sha256": "16ea39c9b10d290e603f6955489b0c5d224576cd4521b577ff91e28ea263e783",
           "write_bytes": 3538944,
-          "file": "v3-luts-program2.lxdp",
-          "patch_sha256": "b8514c3a614e7fc478c583d12f32565f84cb31546b927444f8c4fb2bf18934e5"
+          "file": "v4-luts-program2.lxdp",
+          "patch_sha256": "f63c59c66dcada511446a576048a910f7f9d4e757c77a54860ce9716cba94e47"
         }
       }
     }
@@ -241,9 +243,78 @@
         "file": "xpan-program2.lxdp",
         "patch_sha256": "f125d6fb0f799e0b805c739076d53da8595de3e3c8e7ca73e082df337aeea576"
       }
+    },
+    {
+      "program": {
+        "source_sha256": "e6ce3a0764fd56e0f255d4412d30b1f9f73b5282b333c0fe80f16dc11833078c",
+        "target_sha256": "5364cde77a78a40fce270bf1c24642a9fbd2e6d7d3501bb38d8b806548a48d67",
+        "write_bytes": 8388608,
+        "file": "stable-program.lxdp",
+        "patch_sha256": "513b86e93cf9ad92754df80ef42d8c49130a79783e2fa80a8095c68b04775c1b"
+      },
+      "guires": {
+        "source_sha256": "5e59a45117179101881b5be459056faa86759524a3a60f570787d138b35305c2",
+        "target_sha256": "5e59a45117179101881b5be459056faa86759524a3a60f570787d138b35305c2",
+        "write_bytes": 12582912,
+        "file": null,
+        "patch_sha256": null
+      },
+      "program2": {
+        "source_sha256": "90dd3e4a19c6008571f1623e4d849f245b279473f43e3b13f8b763e6c94a53a5",
+        "target_sha256": "d3953f29553723e7375c537f2cf8e673ade4924e6c0de161243cf106575a74e7",
+        "write_bytes": 3538944,
+        "file": "stable-program2.lxdp",
+        "patch_sha256": "89c2c572ffc470f85abd00bf8c5297ce064729c4dbf5816b413909020325fd6d"
+      }
+    },
+    {
+      "program": {
+        "source_sha256": "e6ce3a0764fd56e0f255d4412d30b1f9f73b5282b333c0fe80f16dc11833078c",
+        "target_sha256": "bfd7fc6f61165bec3aaee4dd488db70c03f66a906437df08e3ebc102c80cc12d",
+        "write_bytes": 7995392,
+        "file": "v3-luts-program.lxdp",
+        "patch_sha256": "2737246ecc1a98162d12f49ecf9e4ec8627fdb9005c2bd32b119ecf9cf872a4f"
+      },
+      "guires": {
+        "source_sha256": "5e59a45117179101881b5be459056faa86759524a3a60f570787d138b35305c2",
+        "target_sha256": "8a651902c0647a5659d6a891f782c9335abef6b51d0bdf49e8975e1e87a39d02",
+        "write_bytes": 12582912,
+        "file": "xpan-guires.lxdp",
+        "patch_sha256": "332f0f404d1645023dea2ec7935914ff54150ceaa0da7e04f641983228e4bd14"
+      },
+      "program2": {
+        "source_sha256": "90dd3e4a19c6008571f1623e4d849f245b279473f43e3b13f8b763e6c94a53a5",
+        "target_sha256": "644af01acb57b4b58495d8c1989184bd7ed852cb89f1958b4ee91dcb35aec7bb",
+        "write_bytes": 3538944,
+        "file": "v3-luts-program2.lxdp",
+        "patch_sha256": "b8514c3a614e7fc478c583d12f32565f84cb31546b927444f8c4fb2bf18934e5"
+      }
+    },
+    {
+      "program": {
+        "source_sha256": "e6ce3a0764fd56e0f255d4412d30b1f9f73b5282b333c0fe80f16dc11833078c",
+        "target_sha256": "5559c8af4ac9b9a21f8791d71711eb5841ade9f754661cc85db4ca81813e4967",
+        "write_bytes": 8388608,
+        "file": "v4-stable-languages-program.lxdp",
+        "patch_sha256": "0e6749d32829bbcf847367bec110013863fb6d7952446c8be909fb3c3d59953a"
+      },
+      "guires": {
+        "source_sha256": "5e59a45117179101881b5be459056faa86759524a3a60f570787d138b35305c2",
+        "target_sha256": "5e59a45117179101881b5be459056faa86759524a3a60f570787d138b35305c2",
+        "write_bytes": 12582912,
+        "file": null,
+        "patch_sha256": null
+      },
+      "program2": {
+        "source_sha256": "90dd3e4a19c6008571f1623e4d849f245b279473f43e3b13f8b763e6c94a53a5",
+        "target_sha256": "5e8944ce1de8724066246002bb067fc93a76291ba7824e9515e5d4c9c6f31137",
+        "write_bytes": 3538944,
+        "file": "v4-stable-program2.lxdp",
+        "patch_sha256": "f97627ebaa96131a3fedf89002678b805265dd2f8425addac0cb20963dad792b"
+      }
     }
   ],
-  "time_utc": "2026-12-26T13:59:45.194671+00:00",
+  "time_utc": "2026-12-26T15:50:39.296324+00:00",
   "firmware_binaries_included": false,
   "encryption_key_included": false,
   "recording_limit_patch_withdrawn": true,
@@ -276,7 +347,7 @@
     "features": {
       "stable": {
         "label": "Language unlock + update access",
-        "description": "Unlock existing menu languages and permanent custom-update access.",
+        "description": "Unlock existing menu languages, permanent custom-update access, and firmware version-check bypass (accepts equal/older unmodified official Panasonic stock .bin files directly).",
         "requires": []
       },
       "luts": {
@@ -298,5 +369,30 @@
       ]
     },
     "resolution": "Complete hash-pinned recipe; no independent delta stacking"
+  },
+  "version_check_bypass": {
+    "profile": "gm5-0111",
+    "scope": "policy_patch_all_non_restore_choices",
+    "first_flash_ram_unlock_modified": false,
+    "restore_modified": false,
+    "sites": {
+      "program": [
+        {
+          "offset": "0x23c10d",
+          "va": "0x4023c10d",
+          "before": "c917",
+          "after": "ca17"
+        }
+      ],
+      "program2": [
+        {
+          "offset": "0x14fa61",
+          "va": "0x7bd4fa61",
+          "before": "c921",
+          "after": "ca21"
+        }
+      ]
+    },
+    "updated_utc": "2026-12-26T15:50:39.296324+00:00"
   }
 }

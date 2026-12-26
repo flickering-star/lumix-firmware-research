@@ -1,10 +1,14 @@
 # Desktop updater source
 
-The public app is [0.2.19](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.19),
+The public app is [0.2.21](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.21) (see [RELEASE-NOTES.md](../RELEASE-NOTES.md)),
 for reviewed GM1, GM1S, GM5 and GX9/GX7MK3 layouts. Read the [app guide](../docs/guides/desktop-app.md)
-for compatibility, backup, driver and installation instructions. GX9 firmware 1.5 offers an SD plugin (recommended) and baked LUTs. GM5 includes the owner-confirmed native pool10 recording-stop fix.
-Patch checkboxes automatically include required features. GM5 also offers the
-confirmed 65:24 recipe, which includes LUT support. LUT-only targets are unchanged.
+for compatibility, backup, driver and installation instructions. GM1, GM1S and GM5
+include 21-cell LUTs, per-cell calibration, FAT32/exFAT import and confirmed 65:24;
+GX9/GX7MK3 firmware 1.5 offers an SD plugin (recommended), baked LUTs and an optional
+Experimental Dual I.S. 2 checkbox. All non-restore policy recipes include the two-stage
+firmware version-check bypass so unmodified official stock `.bin` files can be flashed
+directly once patched (first-flash USB RAM unlock stays policy-only).
+Patch checkboxes automatically include required features.
 
 **AI slop warning:** all original project code was written by a chatbot.
 Flashing can leave a camera unusable. Keep a complete same-body backup before

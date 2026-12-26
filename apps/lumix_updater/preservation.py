@@ -41,6 +41,15 @@ RANGES = {
             ('native pool and SD descriptors',0x224000,0x225000))}}
 
 HASHES = {
+    'gm1s-factory-0100': {
+        'program': (
+            '8bb6866ac651d221ed37a90140a22f3c996698166fa75ae217dc4f5f22502676',
+            '14e6a15e369a75b7f6d4142c628101926427c678e65022f7f34ea1cc743f55dc',
+            'ae23b332b83429995d2c46267b8f8ce45fe5fedae58a599f3635ca9a9548223b'),
+        'program2': (
+            '9ec370d7a3791302bdfc933d28d057854953e80f8f21b098f4924c39dd305993',
+            'a3061797e1093e41d3318d3c6d08605843b99f6fe5f67d30a8dfc668875c0605',
+            '5645fc3c3452c45a71a9a5041f5750d5c086ce556f8e3db7311047934a4f2fc7')},
     'gm1s-factory-0106': {
         'program': (
             '70c3ff36c77c25d8486263fc7b5df8df9807eb06dcec3d2a97e5d7912e97be7a',

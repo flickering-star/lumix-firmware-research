@@ -3,6 +3,7 @@
   "model": "DMC-GM1S",
   "profile": "gm1s-factory-0106",
   "supported_camera_profiles": [
+    "gm1s-factory-0100",
     "gm1s-factory-0106"
   ],
   "backup_source_required": true,
@@ -11,38 +12,39 @@
   "choices": {
     "stable": {
       "label": "Custom-update access",
-      "description": "Original GM1S application with stored update policy0; no language changes.",
+      "description": "Original GM1S application with stored update policy 0 and firmware version-check bypass (accepts equal/older unmodified stock updates); no language changes.",
       "components": {
         "program": {
           "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
-          "target_sha256": "c9f19e904d2f7c32d1ae322efc450386942998c1bd4fbbf4861a6ea8af2f9815",
-          "file": "stable-program.lxdp",
-          "patch_sha256": "0a3da1c1512ee14026a75e4b72117a59c06d92c85e7b198068ee9247c36e0205",
-          "write_bytes": 8388608
+          "target_sha256": "c1691e4d01ddb256f1d67a408b480336f2e626164e1d34c4d1846f640d2c4fdd",
+          "write_bytes": 8388608,
+          "file": "v4-stable-program.lxdp",
+          "patch_sha256": "ba3544a0d67f1c45787943a71205385747e1d0d89c7d79531013c180f7619a69"
         },
         "guires": {
           "source_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
           "target_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+          "write_bytes": 12582912,
           "file": null,
-          "patch_sha256": null,
-          "write_bytes": 12582912
+          "patch_sha256": null
         },
         "program2": {
           "source_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
-          "target_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
-          "file": null,
-          "patch_sha256": null,
-          "write_bytes": 3538944
+          "target_sha256": "2885b598d35ca44d17dc99d462bda366de0c738d08033c10b19c719ac94a7c2d",
+          "write_bytes": 3538944,
+          "file": "v4-stable-program2.lxdp",
+          "patch_sha256": "f487f39cffe73102ad655894e458ba53ab6bb6574bf1d31d9088afd5161f75ae"
         }
       },
       "limitations": [
         "Built from a verified full backup of the connected GM1S, not an official update download.",
-        "No language unlock is applied to GM1S. Full AHX writes this body\u2019s boot/calibration bytes; BIN/UPD omit the data tail."
+        "No language unlock is applied to GM1S. Full AHX writes this body\u2019s boot/calibration bytes; BIN/UPD omit the data tail.",
+        "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
       ]
     },
     "restore": {
       "label": "Stock program restore",
-      "description": "Original GM1S0106 program/GUI/secondary, including stock policy1.",
+      "description": "Original GM1S program/GUI/secondary matching the backup's factory revision (0100 or 0106), including stock policy 1.",
       "components": {
         "program": {
           "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
@@ -81,15 +83,16 @@
         "Owner-confirmed on physical camera hardware. Native startup, kernel, SD drivers and recording limits are preserved.",
         "Supports FAT32 and exFAT SD cards for direct LUT import. Put compatible .VLT/.CUBE files in the card root.",
         "Preserves saved LUT bank sectors, settings and calibration. The 21-cell bank format differs from older 10-cell libraries; keep a backup and your original LUT files.",
-        "Built from a verified full backup of the connected GM1S; no language unlock is applied."
+        "Built from a verified full backup of the connected GM1S; no language unlock is applied.",
+        "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
       ],
       "components": {
         "program": {
           "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
-          "target_sha256": "765437a913510501c3b1ab96b598c8eb18151c21a68666c0a465e9cb1b3c7fdc",
+          "target_sha256": "307a0320cec08df75584e0a0d2c029211a411a878be6e2d58096116df544d0ea",
           "write_bytes": 7995392,
-          "file": "v3-luts-program.lxdp",
-          "patch_sha256": "17176c12a06d3df7485e79b7d9acf424f5e719cc36117910fc731e22de108f66"
+          "file": "v4-luts-program.lxdp",
+          "patch_sha256": "0d8ac0f6452e0f9e705e99a7348c87120991c239439e5c329b8485e6e1811070"
         },
         "guires": {
           "source_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
@@ -100,10 +103,10 @@
         },
         "program2": {
           "source_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
-          "target_sha256": "18660c8db9fd09551c681e3f621b82fe7521ae7898de8f9ee50b973fa6990bc8",
+          "target_sha256": "ef4aebf120ffd74ff4a9c55af4608ff7172b7ead5f554e76da471ca20a1e1092",
           "write_bytes": 3538944,
-          "file": "v3-luts-program2.lxdp",
-          "patch_sha256": "718c5c45da8ac4e3619cea988aef7f4f3d7f1780269badeb41581aa1909b8d46"
+          "file": "v4-luts-program2.lxdp",
+          "patch_sha256": "b2a384a265e96d82d0d75fc3483c50142789472e97609e502448de6e7f867bcb"
         }
       }
     },
@@ -116,15 +119,16 @@
         "Owner-confirmed on physical camera hardware. Native startup, kernel, SD drivers and recording limits are preserved.",
         "Supports FAT32 and exFAT SD cards for direct LUT import. Put compatible .VLT/.CUBE files in the card root.",
         "Preserves saved LUT bank sectors, settings and calibration. The 21-cell bank format differs from older 10-cell libraries; keep a backup and your original LUT files.",
-        "Built from a verified full backup of the connected GM1S; no language unlock is applied."
+        "Built from a verified full backup of the connected GM1S; no language unlock is applied.",
+        "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
       ],
       "components": {
         "program": {
           "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
-          "target_sha256": "7dfad18604fef405142f95fbc420cc70961b664c936492c7588076f1364c71e1",
+          "target_sha256": "d6d2ece1d4d658f2083948f3f063daf3f072cd135b2367658a3b52a7532f01b0",
           "write_bytes": 7995392,
-          "file": "v3-xpan-program.lxdp",
-          "patch_sha256": "4e08aa397cf1494c1683d36293247ad117f0913488468635fbcc4d7a7aaee483"
+          "file": "v4-xpan-program.lxdp",
+          "patch_sha256": "f87a7146a9882dfb2744ff1f05527466895fe40bc174968569b3a4c7c39b9449"
         },
         "guires": {
           "source_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
@@ -135,10 +139,10 @@
         },
         "program2": {
           "source_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
-          "target_sha256": "34ef8717534356d42d9222a45246120847d4a345fdd66c9cee5e47835c8ffa4b",
+          "target_sha256": "18ae20cdb813be1b41142ea021afc8ddcda3dbcb755ee71cd8d8988a0ed8ab6a",
           "write_bytes": 3538944,
-          "file": "v3-xpan-program2.lxdp",
-          "patch_sha256": "5d5788d2e70ce5f372fc25173328f62c2b4e072a2158387074abcd6abc24344c"
+          "file": "v4-xpan-program2.lxdp",
+          "patch_sha256": "27ff9b23f71899164acc053b988aa7f0b7720f94974e5da75ae92275793a4dfa"
         }
       }
     }
@@ -235,9 +239,78 @@
         "patch_sha256": "ec97c0243bc30242e70781a60b552fbc6dd407cf0eb54af4db3d6c807a221b87",
         "write_bytes": 3538944
       }
+    },
+    {
+      "program": {
+        "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+        "target_sha256": "c9f19e904d2f7c32d1ae322efc450386942998c1bd4fbbf4861a6ea8af2f9815",
+        "file": "stable-program.lxdp",
+        "patch_sha256": "0a3da1c1512ee14026a75e4b72117a59c06d92c85e7b198068ee9247c36e0205",
+        "write_bytes": 8388608
+      },
+      "guires": {
+        "source_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+        "target_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+        "file": null,
+        "patch_sha256": null,
+        "write_bytes": 12582912
+      },
+      "program2": {
+        "source_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+        "target_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+        "file": null,
+        "patch_sha256": null,
+        "write_bytes": 3538944
+      }
+    },
+    {
+      "program": {
+        "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+        "target_sha256": "765437a913510501c3b1ab96b598c8eb18151c21a68666c0a465e9cb1b3c7fdc",
+        "write_bytes": 7995392,
+        "file": "v3-luts-program.lxdp",
+        "patch_sha256": "17176c12a06d3df7485e79b7d9acf424f5e719cc36117910fc731e22de108f66"
+      },
+      "guires": {
+        "source_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+        "target_sha256": "120605be1c0264dc93e81bfb31b8561da1d931212643f1cb4fd493f2f6890f10",
+        "write_bytes": 12582912,
+        "file": "luts-guires.lxdp",
+        "patch_sha256": "bff0baf6be837410929392419ff5bbfeadc50a2f34bcc32110d60893dd4d1a55"
+      },
+      "program2": {
+        "source_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+        "target_sha256": "18660c8db9fd09551c681e3f621b82fe7521ae7898de8f9ee50b973fa6990bc8",
+        "write_bytes": 3538944,
+        "file": "v3-luts-program2.lxdp",
+        "patch_sha256": "718c5c45da8ac4e3619cea988aef7f4f3d7f1780269badeb41581aa1909b8d46"
+      }
+    },
+    {
+      "program": {
+        "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+        "target_sha256": "7dfad18604fef405142f95fbc420cc70961b664c936492c7588076f1364c71e1",
+        "write_bytes": 7995392,
+        "file": "v3-xpan-program.lxdp",
+        "patch_sha256": "4e08aa397cf1494c1683d36293247ad117f0913488468635fbcc4d7a7aaee483"
+      },
+      "guires": {
+        "source_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+        "target_sha256": "a344358296ae1e1abe8756e0b0019fc760067590a942d9f19d4dc974aede58fa",
+        "write_bytes": 12582912,
+        "file": "v3-xpan-guires.lxdp",
+        "patch_sha256": "11e52ca311680cdd8981d4a075d7294fbdff7140debf7c0724a6a7b7c90e33b2"
+      },
+      "program2": {
+        "source_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+        "target_sha256": "34ef8717534356d42d9222a45246120847d4a345fdd66c9cee5e47835c8ffa4b",
+        "write_bytes": 3538944,
+        "file": "v3-xpan-program2.lxdp",
+        "patch_sha256": "5d5788d2e70ce5f372fc25173328f62c2b4e072a2158387074abcd6abc24344c"
+      }
     }
   ],
-  "time_utc": "2026-12-26T13:59:45.194671+00:00",
+  "time_utc": "2026-12-26T15:50:39.296324+00:00",
   "firmware_binaries_included": false,
   "encryption_key_included": false,
   "recording_limit_patch_withdrawn": true,
@@ -290,7 +363,7 @@
     "features": {
       "stable": {
         "label": "Custom-update access",
-        "description": "Original GM1S application with stored update policy0; no language changes.",
+        "description": "Original GM1S application with stored update policy 0 and firmware version-check bypass (accepts equal/older unmodified stock updates); no language changes.",
         "requires": []
       },
       "luts": {
@@ -325,5 +398,60 @@
       ]
     },
     "resolution": "Complete hash-pinned recipe; no independent delta stacking"
+  },
+  "restore_components_by_profile": {
+    "gm1s-factory-0100": {
+      "program": {
+        "source_sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db",
+        "target_sha256": "0dcecc31762f1f2e72c79ce178f78e1c75e2a28446fdfcd9b102144cf3480084",
+        "write_bytes": 8388608,
+        "file": "restore-0100-program.lxdp",
+        "patch_sha256": "b18281975e681310cf473de8aafbdf5b27ee2a8d7fe87662b29daa881e741d01"
+      },
+      "guires": {
+        "source_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+        "target_sha256": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+        "write_bytes": 12582912,
+        "file": null,
+        "patch_sha256": null
+      },
+      "program2": {
+        "source_sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4",
+        "target_sha256": "9e8ffd9008bd47daa86c7f98c346dddc912b76ee9ceeaf41a34cc42ef230c6a4",
+        "write_bytes": 3538944,
+        "file": "restore-0100-program2.lxdp",
+        "patch_sha256": "9d23487cd95e61f61c346b192efc8f54ed9b5c35db8937509c01836f3a5388e4"
+      }
+    }
+  },
+  "reviewed_factory_0100_components": {
+    "program": "0dcecc31762f1f2e72c79ce178f78e1c75e2a28446fdfcd9b102144cf3480084",
+    "guires": "4915c1954be23adde7dce0f44cfbac63e2fd635aeead1e3568171215204fca07",
+    "program2": "9e8ffd9008bd47daa86c7f98c346dddc912b76ee9ceeaf41a34cc42ef230c6a4"
+  },
+  "version_check_bypass": {
+    "profile": "gm1s-0106",
+    "scope": "policy_patch_all_non_restore_choices",
+    "first_flash_ram_unlock_modified": false,
+    "restore_modified": false,
+    "sites": {
+      "program": [
+        {
+          "offset": "0x23986c",
+          "va": "0x4023986c",
+          "before": "c917",
+          "after": "ca17"
+        }
+      ],
+      "program2": [
+        {
+          "offset": "0x14e639",
+          "va": "0x7bd4e639",
+          "before": "c921",
+          "after": "ca21"
+        }
+      ]
+    },
+    "updated_utc": "2026-12-26T15:50:39.296324+00:00"
   }
 }
