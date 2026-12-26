@@ -1667,7 +1667,7 @@
     {
       "legacy": "evidence/lumix-usb-reviewed-source.json",
       "path": "research/evidence/usb/lumix-usb-reviewed-source.json",
-      "sha256": "dfc0c5132f73d08de138c5b431cac40770ac4eb6efbb312b1b4ac19127e5eed6",
+      "sha256": "98d5efdfd958385ffe0a6c1d946632f4b9bc494b6465cef5cfc3a48f074c603d",
       "mode": "100644"
     },
     {
@@ -2389,7 +2389,7 @@
     {
       "legacy": "research/gm1_xpan_source.S",
       "path": "research/code/patches/gm1_xpan_source.S",
-      "sha256": "ffd43bf5bb4e39ab5ca18656b0514eb3fcbaa2361566c97ff11fed44e43abec1",
+      "sha256": "34b92eac5aa5f242311203daa5ad40098a02f7de73f13be09cb05bc22c65c1e8",
       "mode": "100644"
     },
     {
@@ -5901,7 +5901,7 @@
     {
       "legacy": "tools/lumix_updater_release_check.py",
       "path": "research/scripts/development/lumix_updater_release_check.py",
-      "sha256": "bd6f3cfadc97bfe63fc883adda856389e5f0a8ff498f0ff8dbd7454622e0236a",
+      "sha256": "04e711fc1add9f76550db86d34bd895166b09d95746f0a11dcbb325c42f0960f",
       "mode": "100644"
     },
     {

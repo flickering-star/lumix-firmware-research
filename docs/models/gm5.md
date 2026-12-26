@@ -12,18 +12,17 @@ Normal Playback uses `GM5__V11.bin`; startup uses `GM5.upd` or `GM5.AHX`.
 Same-body full AHX recovery is owner-confirmed. Normal AHX rewrites calibration;
 application-only mode cannot be selected through the AHX file.
 
-The public LUT implementation has ten cells with opacity/internal storage.
-The failed cache experiment and 23-cell targets are excluded. Later experimental
-exFAT routes froze the camera and remain excluded. Updater 0.2.19 offers the
-owner-confirmed 65:24 recipe, including fast Medium/Large playback and corrected
-inset focus magnification. Its checkbox also includes required LUT support;
-LUT-only retains the existing separately tested payload.
+Updater 0.2.20 includes the owner-confirmed combined **21 LUTs + 65:24** recipe:
+- 21 LUT cells with per-cell calibration (Contrast, Sharpness, NR, Saturation,
+  Filter Effect Grain/Mist, Opacity 0–10), 7-column Preset Quick Menu, direct
+  FAT32/exFAT root import, `DISP.` Clear, and the native pool10 recording-stop
+  backing (`70395398`, bus arena `13200000..13400000`).
+- Confirmed 65:24 capture, fast Medium/Large playback, labels, Quick Menu, AF
+  movement, inset focus magnification, and the MF Assist / Pinpoint magnifier
+  edge-sticking fix (`0x406e4000`).
+- Native allocator/startup code, recording limits, settings format, and saved
+  LUT-bank boundaries (`7a0000`) are preserved.
 
 [AHX details](../reference/firmware/ahx.md) · [Formats](../guides/update-formats.md) ·
-[Known issues](../guides/known-issues.md) · [Shutter counter](../reference/firmware/shutter-counter.md)
-
-Updater 0.2.17 includes the owner-confirmed recording-stop correction. Retained
-LUT storage is a 128 KiB native pool10 child (descriptor `70395398`, bus arena
-`13200000..13400000`). The prior general image-manager backing is removed.
-Native allocator/startup code, settings format and saved LUT banks are unchanged.
-[Repair evidence](../../research/evidence/patches/gm5-lut-recording-pool10.json).
+[Known issues](../guides/known-issues.md) · [Shutter counter](../reference/firmware/shutter-counter.md) ·
+[Repair evidence](../../research/evidence/patches/gm5-lut-recording-pool10.json)

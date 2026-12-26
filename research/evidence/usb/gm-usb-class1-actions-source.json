@@ -1,0 +1,3241 @@
+{
+  "schema": 1,
+  "date": "2026-12-25",
+  "models": [
+    {
+      "model": "GM5",
+      "functions": [
+        {
+          "name": "main_consumer",
+          "entry": 1075840749,
+          "end_exclusive": 1075841229,
+          "instructions": 170,
+          "original_sha256": "0ec71b19234355271541fcb5ba719f2e99ac178e551dda9d1724681b119ea1c0",
+          "listing_sha256": "9407458d61423b8503c0e0020aafebd42a541680a14d0d3a20340b2e647afd5a",
+          "normalized_logic_sha256": "68e826e10e4db44322e9ee55b056754ccfa2e252280d21c5dc4eba9a69982f76",
+          "complete_body": true,
+          "research_C": "gm5_class1_main_consumer",
+          "original_CALLs": [
+            {
+              "at": 1075840769,
+              "target": 2076676215,
+              "frame": 0
+            },
+            {
+              "at": 1075840784,
+              "target": 1075843143,
+              "frame": 4
+            },
+            {
+              "at": 1075840804,
+              "target": 1077342807,
+              "frame": 4
+            },
+            {
+              "at": 1075840859,
+              "target": 1076132477,
+              "frame": 12
+            },
+            {
+              "at": 1075840891,
+              "target": 2076739179,
+              "frame": 32
+            },
+            {
+              "at": 1075840970,
+              "target": 1075841229,
+              "frame": 24
+            },
+            {
+              "at": 1075840979,
+              "target": 1075841457,
+              "frame": 20
+            },
+            {
+              "at": 1075840988,
+              "target": 1075841576,
+              "frame": 12
+            },
+            {
+              "at": 1075840997,
+              "target": 1075841668,
+              "frame": 4
+            },
+            {
+              "at": 1075841006,
+              "target": 1075841692,
+              "frame": 4
+            },
+            {
+              "at": 1075841015,
+              "target": 1075841727,
+              "frame": 28
+            },
+            {
+              "at": 1075841024,
+              "target": 1075842103,
+              "frame": 8
+            },
+            {
+              "at": 1075841033,
+              "target": 1075842179,
+              "frame": 8
+            },
+            {
+              "at": 1075841042,
+              "target": 1075842241,
+              "frame": 8
+            },
+            {
+              "at": 1075841051,
+              "target": 1075842263,
+              "frame": 4
+            },
+            {
+              "at": 1075841060,
+              "target": 1075842274,
+              "frame": 4
+            },
+            {
+              "at": 1075841069,
+              "target": 1075842285,
+              "frame": 12
+            },
+            {
+              "at": 1075841078,
+              "target": 1075842393,
+              "frame": 20
+            },
+            {
+              "at": 1075841087,
+              "target": 1075842518,
+              "frame": 8
+            },
+            {
+              "at": 1075841096,
+              "target": 1075842566,
+              "frame": 8
+            },
+            {
+              "at": 1075841105,
+              "target": 1075842595,
+              "frame": 4
+            },
+            {
+              "at": 1075841114,
+              "target": 1075842606,
+              "frame": 8
+            },
+            {
+              "at": 1075841123,
+              "target": 1075842639,
+              "frame": 12
+            },
+            {
+              "at": 1075841132,
+              "target": 1075842711,
+              "frame": 8
+            },
+            {
+              "at": 1075841141,
+              "target": 1075842755,
+              "frame": 8
+            },
+            {
+              "at": 1075841149,
+              "target": 1075842813,
+              "frame": 8
+            },
+            {
+              "at": 1075841157,
+              "target": 1075842833,
+              "frame": 8
+            },
+            {
+              "at": 1075841165,
+              "target": 1075842863,
+              "frame": 4
+            },
+            {
+              "at": 1075841173,
+              "target": 1075842931,
+              "frame": 8
+            },
+            {
+              "at": 1075841181,
+              "target": 1075842974,
+              "frame": 8
+            },
+            {
+              "at": 1075841189,
+              "target": 1075843012,
+              "frame": 8
+            },
+            {
+              "at": 1075841197,
+              "target": 1075843077,
+              "frame": 4
+            },
+            {
+              "at": 1075841205,
+              "target": 1075843088,
+              "frame": 8
+            },
+            {
+              "at": 1075841213,
+              "target": 1075843179,
+              "frame": 16
+            },
+            {
+              "at": 1075841221,
+              "target": 1075843227,
+              "frame": 20
+            }
+          ]
+        },
+        {
+          "name": "opb2_sub4_12",
+          "entry": 1075841229,
+          "end_exclusive": 1075841457,
+          "instructions": 83,
+          "original_sha256": "a83aec2b633e6040febaef2e20fb0397ef529363a8b421434b2a33a69c5d6a0f",
+          "listing_sha256": "fc83abd69c5440322cb2ad9f13c91e9690cf743579ce40651cc4085c65db2bf8",
+          "normalized_logic_sha256": "bed77337e89ccc13fa81d8717e3c02e1e73b3ce617d617ec0c4f1c9a6a20e7d2",
+          "complete_body": true,
+          "research_C": "gm5_class1_opb2_sub4_12",
+          "original_CALLs": [
+            {
+              "at": 1075841259,
+              "target": 1077342807,
+              "frame": 4
+            },
+            {
+              "at": 1075841298,
+              "target": 1077342832,
+              "frame": 8
+            },
+            {
+              "at": 1075841343,
+              "target": 1077342832,
+              "frame": 8
+            },
+            {
+              "at": 1075841374,
+              "target": 1075789018,
+              "frame": 12
+            },
+            {
+              "at": 1075841381,
+              "target": 1075768203,
+              "frame": 0
+            },
+            {
+              "at": 1075841390,
+              "target": 1074521636,
+              "frame": 0
+            },
+            {
+              "at": 1075841397,
+              "target": 1075908094,
+              "frame": 8
+            },
+            {
+              "at": 1075841420,
+              "target": 1077342821,
+              "frame": 4
+            },
+            {
+              "at": 1075841439,
+              "target": 1077342873,
+              "frame": 8
+            },
+            {
+              "at": 1075841447,
+              "target": 1076017452,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "opb0_sub3_1",
+          "entry": 1075841457,
+          "end_exclusive": 1075841576,
+          "instructions": 43,
+          "original_sha256": "34561f1d18122a65d531123106c4ee62335a0e47a2665cd40dae00de2749c1ef",
+          "listing_sha256": "460396bc1e43507743d831e37e28ad538fecd557e463df3ef86a1a2bb298862b",
+          "normalized_logic_sha256": "dc1a8f01aba78e9c5fca1119a6d5e6b84ddb6f8b55604398d4d6a41aa1cc697d",
+          "complete_body": true,
+          "research_C": "gm5_class1_opb0_sub3_1",
+          "original_CALLs": [
+            {
+              "at": 1075841482,
+              "target": 1077342807,
+              "frame": 4
+            },
+            {
+              "at": 1075841503,
+              "target": 2076980157,
+              "frame": 0
+            },
+            {
+              "at": 1075841516,
+              "target": 1075784075,
+              "frame": 8
+            },
+            {
+              "at": 1075841539,
+              "target": 1077342821,
+              "frame": 4
+            },
+            {
+              "at": 1075841558,
+              "target": 1077342873,
+              "frame": 8
+            },
+            {
+              "at": 1075841566,
+              "target": 1076017452,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op02_session_open",
+          "entry": 1075841576,
+          "end_exclusive": 1075841668,
+          "instructions": 34,
+          "original_sha256": "e2303e9ea9bf8d580d649c98556530d42fe8b652297bbceda234b9181852cccb",
+          "listing_sha256": "03d3ffbf5a88f18a6c4d1e25d9059a38096293cddf832c53a49b9994bfc33a2b",
+          "normalized_logic_sha256": "823da2de4ce139fe66b63781ddd8eac429282c4d3fcbafe16d0de42cb4c086c1",
+          "complete_body": true,
+          "research_C": "gm5_class1_op02_session_open",
+          "original_CALLs": [
+            {
+              "at": 1075841581,
+              "target": 1075089075,
+              "frame": 0
+            },
+            {
+              "at": 1075841596,
+              "target": 1077342832,
+              "frame": 8
+            },
+            {
+              "at": 1075841658,
+              "target": 1076017452,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op1f_session_close",
+          "entry": 1075841668,
+          "end_exclusive": 1075841692,
+          "instructions": 7,
+          "original_sha256": "b1b8106126aaa9a192b152f38bb30ca34869913758fd126c0e10dc1e16c6a3d1",
+          "listing_sha256": "80240d3eda04a5269ccb3fd31472f5fd9fc40b2cd6d4e3ce33ae634a60424845",
+          "normalized_logic_sha256": "537e8eca6f0ba62de7655c94a24e14a764685e4074ba35aec030b41c6fc04811",
+          "complete_body": true,
+          "research_C": "gm5_class1_op1f_session_close",
+          "original_CALLs": [
+            {
+              "at": 1075841684,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op2a_key_inject",
+          "entry": 1075841727,
+          "end_exclusive": 1075842103,
+          "instructions": 120,
+          "original_sha256": "6cf76e3218cdf247ecceb5239f49c5c90517fdfe35d1ee4ba58c7301bc78688f",
+          "listing_sha256": "27ff20d08db88b303323a02899144ab44b39c1685748bfb1c68a726ba891a15a",
+          "normalized_logic_sha256": "4bd8879586cc0e52b283241678054d4b079257157909917fe4baf074159e965c",
+          "complete_body": true,
+          "research_C": "gm5_class1_op2a_key_inject",
+          "original_CALLs": [
+            {
+              "at": 1075841778,
+              "target": 1075843426,
+              "frame": 8
+            },
+            {
+              "at": 1075841817,
+              "target": 1075768203,
+              "frame": 0
+            },
+            {
+              "at": 1075841824,
+              "target": 1075767991,
+              "frame": 8
+            },
+            {
+              "at": 1075841831,
+              "target": 1075908094,
+              "frame": 8
+            },
+            {
+              "at": 1075841889,
+              "target": 1075793926,
+              "frame": 20
+            },
+            {
+              "at": 1075841901,
+              "target": 1075793926,
+              "frame": 20
+            },
+            {
+              "at": 1075841911,
+              "target": 1075845072,
+              "frame": 4
+            },
+            {
+              "at": 1075841942,
+              "target": 1075848239,
+              "frame": 36
+            },
+            {
+              "at": 1075841968,
+              "target": 1075981533,
+              "frame": 48
+            },
+            {
+              "at": 1075841979,
+              "target": 1075793926,
+              "frame": 20
+            },
+            {
+              "at": 1075841989,
+              "target": 1075845072,
+              "frame": 4
+            },
+            {
+              "at": 1075842020,
+              "target": 1075848239,
+              "frame": 36
+            },
+            {
+              "at": 1075842042,
+              "target": 1075830157,
+              "frame": 0
+            },
+            {
+              "at": 1075842048,
+              "target": 1075793926,
+              "frame": 20
+            },
+            {
+              "at": 1075842067,
+              "target": 1075981533,
+              "frame": 48
+            },
+            {
+              "at": 1075842086,
+              "target": 1075830217,
+              "frame": 80
+            },
+            {
+              "at": 1075842095,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op31_display_mode",
+          "entry": 1075842103,
+          "end_exclusive": 1075842179,
+          "instructions": 33,
+          "original_sha256": "d7da46698d005c74f5d659d2df55c9970aabfdf187e01ef191c64c9356673ba1",
+          "listing_sha256": "070fc2db83a843905f7bdb566f2446dd901167b57eab21d7ce8328e5e1ba5021",
+          "normalized_logic_sha256": "01644fa07952f54a03d09e530b23045491da35b83f072acc4f328e4415e33118",
+          "complete_body": true,
+          "research_C": "gm5_class1_op31_display_mode",
+          "original_CALLs": [
+            {
+              "at": 1075842106,
+              "target": 1074521671,
+              "frame": 0
+            },
+            {
+              "at": 1075842160,
+              "target": 1074521636,
+              "frame": 0
+            },
+            {
+              "at": 1075842171,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op28_button_512",
+          "entry": 1075842179,
+          "end_exclusive": 1075842241,
+          "instructions": 17,
+          "original_sha256": "39f460d1aa3f96b53b727f729afda061d5634fce8e9bcdbc583db091267b26a9",
+          "listing_sha256": "dfa26af4d8ce57c816046635c022a75abec62d3025e2d7171b455986e9defd7c",
+          "normalized_logic_sha256": "50f78c0cfe74b90421e15bd6ba03eab2f88d909c9b334a578f29dbb1de5e059f",
+          "complete_body": true,
+          "research_C": "gm5_class1_op28_button_512",
+          "original_CALLs": [
+            {
+              "at": 1075842198,
+              "target": 1075768203,
+              "frame": 0
+            },
+            {
+              "at": 1075842205,
+              "target": 1075767991,
+              "frame": 8
+            },
+            {
+              "at": 1075842212,
+              "target": 1075908094,
+              "frame": 8
+            },
+            {
+              "at": 1075842224,
+              "target": 1075830217,
+              "frame": 80
+            },
+            {
+              "at": 1075842233,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op2b_button_256",
+          "entry": 1075842241,
+          "end_exclusive": 1075842263,
+          "instructions": 9,
+          "original_sha256": "0bbef415c53474b0d30841a28a14ff23b508b5017572bfd7477c547ba9219457",
+          "listing_sha256": "6d51587997042ec427db575c04c65529da3b95be3329aae900764e1d128dac5d",
+          "normalized_logic_sha256": "77f680ba1dbb1824f34366f2b0298cc5f31765b4ce3d7e0d588017cf20f5bd89",
+          "complete_body": true,
+          "research_C": "gm5_class1_op2b_button_256",
+          "original_CALLs": [
+            {
+              "at": 1075842246,
+              "target": 1075830217,
+              "frame": 80
+            },
+            {
+              "at": 1075842255,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op2c_noop_ack",
+          "entry": 1075842263,
+          "end_exclusive": 1075842274,
+          "instructions": 4,
+          "original_sha256": "ddfba5997486f3ae91caa66a4aae39fa7453ba98c64f56526944e56d89cdf915",
+          "listing_sha256": "7552e2f4a1ee9533f8c5d16e203df262eaa6fc8e634abf4c24a131da145f8c34",
+          "normalized_logic_sha256": "26a54305bb824d146f1e856343b0a4ff84bbf733c963f1cbc5ef8fff5ebf2f33",
+          "complete_body": true,
+          "research_C": "gm5_class1_op2c_noop_ack",
+          "original_CALLs": [
+            {
+              "at": 1075842266,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op44_noop_ack",
+          "entry": 1075842274,
+          "end_exclusive": 1075842285,
+          "instructions": 4,
+          "original_sha256": "d140b83ac65e0cb55dec47a180bf1c7bea6cdac84bcd80bb1b5d72024601e2a4",
+          "listing_sha256": "17dda393afbdfd73db961980da7477fc8ee7eded9fa62cd2c5bc28ffede3f0fb",
+          "normalized_logic_sha256": "26a54305bb824d146f1e856343b0a4ff84bbf733c963f1cbc5ef8fff5ebf2f33",
+          "complete_body": true,
+          "research_C": "gm5_class1_op44_noop_ack",
+          "original_CALLs": [
+            {
+              "at": 1075842277,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op45_service_exec",
+          "entry": 1075842285,
+          "end_exclusive": 1075842393,
+          "instructions": 37,
+          "original_sha256": "3ac096a1218ae19baf4bd55953b4c77e66e7eb4df1b9503c4c658d6aaf0a7e2f",
+          "listing_sha256": "0ec592ab47c824a7e33b215dc516a61dad42d0247658075835107af70ad41a5f",
+          "normalized_logic_sha256": "c560bd42e956bc4bc48b5df7f104ca4de7977c3e64975d6037fe0e7865d6ce2c",
+          "complete_body": true,
+          "research_C": "gm5_class1_op45_service_exec",
+          "original_CALLs": [
+            {
+              "at": 1075842286,
+              "target": 1075758639,
+              "frame": 0
+            },
+            {
+              "at": 1075842312,
+              "target": 1075829579,
+              "frame": 4
+            },
+            {
+              "at": 1075842336,
+              "target": 1074954674,
+              "frame": 4
+            },
+            {
+              "at": 1075842357,
+              "target": 1074538901,
+              "frame": 4
+            },
+            {
+              "at": 1075842369,
+              "target": 1075972861,
+              "frame": 16
+            },
+            {
+              "at": 1075842385,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op53_aspect_set",
+          "entry": 1075842393,
+          "end_exclusive": 1075842518,
+          "instructions": 37,
+          "original_sha256": "377bdfa152f0274a39c1ca75fcd5f65faee0ff6414791b1397d2e0c4a94ab3b0",
+          "listing_sha256": "3fcab54f741ca70d0fac2d5738c148c12d00cac6f9f2f45eca4281cc9888348d",
+          "normalized_logic_sha256": "575c50fc14ee39e32106f481e4919f7f921853cd04a23c491b6b1c777116c583",
+          "complete_body": true,
+          "research_C": "gm5_class1_op53_aspect_set",
+          "original_CALLs": [
+            {
+              "at": 1075842424,
+              "target": 1075746020,
+              "frame": 8
+            },
+            {
+              "at": 1075842438,
+              "target": 1075746721,
+              "frame": 0
+            },
+            {
+              "at": 1075842459,
+              "target": 1075885361,
+              "frame": 8
+            },
+            {
+              "at": 1075842492,
+              "target": 1075768203,
+              "frame": 0
+            },
+            {
+              "at": 1075842499,
+              "target": 1075908094,
+              "frame": 8
+            },
+            {
+              "at": 1075842510,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op54_setting_47",
+          "entry": 1075842518,
+          "end_exclusive": 1075842566,
+          "instructions": 12,
+          "original_sha256": "a333c1a1dfd49611f0369d47afde35dcd35cfbbd8fcfd939dd92e36b4a84a24a",
+          "listing_sha256": "f64218bb08a7a6c4dace97e4c40ca235cd4e67c179dcebdafe774c968f7c8877",
+          "normalized_logic_sha256": "af14e1c75a02347b1738d8b122e27ec1420eb0735613c9c1241afbbad944f18d",
+          "complete_body": true,
+          "research_C": "gm5_class1_op54_setting_47",
+          "original_CALLs": [
+            {
+              "at": 1075842540,
+              "target": 1075768203,
+              "frame": 0
+            },
+            {
+              "at": 1075842547,
+              "target": 1075908094,
+              "frame": 8
+            },
+            {
+              "at": 1075842558,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op55_active_10",
+          "entry": 1075842566,
+          "end_exclusive": 1075842595,
+          "instructions": 9,
+          "original_sha256": "cc6505e3ebb994993a701d22238b6c1ba4d9390ebeedd9b513b1bde75958017a",
+          "listing_sha256": "7261e25ef78841dbc2665a68b6e595ff2e92e366d3331647836f3931fe26ec92",
+          "normalized_logic_sha256": "689e3b82a0acdbb83dca432ff66ed08f6d8c61eb74a6695d161370902eaf52ab",
+          "complete_body": true,
+          "research_C": "gm5_class1_op55_active_10",
+          "original_CALLs": [
+            {
+              "at": 1075842576,
+              "target": 1075768203,
+              "frame": 0
+            },
+            {
+              "at": 1075842587,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op56_noop_ack",
+          "entry": 1075842595,
+          "end_exclusive": 1075842606,
+          "instructions": 4,
+          "original_sha256": "a40c256facacf938762d64bc99f8db5e51cbe828cdc0c085dc6f3f06fa0eccb3",
+          "listing_sha256": "839246f3d26760ef770ba01da221f3aacc53b9ed5344836f80a25502a0c8088f",
+          "normalized_logic_sha256": "26a54305bb824d146f1e856343b0a4ff84bbf733c963f1cbc5ef8fff5ebf2f33",
+          "complete_body": true,
+          "research_C": "gm5_class1_op56_noop_ack",
+          "original_CALLs": [
+            {
+              "at": 1075842598,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op57_active_30",
+          "entry": 1075842606,
+          "end_exclusive": 1075842639,
+          "instructions": 10,
+          "original_sha256": "1ea191762c18f583a03055df64ade551ff5b14d183b7e13b8419e5c8bc032388",
+          "listing_sha256": "f3d61d7965f1f4f0708da67bf84256faf4966cd42dce70582c33097a58b662ec",
+          "normalized_logic_sha256": "2c0e7421a9e473767fe010af0d02a11529513f1750382e287f817f13dc7c3fac",
+          "complete_body": true,
+          "research_C": "gm5_class1_op57_active_30",
+          "original_CALLs": [
+            {
+              "at": 1075842622,
+              "target": 1075846148,
+              "frame": 20
+            },
+            {
+              "at": 1075842631,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op58_setting_298_b6",
+          "entry": 1075842639,
+          "end_exclusive": 1075842711,
+          "instructions": 22,
+          "original_sha256": "5dafe0aeb1dfee999883e4156fc16653ea02c1e0574139e85b2657dd907d7d87",
+          "listing_sha256": "2349aa02c3489e4a4264b09c9ab0044dc52796ce9d59e0221fb0532e8e628cbb",
+          "normalized_logic_sha256": "2b7370bce7db2676c0934759b136b063c1875c1121dc61ce630b28f8b2258dbf",
+          "complete_body": true,
+          "research_C": "gm5_class1_op58_setting_298_b6",
+          "original_CALLs": [
+            {
+              "at": 1075842692,
+              "target": 1075772500,
+              "frame": 4
+            },
+            {
+              "at": 1075842703,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op2d_ext_ctrl",
+          "entry": 1075842711,
+          "end_exclusive": 1075842755,
+          "instructions": 14,
+          "original_sha256": "3987c62914f4bc48c6d8c605e7852d02dc6d42a91d5528a2b1e29052c5c02b1a",
+          "listing_sha256": "1200cfc2a41005732f455a411a242491e6cc805a660bd1e2e39391b18573869c",
+          "normalized_logic_sha256": "a16109db476e97a2c877d0ad0e34fa413b0bb31a2ab7d35d6d5b3f508436be63",
+          "complete_body": true,
+          "research_C": "gm5_class1_op2d_ext_ctrl",
+          "original_CALLs": [
+            {
+              "at": 1075842719,
+              "target": 1075071060,
+              "frame": 8
+            },
+            {
+              "at": 1075842726,
+              "target": 1075070829,
+              "frame": 12
+            },
+            {
+              "at": 1075842736,
+              "target": 1075070945,
+              "frame": 8
+            },
+            {
+              "at": 1075842747,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op71_setting_328",
+          "entry": 1075842755,
+          "end_exclusive": 1075842813,
+          "instructions": 19,
+          "original_sha256": "8dc702ea43388cacf6f1fdb14256c7ffac9253df468ac5a7e3b4824da93bee4b",
+          "listing_sha256": "5cf21b6a5d5b0e3d96a465ddb852eea26691f7b7df87eecea1d5afff9ec9704a",
+          "normalized_logic_sha256": "76f86449f711392905f33c8016041a7daa2a167b5c5218fc7116fcbd39cc0de2",
+          "complete_body": true,
+          "research_C": "gm5_class1_op71_setting_328",
+          "original_CALLs": [
+            {
+              "at": 1075842780,
+              "target": 1075772400,
+              "frame": 8
+            },
+            {
+              "at": 1075842787,
+              "target": 1075772500,
+              "frame": 4
+            },
+            {
+              "at": 1075842794,
+              "target": 1075908094,
+              "frame": 8
+            },
+            {
+              "at": 1075842805,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op72_rtc_reset",
+          "entry": 1075842813,
+          "end_exclusive": 1075842833,
+          "instructions": 7,
+          "original_sha256": "efb50b5eb833b7df7c1047c9ff994b3bfdf1000cf937adb8503625090dd9c5a9",
+          "listing_sha256": "f56bd08b6f7d3b1667d2c57dddf2e205a444b9eae2bece2f173a6d09c9e9179c",
+          "normalized_logic_sha256": "c20a071b78dbc06c70dad901cb5ecb5ba48755ee86ab9ed6b9481da54701a0a1",
+          "complete_body": true,
+          "research_C": "gm5_class1_op72_rtc_reset",
+          "original_CALLs": [
+            {
+              "at": 1075842814,
+              "target": 1075578780,
+              "frame": 16
+            },
+            {
+              "at": 1075842825,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op77_sys_event_07",
+          "entry": 1075842833,
+          "end_exclusive": 1075842863,
+          "instructions": 10,
+          "original_sha256": "7a6c60586c56568d43a895276e9d32c9e6e937239267b68885bf39d8f034f4fd",
+          "listing_sha256": "cc79599c2ee9245acb6a99757dd48a00a048dd34bf03b58fed3b00767760f32e",
+          "normalized_logic_sha256": "2b8a07523af47b6fc05f47f36d133707ff8dc29063a273882247b6effa8d13ef",
+          "complete_body": true,
+          "research_C": "gm5_class1_op77_sys_event_07",
+          "original_CALLs": [
+            {
+              "at": 1075842836,
+              "target": 1074530570,
+              "frame": 8
+            },
+            {
+              "at": 1075842844,
+              "target": 1075786407,
+              "frame": 4
+            },
+            {
+              "at": 1075842855,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op78_sys_event_1f",
+          "entry": 1075842863,
+          "end_exclusive": 1075842873,
+          "instructions": 2,
+          "original_sha256": "48cdb9d5be226291c5db259a57b584f4ee61bad09c508ba3c0907b540b6ba2a9",
+          "listing_sha256": "f509a9f59fe3bacf312a1fcd6ce655799eeb393aa2955136b5944759d57fcee8",
+          "normalized_logic_sha256": "e5e3d1969fcb234c30937af6f7a8398fef6a1791e9c735861ae004d0574eb804",
+          "complete_body": true,
+          "research_C": "gm5_class1_op78_sys_event_1f",
+          "original_CALLs": [
+            {
+              "at": 1075842863,
+              "target": 1075933496,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op7b_button_clear",
+          "entry": 1075842931,
+          "end_exclusive": 1075842974,
+          "instructions": 15,
+          "original_sha256": "8e1ec0a167aafd9eace7f3d8922dfb6e2862830c104231e9d10219761a1447be",
+          "listing_sha256": "2e19c6c230611887c913278284b561015b879aab65a8650cfcb01e4e1907fce2",
+          "normalized_logic_sha256": "ac136d784144a7a20e6854555947508a32b6e1e1e3ca6773c8efa7b1ebd4f9ff",
+          "complete_body": true,
+          "research_C": "gm5_class1_op7b_button_clear",
+          "original_CALLs": [
+            {
+              "at": 1075842932,
+              "target": 1075960300,
+              "frame": 0
+            },
+            {
+              "at": 1075842957,
+              "target": 1075830217,
+              "frame": 80
+            },
+            {
+              "at": 1075842966,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op95_flag_ffd20",
+          "entry": 1075842974,
+          "end_exclusive": 1075843012,
+          "instructions": 14,
+          "original_sha256": "39fc507bacd1216be3b69d579253a8a31cd96d0774c7fd2611bc9421ffdccf07",
+          "listing_sha256": "9f5277f8a1c7196e44259eabe12d69de76505c7d023ea502493d1debb07ed5c5",
+          "normalized_logic_sha256": "b26099a4a427daa743df135a797ad9fd2539dac94901722e348da17432f6e66b",
+          "complete_body": true,
+          "research_C": "gm5_class1_op95_flag_ffd20",
+          "original_CALLs": [
+            {
+              "at": 1075842993,
+              "target": 1075908094,
+              "frame": 8
+            },
+            {
+              "at": 1075843004,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op4c_flag_pair",
+          "entry": 1075843012,
+          "end_exclusive": 1075843077,
+          "instructions": 25,
+          "original_sha256": "3435171c118217b4074abb53294c77263f3d6a53b849ed88fa44db0d268804fb",
+          "listing_sha256": "15b84ef29dc5e58d46833d20d6d3f5c5223c5be40376b2d96bacf20a583461dc",
+          "normalized_logic_sha256": "018e6723688c9e02263d1dbbc186c2778e97af451d390761181632b247de94f4",
+          "complete_body": true,
+          "research_C": "gm5_class1_op4c_flag_pair",
+          "original_CALLs": [
+            {
+              "at": 1075843034,
+              "target": 1076180474,
+              "frame": 0
+            },
+            {
+              "at": 1075843049,
+              "target": 1076180474,
+              "frame": 0
+            },
+            {
+              "at": 1075843058,
+              "target": 1076180465,
+              "frame": 0
+            },
+            {
+              "at": 1075843069,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op4d_noop_ack",
+          "entry": 1075843077,
+          "end_exclusive": 1075843088,
+          "instructions": 4,
+          "original_sha256": "4d0737aac0256f648adaa9627e022e176450804d664cd293c072156f8d0a3d3a",
+          "listing_sha256": "3c768d66ebd2759e339890f5beb1a011eaa25627d67dffbbebf37e97067c83f3",
+          "normalized_logic_sha256": "26a54305bb824d146f1e856343b0a4ff84bbf733c963f1cbc5ef8fff5ebf2f33",
+          "complete_body": true,
+          "research_C": "gm5_class1_op4d_noop_ack",
+          "original_CALLs": [
+            {
+              "at": 1075843080,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "opa0_cal_cmd",
+          "entry": 1075843088,
+          "end_exclusive": 1075843143,
+          "instructions": 21,
+          "original_sha256": "7135cd93fbe08b299091fc1a6730ce19806c5cefc935c8e396d5017bfd5a9d7f",
+          "listing_sha256": "7dbe2065a145ef095b3976641d141f9d37e02835c3e7176a873a5a1457c1a2bf",
+          "normalized_logic_sha256": "60db8439df4740d33158d3f8a8a148d19500e153847b06900eb4e917d1e8fe42",
+          "complete_body": true,
+          "research_C": "gm5_class1_opa0_cal_cmd",
+          "original_CALLs": [
+            {
+              "at": 1075843112,
+              "target": 1077282594,
+              "frame": 4
+            },
+            {
+              "at": 1075843124,
+              "target": 1077282693,
+              "frame": 4
+            },
+            {
+              "at": 1075843135,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "opa1_cal_subcmd",
+          "entry": 1075843179,
+          "end_exclusive": 1075843227,
+          "instructions": 19,
+          "original_sha256": "df8ed380e73e79f51c72d2a2406909ac3c08156f40aa6cc0060fd11590ee1312",
+          "listing_sha256": "5ce1e280789e3b66cf9ab8e36d52a25079e9babb54b7df33630f5c0b2f03d5ea",
+          "normalized_logic_sha256": "b18f1fef08b1d550667298c303551dc438334d46cefb5e9c602914025af58852",
+          "complete_body": true,
+          "research_C": "gm5_class1_opa1_cal_subcmd",
+          "original_CALLs": [
+            {
+              "at": 1075843198,
+              "target": 1077342807,
+              "frame": 4
+            },
+            {
+              "at": 1075843208,
+              "target": 1077282793,
+              "frame": 8
+            },
+            {
+              "at": 1075843219,
+              "target": 1075843143,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op10_mode_select",
+          "entry": 1075843227,
+          "end_exclusive": 1075843426,
+          "instructions": 76,
+          "original_sha256": "208e971edd6b89229edff0ca92581c03ba39b726e547bc74e492e377ef984abe",
+          "listing_sha256": "ec5ef039054a9b65a5ee3c1fb23c7c2272ef2479ee78f7c348ef8c9b0dfa9940",
+          "normalized_logic_sha256": "1cf0268c8968a3395b9be6e1cd7356ab1f63441ba944f5cd65e5777cc6ac9353",
+          "complete_body": true,
+          "research_C": "gm5_class1_op10_mode_select",
+          "original_CALLs": [
+            {
+              "at": 1075843270,
+              "target": 1075843426,
+              "frame": 8
+            },
+            {
+              "at": 1075843293,
+              "target": 1077252004,
+              "frame": 4
+            },
+            {
+              "at": 1075843306,
+              "target": 1075758639,
+              "frame": 0
+            },
+            {
+              "at": 1075843356,
+              "target": 1076017452,
+              "frame": 4
+            },
+            {
+              "at": 1075843376,
+              "target": 1075899434,
+              "frame": 8
+            },
+            {
+              "at": 1075843385,
+              "target": 1075897204,
+              "frame": 0
+            },
+            {
+              "at": 1075843404,
+              "target": 1074955128,
+              "frame": 20
+            },
+            {
+              "at": 1075843416,
+              "target": 1074954930,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "table_lookup",
+          "entry": 1075843426,
+          "end_exclusive": 1075843454,
+          "instructions": 18,
+          "original_sha256": "7a0671601bc8bad74c610aac3e0eb4909cf6eb1c7cfb655ba897d942f34dc22e",
+          "listing_sha256": "f8a3e51af4690ae9b6eed850bf14df02dba8a107abdc9ce9a371250c4654d0c8",
+          "normalized_logic_sha256": "4efa784a5fddcb3cd35c19a6603943ad9ba84a1763a08019314b073439136820",
+          "complete_body": true,
+          "research_C": "gm5_class1_table_lookup",
+          "original_CALLs": []
+        }
+      ],
+      "model_address_bindings": {
+        "address:0x701a8ebc": 1880788668,
+        "address:0x4048d3d8": 1078514648,
+        "code:0x7bc79077": 2076676215,
+        "code:0x40201047": 1075843143,
+        "code:0x4036f257": 1077342807,
+        "address:0x70a8370c": 1890072332,
+        "address:0x702ffcec": 1882193132,
+        "address:0x26000000": 637534208,
+        "address:0x1a208": 107016,
+        "code:0x40247a7d": 1076132477,
+        "code:0x7bc8866b": 2076739179,
+        "address:0x4048d3e0": 1078514656,
+        "address:0x4048d4e0": 1078514912,
+        "code:0x402008cd": 1075841229,
+        "code:0x402009b1": 1075841457,
+        "code:0x40200a28": 1075841576,
+        "code:0x40200a84": 1075841668,
+        "code:0x40200a9c": 1075841692,
+        "code:0x40200abf": 1075841727,
+        "code:0x40200c37": 1075842103,
+        "code:0x40200c83": 1075842179,
+        "code:0x40200cc1": 1075842241,
+        "code:0x40200cd7": 1075842263,
+        "code:0x40200ce2": 1075842274,
+        "code:0x40200ced": 1075842285,
+        "code:0x40200d59": 1075842393,
+        "code:0x40200dd6": 1075842518,
+        "code:0x40200e06": 1075842566,
+        "code:0x40200e23": 1075842595,
+        "code:0x40200e2e": 1075842606,
+        "code:0x40200e4f": 1075842639,
+        "code:0x40200e97": 1075842711,
+        "code:0x40200ec3": 1075842755,
+        "code:0x40200efd": 1075842813,
+        "code:0x40200f11": 1075842833,
+        "code:0x40200f2f": 1075842863,
+        "code:0x40200f73": 1075842931,
+        "code:0x40200f9e": 1075842974,
+        "code:0x40200fc4": 1075843012,
+        "code:0x40201005": 1075843077,
+        "code:0x40201010": 1075843088,
+        "code:0x4020106b": 1075843179,
+        "code:0x4020109b": 1075843227,
+        "code:0x4036f270": 1077342832,
+        "address:0x702ffd20": 1882193184,
+        "code:0x401f3cda": 1075789018,
+        "code:0x401eeb8b": 1075768203,
+        "code:0x400be624": 1074521636,
+        "code:0x40210dfe": 1075908094,
+        "code:0x4036f265": 1077342821,
+        "code:0x4036f299": 1077342873,
+        "code:0x4022b92c": 1076017452,
+        "code:0x7bcc33bd": 2076980157,
+        "code:0x401f298b": 1075784075,
+        "code:0x40148eb3": 1075089075,
+        "address:0x702ffcfc": 1882193148,
+        "address:0x70a6827d": 1889960573,
+        "address:0x4000000": 67108864,
+        "address:0x8000000": 134217728,
+        "address:0x4048d200": 1078514176,
+        "code:0x40201162": 1075843426,
+        "address:0x7bfd4a1a": 2080197146,
+        "address:0x701ad609": 1880806921,
+        "code:0x401eeab7": 1075767991,
+        "address:0x702ffd70": 1882193264,
+        "code:0x401f5006": 1075793926,
+        "code:0x402017d0": 1075845072,
+        "address:0x702ffd6e": 1882193262,
+        "address:0x701af12c": 1880813868,
+        "address:0x702ffd6c": 1882193260,
+        "code:0x4020242f": 1075848239,
+        "code:0x40222cdd": 1075981533,
+        "code:0x401fdd8d": 1075830157,
+        "code:0x401fddc9": 1075830217,
+        "code:0x400be647": 1074521671,
+        "code:0x401ec62f": 1075758639,
+        "address:0x7bfd481e": 2080196638,
+        "code:0x401fdb4b": 1075829579,
+        "address:0x7bfb0310": 2080047888,
+        "code:0x401281b2": 1074954674,
+        "address:0x702ffd72": 1882193266,
+        "code:0x400c2995": 1074538901,
+        "code:0x40220afd": 1075972861,
+        "code:0x401e94e4": 1075746020,
+        "address:0x701ad604": 1880806916,
+        "code:0x401e97a1": 1075746721,
+        "address:0x701ad60a": 1880806922,
+        "address:0x701ad60e": 1880806926,
+        "code:0x4020b531": 1075885361,
+        "address:0x701af0e4": 1880813796,
+        "address:0xf7ffffff": 4160749567,
+        "address:0x7bfb0047": 2080047175,
+        "address:0x701af0c7": 1880813767,
+        "address:0x701ad60c": 1880806924,
+        "address:0x701ad610": 1880806928,
+        "address:0x701ad630": 1880806960,
+        "address:0x701af220": 1880814112,
+        "code:0x40201c04": 1075846148,
+        "address:0x7bfb0298": 2080047768,
+        "address:0x701af318": 1880814360,
+        "code:0x401efc54": 1075772500,
+        "code:0x40144854": 1075071060,
+        "code:0x4014476d": 1075070829,
+        "code:0x401447e1": 1075070945,
+        "address:0x7bfb0328": 2080047912,
+        "code:0x401efbf0": 1075772400,
+        "code:0x401c079c": 1075578780,
+        "code:0x400c090a": 1074530570,
+        "code:0x401f32a7": 1075786407,
+        "code:0x40217138": 1075933496,
+        "code:0x4021d9ec": 1075960300,
+        "address:0x7bfde678": 2080237176,
+        "code:0x402535fa": 1076180474,
+        "code:0x402535f1": 1076180465,
+        "code:0x40360722": 1077282594,
+        "code:0x40360785": 1077282693,
+        "code:0x403607e9": 1077282793,
+        "address:0x4048d298": 1078514328,
+        "code:0x40358fa4": 1077252004,
+        "address:0x701b82b0": 1880851120,
+        "address:0x7bfb0338": 2080047928,
+        "code:0x4020ec2a": 1075899434,
+        "code:0x4020e374": 1075897204,
+        "code:0x40128378": 1074955128,
+        "code:0x401282b2": 1074954930
+      },
+      "original_images": [
+        {
+          "path": "captures/gm5-program-readback-f61hhqc_/result/program-main.bin",
+          "base": 1073741824,
+          "sha256": "c918553771018e171605ecb1f177a4d64bc94b221fe5304b8ff419f4509d208d"
+        },
+        {
+          "path": "captures/gm5-program2-readback-59e_a1ln/result/program2.bin",
+          "base": 2076180480,
+          "sha256": "d3953f29553723e7375c537f2cf8e673ade4924e6c0de161243cf106575a74e7"
+        }
+      ],
+      "hash_table_address": 1078514656,
+      "hash_table_sha256": "ca1a768c072e1214859ca9d40b99d223823550803837f167e64ef33b0dcb18ea",
+      "hash_table_entries": [
+        {
+          "slot": 0,
+          "key": 148,
+          "opcode": 149,
+          "target": 1075841180
+        },
+        {
+          "slot": 1,
+          "key": 1,
+          "opcode": 2,
+          "target": 1075840987
+        },
+        {
+          "slot": 2,
+          "key": 159,
+          "opcode": 160,
+          "target": 1075841204
+        },
+        {
+          "slot": 3,
+          "key": 67,
+          "opcode": 68,
+          "target": 1075841059
+        },
+        {
+          "slot": 4,
+          "key": 68,
+          "opcode": 69,
+          "target": 1075841068
+        },
+        {
+          "slot": 5,
+          "key": 160,
+          "opcode": 161,
+          "target": 1075841212
+        },
+        {
+          "slot": 6,
+          "key": 15,
+          "opcode": 16,
+          "target": 1075841220
+        },
+        {
+          "slot": 7,
+          "key": 39,
+          "opcode": 40,
+          "target": 1075841032
+        },
+        {
+          "slot": 8,
+          "key": 0,
+          "opcode": 0,
+          "target": 1075841226
+        },
+        {
+          "slot": 9,
+          "key": 41,
+          "opcode": 42,
+          "target": 1075841014
+        },
+        {
+          "slot": 10,
+          "key": 42,
+          "opcode": 43,
+          "target": 1075841041
+        },
+        {
+          "slot": 11,
+          "key": 43,
+          "opcode": 44,
+          "target": 1075841050
+        },
+        {
+          "slot": 12,
+          "key": 44,
+          "opcode": 45,
+          "target": 1075841131
+        },
+        {
+          "slot": 13,
+          "key": 75,
+          "opcode": 76,
+          "target": 1075841188
+        },
+        {
+          "slot": 14,
+          "key": 76,
+          "opcode": 77,
+          "target": 1075841196
+        },
+        {
+          "slot": 15,
+          "key": 175,
+          "opcode": 176,
+          "target": 1075840978
+        },
+        {
+          "slot": 16,
+          "key": 48,
+          "opcode": 49,
+          "target": 1075841023
+        },
+        {
+          "slot": 17,
+          "key": 177,
+          "opcode": 178,
+          "target": 1075840969
+        },
+        {
+          "slot": 18,
+          "key": 82,
+          "opcode": 83,
+          "target": 1075841077
+        },
+        {
+          "slot": 19,
+          "key": 83,
+          "opcode": 84,
+          "target": 1075841086
+        },
+        {
+          "slot": 20,
+          "key": 84,
+          "opcode": 85,
+          "target": 1075841095
+        },
+        {
+          "slot": 21,
+          "key": 85,
+          "opcode": 86,
+          "target": 1075841104
+        },
+        {
+          "slot": 22,
+          "key": 54,
+          "opcode": 55,
+          "target": 1075841005
+        },
+        {
+          "slot": 23,
+          "key": 86,
+          "opcode": 87,
+          "target": 1075841113
+        },
+        {
+          "slot": 24,
+          "key": 87,
+          "opcode": 88,
+          "target": 1075841122
+        },
+        {
+          "slot": 25,
+          "key": 112,
+          "opcode": 113,
+          "target": 1075841140
+        },
+        {
+          "slot": 26,
+          "key": 113,
+          "opcode": 114,
+          "target": 1075841148
+        },
+        {
+          "slot": 27,
+          "key": 118,
+          "opcode": 119,
+          "target": 1075841156
+        },
+        {
+          "slot": 28,
+          "key": 60,
+          "opcode": 61,
+          "target": 1075841005
+        },
+        {
+          "slot": 29,
+          "key": 119,
+          "opcode": 120,
+          "target": 1075841164
+        },
+        {
+          "slot": 30,
+          "key": 30,
+          "opcode": 31,
+          "target": 1075840996
+        },
+        {
+          "slot": 31,
+          "key": 122,
+          "opcode": 123,
+          "target": 1075841172
+        }
+      ],
+      "usbmnt_tag_address": 1078514648,
+      "op2a_key_table": {
+        "address": 1078514176,
+        "entries": 19,
+        "sha256": "a7a377ccb6747e7c7deb9fda4be9d9d3bfa2a646450b73bc3515d030aeb4fddf"
+      },
+      "op10_mode_table": {
+        "address": 1078514328,
+        "entries": 40,
+        "sha256": "bf4822830ae2436870250fd29f161854976e604c68163da97645e52cb4d4bb95"
+      }
+    },
+    {
+      "model": "GM1S",
+      "functions": [
+        {
+          "name": "main_consumer",
+          "entry": 1075831770,
+          "end_exclusive": 1075832250,
+          "instructions": 170,
+          "original_sha256": "4a3851b447f6716ffa1b2696ccdabb0a6253f8f5391e573eb0ebf4d82eb9a6e0",
+          "listing_sha256": "f605930232b6a08e8e3c6bd080e048c4d53952d8a46a58813deb809b0ec001c6",
+          "normalized_logic_sha256": "68e826e10e4db44322e9ee55b056754ccfa2e252280d21c5dc4eba9a69982f76",
+          "complete_body": true,
+          "research_C": "gm1s_class1_main_consumer",
+          "original_CALLs": [
+            {
+              "at": 1075831790,
+              "target": 2076674488,
+              "frame": 0
+            },
+            {
+              "at": 1075831805,
+              "target": 1075834164,
+              "frame": 4
+            },
+            {
+              "at": 1075831825,
+              "target": 1077285346,
+              "frame": 4
+            },
+            {
+              "at": 1075831880,
+              "target": 1076122143,
+              "frame": 12
+            },
+            {
+              "at": 1075831912,
+              "target": 2076737470,
+              "frame": 32
+            },
+            {
+              "at": 1075831991,
+              "target": 1075832250,
+              "frame": 24
+            },
+            {
+              "at": 1075832000,
+              "target": 1075832478,
+              "frame": 20
+            },
+            {
+              "at": 1075832009,
+              "target": 1075832597,
+              "frame": 12
+            },
+            {
+              "at": 1075832018,
+              "target": 1075832689,
+              "frame": 4
+            },
+            {
+              "at": 1075832027,
+              "target": 1075832713,
+              "frame": 4
+            },
+            {
+              "at": 1075832036,
+              "target": 1075832748,
+              "frame": 28
+            },
+            {
+              "at": 1075832045,
+              "target": 1075833124,
+              "frame": 8
+            },
+            {
+              "at": 1075832054,
+              "target": 1075833200,
+              "frame": 8
+            },
+            {
+              "at": 1075832063,
+              "target": 1075833262,
+              "frame": 8
+            },
+            {
+              "at": 1075832072,
+              "target": 1075833284,
+              "frame": 4
+            },
+            {
+              "at": 1075832081,
+              "target": 1075833295,
+              "frame": 4
+            },
+            {
+              "at": 1075832090,
+              "target": 1075833306,
+              "frame": 12
+            },
+            {
+              "at": 1075832099,
+              "target": 1075833414,
+              "frame": 20
+            },
+            {
+              "at": 1075832108,
+              "target": 1075833539,
+              "frame": 8
+            },
+            {
+              "at": 1075832117,
+              "target": 1075833587,
+              "frame": 8
+            },
+            {
+              "at": 1075832126,
+              "target": 1075833616,
+              "frame": 4
+            },
+            {
+              "at": 1075832135,
+              "target": 1075833627,
+              "frame": 8
+            },
+            {
+              "at": 1075832144,
+              "target": 1075833660,
+              "frame": 12
+            },
+            {
+              "at": 1075832153,
+              "target": 1075833732,
+              "frame": 8
+            },
+            {
+              "at": 1075832162,
+              "target": 1075833776,
+              "frame": 8
+            },
+            {
+              "at": 1075832170,
+              "target": 1075833834,
+              "frame": 8
+            },
+            {
+              "at": 1075832178,
+              "target": 1075833854,
+              "frame": 8
+            },
+            {
+              "at": 1075832186,
+              "target": 1075833884,
+              "frame": 4
+            },
+            {
+              "at": 1075832194,
+              "target": 1075833952,
+              "frame": 8
+            },
+            {
+              "at": 1075832202,
+              "target": 1075833995,
+              "frame": 8
+            },
+            {
+              "at": 1075832210,
+              "target": 1075834033,
+              "frame": 8
+            },
+            {
+              "at": 1075832218,
+              "target": 1075834098,
+              "frame": 4
+            },
+            {
+              "at": 1075832226,
+              "target": 1075834109,
+              "frame": 8
+            },
+            {
+              "at": 1075832234,
+              "target": 1075834200,
+              "frame": 16
+            },
+            {
+              "at": 1075832242,
+              "target": 1075834248,
+              "frame": 20
+            }
+          ]
+        },
+        {
+          "name": "opb2_sub4_12",
+          "entry": 1075832250,
+          "end_exclusive": 1075832478,
+          "instructions": 83,
+          "original_sha256": "a3a25421bf83d914d0dc1891ed1190006539acd0680739198c9c5e78f2766bfe",
+          "listing_sha256": "7cb95ae77e7a678f0e42b616aa58e85a7866099a82188a57e603287e4f3a440f",
+          "normalized_logic_sha256": "bed77337e89ccc13fa81d8717e3c02e1e73b3ce617d617ec0c4f1c9a6a20e7d2",
+          "complete_body": true,
+          "research_C": "gm1s_class1_opb2_sub4_12",
+          "original_CALLs": [
+            {
+              "at": 1075832280,
+              "target": 1077285346,
+              "frame": 4
+            },
+            {
+              "at": 1075832319,
+              "target": 1077285371,
+              "frame": 8
+            },
+            {
+              "at": 1075832364,
+              "target": 1077285371,
+              "frame": 8
+            },
+            {
+              "at": 1075832395,
+              "target": 1075780035,
+              "frame": 12
+            },
+            {
+              "at": 1075832402,
+              "target": 1075759001,
+              "frame": 0
+            },
+            {
+              "at": 1075832411,
+              "target": 1074520933,
+              "frame": 0
+            },
+            {
+              "at": 1075832418,
+              "target": 1075899106,
+              "frame": 8
+            },
+            {
+              "at": 1075832441,
+              "target": 1077285360,
+              "frame": 4
+            },
+            {
+              "at": 1075832460,
+              "target": 1077285412,
+              "frame": 8
+            },
+            {
+              "at": 1075832468,
+              "target": 1076008492,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "opb0_sub3_1",
+          "entry": 1075832478,
+          "end_exclusive": 1075832597,
+          "instructions": 43,
+          "original_sha256": "20f0a07f090678f7ff179477414c04528fe501d9212f52948ef2a4a7cedf6e7e",
+          "listing_sha256": "e2c83b4f0fa92c7fcd8e2e69601f0100e466dacdab1a2367c26a2de6a7f05ebb",
+          "normalized_logic_sha256": "dc1a8f01aba78e9c5fca1119a6d5e6b84ddb6f8b55604398d4d6a41aa1cc697d",
+          "complete_body": true,
+          "research_C": "gm1s_class1_opb0_sub3_1",
+          "original_CALLs": [
+            {
+              "at": 1075832503,
+              "target": 1077285346,
+              "frame": 4
+            },
+            {
+              "at": 1075832524,
+              "target": 2076978364,
+              "frame": 0
+            },
+            {
+              "at": 1075832537,
+              "target": 1075775090,
+              "frame": 8
+            },
+            {
+              "at": 1075832560,
+              "target": 1077285360,
+              "frame": 4
+            },
+            {
+              "at": 1075832579,
+              "target": 1077285412,
+              "frame": 8
+            },
+            {
+              "at": 1075832587,
+              "target": 1076008492,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op02_session_open",
+          "entry": 1075832597,
+          "end_exclusive": 1075832689,
+          "instructions": 34,
+          "original_sha256": "4637d7074f7bcafa68801f09f1b5509fc311dccb115a910e8bde2e145d81a095",
+          "listing_sha256": "7187abeaadba95120b1bbdbbcafc52584d4944fcde259452f3a62419d5693b06",
+          "normalized_logic_sha256": "823da2de4ce139fe66b63781ddd8eac429282c4d3fcbafe16d0de42cb4c086c1",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op02_session_open",
+          "original_CALLs": [
+            {
+              "at": 1075832602,
+              "target": 1076257850,
+              "frame": 0
+            },
+            {
+              "at": 1075832617,
+              "target": 1077285371,
+              "frame": 8
+            },
+            {
+              "at": 1075832679,
+              "target": 1076008492,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op1f_session_close",
+          "entry": 1075832689,
+          "end_exclusive": 1075832713,
+          "instructions": 7,
+          "original_sha256": "e719ab7c86b749d471af0229b861f5ea9e2b93205cfe6486266273c8f5f96f2c",
+          "listing_sha256": "94394170d25625ccbbfcce378715f741f05bb9717b52338cd5c5c3ea047e6aaf",
+          "normalized_logic_sha256": "537e8eca6f0ba62de7655c94a24e14a764685e4074ba35aec030b41c6fc04811",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op1f_session_close",
+          "original_CALLs": [
+            {
+              "at": 1075832705,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op2a_key_inject",
+          "entry": 1075832748,
+          "end_exclusive": 1075833124,
+          "instructions": 120,
+          "original_sha256": "b1ea2f7454236065c9d6e961221c92acedb08f5e806169aea1c42a74fa4cd607",
+          "listing_sha256": "c2d1420dbe1a92440e67568b6a2d8c8fd7dd6bf0770ab2629ace8efd6ebe050d",
+          "normalized_logic_sha256": "4bd8879586cc0e52b283241678054d4b079257157909917fe4baf074159e965c",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op2a_key_inject",
+          "original_CALLs": [
+            {
+              "at": 1075832799,
+              "target": 1075834447,
+              "frame": 8
+            },
+            {
+              "at": 1075832838,
+              "target": 1075759001,
+              "frame": 0
+            },
+            {
+              "at": 1075832845,
+              "target": 1075758789,
+              "frame": 8
+            },
+            {
+              "at": 1075832852,
+              "target": 1075899106,
+              "frame": 8
+            },
+            {
+              "at": 1075832910,
+              "target": 1075784800,
+              "frame": 20
+            },
+            {
+              "at": 1075832922,
+              "target": 1075784800,
+              "frame": 20
+            },
+            {
+              "at": 1075832932,
+              "target": 1075836093,
+              "frame": 4
+            },
+            {
+              "at": 1075832963,
+              "target": 1075839260,
+              "frame": 36
+            },
+            {
+              "at": 1075832989,
+              "target": 1075972613,
+              "frame": 48
+            },
+            {
+              "at": 1075833000,
+              "target": 1075784800,
+              "frame": 20
+            },
+            {
+              "at": 1075833010,
+              "target": 1075836093,
+              "frame": 4
+            },
+            {
+              "at": 1075833041,
+              "target": 1075839260,
+              "frame": 36
+            },
+            {
+              "at": 1075833063,
+              "target": 1075821227,
+              "frame": 0
+            },
+            {
+              "at": 1075833069,
+              "target": 1075784800,
+              "frame": 20
+            },
+            {
+              "at": 1075833088,
+              "target": 1075972613,
+              "frame": 48
+            },
+            {
+              "at": 1075833107,
+              "target": 1075821287,
+              "frame": 80
+            },
+            {
+              "at": 1075833116,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op31_display_mode",
+          "entry": 1075833124,
+          "end_exclusive": 1075833200,
+          "instructions": 33,
+          "original_sha256": "c85f42215340b23c25fc6c065434879907a8869f36aff01cfcfcb53c9a20e9dd",
+          "listing_sha256": "9c256818686820e2eec01991b5d6efd08a5a0211d5eb7860a190a4e9f8349092",
+          "normalized_logic_sha256": "01644fa07952f54a03d09e530b23045491da35b83f072acc4f328e4415e33118",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op31_display_mode",
+          "original_CALLs": [
+            {
+              "at": 1075833127,
+              "target": 1074520968,
+              "frame": 0
+            },
+            {
+              "at": 1075833181,
+              "target": 1074520933,
+              "frame": 0
+            },
+            {
+              "at": 1075833192,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op28_button_512",
+          "entry": 1075833200,
+          "end_exclusive": 1075833262,
+          "instructions": 17,
+          "original_sha256": "8b4946d42ff820de44d5dfccb435f7946fff03e592ceb47a11952a8c8e963a2a",
+          "listing_sha256": "b1f6b157dd1d1a0f163e26a7301e0381d63b5c908dc9dd1ed7a991fdc4343a13",
+          "normalized_logic_sha256": "50f78c0cfe74b90421e15bd6ba03eab2f88d909c9b334a578f29dbb1de5e059f",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op28_button_512",
+          "original_CALLs": [
+            {
+              "at": 1075833219,
+              "target": 1075759001,
+              "frame": 0
+            },
+            {
+              "at": 1075833226,
+              "target": 1075758789,
+              "frame": 8
+            },
+            {
+              "at": 1075833233,
+              "target": 1075899106,
+              "frame": 8
+            },
+            {
+              "at": 1075833245,
+              "target": 1075821287,
+              "frame": 80
+            },
+            {
+              "at": 1075833254,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op2b_button_256",
+          "entry": 1075833262,
+          "end_exclusive": 1075833284,
+          "instructions": 9,
+          "original_sha256": "1d029be1d8a5de2bc3b95b1f96b289bdf9eec628ff9d5eb14bbc8c19e601d0c0",
+          "listing_sha256": "95a8dba6272511bd67be5b88fc3f318268f68251070079423093a03f932f9fea",
+          "normalized_logic_sha256": "77f680ba1dbb1824f34366f2b0298cc5f31765b4ce3d7e0d588017cf20f5bd89",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op2b_button_256",
+          "original_CALLs": [
+            {
+              "at": 1075833267,
+              "target": 1075821287,
+              "frame": 80
+            },
+            {
+              "at": 1075833276,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op2c_noop_ack",
+          "entry": 1075833284,
+          "end_exclusive": 1075833295,
+          "instructions": 4,
+          "original_sha256": "ddfba5997486f3ae91caa66a4aae39fa7453ba98c64f56526944e56d89cdf915",
+          "listing_sha256": "36dc6620bb5a9cb0f6a0bfd9d1d1ddc4c0b1627c14871f834006a04de5a52c97",
+          "normalized_logic_sha256": "26a54305bb824d146f1e856343b0a4ff84bbf733c963f1cbc5ef8fff5ebf2f33",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op2c_noop_ack",
+          "original_CALLs": [
+            {
+              "at": 1075833287,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op44_noop_ack",
+          "entry": 1075833295,
+          "end_exclusive": 1075833306,
+          "instructions": 4,
+          "original_sha256": "d140b83ac65e0cb55dec47a180bf1c7bea6cdac84bcd80bb1b5d72024601e2a4",
+          "listing_sha256": "cbc1ba8caef040af1841befcbef81c8d7a4162b95ad8eca99869c10bce68af46",
+          "normalized_logic_sha256": "26a54305bb824d146f1e856343b0a4ff84bbf733c963f1cbc5ef8fff5ebf2f33",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op44_noop_ack",
+          "original_CALLs": [
+            {
+              "at": 1075833298,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op45_service_exec",
+          "entry": 1075833306,
+          "end_exclusive": 1075833414,
+          "instructions": 37,
+          "original_sha256": "b772328db32387952fcdd1436ea41e2044de059fc00211249dc5cebe5cc7cf1e",
+          "listing_sha256": "41517b8609fe76a4b28e58ae745c54b598d3d1d7a578933f700802cb3f8bca40",
+          "normalized_logic_sha256": "c560bd42e956bc4bc48b5df7f104ca4de7977c3e64975d6037fe0e7865d6ce2c",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op45_service_exec",
+          "original_CALLs": [
+            {
+              "at": 1075833307,
+              "target": 1075749437,
+              "frame": 0
+            },
+            {
+              "at": 1075833333,
+              "target": 1075820633,
+              "frame": 4
+            },
+            {
+              "at": 1075833357,
+              "target": 1074953376,
+              "frame": 4
+            },
+            {
+              "at": 1075833378,
+              "target": 1074538230,
+              "frame": 4
+            },
+            {
+              "at": 1075833390,
+              "target": 1075963941,
+              "frame": 16
+            },
+            {
+              "at": 1075833406,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op53_aspect_set",
+          "entry": 1075833414,
+          "end_exclusive": 1075833539,
+          "instructions": 37,
+          "original_sha256": "6b9437ccfa0b5ee1dd9b039f79dee61530f7cdd39e2e67db7511d7fbfa481a58",
+          "listing_sha256": "fb809c4ec1ce401cc033f4567329b746b58ff9219d651d9707f91cb57429cbe7",
+          "normalized_logic_sha256": "575c50fc14ee39e32106f481e4919f7f921853cd04a23c491b6b1c777116c583",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op53_aspect_set",
+          "original_CALLs": [
+            {
+              "at": 1075833445,
+              "target": 1075736822,
+              "frame": 8
+            },
+            {
+              "at": 1075833459,
+              "target": 1075737523,
+              "frame": 0
+            },
+            {
+              "at": 1075833480,
+              "target": 1075876246,
+              "frame": 8
+            },
+            {
+              "at": 1075833513,
+              "target": 1075759001,
+              "frame": 0
+            },
+            {
+              "at": 1075833520,
+              "target": 1075899106,
+              "frame": 8
+            },
+            {
+              "at": 1075833531,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op54_setting_47",
+          "entry": 1075833539,
+          "end_exclusive": 1075833587,
+          "instructions": 12,
+          "original_sha256": "2b32a60cc584048f4da4000ab6274acc8da72a5d43794e9c1b80d926dda4e9d8",
+          "listing_sha256": "e213248df9b1cd5c71d3fbacaacfefed828e111ee7d5887eb08ae4c07bae4693",
+          "normalized_logic_sha256": "af14e1c75a02347b1738d8b122e27ec1420eb0735613c9c1241afbbad944f18d",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op54_setting_47",
+          "original_CALLs": [
+            {
+              "at": 1075833561,
+              "target": 1075759001,
+              "frame": 0
+            },
+            {
+              "at": 1075833568,
+              "target": 1075899106,
+              "frame": 8
+            },
+            {
+              "at": 1075833579,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op55_active_10",
+          "entry": 1075833587,
+          "end_exclusive": 1075833616,
+          "instructions": 9,
+          "original_sha256": "fc9e01246e2f35d0262bb465521907343c5e0f28a217bbcf4a6686489c33d823",
+          "listing_sha256": "ffb422d8c7f64e8a8156b7cc61ab7649630e1945a7b181c6e978fecad5eec12d",
+          "normalized_logic_sha256": "689e3b82a0acdbb83dca432ff66ed08f6d8c61eb74a6695d161370902eaf52ab",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op55_active_10",
+          "original_CALLs": [
+            {
+              "at": 1075833597,
+              "target": 1075759001,
+              "frame": 0
+            },
+            {
+              "at": 1075833608,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op56_noop_ack",
+          "entry": 1075833616,
+          "end_exclusive": 1075833627,
+          "instructions": 4,
+          "original_sha256": "a40c256facacf938762d64bc99f8db5e51cbe828cdc0c085dc6f3f06fa0eccb3",
+          "listing_sha256": "6c4b001320ccc9f04b9c7db9a574a048c915b34bdd30c1d7f4064c48fad66c3e",
+          "normalized_logic_sha256": "26a54305bb824d146f1e856343b0a4ff84bbf733c963f1cbc5ef8fff5ebf2f33",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op56_noop_ack",
+          "original_CALLs": [
+            {
+              "at": 1075833619,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op57_active_30",
+          "entry": 1075833627,
+          "end_exclusive": 1075833660,
+          "instructions": 10,
+          "original_sha256": "f1f784ee1224ba585177279fbcb056540210aa65a84b3500740da8cf47d33fdf",
+          "listing_sha256": "784519026b892da64fe394309ac51c7c8fda235a0f1c584dffee5881f6edfc95",
+          "normalized_logic_sha256": "2c0e7421a9e473767fe010af0d02a11529513f1750382e287f817f13dc7c3fac",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op57_active_30",
+          "original_CALLs": [
+            {
+              "at": 1075833643,
+              "target": 1075837169,
+              "frame": 20
+            },
+            {
+              "at": 1075833652,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op58_setting_298_b6",
+          "entry": 1075833660,
+          "end_exclusive": 1075833732,
+          "instructions": 22,
+          "original_sha256": "27cabe8b9611732e59cabfa20a2990f823417ae8324873250953c4bcf1d7bf89",
+          "listing_sha256": "91ff580a38b9f4a227fb86f0e91734a33587b3d0b191feab7d3e98121e31b346",
+          "normalized_logic_sha256": "2b7370bce7db2676c0934759b136b063c1875c1121dc61ce630b28f8b2258dbf",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op58_setting_298_b6",
+          "original_CALLs": [
+            {
+              "at": 1075833713,
+              "target": 1075763312,
+              "frame": 4
+            },
+            {
+              "at": 1075833724,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op2d_ext_ctrl",
+          "entry": 1075833732,
+          "end_exclusive": 1075833776,
+          "instructions": 14,
+          "original_sha256": "b46e794f96766c2fe3ddce5f19a63ac579416774f2330505fdecbb6167cc43ff",
+          "listing_sha256": "2f593a11a4c18673cf43a0efa291ab21ce303667cc72d276c265e967a222bc7f",
+          "normalized_logic_sha256": "a16109db476e97a2c877d0ad0e34fa413b0bb31a2ab7d35d6d5b3f508436be63",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op2d_ext_ctrl",
+          "original_CALLs": [
+            {
+              "at": 1075833740,
+              "target": 1075069769,
+              "frame": 8
+            },
+            {
+              "at": 1075833747,
+              "target": 1075069538,
+              "frame": 12
+            },
+            {
+              "at": 1075833757,
+              "target": 1075069654,
+              "frame": 8
+            },
+            {
+              "at": 1075833768,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op71_setting_328",
+          "entry": 1075833776,
+          "end_exclusive": 1075833834,
+          "instructions": 19,
+          "original_sha256": "49792920f9cc84e19ade131700b88c986e111305865f1eb8a4ef6df2a9cc2271",
+          "listing_sha256": "0907116e79f6413cd7cfe535a3f49fa6b1bf2d530f1e37a2e4bf0d360e3f5aac",
+          "normalized_logic_sha256": "76f86449f711392905f33c8016041a7daa2a167b5c5218fc7116fcbd39cc0de2",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op71_setting_328",
+          "original_CALLs": [
+            {
+              "at": 1075833801,
+              "target": 1075763212,
+              "frame": 8
+            },
+            {
+              "at": 1075833808,
+              "target": 1075763312,
+              "frame": 4
+            },
+            {
+              "at": 1075833815,
+              "target": 1075899106,
+              "frame": 8
+            },
+            {
+              "at": 1075833826,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op72_rtc_reset",
+          "entry": 1075833834,
+          "end_exclusive": 1075833854,
+          "instructions": 7,
+          "original_sha256": "039d2b6c3831acf09b722b29a3b34d42d1b72a14100c9d23c6892cb1f469710a",
+          "listing_sha256": "487956c4d563a1b03dad26cf80d52ea36dc69e4fcc07438dd08efd878b527a4e",
+          "normalized_logic_sha256": "c20a071b78dbc06c70dad901cb5ecb5ba48755ee86ab9ed6b9481da54701a0a1",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op72_rtc_reset",
+          "original_CALLs": [
+            {
+              "at": 1075833835,
+              "target": 1075567021,
+              "frame": 16
+            },
+            {
+              "at": 1075833846,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op77_sys_event_07",
+          "entry": 1075833854,
+          "end_exclusive": 1075833884,
+          "instructions": 10,
+          "original_sha256": "2ebaca31457b3d30136c0956d56e9b98f2c6e511c4f9e7c82065da58a54a33f1",
+          "listing_sha256": "6943a901304c4f4418ae65cd999dcf2de724c48472c45a06b8a7da4f57681c44",
+          "normalized_logic_sha256": "2b8a07523af47b6fc05f47f36d133707ff8dc29063a273882247b6effa8d13ef",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op77_sys_event_07",
+          "original_CALLs": [
+            {
+              "at": 1075833857,
+              "target": 1074529899,
+              "frame": 8
+            },
+            {
+              "at": 1075833865,
+              "target": 1075777422,
+              "frame": 4
+            },
+            {
+              "at": 1075833876,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op78_sys_event_1f",
+          "entry": 1075833884,
+          "end_exclusive": 1075833894,
+          "instructions": 2,
+          "original_sha256": "e24fe2524bc4a86d44222dfd770fd2debf556572a3365d77476574cca5318f40",
+          "listing_sha256": "6832e31b1ee2f66171eef55f6f63b088281300698da583aa75eb089b316105e7",
+          "normalized_logic_sha256": "e5e3d1969fcb234c30937af6f7a8398fef6a1791e9c735861ae004d0574eb804",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op78_sys_event_1f",
+          "original_CALLs": [
+            {
+              "at": 1075833884,
+              "target": 1075924568,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op7b_button_clear",
+          "entry": 1075833952,
+          "end_exclusive": 1075833995,
+          "instructions": 15,
+          "original_sha256": "ea2bd26cf00b6c1a51a942ea8eaa02e9338fb060c25afba3dcf9efd1c05b6674",
+          "listing_sha256": "7d792bb28305e10ea0c7ff70bf05874e4142365b90bf893cb5143f0860c66038",
+          "normalized_logic_sha256": "ac136d784144a7a20e6854555947508a32b6e1e1e3ca6773c8efa7b1ebd4f9ff",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op7b_button_clear",
+          "original_CALLs": [
+            {
+              "at": 1075833953,
+              "target": 1075951386,
+              "frame": 0
+            },
+            {
+              "at": 1075833978,
+              "target": 1075821287,
+              "frame": 80
+            },
+            {
+              "at": 1075833987,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op95_flag_ffd20",
+          "entry": 1075833995,
+          "end_exclusive": 1075834033,
+          "instructions": 14,
+          "original_sha256": "87b51d8c5567635ebbc61449a4526287ed5e55cdfe252bc9c828200b7fc52c8f",
+          "listing_sha256": "fa3288582aa1790dd2762513fdff756af8c8b13f6fcdc6348c24b6412b0fcdff",
+          "normalized_logic_sha256": "b26099a4a427daa743df135a797ad9fd2539dac94901722e348da17432f6e66b",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op95_flag_ffd20",
+          "original_CALLs": [
+            {
+              "at": 1075834014,
+              "target": 1075899106,
+              "frame": 8
+            },
+            {
+              "at": 1075834025,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op4c_flag_pair",
+          "entry": 1075834033,
+          "end_exclusive": 1075834098,
+          "instructions": 25,
+          "original_sha256": "cb8456abe685e07984678f517bd5b4377b2829c97426104de2c29423a3ca5cbb",
+          "listing_sha256": "670486996139d868a2d3e17a7506a5409f86c189cb397ee312ecfdae28dfdb64",
+          "normalized_logic_sha256": "018e6723688c9e02263d1dbbc186c2778e97af451d390761181632b247de94f4",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op4c_flag_pair",
+          "original_CALLs": [
+            {
+              "at": 1075834055,
+              "target": 1076170065,
+              "frame": 0
+            },
+            {
+              "at": 1075834070,
+              "target": 1076170065,
+              "frame": 0
+            },
+            {
+              "at": 1075834079,
+              "target": 1076170056,
+              "frame": 0
+            },
+            {
+              "at": 1075834090,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op4d_noop_ack",
+          "entry": 1075834098,
+          "end_exclusive": 1075834109,
+          "instructions": 4,
+          "original_sha256": "4d0737aac0256f648adaa9627e022e176450804d664cd293c072156f8d0a3d3a",
+          "listing_sha256": "d11280ba40a01a51ee5588cfe2756c5274c6a1d07facd10af71e2e584f3d0213",
+          "normalized_logic_sha256": "26a54305bb824d146f1e856343b0a4ff84bbf733c963f1cbc5ef8fff5ebf2f33",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op4d_noop_ack",
+          "original_CALLs": [
+            {
+              "at": 1075834101,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "opa0_cal_cmd",
+          "entry": 1075834109,
+          "end_exclusive": 1075834164,
+          "instructions": 21,
+          "original_sha256": "7a1deabc90fa59dcfe76bd6d5a078dc7f6c85d9f1c619ee2dfca1098b536ad6d",
+          "listing_sha256": "9fe037eb5b1158d30e4bda9fd54be5c584f46c362d6814b393ecc604e61f1ab6",
+          "normalized_logic_sha256": "60db8439df4740d33158d3f8a8a148d19500e153847b06900eb4e917d1e8fe42",
+          "complete_body": true,
+          "research_C": "gm1s_class1_opa0_cal_cmd",
+          "original_CALLs": [
+            {
+              "at": 1075834133,
+              "target": 1077225823,
+              "frame": 4
+            },
+            {
+              "at": 1075834145,
+              "target": 1077225922,
+              "frame": 4
+            },
+            {
+              "at": 1075834156,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "opa1_cal_subcmd",
+          "entry": 1075834200,
+          "end_exclusive": 1075834248,
+          "instructions": 19,
+          "original_sha256": "050b82c16a7d1b43208641cfdc3118eaf8f2c7fa570e6e1716429a6a114e791b",
+          "listing_sha256": "dcdde6a1e966f237f9dc0053a5e07c7788cd105b7fd07daa2b5885121a293d73",
+          "normalized_logic_sha256": "b18f1fef08b1d550667298c303551dc438334d46cefb5e9c602914025af58852",
+          "complete_body": true,
+          "research_C": "gm1s_class1_opa1_cal_subcmd",
+          "original_CALLs": [
+            {
+              "at": 1075834219,
+              "target": 1077285346,
+              "frame": 4
+            },
+            {
+              "at": 1075834229,
+              "target": 1077226022,
+              "frame": 8
+            },
+            {
+              "at": 1075834240,
+              "target": 1075834164,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "op10_mode_select",
+          "entry": 1075834248,
+          "end_exclusive": 1075834447,
+          "instructions": 76,
+          "original_sha256": "4b99abbb447cf71903812c7032e59525ec1a9305937a20d012126f8a509153cb",
+          "listing_sha256": "b5fbaeb174b994b2b4b9528c326f958435fcd64768099a65622fd2f164824ea4",
+          "normalized_logic_sha256": "1cf0268c8968a3395b9be6e1cd7356ab1f63441ba944f5cd65e5777cc6ac9353",
+          "complete_body": true,
+          "research_C": "gm1s_class1_op10_mode_select",
+          "original_CALLs": [
+            {
+              "at": 1075834291,
+              "target": 1075834447,
+              "frame": 8
+            },
+            {
+              "at": 1075834314,
+              "target": 1077195299,
+              "frame": 4
+            },
+            {
+              "at": 1075834327,
+              "target": 1075749437,
+              "frame": 0
+            },
+            {
+              "at": 1075834377,
+              "target": 1076008492,
+              "frame": 4
+            },
+            {
+              "at": 1075834397,
+              "target": 1075890337,
+              "frame": 8
+            },
+            {
+              "at": 1075834406,
+              "target": 1075888107,
+              "frame": 0
+            },
+            {
+              "at": 1075834425,
+              "target": 1074953830,
+              "frame": 20
+            },
+            {
+              "at": 1075834437,
+              "target": 1074953632,
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "name": "table_lookup",
+          "entry": 1075834447,
+          "end_exclusive": 1075834475,
+          "instructions": 18,
+          "original_sha256": "7a0671601bc8bad74c610aac3e0eb4909cf6eb1c7cfb655ba897d942f34dc22e",
+          "listing_sha256": "b49f420b6272bf11de8bc80c1a082ec3dd21711028672ec45a53c1099b813902",
+          "normalized_logic_sha256": "4efa784a5fddcb3cd35c19a6603943ad9ba84a1763a08019314b073439136820",
+          "complete_body": true,
+          "research_C": "gm1s_class1_table_lookup",
+          "original_CALLs": []
+        }
+      ],
+      "model_address_bindings": {
+        "address:0x701a8ebc": 1880787512,
+        "address:0x4048d3d8": 1078455824,
+        "code:0x7bc79077": 2076674488,
+        "code:0x40201047": 1075834164,
+        "code:0x4036f257": 1077285346,
+        "address:0x70a8370c": 1889965448,
+        "address:0x702ffcec": 1882122264,
+        "address:0x26000000": 637534208,
+        "address:0x1a208": 107016,
+        "code:0x40247a7d": 1076122143,
+        "code:0x7bc8866b": 2076737470,
+        "address:0x4048d3e0": 1078455832,
+        "address:0x4048d4e0": 1078456088,
+        "code:0x402008cd": 1075832250,
+        "code:0x402009b1": 1075832478,
+        "code:0x40200a28": 1075832597,
+        "code:0x40200a84": 1075832689,
+        "code:0x40200a9c": 1075832713,
+        "code:0x40200abf": 1075832748,
+        "code:0x40200c37": 1075833124,
+        "code:0x40200c83": 1075833200,
+        "code:0x40200cc1": 1075833262,
+        "code:0x40200cd7": 1075833284,
+        "code:0x40200ce2": 1075833295,
+        "code:0x40200ced": 1075833306,
+        "code:0x40200d59": 1075833414,
+        "code:0x40200dd6": 1075833539,
+        "code:0x40200e06": 1075833587,
+        "code:0x40200e23": 1075833616,
+        "code:0x40200e2e": 1075833627,
+        "code:0x40200e4f": 1075833660,
+        "code:0x40200e97": 1075833732,
+        "code:0x40200ec3": 1075833776,
+        "code:0x40200efd": 1075833834,
+        "code:0x40200f11": 1075833854,
+        "code:0x40200f2f": 1075833884,
+        "code:0x40200f73": 1075833952,
+        "code:0x40200f9e": 1075833995,
+        "code:0x40200fc4": 1075834033,
+        "code:0x40201005": 1075834098,
+        "code:0x40201010": 1075834109,
+        "code:0x4020106b": 1075834200,
+        "code:0x4020109b": 1075834248,
+        "code:0x4036f270": 1077285371,
+        "address:0x702ffd20": 1882122316,
+        "code:0x401f3cda": 1075780035,
+        "code:0x401eeb8b": 1075759001,
+        "code:0x400be624": 1074520933,
+        "code:0x40210dfe": 1075899106,
+        "code:0x4036f265": 1077285360,
+        "code:0x4036f299": 1077285412,
+        "code:0x4022b92c": 1076008492,
+        "code:0x7bcc33bd": 2076978364,
+        "code:0x401f298b": 1075775090,
+        "code:0x40148eb3": 1076257850,
+        "address:0x702ffcfc": 1882122280,
+        "address:0x70a6827d": 1889855929,
+        "address:0x4000000": 67108864,
+        "address:0x8000000": 134217728,
+        "address:0x4048d200": 1078455352,
+        "code:0x40201162": 1075834447,
+        "address:0x7bfd4a1a": 2080197146,
+        "address:0x701ad609": 1880805765,
+        "code:0x401eeab7": 1075758789,
+        "address:0x702ffd70": 1882122396,
+        "code:0x401f5006": 1075784800,
+        "code:0x402017d0": 1075836093,
+        "address:0x702ffd6e": 1882122394,
+        "address:0x701af12c": 1880812712,
+        "address:0x702ffd6c": 1882122392,
+        "code:0x4020242f": 1075839260,
+        "code:0x40222cdd": 1075972613,
+        "code:0x401fdd8d": 1075821227,
+        "code:0x401fddc9": 1075821287,
+        "code:0x400be647": 1074520968,
+        "code:0x401ec62f": 1075749437,
+        "address:0x7bfd481e": 2080196638,
+        "code:0x401fdb4b": 1075820633,
+        "address:0x7bfb0310": 2080047888,
+        "code:0x401281b2": 1074953376,
+        "address:0x702ffd72": 1882122398,
+        "code:0x400c2995": 1074538230,
+        "code:0x40220afd": 1075963941,
+        "code:0x401e94e4": 1075736822,
+        "address:0x701ad604": 1880805760,
+        "code:0x401e97a1": 1075737523,
+        "address:0x701ad60a": 1880805766,
+        "address:0x701ad60e": 1880805770,
+        "code:0x4020b531": 1075876246,
+        "address:0x701af0e4": 1880812640,
+        "address:0xf7ffffff": 4160749567,
+        "address:0x7bfb0047": 2080047175,
+        "address:0x701af0c7": 1880812611,
+        "address:0x701ad60c": 1880805768,
+        "address:0x701ad610": 1880805772,
+        "address:0x701ad630": 1880805804,
+        "address:0x701af220": 1880812956,
+        "code:0x40201c04": 1075837169,
+        "address:0x7bfb0298": 2080047768,
+        "address:0x701af318": 1880813204,
+        "code:0x401efc54": 1075763312,
+        "code:0x40144854": 1075069769,
+        "code:0x4014476d": 1075069538,
+        "code:0x401447e1": 1075069654,
+        "address:0x7bfb0328": 2080047912,
+        "code:0x401efbf0": 1075763212,
+        "code:0x401c079c": 1075567021,
+        "code:0x400c090a": 1074529899,
+        "code:0x401f32a7": 1075777422,
+        "code:0x40217138": 1075924568,
+        "code:0x4021d9ec": 1075951386,
+        "address:0x7bfde678": 2080237176,
+        "code:0x402535fa": 1076170065,
+        "code:0x402535f1": 1076170056,
+        "code:0x40360722": 1077225823,
+        "code:0x40360785": 1077225922,
+        "code:0x403607e9": 1077226022,
+        "address:0x4048d298": 1078455504,
+        "code:0x40358fa4": 1077195299,
+        "address:0x701b82b0": 1880849960,
+        "address:0x7bfb0338": 2080047928,
+        "code:0x4020ec2a": 1075890337,
+        "code:0x4020e374": 1075888107,
+        "code:0x40128378": 1074953830,
+        "code:0x401282b2": 1074953632
+      },
+      "original_images": [
+        {
+          "path": "work/goal-20261124/gm-usb-protocol-map-survey-1/gm1s-main.bin",
+          "base": 1073741824,
+          "sha256": "9a1f48eca292853c8609e6ba87bffcc60602addc4be3e12a6d735818caede6db"
+        },
+        {
+          "path": "work/goal-20261124/gm-usb-protocol-map-survey-1/gm1s-secondary.bin",
+          "base": 2076180480,
+          "sha256": "de60c0409034acb0a5f6672c63301fc6a3a89aec2ae48503f59efd6eb6b057a4"
+        }
+      ],
+      "hash_table_address": 1078455832,
+      "hash_table_sha256": "b59790564dd12d1f27aa7bf9e6408640107a712cd7f2b35e2c2c5d288e11568d",
+      "hash_table_entries": [
+        {
+          "slot": 0,
+          "key": 148,
+          "opcode": 149,
+          "target": 1075832201
+        },
+        {
+          "slot": 1,
+          "key": 1,
+          "opcode": 2,
+          "target": 1075832008
+        },
+        {
+          "slot": 2,
+          "key": 159,
+          "opcode": 160,
+          "target": 1075832225
+        },
+        {
+          "slot": 3,
+          "key": 67,
+          "opcode": 68,
+          "target": 1075832080
+        },
+        {
+          "slot": 4,
+          "key": 68,
+          "opcode": 69,
+          "target": 1075832089
+        },
+        {
+          "slot": 5,
+          "key": 160,
+          "opcode": 161,
+          "target": 1075832233
+        },
+        {
+          "slot": 6,
+          "key": 15,
+          "opcode": 16,
+          "target": 1075832241
+        },
+        {
+          "slot": 7,
+          "key": 39,
+          "opcode": 40,
+          "target": 1075832053
+        },
+        {
+          "slot": 8,
+          "key": 0,
+          "opcode": 0,
+          "target": 1075832247
+        },
+        {
+          "slot": 9,
+          "key": 41,
+          "opcode": 42,
+          "target": 1075832035
+        },
+        {
+          "slot": 10,
+          "key": 42,
+          "opcode": 43,
+          "target": 1075832062
+        },
+        {
+          "slot": 11,
+          "key": 43,
+          "opcode": 44,
+          "target": 1075832071
+        },
+        {
+          "slot": 12,
+          "key": 44,
+          "opcode": 45,
+          "target": 1075832152
+        },
+        {
+          "slot": 13,
+          "key": 75,
+          "opcode": 76,
+          "target": 1075832209
+        },
+        {
+          "slot": 14,
+          "key": 76,
+          "opcode": 77,
+          "target": 1075832217
+        },
+        {
+          "slot": 15,
+          "key": 175,
+          "opcode": 176,
+          "target": 1075831999
+        },
+        {
+          "slot": 16,
+          "key": 48,
+          "opcode": 49,
+          "target": 1075832044
+        },
+        {
+          "slot": 17,
+          "key": 177,
+          "opcode": 178,
+          "target": 1075831990
+        },
+        {
+          "slot": 18,
+          "key": 82,
+          "opcode": 83,
+          "target": 1075832098
+        },
+        {
+          "slot": 19,
+          "key": 83,
+          "opcode": 84,
+          "target": 1075832107
+        },
+        {
+          "slot": 20,
+          "key": 84,
+          "opcode": 85,
+          "target": 1075832116
+        },
+        {
+          "slot": 21,
+          "key": 85,
+          "opcode": 86,
+          "target": 1075832125
+        },
+        {
+          "slot": 22,
+          "key": 54,
+          "opcode": 55,
+          "target": 1075832026
+        },
+        {
+          "slot": 23,
+          "key": 86,
+          "opcode": 87,
+          "target": 1075832134
+        },
+        {
+          "slot": 24,
+          "key": 87,
+          "opcode": 88,
+          "target": 1075832143
+        },
+        {
+          "slot": 25,
+          "key": 112,
+          "opcode": 113,
+          "target": 1075832161
+        },
+        {
+          "slot": 26,
+          "key": 113,
+          "opcode": 114,
+          "target": 1075832169
+        },
+        {
+          "slot": 27,
+          "key": 118,
+          "opcode": 119,
+          "target": 1075832177
+        },
+        {
+          "slot": 28,
+          "key": 60,
+          "opcode": 61,
+          "target": 1075832026
+        },
+        {
+          "slot": 29,
+          "key": 119,
+          "opcode": 120,
+          "target": 1075832185
+        },
+        {
+          "slot": 30,
+          "key": 30,
+          "opcode": 31,
+          "target": 1075832017
+        },
+        {
+          "slot": 31,
+          "key": 122,
+          "opcode": 123,
+          "target": 1075832193
+        }
+      ],
+      "usbmnt_tag_address": 1078455824,
+      "op2a_key_table": {
+        "address": 1078455352,
+        "entries": 19,
+        "sha256": "a7a377ccb6747e7c7deb9fda4be9d9d3bfa2a646450b73bc3515d030aeb4fddf"
+      },
+      "op10_mode_table": {
+        "address": 1078455504,
+        "entries": 40,
+        "sha256": "bf4822830ae2436870250fd29f161854976e604c68163da97645e52cb4d4bb95"
+      }
+    },
+    {
+      "model": "GM1",
+      "functions": [
+        {
+          "name": "table_lookup",
+          "entry": 1075946036,
+          "end_exclusive": 1075946064,
+          "instructions": 18,
+          "original_sha256": "7a0671601bc8bad74c610aac3e0eb4909cf6eb1c7cfb655ba897d942f34dc22e",
+          "listing_sha256": "03008e56a13c1a51e87ba067b27aa361894e880f3dfe8c1ec595e43738f5b763",
+          "normalized_logic_sha256": "4efa784a5fddcb3cd35c19a6603943ad9ba84a1763a08019314b073439136820",
+          "complete_body": true,
+          "research_C": "gm1_class1_table_lookup",
+          "original_CALLs": []
+        }
+      ],
+      "model_address_bindings": {},
+      "original_images": [
+        {
+          "path": "work/gm1-v11-decoded-verified/00_program.decoded.bin",
+          "base": 1073741824,
+          "sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe"
+        },
+        {
+          "path": "work/gm1-v11-decoded-verified/02_program2.decoded.bin",
+          "base": 2076180480,
+          "sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968"
+        }
+      ],
+      "hash_table_address": 1077899360,
+      "hash_table_sha256": "f3634b52f960f66a7efdc5850edc7a0cc4dc7829f593443ecbba35b3d058b007",
+      "hash_table_entries": [
+        {
+          "slot": 0,
+          "key": 148,
+          "opcode": 149,
+          "target": 1075945578
+        },
+        {
+          "slot": 1,
+          "key": 1,
+          "opcode": 2,
+          "target": 1075944503
+        },
+        {
+          "slot": 2,
+          "key": 159,
+          "opcode": 160,
+          "target": 1075945657
+        },
+        {
+          "slot": 3,
+          "key": 67,
+          "opcode": 68,
+          "target": 1075945133
+        },
+        {
+          "slot": 4,
+          "key": 68,
+          "opcode": 69,
+          "target": 1075945136
+        },
+        {
+          "slot": 5,
+          "key": 160,
+          "opcode": 161,
+          "target": 1075945702
+        },
+        {
+          "slot": 6,
+          "key": 0,
+          "opcode": 0,
+          "target": 1075945939
+        },
+        {
+          "slot": 7,
+          "key": 39,
+          "opcode": 40,
+          "target": 1075945076
+        },
+        {
+          "slot": 8,
+          "key": 0,
+          "opcode": 0,
+          "target": 1075945939
+        },
+        {
+          "slot": 9,
+          "key": 41,
+          "opcode": 42,
+          "target": 1075944634
+        },
+        {
+          "slot": 10,
+          "key": 42,
+          "opcode": 43,
+          "target": 1075945123
+        },
+        {
+          "slot": 11,
+          "key": 43,
+          "opcode": 44,
+          "target": 1075945130
+        },
+        {
+          "slot": 12,
+          "key": 44,
+          "opcode": 45,
+          "target": 1075945445
+        },
+        {
+          "slot": 13,
+          "key": 75,
+          "opcode": 76,
+          "target": 1075945599
+        },
+        {
+          "slot": 14,
+          "key": 76,
+          "opcode": 77,
+          "target": 1075945654
+        },
+        {
+          "slot": 15,
+          "key": 15,
+          "opcode": 16,
+          "target": 1075945741
+        },
+        {
+          "slot": 16,
+          "key": 48,
+          "opcode": 49,
+          "target": 1075945002
+        },
+        {
+          "slot": 17,
+          "key": 177,
+          "opcode": 178,
+          "target": 1075944347
+        },
+        {
+          "slot": 18,
+          "key": 82,
+          "opcode": 83,
+          "target": 1075945237
+        },
+        {
+          "slot": 19,
+          "key": 83,
+          "opcode": 84,
+          "target": 1075945332
+        },
+        {
+          "slot": 20,
+          "key": 84,
+          "opcode": 85,
+          "target": 1075945379
+        },
+        {
+          "slot": 21,
+          "key": 85,
+          "opcode": 86,
+          "target": 1075945397
+        },
+        {
+          "slot": 22,
+          "key": 54,
+          "opcode": 55,
+          "target": 1075944613
+        },
+        {
+          "slot": 23,
+          "key": 86,
+          "opcode": 87,
+          "target": 1075945399
+        },
+        {
+          "slot": 24,
+          "key": 87,
+          "opcode": 88,
+          "target": 1075945421
+        },
+        {
+          "slot": 25,
+          "key": 112,
+          "opcode": 113,
+          "target": 1075945478
+        },
+        {
+          "slot": 26,
+          "key": 113,
+          "opcode": 114,
+          "target": 1075945526
+        },
+        {
+          "slot": 27,
+          "key": 118,
+          "opcode": 119,
+          "target": 1075945536
+        },
+        {
+          "slot": 28,
+          "key": 60,
+          "opcode": 61,
+          "target": 1075944613
+        },
+        {
+          "slot": 29,
+          "key": 119,
+          "opcode": 120,
+          "target": 1075945556
+        },
+        {
+          "slot": 30,
+          "key": 30,
+          "opcode": 31,
+          "target": 1075944595
+        },
+        {
+          "slot": 31,
+          "key": 122,
+          "opcode": 123,
+          "target": 1075945566
+        }
+      ]
+    }
+  ],
+  "research_C": {
+    "path": "research/decompiled/gm_native_usb_class1_actions.c",
+    "sha256": "59419cadef7786650ce57ee6b0a3ef8ab9253431e7c2ee5082931b821b1dbc2a",
+    "templates": 31,
+    "model_views": [
+      {
+        "model": "GM5",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-class1-actions-source-20261225-1/gm5-usb-class1-actions.c",
+        "sha256": "59419cadef7786650ce57ee6b0a3ef8ab9253431e7c2ee5082931b821b1dbc2a",
+        "functions": 31,
+        "compile_command": [
+          "clang",
+          "-std=c11",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fsyntax-only",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-class1-actions-source-20261225-1/gm5-usb-class1-actions.c"
+        ],
+        "syntax_compilation_only": true
+      },
+      {
+        "model": "GM1S",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-class1-actions-source-20261225-1/gm1s-usb-class1-actions.c",
+        "sha256": "d64693cf575508efe8d68ec1d02cb8d5f1838c6a7cbb6c2e5ad8a8bb927624b2",
+        "functions": 31,
+        "compile_command": [
+          "clang",
+          "-std=c11",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fsyntax-only",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-class1-actions-source-20261225-1/gm1s-usb-class1-actions.c"
+        ],
+        "syntax_compilation_only": true
+      },
+      {
+        "model": "GM1",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-class1-actions-source-20261225-1/gm1-usb-class1-table-lookup.c",
+        "sha256": "d36eeb9b166340a14fd81b40c751f527b97e525cf6a73897547e33439ec42d1f",
+        "functions": 1,
+        "compile_command": [
+          "clang",
+          "-std=c11",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fsyntax-only",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gm-usb-class1-actions-source-20261225-1/gm1-usb-class1-table-lookup.c"
+        ],
+        "syntax_compilation_only": true
+      }
+    ]
+  },
+  "complete_model_functions": 63,
+  "original_instructions": 1816,
+  "tests_run": false,
+  "native_or_C_execution": false,
+  "camera_contacted": false,
+  "C_reconstruction_is_rebuildable_firmware": false,
+  "source_sha256": "9778e0847d8d621cc2011e15a08c5a7817d3b0c92175b5519c25fbc4231e5112",
+  "scope": "Qualify 31 Class-1 main consumer & action-handler bodies on GM5/GM1S plus GM1 table_lookup.\n\nPins the 32-slot open-addressing opcode hash table (keys = opcode - 1), the\n19-entry virtual-key map (opcode 2A), the 40-entry camera-mode map (opcode 10),\nand the \"USBMNT\" ROM tag across GM5, GM1S and GM1. On GM5 and GM1S all 31\nstandalone functions (main_consumer + 29 newly-qualified action handlers +\ntable_lookup) match instruction-for-instruction; on GM1 the compiler inlined\nthe action arms into the switch body, so GM1 qualifies table_lookup as a\nstandalone reviewed body and pins its 32-slot inlined dispatch table.\nStatic decoding and C syntax compilation only.\n"
+}

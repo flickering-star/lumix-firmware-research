@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "date": "2026-12-25",
+  "passed": true,
+  "smoke": false,
+  "cpu_sha256": "c5734de55b8cd666f6ddc6b69f6a0288a3a4ea02abae7af4ce2ee19793c245d8",
+  "oracle_C": "research/decompiled/gm_e07_backends_oracle.c",
+  "oracle_C_sha256": "d170b46ee07e4f0ee21c78e6cc622e03cb953c9eb1e9e74f42de242be5292fe6",
+  "optimization_levels": [
+    "-O0",
+    "-O2"
+  ],
+  "library_sha256": {
+    "-O0": "99659d71a916a010b5a46a22e9734d8eb5f59bc47922555377ce3c44d72e4539",
+    "-O2": "fc2f02f12463074968ef0334bfba416e88c0e610f5534916b64c441d5e8602f5"
+  },
+  "native_cases": 7653,
+  "observations": 581322,
+  "compiled_C_executions": 15306,
+  "whole_page_compared_bytes": 381542400,
+  "journal_sha256": "96bf52e1f38eccb27afc21247c40b7a3f5a8a79cc4ef5303959a95c0410c2e83",
+  "models": [
+    {
+      "model": "GM5",
+      "native_cases": 2551,
+      "observations": 193774,
+      "compiled_C_executions": 5102,
+      "whole_page_compared_bytes": 127180800,
+      "boundaries": {
+        "buf_wr:ret_0": 240,
+        "cal1:before_cal": 256,
+        "cal2:before_cal": 256,
+        "lens_fmt:ret_0": 1,
+        "lens_fmt:ret_1": 1,
+        "lens_fmt:ret_2": 259,
+        "sub0102:before_evt": 2,
+        "sub0102:ret_0": 512,
+        "sub0103:before_cfg": 8,
+        "sub0103:before_copy": 4,
+        "sub0103:before_en": 4,
+        "sub0103:ret_0": 1008
+      }
+    },
+    {
+      "model": "GM1S",
+      "native_cases": 2551,
+      "observations": 193774,
+      "compiled_C_executions": 5102,
+      "whole_page_compared_bytes": 127180800,
+      "boundaries": {
+        "buf_wr:ret_0": 240,
+        "cal1:before_cal": 256,
+        "cal2:before_cal": 256,
+        "lens_fmt:ret_0": 1,
+        "lens_fmt:ret_1": 1,
+        "lens_fmt:ret_2": 259,
+        "sub0102:before_evt": 2,
+        "sub0102:ret_0": 512,
+        "sub0103:before_cfg": 8,
+        "sub0103:before_copy": 4,
+        "sub0103:before_en": 4,
+        "sub0103:ret_0": 1008
+      }
+    },
+    {
+      "model": "GM1",
+      "native_cases": 2551,
+      "observations": 193774,
+      "compiled_C_executions": 5102,
+      "whole_page_compared_bytes": 127180800,
+      "boundaries": {
+        "buf_wr:ret_0": 240,
+        "cal1:before_cal": 256,
+        "cal2:before_cal": 256,
+        "lens_fmt:ret_0": 1,
+        "lens_fmt:ret_1": 1,
+        "lens_fmt:ret_2": 259,
+        "sub0102:before_evt": 2,
+        "sub0102:ret_0": 512,
+        "sub0103:before_cfg": 8,
+        "sub0103:before_copy": 4,
+        "sub0103:before_en": 4,
+        "sub0103:ret_0": 1008
+      }
+    }
+  ],
+  "camera_contacted": false,
+  "external_API_return_supplied": false,
+  "source_sha256": "8555683fac979de7c6bf135f8c9440066e7194cc8a3336cb2ed3c880e0909eb8",
+  "scope": "Exhaustive native MN103 vs compiled-C (-O0/-O2) audit for GM1/GM5/GM1S Pass 10 (0x0e07 & cal backends).\n\nRuns the frozen MN103 CPU simulator (CPU c5734de5...) across GM5, GM1S, and GM1\nexecuting original ROM code (including real memcpy 0x7bc78fe0!) for:\n  1. e07_lens_reply_fmt: len 0..255 + {512,1024,65535} + null guards\n  2. e07_sub0012_buf_wr (+ inline e07_sub0011_helper): states 0..3 x record types x buffer bounds\n  3. e07_sub0102_ctrl: all 256 cmd bytes x flag states + null guards\n  4. e07_sub0103_cap_ctrl: all 256 sub-ops x capture states 0..3\n  5. cal_cmd_backend_1 & cal_cmd_backend_2: all 256 argument bytes each\n\nCompares EVERY 4 KiB output RAM page, boundary target, and registers byte-for-byte\nagainst compiled C at both -O0 and -O2.\n"
+}

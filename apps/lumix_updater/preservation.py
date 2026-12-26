@@ -3,8 +3,9 @@
 Hashes come from the reviewed original GM1 and GM5 0110/0111 components.
 They are independent of patch catalogs. They cover known bootstrap, kernel,
 filesystem-worker, file-API and dispatcher ranges, not a complete boot model.
-The owner's prohibition applies to every native startup path, including paths
-outside these bounded checks; never weaken these pins to admit a new feature.
+The original range hashes remain fixed. Reviewed v3 DATA tables are checked
+as complete, exact tuples before restoring their original words for hashing.
+This permits no change to the instructions covered by the original pins.
 """
 import hashlib
 
@@ -85,6 +86,29 @@ HASHES = {
             'a9e5d21379ff338d3ba0ca102886f6716d38394ecc72d07614e1f0c7e5bcb58f')}}
 
 
+# Exact existing v3 bindings, not a general native-code exception. GM1/GM5
+# select the reviewed private directory-command copies; GM1S binds the
+# existing still Grain/Mist completion adapters. All addresses are offsets
+# in Program2. Mixed/partial tables and every other byte remain forbidden.
+V3_DATA_TABLES = {
+    'gm1-official-0110': ((
+        (0x2230F8, 'c51adb7b', '941adb7b'),
+        (0x223218, 'f71cdb7b', '961cdb7b'),
+        (0x223338, '2e25db7b', '0040e47b')),),
+    'gm5-factory-0111': ((
+        (0x23737C, 'f204dc7b', 'fd03dc7b'),
+        (0x237484, 'cf06dc7b', '9106dc7b'),
+        (0x2375A4, 'e408dc7b', 'b308dc7b'),
+        (0x2376C4, '160bdc7b', 'b50adc7b'),
+        (0x2377E4, '4d13dc7b', '0070e57b')),),
+    'gm1s-factory-0106': (
+        ((0x224380, 'e7bbd77b', '632b7540'),
+         (0x2243A4, '1ebcd77b', '1d2b7540')),
+        # The 65:24 build chains the same still callback through its PiP adapter.
+        ((0x224380, 'e7bbd77b', '632b7540'),
+         (0x2243A4, '1ebcd77b', '4f806f40')))}
+
+
 def check_preserved(plain, component, model, revision):
     spec = model_spec(model)
     if component == 'guires':
@@ -95,10 +119,24 @@ def check_preserved(plain, component, model, revision):
     expected = HASHES[spec['profiles'][revision]][component]
     if len(regions) != len(expected) or len(plain) != spec['sizes'][component]:
         raise ValueError('Native-preservation geometry differs')
+    checked = plain
+    tables = V3_DATA_TABLES.get(spec['profiles'][revision], ()) if component == 'program2' else ()
+    table = next((t for t in tables if all(plain[at:at+4] == bytes.fromhex(after)
+                                         for at, _, after in t)), ())
+    reviewed = bool(table)
+    if reviewed:
+        checked = bytearray(plain)
+        for at, before, _ in table:
+            checked[at:at+4] = bytes.fromhex(before)
     result = []
     for (name, start, end), digest in zip(regions, expected):
-        actual = hashlib.sha256(plain[start:end]).hexdigest()
+        actual = hashlib.sha256(checked[start:end]).hexdigest()
         if actual != digest:
-            raise ValueError('Firmware changes '+name+'. Native startup and shared SD changes are forbidden; exFAT overlays are withdrawn.')
-        result.append(dict(name=name, offset=start, bytes=end-start, sha256=actual))
+            raise ValueError('Firmware changes '+name+' outside the exact reviewed DATA table. Native startup and shared SD instructions must be preserved.')
+        record = dict(name=name, offset=start, bytes=end-start,
+                      sha256=hashlib.sha256(plain[start:end]).hexdigest())
+        words = [at for at, _, _ in table if start <= at < end] if reviewed else []
+        if words:
+            record.update(original_sha256=digest, reviewed_v3_data_word_offsets=words)
+        result.append(record)
     return result

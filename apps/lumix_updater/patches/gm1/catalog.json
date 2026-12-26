@@ -5,7 +5,36 @@
     "gm1-official-0110",
     "gm1-factory-0111"
   ],
-  "time_utc": "2026-11-25T21:37:36.812733+00:00",
+  "restore_components_by_profile": {
+    "gm1-factory-0111": {
+      "program": {
+        "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+        "target_sha256": "d678b9a9a225e70f1b1144564cb5c15c01340b2877c80a47e76a256ee51b7ef3",
+        "write_bytes": 9437184,
+        "file": "restore-0111-program.lxdp",
+        "patch_sha256": "315b8e5d4274dfdd98a51e27f3aa0fdb28781198a85e6a4d1013ff9ec5e9ba94"
+      },
+      "guires": {
+        "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "target_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "write_bytes": 11534336,
+        "file": null,
+        "patch_sha256": null
+      },
+      "program2": {
+        "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+        "target_sha256": "3c6c9ddd4665f102f6d6e66631f1271120ba829deb1c88bc834d774f839b1ea8",
+        "write_bytes": 3538944,
+        "file": "restore-0111-program2.lxdp",
+        "patch_sha256": "0c23b76bd4eab71ea6a66585d382c813c682b2f073aeab946e6c980a862c8b04"
+      }
+    }
+  },
+  "reviewed_factory_0111_components": {
+    "program": "d678b9a9a225e70f1b1144564cb5c15c01340b2877c80a47e76a256ee51b7ef3",
+    "guires": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+    "program2": "3c6c9ddd4665f102f6d6e66631f1271120ba829deb1c88bc834d774f839b1ea8"
+  },
   "choices": {
     "stable": {
       "label": "Language unlock + update access",
@@ -42,43 +71,6 @@
         }
       }
     },
-    "luts": {
-      "label": "Experimental LUTs",
-      "description": "Ten LUT cells with carousel redraw and Fn Photo Style rows; native aspect ratios.",
-      "limitations": [
-        "Original project code was written by a chatbot; the GM1 cache add-on is credited separately. Flashing Panasonic cameras is risky because independent processor-ROM recovery is unproven.",
-        "Only the exact reviewed model/revision and compatible research patches are supported. Settings/body calibration are excluded.",
-        "The app prepares SD updates. It never flashes the camera over USB or installs a recovery loader.",
-        "LUT import requires a FAT32 card. exFAT import is unavailable. Put compatible VLT/CUBE files with short ASCII names in the card root.",
-        "LUTs are reduced to a 9 \u00d7 9 \u00d7 9 hardware table with 6-bit values. The update preserves existing saved LUT banks.",
-        "GM1 Opacity uses the blend cache by ShawnMayer (https://github.com/ShawnMayer/gm1-lut-opacity-cache). The owner reports responsive controls with slight overhead versus fixed strength. Brief colored lines after Import or No LUT remain unresolved.",
-        "Native recording limits are preserved. The withdrawn limit-removal patch can corrupt video files beyond30 minutes; install a newly prepared update to restore native limits if it was previously used.",
-        "Carousel page highlights and Fn Photo Style rows use native drawing APIs. These UI changes await this app build\u2019s camera test; 65:24 and experimental exFAT changes are excluded."
-      ],
-      "components": {
-        "program": {
-          "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
-          "target_sha256": "d79989f344b948098b7649075b28d9a38ab7aefac22a9fb15906011990494c00",
-          "write_bytes": 8912896,
-          "file": "ui-luts-program.lxdp",
-          "patch_sha256": "dfda1a8cad4f5909c83f9124628de5597a85b89a849a67fdba3a8411f7a41f61"
-        },
-        "guires": {
-          "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
-          "target_sha256": "60be5b5cff9c0f1f8f0bfc1be139c961fb00831500f3e767ea7f029315c35465",
-          "write_bytes": 11534336,
-          "file": "luts-guires.lxdp",
-          "patch_sha256": "95f68034409da9897f4a7daf4fa1098d5d56f34db86b9bd274a39ba86490e78c"
-        },
-        "program2": {
-          "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
-          "target_sha256": "21b5cdae4fd4ee66892028a611f345a7eab985f56c4ac30f27cd39c643479cbc",
-          "write_bytes": 3538944,
-          "file": "luts-program2.lxdp",
-          "patch_sha256": "f547951db5cd2043e1b26d50341f104b27358833302fc7e72ba1b4ba335c3359"
-        }
-      }
-    },
     "restore": {
       "label": "Stock program restore",
       "description": "Original model-specific program, graphics and processor components.",
@@ -111,75 +103,79 @@
           "patch_sha256": null
         }
       }
-    }
-  },
-  "lut_build_sha256": "e01e54990601856ab33b1ce606f1d98c4fec4c3cba27f4e8232ac2fba224017e",
-  "native_receipts": [
-    {
-      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm1-fat32-recovery-readback-audit-1/summary.json",
-      "sha256": "665a3062d6df579fce7f154360aea1de695f8375ad83bb5baa4c48ad5cc18dbc"
     },
-    {
-      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/lumix-recording-limit-native-2/summary.json",
-      "sha256": "435c48dac0d2139e8469673a785118fc9e55c3e4daf71c1e9c7702750257a7b8"
+    "luts": {
+      "label": "LUT library \u2014 21 cells",
+      "description": "21 LUT cells with per-cell calibration (Contrast, Sharpness, NR, Saturation, Filter Effect Grain/Mist, Opacity 0-10), 7-column Preset Quick Menu, direct FAT32/exFAT import and DISP Clear.",
+      "limitations": [
+        "All patch code was written by a chatbot. Flashing Panasonic cameras is risky because independent recovery options are unproven.",
+        "Only the exact reviewed model/revision and compatible research patches are supported. Settings/body calibration are excluded.",
+        "The app prepares SD updates. It never flashes the camera over USB or installs a recovery loader.",
+        "Owner-confirmed on physical camera hardware. Native startup, kernel, SD drivers and recording limits are preserved.",
+        "Supports FAT32 and exFAT SD cards for direct LUT import. Put compatible .VLT/.CUBE files in the card root.",
+        "Preserves saved LUT bank sectors, settings and calibration. The 21-cell bank format differs from older 10-cell libraries; keep a backup and your original LUT files.",
+        "GM1 Opacity uses the blend cache by ShawnMayer (credited in Help & credits)."
+      ],
+      "components": {
+        "program": {
+          "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+          "target_sha256": "addce39ad47c8ec8ecb8ec683cd8e387a719d8388031d0041bb9288faa799319",
+          "write_bytes": 8912896,
+          "file": "v3-luts-program.lxdp",
+          "patch_sha256": "6fd404277461beeb4b4c741b1825bbcef12d37a13ef1a4712a9b33e58895fe63"
+        },
+        "guires": {
+          "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+          "target_sha256": "60be5b5cff9c0f1f8f0bfc1be139c961fb00831500f3e767ea7f029315c35465",
+          "write_bytes": 11534336,
+          "file": "luts-guires.lxdp",
+          "patch_sha256": "95f68034409da9897f4a7daf4fa1098d5d56f34db86b9bd274a39ba86490e78c"
+        },
+        "program2": {
+          "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+          "target_sha256": "961c0e0983f51b77c49e1083624c5e50d96add7b71088b246a2b185cb57b20c1",
+          "write_bytes": 3538944,
+          "file": "v3-luts-program2.lxdp",
+          "patch_sha256": "9232a5d3fc412d42394d3d504cd96317e4fe1a059b3397433a20b37554896f70"
+        }
+      }
     },
-    {
-      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm1-release-language-native-4/summary.json",
-      "sha256": "ebce4a33c80c7e27c97951b7dd24fd46959e8c0961cc8d5ef7a5e2e8e649678f"
-    },
-    {
-      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/lumix-recording-format-native-1/summary.json",
-      "sha256": "62814b25c453b8aafdeb0b76775e61e77064fc4ca3d2f0fd0b2bdbc414ca70a5"
-    },
-    {
-      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/lumix-recording-consumer-native-1/summary.json",
-      "sha256": "cbb3e288a2407d9b0268ae8a59d19b72fd6f88181de8866e7e353b76bc9f365f"
-    },
-    {
-      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm1-lut-dispatch-stack-repair-native-3/summary.json",
-      "sha256": "f2967800c30805c38fe6279c1e9217f0447cef530275be500cd7aaffc9446d41"
-    },
-    {
-      "path": "/Volumes/X9 Pro/lumix-firmware-research/private/gm1-lut-producer-stack-repair-native-2/summary.json",
-      "sha256": "5bfd4fb9b79bca33dc9f8a6f6d2e47ba7661abfa631e710608d46a7f3a937c51"
-    }
-  ],
-  "optional_recording_limit_patch": false,
-  "firmware_binaries_included": false,
-  "encryption_key_included": false,
-  "exfat_overlay_withdrawn": true,
-  "native_startup_edits_forbidden": true,
-  "xpan_overlay_included": false,
-  "recording_limit_patch_withdrawn": true,
-  "restore_components_by_profile": {
-    "gm1-factory-0111": {
-      "program": {
-        "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
-        "target_sha256": "d678b9a9a225e70f1b1144564cb5c15c01340b2877c80a47e76a256ee51b7ef3",
-        "write_bytes": 9437184,
-        "file": "restore-0111-program.lxdp",
-        "patch_sha256": "315b8e5d4274dfdd98a51e27f3aa0fdb28781198a85e6a4d1013ff9ec5e9ba94"
-      },
-      "guires": {
-        "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
-        "target_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
-        "write_bytes": 11534336,
-        "file": null,
-        "patch_sha256": null
-      },
-      "program2": {
-        "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
-        "target_sha256": "3c6c9ddd4665f102f6d6e66631f1271120ba829deb1c88bc834d774f839b1ea8",
-        "write_bytes": 3538944,
-        "file": "restore-0111-program2.lxdp",
-        "patch_sha256": "0c23b76bd4eab71ea6a66585d382c813c682b2f073aeab946e6c980a862c8b04"
+    "xpan": {
+      "label": "21 LUTs + 65:24",
+      "description": "21 LUT cells with per-cell calibration (Contrast, Sharpness, NR, Saturation, Filter Effect Grain/Mist, Opacity 0-10), 7-column Preset Quick Menu, direct FAT32/exFAT import and DISP Clear. Includes confirmed 65:24 capture, Auto Review guidelines, playback labels, 23-area AF and MF/Pinpoint magnifiers.",
+      "limitations": [
+        "All patch code was written by a chatbot. Flashing Panasonic cameras is risky because independent recovery options are unproven.",
+        "Only the exact reviewed model/revision and compatible research patches are supported. Settings/body calibration are excluded.",
+        "The app prepares SD updates. It never flashes the camera over USB or installs a recovery loader.",
+        "Owner-confirmed on physical camera hardware. Native startup, kernel, SD drivers and recording limits are preserved.",
+        "Supports FAT32 and exFAT SD cards for direct LUT import. Put compatible .VLT/.CUBE files in the card root.",
+        "Preserves saved LUT bank sectors, settings and calibration. The 21-cell bank format differs from older 10-cell libraries; keep a backup and your original LUT files.",
+        "GM1 Opacity uses the blend cache by ShawnMayer (credited in Help & credits)."
+      ],
+      "components": {
+        "program": {
+          "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+          "target_sha256": "001eeea7a761781c635699ca32618302cef7f554bf66ad6f7df3924a39748e9e",
+          "write_bytes": 8912896,
+          "file": "v3-xpan-program.lxdp",
+          "patch_sha256": "533545aa2b3975c4b78931fa1aebc961d6f9fd72747dc73854f02315aaa548dc"
+        },
+        "guires": {
+          "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+          "target_sha256": "5ed5a532e664083267e7c374513e28fba466322d48668e095702ea513853c1b5",
+          "write_bytes": 11534336,
+          "file": "v3-xpan-guires.lxdp",
+          "patch_sha256": "468027feb2738c9030163fe5d78f83aa4c28b131a4edcfbf4ffcd711f6272a2b"
+        },
+        "program2": {
+          "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+          "target_sha256": "28a29e4c9d05fcd18d1ccb4096a4e0374fc21db8f9d7fcefd4baaebbffda9ec2",
+          "write_bytes": 3538944,
+          "file": "v3-xpan-program2.lxdp",
+          "patch_sha256": "6935a34af468e290b72816495d9df03e1292248cffbaea97c0b5ab151af749d4"
+        }
       }
     }
-  },
-  "reviewed_factory_0111_components": {
-    "program": "d678b9a9a225e70f1b1144564cb5c15c01340b2877c80a47e76a256ee51b7ef3",
-    "guires": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
-    "program2": "3c6c9ddd4665f102f6d6e66631f1271120ba829deb1c88bc834d774f839b1ea8"
   },
   "recognized_installed_components": [
     {
@@ -204,40 +200,124 @@
         "file": "luts-program2.lxdp",
         "patch_sha256": "f547951db5cd2043e1b26d50341f104b27358833302fc7e72ba1b4ba335c3359"
       }
+    },
+    {
+      "program": {
+        "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+        "target_sha256": "d79989f344b948098b7649075b28d9a38ab7aefac22a9fb15906011990494c00",
+        "write_bytes": 8912896,
+        "file": "ui-luts-program.lxdp",
+        "patch_sha256": "dfda1a8cad4f5909c83f9124628de5597a85b89a849a67fdba3a8411f7a41f61"
+      },
+      "guires": {
+        "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "target_sha256": "60be5b5cff9c0f1f8f0bfc1be139c961fb00831500f3e767ea7f029315c35465",
+        "write_bytes": 11534336,
+        "file": "luts-guires.lxdp",
+        "patch_sha256": "95f68034409da9897f4a7daf4fa1098d5d56f34db86b9bd274a39ba86490e78c"
+      },
+      "program2": {
+        "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+        "target_sha256": "21b5cdae4fd4ee66892028a611f345a7eab985f56c4ac30f27cd39c643479cbc",
+        "write_bytes": 3538944,
+        "file": "luts-program2.lxdp",
+        "patch_sha256": "f547951db5cd2043e1b26d50341f104b27358833302fc7e72ba1b4ba335c3359"
+      }
+    },
+    {
+      "program": {
+        "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+        "target_sha256": "2faef1df37d95dcc9a2b87eb9229570860315376bfadb21374bb0b331418246c",
+        "write_bytes": 8912896,
+        "file": "v3-luts-languages-program.lxdp",
+        "patch_sha256": "8d8373d9d5d229775b41c68c5ea84d7f9d9be759889755d4884430ea537f84e0"
+      },
+      "guires": {
+        "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "target_sha256": "60be5b5cff9c0f1f8f0bfc1be139c961fb00831500f3e767ea7f029315c35465",
+        "write_bytes": 11534336,
+        "file": "luts-guires.lxdp",
+        "patch_sha256": "95f68034409da9897f4a7daf4fa1098d5d56f34db86b9bd274a39ba86490e78c"
+      },
+      "program2": {
+        "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+        "target_sha256": "961c0e0983f51b77c49e1083624c5e50d96add7b71088b246a2b185cb57b20c1",
+        "write_bytes": 3538944,
+        "file": "v3-luts-program2.lxdp",
+        "patch_sha256": "9232a5d3fc412d42394d3d504cd96317e4fe1a059b3397433a20b37554896f70"
+      }
+    },
+    {
+      "program": {
+        "source_sha256": "a96fb6da618b33207db0d357ac5e2513583aaa71dd01df44bed498e63992fabe",
+        "target_sha256": "b8ad7bc512817549a35d411edf86acd65cde330b4dfadf44f90c05ae40aad28b",
+        "write_bytes": 8912896,
+        "file": "v3-xpan-languages-program.lxdp",
+        "patch_sha256": "77bac4f2d74cd6be7b3f170f743745c3409555343971d0fcac579234c49122bd"
+      },
+      "guires": {
+        "source_sha256": "e8e364a8d6593d60941df82ebe7552b6eb4a200ccd115c8b92d081341a6fc48d",
+        "target_sha256": "5ed5a532e664083267e7c374513e28fba466322d48668e095702ea513853c1b5",
+        "write_bytes": 11534336,
+        "file": "v3-xpan-guires.lxdp",
+        "patch_sha256": "468027feb2738c9030163fe5d78f83aa4c28b131a4edcfbf4ffcd711f6272a2b"
+      },
+      "program2": {
+        "source_sha256": "7e8c7d96a95a505d5500fafbd076a56e95f27267708c1f02deb2606fcd304968",
+        "target_sha256": "28a29e4c9d05fcd18d1ccb4096a4e0374fc21db8f9d7fcefd4baaebbffda9ec2",
+        "write_bytes": 3538944,
+        "file": "v3-xpan-program2.lxdp",
+        "patch_sha256": "6935a34af468e290b72816495d9df03e1292248cffbaea97c0b5ab151af749d4"
+      }
     }
   ],
-  "UI_update": {
-    "carousel_source_sha256": "1e89f1f8ffd787e8951a32e48bd1872d9d971fb39feaccb87d176277fa3ed7bc",
-    "Fn_source_sha256": "af76af8c360ac776f0fbd6aa5f83755c12d49234cf88ab0ed4d5aae637fec66e",
-    "edits": [
-      {
-        "address": 1082302464,
-        "bytes": 512,
-        "role": "owned carousel redraw"
+  "time_utc": "2026-12-26T13:59:45.194671+00:00",
+  "firmware_binaries_included": false,
+  "encryption_key_included": false,
+  "recording_limit_patch_withdrawn": true,
+  "compiled_lut_cells": 21,
+  "camera_tested": true,
+  "target_provenance": {
+    "luts": {
+      "build": "gm1-v3-lut-clean-20261226-r2",
+      "build_manifest_sha256": "aa1e05e8c0f61f725dae46128048c242c8c7c66de62e754eb999020499d8ed08",
+      "inputs": {
+        "program": {
+          "sha256": "addce39ad47c8ec8ecb8ec683cd8e387a719d8388031d0041bb9288faa799319",
+          "bytes": 9437184
+        },
+        "guires": {
+          "sha256": "60be5b5cff9c0f1f8f0bfc1be139c961fb00831500f3e767ea7f029315c35465",
+          "bytes": 11534336
+        },
+        "program2": {
+          "sha256": "961c0e0983f51b77c49e1083624c5e50d96add7b71088b246a2b185cb57b20c1",
+          "bytes": 3538944
+        }
       },
-      {
-        "address": 1081909828,
-        "bytes": 4,
-        "role": "main-screen callback DATA"
+      "xpan_included": false,
+      "camera_tested": true
+    },
+    "xpan": {
+      "build": "gm1-v3-xpan-clean-20261226-r3",
+      "build_manifest_sha256": "d79bdc98e554e73088cb9db106c021683c696b5f11d195e4f769a8eb8cd972cb",
+      "inputs": {
+        "program": {
+          "sha256": "001eeea7a761781c635699ca32618302cef7f554bf66ad6f7df3924a39748e9e",
+          "bytes": 9437184
+        },
+        "guires": {
+          "sha256": "5ed5a532e664083267e7c374513e28fba466322d48668e095702ea513853c1b5",
+          "bytes": 11534336
+        },
+        "program2": {
+          "sha256": "28a29e4c9d05fcd18d1ccb4096a4e0374fc21db8f9d7fcefd4baaebbffda9ec2",
+          "bytes": 3538944
+        }
       },
-      {
-        "address": 1081821184,
-        "bytes": 344,
-        "role": "Patch-owned Photo Style case calls original native grid and painters"
-      },
-      {
-        "address": 1078310812,
-        "bytes": 4,
-        "role": "Photo Style UI hash DATA entry only"
-      },
-      {
-        "address": 1081821952,
-        "bytes": 108,
-        "role": "Owned copy of seven native caption rows plus existing ten LUT names/icons"
-      }
-    ],
-    "new_filesystem_or_boot_changes": false,
-    "xpan_included": false
+      "xpan_included": true,
+      "camera_tested": true
+    }
   },
   "patch_selection": {
     "schema": 1,
@@ -248,10 +328,18 @@
         "requires": []
       },
       "luts": {
-        "label": "LUT library \u2014 ten cells",
-        "description": "Ten LUT cells with carousel redraw and Fn Photo Style rows; native aspect ratios.",
+        "label": "LUT library \u2014 21 cells",
+        "description": "21 LUT cells with per-cell calibration (Contrast, Sharpness, NR, Saturation, Filter Effect Grain/Mist, Opacity 0-10), 7-column Preset Quick Menu, direct FAT32/exFAT import and DISP Clear.",
         "requires": [
           "stable"
+        ]
+      },
+      "xpan": {
+        "label": "21 LUTs + 65:24",
+        "description": "21 LUT cells with per-cell calibration (Contrast, Sharpness, NR, Saturation, Filter Effect Grain/Mist, Opacity 0-10), 7-column Preset Quick Menu, direct FAT32/exFAT import and DISP Clear. Includes confirmed 65:24 capture, Auto Review guidelines, playback labels, 23-area AF and MF/Pinpoint magnifiers.",
+        "requires": [
+          "stable",
+          "luts"
         ]
       }
     },
@@ -263,6 +351,11 @@
       "luts": [
         "stable",
         "luts"
+      ],
+      "xpan": [
+        "stable",
+        "luts",
+        "xpan"
       ]
     },
     "resolution": "Complete hash-pinned recipe; no independent delta stacking"

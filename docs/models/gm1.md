@@ -17,9 +17,14 @@ Modified ordinary updates use policy 0. Startup filenames are `GM1.AHX` and
 `GM1.upd`; normal Playback uses `GM1__V11.bin`. Startup UPD installation is
 owner-confirmed. It still requires executable startup/card/decoder code.
 
-The public LUT implementation has ten cells and the credited opacity cache.
-Brief colored lines after Import/No LUT remain unresolved. The unfinished
-65:24 work is not a public supported feature.
+Updater 0.2.20 includes the owner-confirmed v3 recipes:
+- **21-cell LUT library** with per-cell calibration (Contrast, Sharpness, NR,
+  Saturation, Filter Effect Grain/Mist, Opacity 0–10 using the credited
+  ShawnMayer blend cache), 7-column Preset Quick Menu, direct FAT32/exFAT root
+  import, and `DISP.` Clear.
+- **Optional 65:24 aspect ratio** (requires LUTs + update access) with confirmed
+  live view, Auto Review post-shot guidelines, 23-area AF bounds, playback labels,
+  16:9 movie isolation, and non-sticking MF/Pinpoint magnifiers.
 
 [App guide](../guides/desktop-app.md) · [Update formats](../guides/update-formats.md) ·
 [Backup/recovery](../guides/backup-recovery.md) · [Shutter counter](../reference/firmware/shutter-counter.md)

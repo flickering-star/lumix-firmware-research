@@ -12,17 +12,17 @@ is applied.
 | Secondary source | `41400000..41760000` | Same bounds; different bytes |
 | Initialized-data extent | `70000000..70007cc8` | `70000000..70007a3c` |
 
-Shared reset/setup fragments do not establish interchangeable programs. Other
-parts of the dump require their own comparison; total RAM and every component
-boundary cannot be inferred from the shared address window.
-
 Stored policy is at `40692634`, loaded to RAM `70a4ebc4`; modified ordinary
 updates use 0. Filenames are `GM1S.AHX`, `GM1S.upd` and normal `GM1S__V10.bin`.
-AHX installation and policy readback are confirmed. Public ten-cell LUT,
-macOS AHX, Windows UPD and WinUSB workflows have owner acceptance.
+AHX installation and policy readback are confirmed.
 
-The recording-transition memory fix uses GM1S's native pool10 ownership. GM5's
-backing region cannot be transplanted as a substitute.
+Updater 0.2.20 includes the owner-confirmed v3 recipes:
+- **21-cell LUT library** with per-cell calibration (Contrast, Sharpness, NR,
+  Saturation, Filter Effect Grain/Mist, Opacity 0–10), 7-column Preset Quick
+  Menu, direct FAT32/exFAT import, `DISP.` Clear, and native pool10 backing.
+- **Optional 65:24 aspect ratio** (requires LUTs + update access) with confirmed
+  capture, display, playback, AF bounds, and the MF Assist / Pinpoint magnifier
+  edge-sticking fix.
 
 [Layout comparison evidence](../../research/evidence/firmware/gm1s-gm1-layout-comparison.json) ·
 [App guide](../guides/desktop-app.md) · [Recovery](../guides/backup-recovery.md)

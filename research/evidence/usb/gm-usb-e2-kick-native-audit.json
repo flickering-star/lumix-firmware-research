@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "date": "2026-12-25",
+  "passed": true,
+  "smoke": false,
+  "cpu_sha256": "c5734de55b8cd666f6ddc6b69f6a0288a3a4ea02abae7af4ce2ee19793c245d8",
+  "oracle_C": "research/decompiled/gm_e2_kick_oracle.c",
+  "oracle_C_sha256": "8a0b6e3d16373923357bd9180b802bf8826f01c50ed28df8c4ed4c503263af81",
+  "optimization_levels": [
+    "-O0",
+    "-O2"
+  ],
+  "library_sha256": {
+    "-O0": "b956a9ce51764640a866ab481a4cb6485d6def745a6839144b2cb2078666604a",
+    "-O2": "45236f83da201ac0254d8177326b197234b01a3a5fdbf9c285c1429edf707eb4"
+  },
+  "native_cases": 7299,
+  "observations": 287523,
+  "compiled_C_executions": 14598,
+  "whole_page_compared_bytes": 219242496,
+  "journal_sha256": "d3ba548b4c61233369abe87720d698ac9283b003f1470c7fe893facde3823efa",
+  "models": [
+    {
+      "model": "GM5",
+      "native_cases": 2433,
+      "observations": 95841,
+      "compiled_C_executions": 4866,
+      "whole_page_compared_bytes": 79724544,
+      "boundaries": {
+        "bus_activate:returned": 144,
+        "e2_async_kick:before_e2_bot_kick": 510,
+        "e2_async_kick:returned": 770,
+        "e2_mode_gate:before_alt_read": 128,
+        "e2_mode_gate:before_ep_stall": 540,
+        "e2_mode_gate:returned": 84,
+        "flag_clear:returned": 1,
+        "flag_set_mode:returned": 256
+      }
+    },
+    {
+      "model": "GM1S",
+      "native_cases": 2433,
+      "observations": 95841,
+      "compiled_C_executions": 4866,
+      "whole_page_compared_bytes": 79724544,
+      "boundaries": {
+        "bus_activate:returned": 144,
+        "e2_async_kick:before_e2_bot_kick": 510,
+        "e2_async_kick:returned": 770,
+        "e2_mode_gate:before_alt_read": 128,
+        "e2_mode_gate:before_ep_stall": 540,
+        "e2_mode_gate:returned": 84,
+        "flag_clear:returned": 1,
+        "flag_set_mode:returned": 256
+      }
+    },
+    {
+      "model": "GM1",
+      "native_cases": 2433,
+      "observations": 95841,
+      "compiled_C_executions": 4866,
+      "whole_page_compared_bytes": 59793408,
+      "boundaries": {
+        "bus_activate:returned": 144,
+        "e2_async_kick:before_e2_bot_kick": 510,
+        "e2_async_kick:returned": 770,
+        "e2_mode_gate:before_alt_read": 128,
+        "e2_mode_gate:before_ep_stall": 540,
+        "e2_mode_gate:returned": 84,
+        "flag_clear:returned": 1,
+        "flag_set_mode:returned": 256
+      }
+    }
+  ],
+  "camera_contacted": false,
+  "external_API_return_supplied": false,
+  "source_sha256": "f878644782214c4a868378b5ec865a3c8ef6e9ec3c87757e6f3cb40baff4cd5f",
+  "scope": "Exhaustive native MN103 vs compiled-C (-O0/-O2) audit for GM1/GM5/GM1S SCSI E2 deferred-kick pipeline.\n\nRuns the frozen MN103 CPU simulator (CPU c5734de5...) across GM5, GM1S, and GM1\nfor:\n  1. e2_mode_gate (+ inline e2_prepare): all 256 saved_mode values x {E2,E4} +\n     mode 2/4 addressing-mode, block-count, and state combinations.\n  2. e2_async_kick (+ inline ready_gate(1) + flag_get_1 + vbus_link_check):\n     all 256 flag1 values x 5 VBUS MMIO patterns.\n  3. usb_e2_bus_activate (+ inline ready_gate(0) + flag_set_mode):\n     bus_mode 0..7 x flag1 x flag2 x VBUS.\n  4. usb_e2_flag_set_mode (all 256 modes) & usb_e2_flag_clear.\n\nCompares EVERY 4 KiB output RAM page, stop boundary, return value, and boundary\nregister arguments byte-for-byte against compiled C at both -O0 and -O2.\n"
+}

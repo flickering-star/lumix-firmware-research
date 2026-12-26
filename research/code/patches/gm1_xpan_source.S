@@ -20,8 +20,19 @@ gm1_xpan_picture_index:
         and 0x0f00,d0
         cmp 0x0500,d0
         bne .Lindex_original
+        movbu (0x70102b28),d0
+        cmp 1,d0
+        beq .Lindex_restore
+        movbu (0x70102bb0),d0
+        cmp 2,d0
+        beq .Lindex_restore
+        movbu (0x7010128d),d0
+        cmp 0,d0
+        bne .Lindex_restore
         mov 4,d0
         retf [],0
+.Lindex_restore:
+        mov 0x0500,d0
 .Lindex_original:
         cmp 0x0300,d0
         jmp native_picture_index_resume
@@ -56,12 +67,24 @@ gm1_xpan_processing_ratio:
         and 0x0f00,d1
         cmp 0x0500,d1
         bne .Lratio_original
+        movbu (0x70102b28),d1
+        cmp 1,d1
+        beq .Lratio_restore
+        movbu (0x70102bb0),d1
+        cmp 2,d1
+        beq .Lratio_restore
+        movbu (0x7010128d),d1
+        cmp 0,d1
+        bne .Lratio_restore
         mov (40,sp),a0
         mov 65,d0
         movhu d0,(a0)
         mov 24,d0
         movhu d0,(2,a0)
         ret [],36
+.Lratio_restore:
+        mov d0,d1
+        and 0x0f00,d1
 .Lratio_original:
         jmp native_processing_ratio_resume
 gm1_xpan_source_code_end:

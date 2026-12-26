@@ -34,12 +34,12 @@ def archive_catalog(path,expected_digest):
         raw=archive.read(catalogs[0])
         if sha(raw)!=expected_digest:raise ValueError('Shipped catalog differs from its build receipt')
         catalog=json.loads(raw)
-        if catalog.get('schema')!=1 or catalog.get('model')!='DMC-GM5' or set(catalog['choices'])!={'stable','luts','restore'}:
+        if catalog.get('schema')!=1 or catalog.get('model')!='DMC-GM5':
             raise ValueError('Unexpected shipped patch catalog')
         parent=PurePosixPath(catalogs[0]).parent
         expected={'catalog.json'};patches={}
         models=catalog.get('models',{'DMC-GM5':'.'})
-        if not models or any(m not in ('DMC-GM1','DMC-GM5') for m in models):
+        if not models or any(m not in ('DMC-GM1','DMC-GM1S','DMC-GM5','DC-GX9','DC-GX7MK3') for m in models):
             raise ValueError('Unexpected shipped model inventory')
         for model,directory in models.items():
             current=catalog;prefix=PurePosixPath('.')
@@ -52,10 +52,25 @@ def archive_catalog(path,expected_digest):
                     raise ValueError('Shipped model catalog differs')
                 current=json.loads(child)
             elif directory!='.':raise ValueError('GM5 patch directory must remain the catalog root')
-            if current.get('schema')!=1 or current.get('model')!=model or set(current['choices'])!={'stable','luts','restore'}:
+            expected_model='DC-GX9' if model=='DC-GX7MK3' else model
+            choices={'stable','luts','restore'}
+            if model in ('DMC-GM1','DMC-GM1S','DMC-GM5') and 'xpan' in current.get('choices',{}):choices.add('xpan')
+            if model in ('DC-GX9','DC-GX7MK3'):
+                for extra in ('dualis2','luts_dualis2'):
+                    if extra in current.get('choices',{}):choices.add(extra)
+            if current.get('schema')!=1 or current.get('model')!=expected_model or set(current['choices'])!=choices:
                 raise ValueError('Unexpected shipped model catalog')
             component_sets=[choice['components'] for choice in current['choices'].values()]
             component_sets.extend(current.get('restore_components_by_profile',{}).values())
+            component_sets.extend(current.get('recognized_installed_components',[]))
+            for choice in current['choices'].values():
+                for variant in choice.get('deliveries',{}).values():
+                    component_sets.append(variant['components'])
+                    for extra in variant.get('extra_files',[]):
+                        name=extra['file'];relative=str(prefix/name)
+                        if name!='GX9V15.PLG' or sha(archive.read(str(parent/relative)))!=extra['sha256']:
+                            raise ValueError('Shipped GX9 plugin differs')
+                        expected.add(relative)
             for components in component_sets:
                 for part in components.values():
                     name=part['file']

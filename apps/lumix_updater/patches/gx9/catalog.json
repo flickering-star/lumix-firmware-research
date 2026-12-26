@@ -120,6 +120,109 @@
           "patch_sha256": null
         }
       }
+    },
+    "dualis2": {
+      "label": "Dual I.S. 2 (Experimental)",
+      "description": "Experimental: enables native GX9 1.5 gyro/accelerometer Dual I.S. 2 lens negotiation (1-byte body_mode_getter 1 -> 2) without G9 image-sensor motion estimation.",
+      "limitations": [
+        "EXPERIMENTAL: changes 1 byte in body_mode_getter (0x041c415a: 1 -> 2) to enable native gyro/accelerometer Dual I.S. 2 lens negotiation (0xe0fd/0x81ee) and dynamic 0..200 weight sharing.",
+        "Does NOT add G9 image-sensor motion estimation. Stabilization performance and long-exposure behavior are still under evaluation.",
+        "Requires a Dual I.S. 2 capable lens with updated lens firmware; Dual I.S. 1-only lenses fall back to Dual I.S. 1 automatically.",
+        "After installation, power off and remove/reinsert the battery once before testing. Revert to stock Dual I.S. 1 at any time by flashing a recipe without Dual I.S. 2.",
+        "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
+        "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
+        "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only."
+      ],
+      "components": {
+        "program": {
+          "source_sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
+          "target_sha256": "e348ab5cafd68e5a57f7771cf139e8e9ce0ff4f2e188d77c65d6d5c174918a9e",
+          "write_bytes": 9895936,
+          "file": "dualis2-stable-program.lxdp",
+          "patch_sha256": "fb6adf2156825424002d963398ce285737d5d8b2a36985b266cdcb2d92991681"
+        },
+        "eep_fix": {
+          "source_sha256": "e1a6a8d65902cdc8755aa38562411e9b33e4c2234c028182881883e1b4bf3fa2",
+          "target_sha256": "0497baa8ee3b6613a47fd97dedf4620990eea5d6c30c077817dd1f3c5276b0ef",
+          "write_bytes": 131072,
+          "file": "stable-eep_fix.lxdp",
+          "patch_sha256": "35bddeb9079700c900e16395edb674dd9578b5c733bd4254b514758492db2c20"
+        }
+      }
+    },
+    "luts_dualis2": {
+      "label": "LUT library + Dual I.S. 2 (Experimental)",
+      "description": "Ten LUT cells (SD plugin recommended or baked) combined with the experimental 1-byte Dual I.S. 2 patch.",
+      "limitations": [
+        "EXPERIMENTAL: changes 1 byte in body_mode_getter (0x041c415a: 1 -> 2) to enable native gyro/accelerometer Dual I.S. 2 lens negotiation (0xe0fd/0x81ee) and dynamic 0..200 weight sharing.",
+        "Does NOT add G9 image-sensor motion estimation. Stabilization performance and long-exposure behavior are still under evaluation.",
+        "Requires a Dual I.S. 2 capable lens with updated lens firmware; Dual I.S. 1-only lenses fall back to Dual I.S. 1 automatically.",
+        "After installation, power off and remove/reinsert the battery once before testing. Revert to stock Dual I.S. 1 at any time by flashing a recipe without Dual I.S. 2.",
+        "GX9 / Japanese GX7MK3 firmware 1.5 only. Native Reset, identity preservation and recording limits are unchanged.",
+        "Baked LUT tables, opacity and per-cell contrast, sharpness, noise reduction and saturation use the camera\u2019s native internal B: filesystem. No SD plugin is installed.",
+        "Switching profiles can briefly pause live view. It is a little slower than native style switching; the owner reports the current build works properly.",
+        "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
+        "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
+        "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only."
+      ],
+      "components": {
+        "program": {
+          "source_sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
+          "target_sha256": "e9b7efa37b9844f2a6a34235d94e2d096e40c7c6c66e7c7638d43361d4fe49b1",
+          "write_bytes": 9895936,
+          "file": "dualis2-luts-program.lxdp",
+          "patch_sha256": "1967837c402b922d2c35a68053de1b220ed4b4b9f3671b7562e2fed91aef423a"
+        },
+        "eep_fix": {
+          "source_sha256": "e1a6a8d65902cdc8755aa38562411e9b33e4c2234c028182881883e1b4bf3fa2",
+          "target_sha256": "0497baa8ee3b6613a47fd97dedf4620990eea5d6c30c077817dd1f3c5276b0ef",
+          "write_bytes": 131072,
+          "file": "luts-eep_fix.lxdp",
+          "patch_sha256": "35bddeb9079700c900e16395edb674dd9578b5c733bd4254b514758492db2c20"
+        }
+      },
+      "deliveries": {
+        "plugin": {
+          "label": "LUT library \u2014 SD plugin (recommended) + Dual I.S. 2 (Experimental)",
+          "description": "Recommended: SD plugin LUT loader combined with the experimental 1-byte Dual I.S. 2 patch. Uses the same GX9V15.PLG file.",
+          "limitations": [
+            "EXPERIMENTAL: changes 1 byte in body_mode_getter (0x041c415a: 1 -> 2) to enable native gyro/accelerometer Dual I.S. 2 lens negotiation (0xe0fd/0x81ee) and dynamic 0..200 weight sharing.",
+            "Does NOT add G9 image-sensor motion estimation. Stabilization performance and long-exposure behavior are still under evaluation.",
+            "Requires a Dual I.S. 2 capable lens with updated lens firmware; Dual I.S. 1-only lenses fall back to Dual I.S. 1 automatically.",
+            "After installation, power off and remove/reinsert the battery once before testing. Revert to stock Dual I.S. 1 at any time by flashing a recipe without Dual I.S. 2.",
+            "GX9 / Japanese GX7MK3 firmware 1.5 only. Native Reset, identity preservation and recording limits are unchanged.",
+            "Keep GX9V15.PLG at the SD root. Plugin LUT tables, opacity and tuning use SD only. Without the plugin, the loader follows standard startup. Baked storage is not migrated.",
+            "Switching profiles can briefly pause live view. It is a little slower than native style switching; the owner reports the current build works properly.",
+            "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
+            "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
+            "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only."
+          ],
+          "components": {
+            "program": {
+              "source_sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
+              "target_sha256": "32a7854e93ecfb20755f5bbf8518154299902b4ae52f44a719061e4e02320205",
+              "write_bytes": 9895936,
+              "file": "dualis2-plugin-program.lxdp",
+              "patch_sha256": "7a5f1a3a7bd58755058e6d943f7a782fb34f4b5bea4e9a50e15160ea5162904c"
+            },
+            "eep_fix": {
+              "source_sha256": "e1a6a8d65902cdc8755aa38562411e9b33e4c2234c028182881883e1b4bf3fa2",
+              "target_sha256": "0497baa8ee3b6613a47fd97dedf4620990eea5d6c30c077817dd1f3c5276b0ef",
+              "file": "plugin-eep_fix.lxdp",
+              "patch_sha256": "35bddeb9079700c900e16395edb674dd9578b5c733bd4254b514758492db2c20",
+              "write_bytes": 131072
+            }
+          },
+          "extra_files": [
+            {
+              "file": "GX9V15.PLG",
+              "bytes": 36560,
+              "sha256": "cfc5528194759143ff2e2d3066da60941d74eab249f0e17c03d0ac1da1f61876"
+            }
+          ]
+        }
+      },
+      "recommended_delivery": "plugin"
     }
   },
   "firmware_binaries_included": false,
@@ -149,6 +252,13 @@
         "requires": [
           "stable"
         ]
+      },
+      "dualis2": {
+        "label": "Dual I.S. 2 (Experimental)",
+        "description": "Experimental: enables native gyro/accelerometer Dual I.S. 2 lens negotiation (1-byte body_mode_getter 1 -> 2). No G9 image-sensor motion estimation.",
+        "requires": [
+          "stable"
+        ]
       }
     },
     "recipes": {
@@ -159,8 +269,27 @@
       "luts": [
         "stable",
         "luts"
+      ],
+      "dualis2": [
+        "stable",
+        "dualis2"
+      ],
+      "luts_dualis2": [
+        "stable",
+        "luts",
+        "dualis2"
       ]
     },
     "resolution": "Complete hash-pinned recipe; no independent delta stacking"
+  },
+  "dualis2_experimental": {
+    "cpu_address": "0x041c415a",
+    "program_offset": "0x34415a",
+    "before": "01207047",
+    "after": "02207047",
+    "bytes_changed_vs_base": 1,
+    "image_sensor_motion_estimation": false,
+    "experimental": true,
+    "updated_utc": "2026-12-26T13:59:45.194671+00:00"
   }
 }

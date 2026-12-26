@@ -1,14 +1,14 @@
-# USB command reference
+# USB command reference and review checklist
 
-This reference accounts for every active command/model pair: **481 entries**. A listed outer format, routed command or emitted C function does not establish a completed camera action.
+The previous completion percentages are withdrawn. This reference accounts for every active command/model pair: **481 entries**. A listed outer format, routed command or emitted C function does not establish a completed camera action.
 
 Frame offsets are `fN`; CDB offsets are relative to the CDB, not the 31-byte CBW. Hexadecimal selectors are written without a prefix. Direct legacy ACK is opcode `01` with a one-byte status (`00` success); status `03` is not reply opcode `03`. Queued message markers are documented separately from a physically transmitted reply.
 
-The source batch exports **1,767 unique routines** to private C pseudocode. Original instruction and artifact provenance is checked; C types, ABI inference, warnings and semantic equivalence remain review items.
+The source batch exports **1,767 unique routines** to private C pseudocode, and the [reviewed source index](../evidence/lumix-usb-reviewed-source.json) adds **757 reviewed static C views** (361 templates, 32,902 original instructions, 418 newly qualified entries -> 2,185 combined unique entries across GM1/GM5/GM1S/GX9, resolving all 4/4 `bad_stack_base` routines). Original instruction and artifact provenance is checked; C types, ABI inference, warnings and physical execution equivalence remain review items. See [DIAS/TATSUJIN host cross-reference & auto-C audit](lumix-usb-dias-crossref.md) for host-to-camera mappings.
 
-## Addressed bulk reads
+## Newly identified addressed bulk read
 
-Legacy **SCSI E2** uses a BE32 CPU byte address at CDB2 and a BE32 block count at CDB7. Blocks are512 bytes. Saved descriptor mode2 or4 is required. With command06 addressing mode0, the parser publishes the supplied address and the32-bit result of `blocks << 9`, without a64KiB local cap. A32MiB request is therefore representable with block count65536. Separate native controls verify this preparation; a physical GM5 trial of one 512-byte read timed out. Successful USB streaming, throughput and recovery use are not established. E4 replaces that parsed address with a saved response pointer. E5 uses a different bank/selector protocol.
+Legacy **SCSI E2** uses a BE32 CPU byte address at CDB2 and a BE32 block count at CDB7. Blocks are 512 bytes. Saved descriptor mode 2 or 4 is required. With command 06 addressing mode 0, the parser publishes the supplied address and the 32-bit result of `blocks << 9`, without a 64 KiB local cap. A 32 MiB request is therefore representable with block count 65536. Separate native controls verify this preparation. Pass 11 ([gm-usb-pool4-e2-analysis.md](gm-usb-pool4-e2-analysis.md)) statically proves why `E2` differs from synchronous `E5/3e` and caused the live GM5 timeout/bus-wedge: on success `e2_mode_gate` sets `USB_STATE=12` and busy flag `HALF(0x702ff386)=1` and skips `usb_irq_reenable(0)`, deferring Bulk-IN start to mailbox-18 event `0x0001400a` -> `e2_async_kick` -> `usb_e2_ready_gate(1)` (`BYTE(0x702fe2ec)!=0 && VBUS_bit3`). E4 replaces that parsed address with a saved response pointer. E5 uses a different bank/selector protocol.
 
 ## Legacy ordinary service commands
 
@@ -17,7 +17,7 @@ These outer formats cover GM1/GM5/GM1S. The per-model JSON records all relocated
 | Opcode | Request | Reply boundary | Software effect / gate |
 | --- | --- | --- | --- |
 | `02` | 2 byte(s) from f4 into message12 | Deferred response; marker/count depend on downstream consumer | USBMNT class1, opcode02, argument length2; original allocation/callback routing. |
-| `06` | f4: query0/set!=0; f5: mode0..4 | 36: [mode,02] | Set only when f4!=0 and f5<=4. Mode0 direct; mode1 remote helper;2..4 accepted by setter but unsupported by that helper. |
+| `06` | f4: query0/set!=0; f5: mode0..4 | 36: [mode,02] | Set only when f4!=0 and f5<=4. Mode0 direct; mode1 remote Core-1 IPC via 64 KiB bounce buffer and server task `900f`/`9010` (`req_id 2/3`; see [mode-1 IPC](gm-usb-mode1-ipc.md)); 2..4 accepted by setter but rejected (`80000001`) by the helper. |
 | `08` | No formatter argument bytes | Immediate01/status00 after formatter call | Invoke the class1/op08 formatter with zero arguments, then build a direct success ACK. Formatter acceptance and a completed consumer action are separate. |
 | `10` | 1 byte(s) from f4 into message12 | Deferred response; marker/count depend on downstream consumer | USBMNT class0, opcode10, argument length1; original allocation/callback routing. |
 | `15` | LE16 f4 | 01/status00, then queued timer request | Store a halfword limit and clear its adjacent halfword counter; schedule original timer/event request. Timer completion is separate. |
@@ -61,7 +61,7 @@ These outer formats cover GM1/GM5/GM1S. The per-model JSON records all relocated
 | `57` | 1 byte(s) from f4 into message12 | Deferred response; marker/count depend on downstream consumer | USBMNT class1, opcode57, argument length1; original allocation/callback routing. |
 | `58` | 1 byte(s) from f4 into message12 | Deferred response; marker/count depend on downstream consumer | USBMNT class1, opcode58, argument length1; original allocation/callback routing. |
 | `5a` | Repeated LE16 word-index/count records from f4; zero count terminates | 01/status00 | Copy preservation-range list to staging, append zero record, record number of entries. No list-length guard is visible in this local loop. |
-| `5b` | f1: upload page;1024 data bytes from f4 | Page!=3:01/status00; page3: deferred | Copy page to staging; on page3 restore ranges from5a out of the current user shadow, publish state6/pending flag. The page byte is not locally capped to3. Later completion remains open. |
+| `5b` | f1: upload page;1024 data bytes from f4 | Page!=3:01/status00; page3: deferred | Copy page to staging; on page3 restore ranges from 5a out of the current user shadow, publish state 6/pending flag. The page byte is not locally capped to 3. Static audit proves 5b never allocates from pool 4 or writes the retained slot (`702ff4ac` on GM5), so phase 6 re-broadcasts the prior pointer; zero in-firmware producers write marker `84` (see [IRQ/E5/5b audit](gm-usb-isr-e5-delivery.md)). |
 | `5c` | LE32 start f4; LE32 end-exclusive f8 | 05/class01; fixed1024 payload bytes | Copy requested CPU-address range into a fixed1KiB response. No explicit1KiB requested-range cap; existing physical host readers constrain it. |
 | `5e` | f4: zero/nonzero control | 01/status00 | Zero selects cleanup of control state7; nonzero invokes the original start path with fixed arguments1,0,0,0. The magnitude of nonzero f4 is not forwarded to that action. |
 | `61` | 1 byte(s) from f4 into message12 | Deferred response; marker/count depend on downstream consumer | USBMNT class2, opcode61, argument length1; original allocation/callback routing. |
@@ -102,9 +102,9 @@ These outer formats cover GM1/GM5/GM1S. The per-model JSON records all relocated
 | `a0` | 2 byte(s) from f4 into message12 | Deferred response; marker/count depend on downstream consumer | USBMNT class1, opcodea0, argument length2; original allocation/callback routing. |
 | `a1` | 2 byte(s) from f4 into message12 | Deferred response; marker/count depend on downstream consumer | USBMNT class1, opcodea1, argument length2; original allocation/callback routing. |
 | `a2` | f4: selector byte | 01/status00 | Store1/2/3/4 for input0/1/2/3; store0 for all other inputs. Destination is a model-specific settings-shadow halfword. |
-| `b0` | f4=action; f5=kind; bytes from f6 according to pair matrix | Deferred class2 reply | Copy only the accepted pair length; message length excludes action/kind. GM1 has83 pairs, GM5/GM1S85. |
+| `b0` | f4=action; f5=kind; bytes from f6 according to pair matrix | Deferred class2 reply | Copy only the accepted pair length; message length excludes action/kind. GM1 has 83 pairs, GM5/GM1S 85. |
 | `b2` | Same action/kind/payload matrix asb0 | Deferred class1 reply | Same accepted pairs/lengths asb0, with message class1 and a different consumer route. |
-| `b4` | No message argument bytes; constructor supplies external staging pointer | Deferred class3 reply | Allocate/clear248-byte USBMNT message, opcodeb4/class3/count0, external pointer at236. Actual runtime pool sizing remains unresolved. |
+| `b4` | No message argument bytes; constructor supplies external staging pointer | Deferred class3 reply | Allocate/clear 248-byte USBMNT message from Pool 4 (`count=1, width=64 B` permanently — no runtime `cre_mpf`/`del_mpf` exists; `memset(248)` spills 184 B across unused Pool 5 to Pool 6's start; see [Pool-4 analysis](gm-usb-pool4-e2-analysis.md)), opcode b4/class 3/count 0, external pointer at 236. |
 | `c0` | f4=action; f5=kind; payload from f6 | Deferred class3 reply or refusal | Kinds1..13 reach shared constructor but rejectc0; kind14 copies6 bytes for action1,8 for2,99 otherwise. |
 | `c2` | f4=action; f5=kind; payload from f6 | Deferred class3 reply or refusal | Kinds1..13 copy30 bytes; kind14 copies6 bytes for action1,8 for2,99 otherwise. Prepared command and device effects remain distinct. |
 | `d0` | f4: byte value | 01/status00 | Zero-extend byte into a dedicated service-control halfword. |
@@ -114,41 +114,47 @@ These outer formats cover GM1/GM5/GM1S. The per-model JSON records all relocated
 
 ## Main queued-command consumers
 
-These are the original main-consumer argument transformations and response markers. A queued class2 request normally follows the separate camera-task route. The literal1/status0 marker below does not assert a completed physical USB reply.
+These are the original main-consumer argument transformations, software effects and response markers from the [GM Class-1 static source pass](gm-usb-class1-actions.md) (GM5/GM1S 32-slot hash dispatcher at `402006ed`/`401fe3da`; GM1 inlined switch at `403f7060`). A queued class-2 request normally forwards to the camera-task route (`1a208`/`1b208`) except `b0 (3,1)` on GM5/GM1S. The literal `1/status 0` marker below does not assert a completed physical USB reply.
 
-| Opcode | Consumer fields | Original software effect |
+| Opcode | Consumer fields | Original software effect (GM5/GM1S; GM1 deltas noted) |
 | --- | --- | --- |
-| `02` | LE16 f4 | Set service word to(input==1); set interface state2; response marker03 and ASCII DSCA bytes. Final framing is separate. |
-| `10` | f4: byte selector | Map through original key/mode table; some selectors coalesce. Requests response before subsequent control action. Complete action interpretation remains open. |
-| `1f` | Input argument is not consulted by this consumer | Clear service word; set interface state1; request response marker1/status0. |
-| `2a` | f4:key byte; f5:action byte | Translate original model-specific key table; specialA1/A2 force action3. Configuration gates and physical key effects separate. |
-| `2c` | Argument ignored by this consumer | Response marker1/status0 only. |
-| `2d` | f4: zero/nonzero | Select two original external-control paths, then response marker1/status0. |
-| `31` | f4: selector byte | Map0/1/2/3/4 to internal values1/2/3/23/24; other values map0. Invoke original control APIs, then response marker1/status0. |
-| `37` | No argument bytes | Request action7 through one pending-action slot; busy requests are not queued. Both settings writers check21 fixed shadow markers and discard erase/program results. GM1 ACKs before requesting the save; GM5/GM1S retain the message and request status0 after both writers return, independent of success. See [save source](../../guides/usb-protocol.md). |
-| `3d` | No message argument bytes | Same save-action7 consumer and ACK conditions as37; the upload path supplies shadow data separately. ACK does not confirm persistence. |
-| `44` | Argument ignored by this consumer | Response marker1/status0 only. |
-| `45` | f4: argument byte | Check multiple settings/mode predicates before external validation/action. Reply marker1/status2 on reviewed refusal, status0 on accepted path; downstream action completion separate. |
-| `4c` | f4: selector0..3 | Select paired original control calls for0/1/2/3; other values skip them; response marker1/status0. |
-| `4d` | Argument ignored by this consumer | Response marker1/status0 only. |
-| `53` | LE16 f4 | Split high nibble mask0f00 and full value into original control helpers/settings fields, update a flag from an external query, then response marker1/status0. |
-| `54` | f4: raw byte | Copy byte to three model-specific settings/runtime locations, invoke refresh/request APIs, then response marker1/status0. |
-| `55` | f4: raw byte | Copy byte to one runtime location, invoke refresh API, then response marker1/status0. |
-| `56` | Argument ignored by this consumer | Response marker1/status0 only. |
-| `57` | f4: raw byte | Copy byte to two runtime locations, invoke original update API, then response marker1/status0. |
-| `58` | f4: byte; exact effect differs by model | GM1 copies raw byte into two locations. GM5/GM1S use only bit0 to update bit6 in two words. Invoke original update API and request marker1/status0. |
-| `71` | f4: raw byte | Store zero-extended byte in a settings halfword. GM1 mirrors raw byte into several fields; GM5/GM1S map zero to external argument1 and nonzero to2. Request marker1/status0. |
-| `72` | No arguments | Invoke original external function, then response marker1/status0. |
-| `77` | No arguments | Invoke original enable/action paths with fixed arguments, then response marker1/status0. |
-| `78` | No arguments | Invoke asynchronous original action; separate callback constructs marker79, count8 and two returned words at message236/240. |
-| `7b` | No arguments | Check original state predicates; optionally invoke fixed key/action API, then response marker1/status0. |
-| `95` | f4: exact equality test | Write1 only when f4==1, otherwise0; request original update and marker1/status0. |
-| `a0` | f4: selector; f5: value | Selectors1 and2/3 choose different original APIs using f5; other selectors skip; response marker1/status0. |
-| `a1` | f4/f5 passed through original selector helper | Parse two selectors, invoke original control function, then response marker1/status0. |
+| `02` | LE16 f4 | Call `40148eb3`; set service word `702ffcfc = (input==1)`; set interface state `70a6827d = 2`; reply marker `03` and ASCII `"DSCA"`. |
+| `10` | f4: byte selector | Map through 40-entry mode table `4048d298` (`20`/`21` coalesce to `20`), write `701b82b0`, ACK `(1,0)` first, then trigger mode transition (`4020ec2a`/`40128378`/`401282b2`). |
+| `1f` | Input argument ignored | Clear service word `702ffcfc = 0`; set interface state `70a6827d = 1`; reply marker `1`/status `0`. |
+| `28` | No message argument | If `7bfd4a1a == 1`, set `701ad609 = 3` + refresh; inject virtual key mask `0x200` (512), state `3` via `401fddc9`. |
+| `2a` | f4: key byte; f5: action byte | Special `a1`/`a2` inject masks `04000000`/`08000000` (state `3`); else map via 19-entry key table `4048d200` (17 on GM1) to `401fddc9(mask, f5)`; mask `16` runs `702ffd70` sub-modes `0..4`. |
+| `2b` | No message argument | Inject virtual key mask `0x100` (256), state `0` via `401fddc9`. |
+| `2c` | Argument ignored | Immediate response marker `1`/status `0` only. |
+| `2d` | f4: zero/nonzero | `0` calls `40144854` + `4014476d`; nonzero calls `401447e1(0)`; then marker `1`/status `0`. |
+| `31` | f4: selector byte | Clear mask `7001dd50` (`400be647(-1)`), write display mode `70a1fa20` via `400be624` mapping `0..4 -> 1,2,3,23,24` (else `0`), then marker `1`/status `0`. |
+| `37` | No argument bytes | Request action `7` through one pending-action slot; busy requests are not queued. Both settings writers check 21 fixed shadow markers and discard erase/program results. GM1 ACKs before requesting the save; GM5/GM1S retain the message and request status `0` after both writers return, independent of success. See [save source](gm-usb-settings-save.md). |
+| `3d` | No message argument bytes | Same save-action `7` consumer and ACK conditions as `37`; the upload path supplies shadow data separately. ACK does not confirm persistence. |
+| `44` | Argument ignored | Immediate response marker `1`/status `0` only. |
+| `45` | f4: argument byte | Guarded by `401ec62f`, `7bfd481e==ffff`, `401fdb4b()==11`, `7bfb0310==1`, `401281b2(f4)`; zeroes `702ffd72`, calls `400c2995` + `40220afd(code,1,0)` and replies `(1,0)`, else `(1,2)`. |
+| `4c` | f4: selector `0..3` | Sets flag pair `70a68fbb`/`70a68fba` via `402535fa`/`402535f1` (`0->(0,0)`, `1->(1,0)`, `2->(0,1)`, `3->(1,1)`); other values skip; marker `1`/status `0`. |
+| `4d` | Argument ignored | Immediate response marker `1`/status `0` only. |
+| `53` | LE16 f4 | Updates aspect/size settings `7bfb004e`/`701af0ce` (`401e94e4`/`401e97a1`), writes `701ad60a`, updates bit 27 of `701af0e4` from `4020b531(701ad60e)`, marks dirty + refreshes; marker `1`/status `0`. |
+| `54` | f4: raw byte | Writes byte to settings/cache/active bytes `7bfb0047`, `701af0c7`, `701ad60c` + dirty/refresh; marker `1`/status `0`. |
+| `55` | f4: raw byte | Writes byte to active parameter `701ad610` + marks dirty (`401eeb8b`); marker `1`/status `0`. |
+| `56` | Argument ignored | Immediate response marker `1`/status `0` only. |
+| `57` | f4: raw byte | Writes byte to `701ad630` and `701af220`, applies via `40201c04`; marker `1`/status `0`. |
+| `58` | f4: byte (model-specific) | GM1 copies raw byte into two locations; GM5/GM1S update bit 6 of settings word `7bfb0298` and cache `701af318` from `f4 & 1`, apply via `401efc54`; marker `1`/status `0`. |
+| `71` | f4: raw byte | Stores zero-extended byte in settings `7bfb0328`. GM1 mirrors raw byte into several fields; GM5/GM1S call `401efbf0(f4==0 ? 1 : 2)`, `401efc54`, `40210dfe`; marker `1`/status `0`. |
+| `72` | No arguments | Calls `401c079c`, resetting the camera RTC clock to `2013-12-10 10:10:00`, then marker `1`/status `0`. |
+| `77` | No arguments | Calls `400c090a(1)` and `401f32a7(0)` (posts system event `f0000007` via `4022fbf2`), then marker `1`/status `0`. |
+| `78` | No arguments | Calls `40217138(msg)` (posts system event `f001001f` via `4022fbf2`); async callback builds marker `79`, count `8` and two returned words at `msg+236/240`. |
+| `7b` | No arguments | If `4021d9ec()==0` or `7bfde678==0`, injects `401fddc9(-1, 2)` (virtual key release/clear), then marker `1`/status `0`. |
+| `95` | f4: equality to `1` | Sets `702ffd20 = (f4 == 1)` and refreshes via `40210dfe`; marker `1`/status `0`. |
+| `a0` | f4: selector; f5: value | Selector `1` calls `40360722(f5)`; `2`/`3` call `40360785(f5)` (calibration subsystem); other selectors skip; marker `1`/status `0`. |
+| `a1` | f4/f5 packed selector | Unpacks `(hi, lo)` via `4036f257` and calls `403607e9(lo)` (calibration sub-command); marker `1`/status `0`. |
+| `b0` | `(group=3, sub=1)` only | Local Class-1 exception on GM5/GM1S (absent in GM1 Class-1 table): calls `401f298b(8)` (updates settings byte `7bfb0049`/`701af0c9`), echoes `(3,1)` with marker `b1`. |
+| `b2` | `(group=4, sub=1/2)` | `(4,1)` sets `702ffd20` + `400be624(val==1 ? 22 : 0)` + refresh; `(4,2)` (GM5/GM1S only, absent on GM1) calls Photo Style selector `401f3cda(val==1 ? 3 : 0, 1)` + dirty + `400be624(22)` + refresh; echoes `(grp,sub)` with marker `b3`. |
+
+Class-3 requests (`b4`, `c0`, `c2`), local lens `b0` exceptions (`(08,02)`, `(0b,07)`, `(01,07)`), and the `0x0e07` buffered lens/script-capture sub-table (`0011`/`0012`/`0101`/`0102`/`0103`) run through the `program2` lens-bridge engine (`7bda4364..7bda4ba8` & `7bd4b973..7bd4be1d` GM5; see [GM Class-3 machine](gm-usb-class3-machine.md) and [GM 2-hop backends & 0x0e07](gm-usb-2hop-backends.md)). Downstream Class-1 2-hop backends (`cal_cmd_backend_1..3`, `key_inject_backend`, `mode_select_backend`, `display_mode_backend`) are also qualified in [gm-usb-2hop-backends.md](gm-usb-2hop-backends.md).
 
 ## Actual camera queue receivers and B0 consumer
 
-Destination queue IDs differ from task IDs: GM1 queue27 is read by task1b; GM5/GM1S queue26 is read by task1a. The earlier task26/27 label was incorrect. The complete source trace and native/C controls are in the [consumer report](../../guides/usb-protocol.md).
+Destination queue IDs differ from task IDs: GM1 queue27 is read by task1b; GM5/GM1S queue26 is read by task1a. The earlier task26/27 label was incorrect. The complete source trace and native/C controls are in the [consumer report](usb-camera-consumer.md).
 
 The USBMNT branch accepts onlyb0 with runtime mode2/4 and no pending operation. Other class2 opcodes reach diagnostic4667 in this branch. Its generic B0 helper echoes two selector bytes and has eight local-effect pairs. Allthree special workers now have native/C-checked request/reply fields and completion through the pre-queue boundary. Kind2/action8 declares6 reply bytes but leaves four unchanged. Constructor acceptance alone does not prove a corresponding camera action. The main consumer handles kind3/action1 locally before queue delivery.
 
@@ -276,9 +282,9 @@ These fields were reviewed separately in the ARM bodies. Immediate status01 for 
 | `a1` | 2 byte(s) from f4 into message12 | Deferred response; marker/count depend on downstream consumer | USBMNT class1, opcodea1, argument length2; original allocation/callback routing. |
 | `a2` | f4:selector byte | 01/status00 | Map0/1/2/3 to a model-specific settings halfword value1/2/3/4; other inputs store0. |
 | `a9` | 2 byte(s) from f4 into message12 | Deferred response; marker/count depend on downstream consumer | USBMNT class1, opcodea9, argument length2; original allocation/callback routing. |
-| `b0` | f4=action; f5=kind; bytes from f6 according to pair matrix | Deferred class2 reply | Copy only the accepted pair length; message length excludes action/kind. GM1 has83 pairs, GM5/GM1S85. |
+| `b0` | f4=action; f5=kind; bytes from f6 according to pair matrix | Deferred class2 reply | Copy only the accepted pair length; message length excludes action/kind. GX9 accepts 89 pairs (versus GM1 83, GM5/GM1S 85). |
 | `b2` | Same action/kind/payload matrix asb0 | Deferred class1 reply | Same accepted pairs/lengths asb0, with message class1 and a different consumer route. |
-| `b4` | No message argument bytes; constructor supplies external staging pointer | Deferred class3 reply | Allocate/clear248-byte USBMNT message, opcodeb4/class3/count0, external pointer at236. Actual runtime pool sizing remains unresolved. |
+| `b4` | No message argument bytes; constructor supplies external staging pointer | Deferred class3 reply | Allocate/clear 248-byte USBMNT message from 256-byte fixed pool `0x28` (created at `03f63040..03f630c6`), opcode `b4`/class 3/count 0, external pointer at 236; released via `rel_mpf(0x28)` on return (see [GX9 Class-3 & return](gx9-usb-class3-completion.md)). |
 | `c0` | f4=action; f5=kind; payload from f6 | Deferred class3 reply or refusal | Kinds1..13 reach shared constructor but rejectc0; kind14 copies6 bytes for action1,8 for2,99 otherwise. |
 | `c2` | f4=action; f5=kind; payload from f6 | Deferred class3 reply or refusal | Kinds1..13 copy30 bytes; kind14 copies6 bytes for action1,8 for2,99 otherwise. Prepared command and device effects remain distinct. |
 | `d0` | f4:byte | 01/status00 | Zero-extend into the dedicated service-control halfword at control-base+64hex. |
@@ -288,9 +294,9 @@ These fields were reviewed separately in the ARM bodies. Immediate status01 for 
 
 ## GX9 queued consumers
 
-The original main consumer has34 opcode branches. Its256-byte opcode matrix, routing controls and selected fields have3,829 original-native executions compared with compiled reviewed C. Another201 executions cover the A9 and local B0 helpers. The [GX9 consumer report](../../guides/usb-protocol.md) records exact nested fields and remaining boundaries. Internal casec8 does not establish service-dispatch acceptance.
+The original main consumer has34 opcode branches. Its256-byte opcode matrix, routing controls and selected fields have3,829 original-native executions compared with compiled reviewed C. Another201 executions cover the A9 and local B0 helpers. The [GX9 consumer report](gx9-usb-consumer.md) records exact nested fields and remaining boundaries. Internal casec8 does not establish service-dispatch acceptance.
 
-The [camera-worker report](../../guides/usb-protocol.md) additionally maps all89 queued B0 pairs, their actual reply-ring records, four return-receiver branches and the separate class3 receiver. Class3 event2c411 reaches040310e4 ->0406c82e through queue5a/task2c. Native F0D2/F1D3 packet preparation and five registry IDs are covered up to their next action or reply boundaries; peripheral completion and final physical USB remain open.
+The [camera-worker report](gx9-usb-camera-worker.md) additionally maps all 89 queued B0 pairs, their actual reply-ring records, four return-receiver branches and the separate class-3 receiver. Three December 25 GX9 static passes close the entire GX9 software stack: [Pass 7](gx9-usb-class3-completion.md) (Class-3 18-phase ARM twin, mailboxes `0x59`/`0x76`/`0xc1`, `postboot5` task `0x6b`, `rel_mpf(0x28)`, Bulk IN staging), [Pass 8](gx9-usb-lower-scsi.md) (lower USB task `0x6c`, hardware spinlocks/MMIO `0x7c015000`/PHY/IRQ/DMA, all 11 SCSI CDBs and all 6 `E5` selectors `3d`/`3e`/`a3..a6` including raw NAND `048b0514..051c`), and [Pass 9](gx9-usb-consumer-helpers.md) (queued consumer helpers `10`/`2a`/`45`/`53`/`7f`/`a9`/`b0`/`b2`/`c8`, direct USB/EEPROM helpers, and resolution of GX9's sole `bad_stack_base` routine `0x0416fa08`). Physical bus timing and flash persistence remain outside static analysis.
 
 | Consumer opcode | Fields | Original software effect / boundary |
 | --- | --- | --- |
@@ -347,7 +353,7 @@ GX9 implements11 active CDB opcodes through six target entries. Its sense, ready
 | `e4` | BE32 CPU byte address CDB2; BE32 block count CDB7 | Addressed bulk-IN descriptor preparation | Both opcodes share053fd906. Publish byte address and(blocks<<9) modulo32 into original transfer descriptors, clear progress, select transfer-kind flag from service state, set phase8. No legacy alternate-memory API/cap branch is present in this body. Final streaming is separate. |
 | `e5` | CDB2: vendor selector; other fields selector-specific | Vendor bank/raw-storage namespace | Saved descriptor mode must equal2. Legacy selectors3d/3e; GX9 alsoa3/a4/a5/a6. |
 
-## Coverage boundaries
+## Model checklist
 
 | Model | Service | SCSI | E5 | Active pairs |
 | --- | --- | --- | --- | --- |
@@ -358,4 +364,4 @@ GX9 implements11 active CDB opcodes through six target entries. Its sense, ready
 
 GX9 uses ARM code, different layouts, extra queued commands and six active E5 selectors. Shared nested-constructor descriptions rely on the existing model-specific native pair/length controls; they are not layout compatibility assertions.
 
-The [JSON checklist](../../../research/evidence/usb/lumix-usb-command-reference.json) contains every active pair, outer-field review status, response/effect notes and remaining boundaries. The [audit-backed catalog](internals.md) and [opcode routing table](opcodes.md) retain the original native evidence. No overall completion percentage is assigned.
+The [JSON checklist](../evidence/lumix-usb-command-reference.json) contains every active pair, outer-field review status, response/effect notes and remaining boundaries. The [audit-backed catalog](lumix-usb-protocol-map.md) and [opcode routing table](lumix-usb-opcode-table.md) retain the original native evidence. No overall completion percentage is assigned.

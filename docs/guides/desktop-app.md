@@ -1,15 +1,17 @@
 # Desktop updater
 
-The [public 0.2.19 release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.19)
+The [public 0.2.20 release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.20)
 supports reviewed GM1, GM1S, GM5 and GX9/GX7MK3 builds. It prepares SD update files; it does
 not flash the camera over USB or write the SD card automatically.
 
-GX9/GX7MK3 supports firmware 1.5 with baked and SD-plugin LUT delivery.
-**Use the SD plugin unless you specifically need baked storage.** The plugin
-remains dependent on its SD file and is not a fix for intermittent activation
-across power cycles. GM1/GM1S include carousel/Fn Photo Style UI updates.
-GM5 includes the owner-confirmed recording-stop fix. Retained LUT storage
-uses a native pool10 child, as on GM1/GM1S with model-specific bindings.
+- **GM1, GM1S and GM5** include the owner-confirmed v3 patches: 21-cell LUT library, per-cell
+  calibration (Contrast, Sharpness, NR, Saturation, Filter Effect Grain/Mist, Opacity 0–10),
+  7-column Preset Quick Menu, direct FAT32/exFAT root `.VLT`/`.CUBE` import, `DISP.` Clear,
+  and confirmed 65:24 aspect ratio (including the GM1 Auto Review guidelines fix and shared
+  MF/Pinpoint magnifier edge-sticking fix).
+- **GX9 / Japanese GX7MK3** supports firmware 1.5 with baked and SD-plugin 10-cell LUT delivery
+  (**use the SD plugin unless you specifically need baked storage**) plus an opt-in
+  **Dual I.S. 2 (Experimental)** checkbox.
 
 ## Compatibility
 
@@ -42,9 +44,14 @@ as directed by the app. Read [format differences](update-formats.md),
 
 ## Patch checkboxes
 
-Custom-update access is required by LUTs. The GM5 65:24 build also requires LUT
-support; selecting it checks both requirements automatically. Removing a
-requirement removes its dependent patches. No boxes checked means stock restore.
+Custom-update access is required by LUTs and by GX9's experimental Dual I.S. 2
+patch. On GM1 and GM1S, 65:24 requires LUT support and custom-update access;
+selecting it checks both requirements automatically. On GM5, the v3 recipe
+combines 21 LUTs and 65:24. On GX9/GX7MK3, **LUT library** and **Dual I.S. 2
+(Experimental)** can be selected independently or combined (with either SD plugin
+or baked LUT delivery). Removing a requirement removes its dependent patches.
+No boxes checked means stock restore.
+
 GM1/GM5 update access includes the existing language unlock; GM1S and GX9 retain
 their model-specific language behavior.
 
@@ -53,11 +60,6 @@ program, graphics and processor components. The app does not stack separate
 feature deltas. The official-file and same-body-backup routes enforce the same
 dependency rules. Changing checkboxes requires preparing new firmware before
 the app can enable its installation.
-
-The GM5 65:24 recipe includes the confirmed live-view, fast Medium/Large playback,
-labels, Quick Menu, AF movement and inset magnifier fixes. LUT-only retains its
-separately tested recording-stop repair. GM1/GM1S 65:24 remains unavailable in
-the app, and the unconfirmed GM exFAT importer is excluded.
 
 ## Windows USB
 
@@ -81,24 +83,24 @@ waits 25 ms per 1 KiB request: that delay alone is 13 minutes 39.2 seconds for
 Completed backups are checked locally and against available USB identity and
 48 KiB of fixed calibration. Cloned calibration limits body identification.
 
-## GX9 delivery and reported limits
+## GX9 delivery and Experimental Dual I.S. 2
 
 The plugin output includes `GX9V15.PLG` and the minimal loader update. Keep the
 matching PLG at the SD root. It stores LUT tables, opacity and tuning on SD;
-baked firmware uses internal B: storage. There is no store migration.
-Updater 0.2.19 includes the owner-reported working baked22/plugin8 LUT
-implementation. Switching profiles can briefly pause live view, so it is a
-little slower than native style switching. Plugin delivery is recommended.
-Baked uses internal B: for custom tables/tuning; plugin uses SD only. The
-existing minimal plugin-loader firmware is unchanged.
+baked firmware uses internal B: storage. There is no store migration. Switching
+profiles can briefly pause live view, so it is a little slower than native style
+switching. Plugin delivery is recommended.
+
+**Dual I.S. 2 (Experimental):** changes 1 byte in `body_mode_getter`
+(`0x041c415a`: `MOVS R0, #1` → `MOVS R0, #2`) to enable native gyro/accelerometer
+Dual I.S. 2 lens negotiation (`0xe0fd`/`0x81ee`) and dynamic `0..200` weight
+sharing. It does **not** add G9's image-sensor motion estimation, requires a
+Dual I.S. 2 lens with updated lens firmware (Dual I.S. 1 lenses fall back to
+Dual I.S. 1), and stabilization performance remains under evaluation. After
+installation, power off and reinsert the battery once.
 
 On Japanese GX7MK3, startup `MC282.upd` is owner-confirmed with **Playback +
 AF/AE LOCK + UP while powering on**, the service chord with UP in
 place of RIGHT. Modified UPD requires established policy 1. The global GX9
 combination is not independently confirmed; normal Playback BIN remains
-available with the model-specific filename.
-
-The owner tested both desktop apps. GX9 camera communication on Mac was not
-tested because the required connection was unavailable. The plugin itself
-was tested separately; the app-produced plugin package was not newly flashed
-in that acceptance test. Read the [known issues](known-issues.md).
+available with the model-specific filename. Read the [known issues](known-issues.md).

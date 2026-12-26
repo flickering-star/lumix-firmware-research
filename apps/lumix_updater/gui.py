@@ -372,7 +372,7 @@ class App:
         local=self.local.get() if self.source.get()=='local' else None
         backup=self.backup_source.get() if self.source.get()=='backup' else None
         output_format=self.format.get();self.backup_cancel.clear()
-        delivery=self.delivery.get() if choice=='luts' else 'baked'
+        delivery=self.delivery.get() if 'luts' in selection.included else 'baked'
         model=self.workflow.inspection.model
         destination=Path(parent)/(model_spec(model)['token']+'-'+choice+'-'+datetime.now().strftime('%Y%m%d-%H%M%S'))
         self.open_button.configure(state='disabled');self.enable_button.configure(state='disabled')

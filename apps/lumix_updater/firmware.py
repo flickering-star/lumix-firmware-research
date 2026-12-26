@@ -111,7 +111,13 @@ def catalog(root=None,*,model='DMC-GM5'):
         raw=(root/'catalog.json').read_bytes()
         if expected is None or sha(raw)!=expected:raise ValueError('The model-specific catalog hash differs')
         value=json.loads(raw)
-    allowed={'stable','luts','restore'}|({'xpan'} if model=='DMC-GM5' else set())
+    allowed={'stable','luts','restore'}
+    if model in ('DMC-GM1','DMC-GM1S','DMC-GM5') and 'xpan' in value.get('choices',{}):
+        allowed.add('xpan')
+    if model_spec(model).get('family')=='gx9':
+        for extra in ('dualis2','luts_dualis2'):
+            if extra in value.get('choices',{}):
+                allowed.add(extra)
     if value.get('schema')!=1 or value.get('model')!=model_spec(model).get('catalog_model',model) or set(value['choices'])!=allowed:
         raise ValueError('Unsupported bundled patch catalog')
     feature_definitions(value)

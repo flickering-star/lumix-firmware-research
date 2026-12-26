@@ -26,11 +26,17 @@ GX9 has separate RTOS camera firmware and Linux components. The camera UI and
 imaging control are not simply a Linux application. The recovered Linux device
 tree exposes CPU3 and a 47 MiB region; that does not identify every RTOS task/core.
 
-Baked and SD-plugin LUT candidates share an implementation and differ in
-storage policy. Updater 0.2.16 includes both; the SD plugin is recommended. Baked Quick Menu
-switching can flicker on LCD and viewfinder for imported and stock styles, and both deliveries can
-intermittently fail to activate after a power cycle. No full camera/LCD emulator or validated
-Dual I.S. 2 upgrade is available.
+- **10-cell LUT library (baked or SD plugin):** Baked and SD-plugin LUT deliveries
+  share an implementation and differ in storage policy (internal `B:` vs SD-only
+  `GX9V15.PLG`). SD plugin delivery is recommended. Switching profiles can briefly
+  pause live view.
+- **Dual I.S. 2 (Experimental):** Updater 0.2.20 adds an opt-in **Experimental**
+  checkbox applying a 1-byte change in `body_mode_getter` (`0x041c415a`: `1 → 2`),
+  combinable with stock Policy 1, baked LUTs, or the SD plugin loader (`GX9V15.PLG`).
+  It enables native gyro/accelerometer Dual I.S. 2 lens negotiation (`0xe0fd`/`0x81ee`,
+  dynamic `0..200` weight sharing, and stock UI `DUAL2` icon) without G9's
+  image-sensor motion estimation. Stabilization performance and long-exposure still
+  behavior remain under evaluation.
 
 [Formats](../guides/update-formats.md) · [USB](../guides/usb-protocol.md) ·
 [Stabilization](../guides/stabilization.md) · [Official 1.5 page](https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/fts/dl/gx9.html)

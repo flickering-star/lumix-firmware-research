@@ -1,0 +1,715 @@
+{
+  "schema": 1,
+  "date": "2026-12-25",
+  "models": [
+    {
+      "model": "GX9",
+      "functions": [
+        {
+          "name": "c3_send_reply",
+          "entry": 67553208,
+          "end_exclusive": 67553298,
+          "image_base": 65536000,
+          "instructions": 37,
+          "embedded_data_ranges": [],
+          "original_sha256": "cbb64726097a6d5a6eac9fb648b326bb32112db88c943eee2c79e6e9287dd023",
+          "listing_sha256": "fa6311fea5dfd4b7f9bae1e50a58383c42d3f4442f9ec3e5ea12172ef7987d31",
+          "complete_body": true,
+          "research_C": "gx9_c3_send_reply"
+        },
+        {
+          "name": "c3_marker",
+          "entry": 67553298,
+          "end_exclusive": 67553326,
+          "image_base": 65536000,
+          "instructions": 13,
+          "embedded_data_ranges": [],
+          "original_sha256": "ae1b3995cc8800db779c5c1a350e65a7494dcdc7966a8d4ef97e0bc8108a2c50",
+          "listing_sha256": "60b52f81fa2f49f74b3496077373bf3b3a2d694083cdbc50323efb591bbea9d0",
+          "complete_body": true,
+          "research_C": "gx9_c3_marker"
+        },
+        {
+          "name": "c3_request",
+          "entry": 67553326,
+          "end_exclusive": 67553452,
+          "image_base": 65536000,
+          "instructions": 51,
+          "embedded_data_ranges": [],
+          "original_sha256": "65df30bc4b0693663f7ada53a22d9c99d6f14a7efbc504717f197f0fdedd98ab",
+          "listing_sha256": "4905e448569243b38e441ac3e81bcb40de07963926e43ada2f81a55fe45a417f",
+          "complete_body": true,
+          "research_C": "gx9_c3_request"
+        },
+        {
+          "name": "c3_fwupd_start",
+          "entry": 67553452,
+          "end_exclusive": 67553538,
+          "image_base": 65536000,
+          "instructions": 34,
+          "embedded_data_ranges": [],
+          "original_sha256": "9bf8c5cd97333ec1cf55491dd8b44189841f5276fbb1bae79f85e716c950119e",
+          "listing_sha256": "9d8592d4d7ee248eef68cc0d64d890c7f059e86fff04f4f470ec551e774f184e",
+          "complete_body": true,
+          "research_C": "gx9_c3_fwupd_start"
+        },
+        {
+          "name": "c3_b0_request",
+          "entry": 67553538,
+          "end_exclusive": 67553652,
+          "image_base": 65536000,
+          "instructions": 49,
+          "embedded_data_ranges": [],
+          "original_sha256": "27a0842f21d21fdff98873b29717b471da39a0679ac79c7afd4c5d23ded31433",
+          "listing_sha256": "db9a0195279ac05cc5248eed74c404a127a768a367f64301031aa40f62451744",
+          "complete_body": true,
+          "research_C": "gx9_c3_b0_request"
+        },
+        {
+          "name": "c3_validator",
+          "entry": 67553652,
+          "end_exclusive": 67553682,
+          "image_base": 65536000,
+          "instructions": 12,
+          "embedded_data_ranges": [],
+          "original_sha256": "5cab079865fce89388e5c66df833cfab533daafe4e03d710f3af489ee3761871",
+          "listing_sha256": "800f08d3167c0450b2aed6d5b2917e97a12c510a4556ba7266e14b4083cba073",
+          "complete_body": true,
+          "research_C": "gx9_c3_validator"
+        },
+        {
+          "name": "c3_c0c2_ok_cb",
+          "entry": 67553682,
+          "end_exclusive": 67553724,
+          "image_base": 65536000,
+          "instructions": 17,
+          "embedded_data_ranges": [],
+          "original_sha256": "5b16592a9d081777b3119fd540d6f87794596b65e63e6d2d4fcfb80f6600c12f",
+          "listing_sha256": "9e176e8deaa18be6137465794de91f574e41e8b80c3466d39ef0aebe4f991d51",
+          "complete_body": true,
+          "research_C": "gx9_c3_c0c2_ok_cb"
+        },
+        {
+          "name": "c3_b4_ok_cb",
+          "entry": 67553724,
+          "end_exclusive": 67553766,
+          "image_base": 65536000,
+          "instructions": 17,
+          "embedded_data_ranges": [],
+          "original_sha256": "79f64a1ad95c6299bbdab8a0eb8125c154e8a4ada661cd4db4dc010c385d77c4",
+          "listing_sha256": "ec32b24fa3cf26205e76a9935642e1337ee85cbd1ac5619d07e238eee66c4785",
+          "complete_body": true,
+          "research_C": "gx9_c3_b4_ok_cb"
+        },
+        {
+          "name": "c3_fwupd_ok_cb",
+          "entry": 67553766,
+          "end_exclusive": 67553798,
+          "image_base": 65536000,
+          "instructions": 14,
+          "embedded_data_ranges": [],
+          "original_sha256": "bfae8790d0dea3e6ee29dbedb9ec6b7a50d7320743e5a26cbf7e4859dcd37101",
+          "listing_sha256": "9b2821cead1bf6b17bd8cad760f9b09589fb107c7cfe2deb79bfa598f8d01f25",
+          "complete_body": true,
+          "research_C": "gx9_c3_fwupd_ok_cb"
+        },
+        {
+          "name": "c3_fwupd_prog",
+          "entry": 67553798,
+          "end_exclusive": 67553886,
+          "image_base": 65536000,
+          "instructions": 37,
+          "embedded_data_ranges": [],
+          "original_sha256": "8b9f0c48a918414801c7fa5584b8fcb350ddb63ece4b3c9267febe71b134916f",
+          "listing_sha256": "34db9c15d92c5b88420220a29852fd854dabb8215df0fe7b3e2fe24f6859af88",
+          "complete_body": true,
+          "research_C": "gx9_c3_fwupd_prog"
+        },
+        {
+          "name": "c3_machine",
+          "entry": 67553886,
+          "end_exclusive": 67554360,
+          "image_base": 65536000,
+          "instructions": 146,
+          "embedded_data_ranges": [
+            [
+              67553944,
+              67553962
+            ],
+            [
+              67554232,
+              67554288
+            ]
+          ],
+          "original_sha256": "eaaf721cba369516ceb075b3faff1b95b76c7b75e91ef93286e018c35227d72d",
+          "listing_sha256": "94904acc8e1b524c9c2db64a633b40ee1044b8431dbe5d7367cf44e0931dcf40",
+          "complete_body": true,
+          "research_C": "gx9_c3_machine"
+        },
+        {
+          "name": "c3_post_step",
+          "entry": 67554360,
+          "end_exclusive": 67554482,
+          "image_base": 65536000,
+          "instructions": 42,
+          "embedded_data_ranges": [
+            [
+              67554382,
+              67554400
+            ]
+          ],
+          "original_sha256": "b9de083d700961108b2319ecb18f584ff15ad76c747e43e38d5fb9d81976a550",
+          "listing_sha256": "b9daf1cfa2760ad96f5fbccc1e26ac420a35d279ea61cf8ab173e61682e20231",
+          "complete_body": true,
+          "research_C": "gx9_c3_post_step"
+        },
+        {
+          "name": "c3_query_ready",
+          "entry": 67554482,
+          "end_exclusive": 67554522,
+          "image_base": 65536000,
+          "instructions": 20,
+          "embedded_data_ranges": [],
+          "original_sha256": "12e9698f78b46848ffc319dc41d5e55cc45cdc1d35fe6dc65bbb13d4b4fa73c1",
+          "listing_sha256": "71ea30b675edaebef7ed374cf122ef50df014e495cdfd5f6c23bee599ee46332",
+          "complete_body": true,
+          "research_C": "gx9_c3_query_ready"
+        },
+        {
+          "name": "c3_abort",
+          "entry": 67554522,
+          "end_exclusive": 67554588,
+          "image_base": 65536000,
+          "instructions": 23,
+          "embedded_data_ranges": [
+            [
+              67554538,
+              67554550
+            ]
+          ],
+          "original_sha256": "bbd3c9842c95cd544476a564e18368fa1cc98c494c6fb260ba20be0efb73bded",
+          "listing_sha256": "33e367954fc56d890b5b10653124d5814c14b2f0c10d997baf53f705545b0469",
+          "complete_body": true,
+          "research_C": "gx9_c3_abort"
+        },
+        {
+          "name": "c3_is_fwupd",
+          "entry": 67554588,
+          "end_exclusive": 67554612,
+          "image_base": 65536000,
+          "instructions": 12,
+          "embedded_data_ranges": [],
+          "original_sha256": "ee083cc14e0a2875830c446fc93a8cb3347561786ec8aaba6ba3baab361f1083",
+          "listing_sha256": "4a1c8d3d13b5d12c06f874355db14bf2a58dd2606e176d57b5afee4e4dde1d74",
+          "complete_body": true,
+          "research_C": "gx9_c3_is_fwupd"
+        },
+        {
+          "name": "c3_c0c2_err_cb",
+          "entry": 67554612,
+          "end_exclusive": 67554642,
+          "image_base": 65536000,
+          "instructions": 12,
+          "embedded_data_ranges": [],
+          "original_sha256": "18fa133d0cb92f4f38113223b58438c134eb08fb967178ea73f216c0c116a010",
+          "listing_sha256": "a37c6b12f13fc20c6743697eb9fb32f821c7f61c5a5336c5ec0094f7a15f87a8",
+          "complete_body": true,
+          "research_C": "gx9_c3_c0c2_err_cb"
+        },
+        {
+          "name": "c3_b4_err_cb",
+          "entry": 67554642,
+          "end_exclusive": 67554672,
+          "image_base": 65536000,
+          "instructions": 12,
+          "embedded_data_ranges": [],
+          "original_sha256": "772c475b148691048c8f217828c73e6bd7e2a83cf58734b00310fb66a0848d0a",
+          "listing_sha256": "da198e6e4c27340936f5296320a7d5ec6f91e92631dacb99946d227c5f1bea00",
+          "complete_body": true,
+          "research_C": "gx9_c3_b4_err_cb"
+        },
+        {
+          "name": "c3_fwupd_err_cb",
+          "entry": 67554672,
+          "end_exclusive": 67554704,
+          "image_base": 65536000,
+          "instructions": 14,
+          "embedded_data_ranges": [],
+          "original_sha256": "42572accc169a9b1b202aa44db47d3356d9bd344610afd53dd26de413e615037",
+          "listing_sha256": "520b5c3f3db0c291fb8f67b5c4c445740b35aca4b245a0988ace54514d9ac683",
+          "complete_body": true,
+          "research_C": "gx9_c3_fwupd_err_cb"
+        },
+        {
+          "name": "c3_pack_frame",
+          "entry": 67558596,
+          "end_exclusive": 67558682,
+          "image_base": 65536000,
+          "instructions": 34,
+          "embedded_data_ranges": [],
+          "original_sha256": "60cea2b7614e0764e3d05e918c6b251b4139d4d0d98b583399423072f26eb3db",
+          "listing_sha256": "c7fc82b8c2cf3c1e9325115ac7f92cdeb6279fdf6d2be9624bd9ebddad93b640",
+          "complete_body": true,
+          "research_C": "gx9_c3_pack_frame"
+        },
+        {
+          "name": "c3_reply_fmt1",
+          "entry": 67558682,
+          "end_exclusive": 67558730,
+          "image_base": 65536000,
+          "instructions": 20,
+          "embedded_data_ranges": [],
+          "original_sha256": "8cd0d2e8d547cc0cb877bdeedb0dbd3740317cfd00b4c8da313c3628dd90efbc",
+          "listing_sha256": "90b848503467010fc159771995b1e3a190eda28a65dedc7de05057c7e89dbfb5",
+          "complete_body": true,
+          "research_C": "gx9_c3_reply_fmt1"
+        },
+        {
+          "name": "c3_reply_fmt2",
+          "entry": 67558730,
+          "end_exclusive": 67558842,
+          "image_base": 65536000,
+          "instructions": 46,
+          "embedded_data_ranges": [],
+          "original_sha256": "a9dbda65852a9f6e53f9b986c2780b13b3051039d179c5dbab72df3003380950",
+          "listing_sha256": "02172434d464c18d40349b209b2b82ec25dad37728f98387105e7b03f32c136d",
+          "complete_body": true,
+          "research_C": "gx9_c3_reply_fmt2"
+        },
+        {
+          "name": "c3_setup",
+          "entry": 67558842,
+          "end_exclusive": 67558980,
+          "image_base": 65536000,
+          "instructions": 61,
+          "embedded_data_ranges": [],
+          "original_sha256": "349636edc17daf36f7f98d099349ec1016332abaffee782a06230b8d252eff79",
+          "listing_sha256": "839da262df90b54a440943d93d3f3667d705b98702509f5054ec746823a392ea",
+          "complete_body": true,
+          "research_C": "gx9_c3_setup"
+        },
+        {
+          "name": "c3_reply_invoke",
+          "entry": 67558980,
+          "end_exclusive": 67558992,
+          "image_base": 65536000,
+          "instructions": 6,
+          "embedded_data_ranges": [],
+          "original_sha256": "c05b797837b70e62f1adf04363d713555425d6967d530b2d406bea1577e7b9e9",
+          "listing_sha256": "0e0cd77ff42625746a79a05f6201d45788545158ea189c5e4571c4dcbb40aebc",
+          "complete_body": true,
+          "research_C": "gx9_c3_reply_invoke"
+        },
+        {
+          "name": "mbx_post_c1",
+          "entry": 68072216,
+          "end_exclusive": 68072316,
+          "image_base": 65536000,
+          "instructions": 35,
+          "embedded_data_ranges": [],
+          "original_sha256": "25b7d100cbd4a0374401bccbd6958b2be36f77ef4b8e1ab0e717c4cc72c2a407",
+          "listing_sha256": "2c08527a89f3bb30fef88939e6971d1706b7a790d2717334013ebfc24d50e1d3",
+          "complete_body": true,
+          "research_C": "gx9_mbx_post_c1"
+        },
+        {
+          "name": "mbx_post_76",
+          "entry": 68072512,
+          "end_exclusive": 68072610,
+          "image_base": 65536000,
+          "instructions": 36,
+          "embedded_data_ranges": [],
+          "original_sha256": "c61099cf03dec9c87fda90a5f0dfd3634c626737ae558585d08ec1a25be1919b",
+          "listing_sha256": "4644db3cbdf2753b93a835fea302dfa572ce6247fedfeb4de19054a0e8d09763",
+          "complete_body": true,
+          "research_C": "gx9_mbx_post_76"
+        },
+        {
+          "name": "mbx_post_59",
+          "entry": 68072610,
+          "end_exclusive": 68072708,
+          "image_base": 65536000,
+          "instructions": 36,
+          "embedded_data_ranges": [],
+          "original_sha256": "052cb2819711e1566b29083c93e4007d870cdf73f8e4e1349d1d24ea8ff3c1ed",
+          "listing_sha256": "c741608f9ed2a8dcf8d4876a9d674ccd67698f8a46319e5775aa5b1a9374fbd6",
+          "complete_body": true,
+          "research_C": "gx9_mbx_post_59"
+        },
+        {
+          "name": "usb_task_6c",
+          "entry": 88094432,
+          "end_exclusive": 88094480,
+          "image_base": 87752704,
+          "instructions": 18,
+          "embedded_data_ranges": [],
+          "original_sha256": "f8136ae1def65c8eff8a8b117e809c519f4e0095100b9dcc6f94586c456771fe",
+          "listing_sha256": "82e819a8b7a9231e4417dc35230553a4ab7dc44d9455584641f87ac53ae2b0b2",
+          "complete_body": true,
+          "research_C": "gx9_usb_task_6c"
+        },
+        {
+          "name": "usb_task_6b",
+          "entry": 88094488,
+          "end_exclusive": 88094538,
+          "image_base": 87752704,
+          "instructions": 20,
+          "embedded_data_ranges": [],
+          "original_sha256": "19f74259291946d72afd2d872d8c2c5bdb01cd0ca6377cf2f914abbe2f00e3fe",
+          "listing_sha256": "15bca55593499b07f6da94b226aaca9c47149be9942f66932f3032be7bf9e5cd",
+          "complete_body": true,
+          "research_C": "gx9_usb_task_6b"
+        },
+        {
+          "name": "usb_task_init",
+          "entry": 88045912,
+          "end_exclusive": 88045948,
+          "image_base": 87752704,
+          "instructions": 12,
+          "embedded_data_ranges": [],
+          "original_sha256": "927243548c97f81aa115bdcc904bd6212cde3096e5c30b11d439a0fed146218a",
+          "listing_sha256": "17683b686b8d9f0dc01116639eeefaacc598231d343a1227fcd00c96b3554feb",
+          "complete_body": true,
+          "research_C": "gx9_usb_task_init"
+        },
+        {
+          "name": "usb_mbx_dispatch_6c",
+          "entry": 88045948,
+          "end_exclusive": 88046026,
+          "image_base": 87752704,
+          "instructions": 25,
+          "embedded_data_ranges": [
+            [
+              88045966,
+              88045976
+            ]
+          ],
+          "original_sha256": "bffc4a817665753ec171170255def4119e8b9529dba1b3e1eddd78aa9dd023df",
+          "listing_sha256": "1a001b893c9b268d3fc32f30490d121dce480a2d30838e9a57730309e059f123",
+          "complete_body": true,
+          "research_C": "gx9_usb_mbx_dispatch_6c"
+        },
+        {
+          "name": "usb_mbx_dispatch_2c",
+          "entry": 88046026,
+          "end_exclusive": 88046094,
+          "image_base": 87752704,
+          "instructions": 19,
+          "embedded_data_ranges": [
+            [
+              88046042,
+              88046052
+            ]
+          ],
+          "original_sha256": "8ca833b2df1752b8d0e12a4dab1ddc71383d1c39a7ffa24c821d080ed041f9c4",
+          "listing_sha256": "fbe7c96a556d8c21d1046b40b5d3f3b7ad459cc393215c5221f89541e1c889e5",
+          "complete_body": true,
+          "research_C": "gx9_usb_mbx_dispatch_2c"
+        },
+        {
+          "name": "usb_post_mbx77",
+          "entry": 88046094,
+          "end_exclusive": 88046156,
+          "image_base": 87752704,
+          "instructions": 28,
+          "embedded_data_ranges": [],
+          "original_sha256": "630281ce9ebf5597435fb1ca3fff70e3856dc94cef5c8c236dc6e948b343b693",
+          "listing_sha256": "9e7210ce57399f4dbdb62d5eb5deade7a0ddacc8e28af740407b9610bbdf4902",
+          "complete_body": true,
+          "research_C": "gx9_usb_post_mbx77"
+        },
+        {
+          "name": "usb_submit_bulk_in",
+          "entry": 88046476,
+          "end_exclusive": 88046506,
+          "image_base": 87752704,
+          "instructions": 13,
+          "embedded_data_ranges": [],
+          "original_sha256": "e301f74a004c9e31bca7bc67799890de6271a4ee30b6d642672e24df2ad4e229",
+          "listing_sha256": "0d0b133495a4b64ae71c5fe71419d6f8c89f1cad2edc49e0457ad1f4aa5118c9",
+          "complete_body": true,
+          "research_C": "gx9_usb_submit_bulk_in"
+        },
+        {
+          "name": "usb_return_dispatch",
+          "entry": 88046896,
+          "end_exclusive": 88047204,
+          "image_base": 87752704,
+          "instructions": 124,
+          "embedded_data_ranges": [],
+          "original_sha256": "ee74d1989ec6269aa889b7c75aebe89836786701c16a6d023a97ec5f8581c11c",
+          "listing_sha256": "5f9d2bc3ec9fdedd76f785641d5f9db58ab324736bda5a6d9307b583374995fe",
+          "complete_body": true,
+          "research_C": "gx9_usb_return_dispatch"
+        },
+        {
+          "name": "usb_reply_get_buf",
+          "entry": 88063844,
+          "end_exclusive": 88063868,
+          "image_base": 87752704,
+          "instructions": 11,
+          "embedded_data_ranges": [],
+          "original_sha256": "ec891b34faf71291032caa754c977b31bb0e90a5715fa128171c5a33223e7d09",
+          "listing_sha256": "810ab2b147f6c8006cb09b67442de95a0a2c590e51606bab4f15480a3e5504ed",
+          "complete_body": true,
+          "research_C": "gx9_usb_reply_get_buf"
+        },
+        {
+          "name": "usb_reply_e5_done",
+          "entry": 88064332,
+          "end_exclusive": 88064396,
+          "image_base": 87752704,
+          "instructions": 27,
+          "embedded_data_ranges": [],
+          "original_sha256": "cfaf9cdedac480e66f6e81c9ed242d8dafcf21c3ac56a0ece686c61d12e30383",
+          "listing_sha256": "ac654ee510ec4cdfa35923458f672576bacb31a18f16c32ce620f47a30a2139c",
+          "complete_body": true,
+          "research_C": "gx9_usb_reply_e5_done"
+        },
+        {
+          "name": "usb_reply_main_done",
+          "entry": 88064396,
+          "end_exclusive": 88064644,
+          "image_base": 87752704,
+          "instructions": 101,
+          "embedded_data_ranges": [],
+          "original_sha256": "4e6b398af51f6c74b22c533ac0281b88b50948c7ac5f10a7c7ae5eaebc101b3d",
+          "listing_sha256": "1a13ef35c8c71230f7c69731c5b63c5587f373caf0ad329e2bb5d95297c4261a",
+          "complete_body": true,
+          "research_C": "gx9_usb_reply_main_done"
+        },
+        {
+          "name": "usb_reply_28_2b_ack",
+          "entry": 88064644,
+          "end_exclusive": 88064688,
+          "image_base": 87752704,
+          "instructions": 16,
+          "embedded_data_ranges": [],
+          "original_sha256": "4c19d949b668af2c618136c2c7091f63d250b681119ebd383f7bbda466828054",
+          "listing_sha256": "9aa6f2e8ccefbe44cd16694c41b1f23e74fb671c8f897e69093c78c674d97fa5",
+          "complete_body": true,
+          "research_C": "gx9_usb_reply_28_2b_ack"
+        },
+        {
+          "name": "usb_reply_b4_or_main",
+          "entry": 88064688,
+          "end_exclusive": 88064760,
+          "image_base": 87752704,
+          "instructions": 32,
+          "embedded_data_ranges": [],
+          "original_sha256": "0db73b94aec7fb1b21ea99da40b6964403c397a29fed90b0a74ae2ef75313ba8",
+          "listing_sha256": "98b88b70b45de9ee88083211906570ac69810ac885fc830383cd89187e203d31",
+          "complete_body": true,
+          "research_C": "gx9_usb_reply_b4_or_main"
+        },
+        {
+          "name": "usb_reply_c0c2_done",
+          "entry": 88064760,
+          "end_exclusive": 88064830,
+          "image_base": 87752704,
+          "instructions": 26,
+          "embedded_data_ranges": [
+            [
+              88064782,
+              88064784
+            ]
+          ],
+          "original_sha256": "06fa45fec39eef10bd2072b664e707719894f085fe92556ea94346d33032d1a6",
+          "listing_sha256": "71e30ee05f4b89a0ccbe1f0d49acba9cdb9288db6337d1b33b833692f9ddb987",
+          "complete_body": true,
+          "research_C": "gx9_usb_reply_c0c2_done"
+        },
+        {
+          "name": "usb_reply_is_e5_mode",
+          "entry": 88064830,
+          "end_exclusive": 88064836,
+          "image_base": 87752704,
+          "instructions": 3,
+          "embedded_data_ranges": [],
+          "original_sha256": "55f762293b329256a8abf0f259258868f5798a4a8810e4cdbc90cf3ee663f9fd",
+          "listing_sha256": "2daabd00cd4eaea0f9984f13d75c4d6f433b631ea4c0fc6142b115583c910b6b",
+          "complete_body": true,
+          "research_C": "gx9_usb_reply_is_e5_mode"
+        }
+      ],
+      "original_images": [
+        {
+          "path": "work/gx9-components-v14-decoded/program.plaintext.bin",
+          "base": 65536000,
+          "sha256": "1ea24a84e5bbc1fa24beef59628a8c0fc13d8de042efbe187730031dc4f263d5"
+        },
+        {
+          "path": "work/gx9-components-v14-decoded/postboot1.plaintext.bin",
+          "base": 75431936,
+          "sha256": "76e071e60e1c2cec98dd8bdda49fa0a02120e218e38ece36f97da3965b3b64ca"
+        },
+        {
+          "path": "work/gx9-components-v14-decoded/postboot5.plaintext.bin",
+          "base": 87752704,
+          "sha256": "ea085c958d0ff4b3bf0bf091f0a885357a65045348513d507acb75c70347f08e"
+        }
+      ],
+      "pinned_bindings": {
+        "usbmnt_tag_address": 67554244,
+        "task_6b_entry": 88094488,
+        "task_6b_stack_bytes": 24064,
+        "task_6b_mailbox": 118,
+        "task_6c_entry": 88094432,
+        "task_6c_stack_bytes": 16896,
+        "task_6c_mailbox": 119,
+        "usbmnt_pool_id": 40,
+        "usbmnt_pool_block_bytes": 256,
+        "bulk_in_staging_buffer": 423668736,
+        "return_event_fwupd": 181263,
+        "return_event_b4": 181264,
+        "return_event_c0c2": 181265,
+        "return_event_b0_lens": 180746,
+        "return_event_main_or_e5": 438344
+      },
+      "tbb_tables": [
+        {
+          "function": "c3_machine",
+          "table_address": 67553944,
+          "entries": 17,
+          "targets": [
+            67554070,
+            67553962,
+            67554070,
+            67554070,
+            67554030,
+            67554070,
+            67554074,
+            67554106,
+            67554070,
+            67554126,
+            67554160,
+            67554070,
+            67554288,
+            67554070,
+            67554186,
+            67554070,
+            67554342
+          ]
+        },
+        {
+          "function": "c3_post_step",
+          "table_address": 67554382,
+          "entries": 18,
+          "targets": [
+            67554480,
+            67554480,
+            67554434,
+            67554400,
+            67554480,
+            67554458,
+            67554480,
+            67554480,
+            67554410,
+            67554480,
+            67554480,
+            67554424,
+            67554480,
+            67554458,
+            67554480,
+            67554458,
+            67554480,
+            67554458
+          ]
+        },
+        {
+          "function": "c3_abort",
+          "table_address": 67554538,
+          "entries": 12,
+          "targets": [
+            67554586,
+            67554550,
+            67554550,
+            67554550,
+            67554586,
+            67554586,
+            67554562,
+            67554562,
+            67554562,
+            67554572,
+            67554572,
+            67554572
+          ]
+        },
+        {
+          "function": "usb_mbx_dispatch_6c",
+          "table_address": 88045966,
+          "entries": 10,
+          "targets": [
+            88045976,
+            88045988,
+            88045988,
+            88046022,
+            88046000,
+            88046022,
+            88045976,
+            88046022,
+            88046022,
+            88046012
+          ]
+        },
+        {
+          "function": "usb_mbx_dispatch_2c",
+          "table_address": 88046042,
+          "entries": 10,
+          "targets": [
+            88046052,
+            88046062,
+            88046062,
+            88046092,
+            88046072,
+            88046092,
+            88046052,
+            88046092,
+            88046092,
+            88046082
+          ]
+        },
+        {
+          "function": "usb_reply_c0c2_done",
+          "table_address": 88064782,
+          "entries": 2,
+          "targets": [
+            88064818,
+            88064784
+          ]
+        }
+      ]
+    }
+  ],
+  "research_C": {
+    "path": "research/decompiled/gx9_native_usb_class3_completion.c",
+    "sha256": "9b8c5e688eca82e32bd2c89859d675a9e857056bc9336892d947cfa348365e49",
+    "templates": 41,
+    "model_views": [
+      {
+        "model": "GX9",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gx9-usb-class3-completion-source-20261225-1/gx9-usb-class3-completion.c",
+        "sha256": "9b8c5e688eca82e32bd2c89859d675a9e857056bc9336892d947cfa348365e49",
+        "functions": 41,
+        "compile_command": [
+          "clang",
+          "-std=c11",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fsyntax-only",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gx9-usb-class3-completion-source-20261225-1/gx9-usb-class3-completion.c"
+        ],
+        "syntax_compilation_only": true
+      }
+    ]
+  },
+  "complete_model_functions": 41,
+  "original_instructions": 1311,
+  "tests_run": false,
+  "native_or_C_execution": false,
+  "camera_contacted": false,
+  "C_reconstruction_is_rebuildable_firmware": false,
+  "source_sha256": "86bee20714618251060c50bde17976d7a6b82b67e0abe90fdb29af2a1e8b16f8",
+  "scope": "Qualify 41 complete GX9 ARM/Thumb Class-3 and postboot5 USB return bodies.\n\nMaps GX9 across program.plaintext.bin and postboot5.plaintext.bin:\n- Complete 18-phase Class-3 lens-bridge & lens-firmware state machine and\n  lens-serial setup/reply formatters (0406c7b8..0406cd90 & 0406dcc4..0406de50),\n  matching the MN103 GM module phase-for-phase and error-code-for-error-code.\n- Mailbox reply posters (040eb318 -> mbx 0xc1, 040eb440 -> mbx 0x76, 040eb4a2\n  -> mbx 0x59).\n- postboot5 USB tasks 0x6b (05403718, mbx 0x76) and 0x6c (054036e0, mbx 0x77),\n  pinned to task/mailbox/MPF-0x28 creation at 03f63040..03f630c6, plus mode-4\n  return dispatch (0x2c410 B4, 0x2c411 C0/C2, 0x6b048 main/E5), pool-0x28\n  release (048b0924), final USB reply framing (053fa58c), and Bulk IN staging\n  (0x1940ac00 -> 053f7b8c -> mbx 0x77).\nStatic Capstone disassembly and C syntax compilation only.\n"
+}

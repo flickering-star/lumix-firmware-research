@@ -137,12 +137,16 @@ class Workflow:
             if manifest.get('stored_policy_change_needed'):
                 text+='The current GX9 policy is0. Prepare/install BIN with Enable this update before relying on startup UPD.\n'
             text+='\nThe separate stock-restore folder contains the original official 1.5 payload.\n'
+            included=manifest['candidate'].get('patch_selection',{}).get('included_features',[])
             if manifest['candidate'].get('delivery')=='plugin':
                 text+=('\nCopy GX9V15.PLG to the SD root together with the selected loader update. After installation, '
                     'leave GX9V15.PLG on SD for startup loading. The plugin stores its library, opacity and tuning '
                     'on SD only. Without that plugin file the loader follows standard startup.\n')
-            elif manifest['candidate']['choice']=='luts':
+            elif 'luts' in included:
                 text+='\nBaked LUTs store their library and tuning internally; no SD plugin is required.\n'
+            if 'dualis2' in included:
+                text+=('\nExperimental Dual I.S. 2 patch is enabled (1-byte body_mode_getter 1 -> 2, gyro/accelerometer only). '
+                    'After installation, power off and reinsert the battery once before testing with a Dual I.S. 2 lens.\n')
             return text+'\nLimitations:\n'+''.join('- '+x+'\n' for x in manifest['candidate']['limitations'])
         if manifest.get('output_format','bin')!='bin':
             model=manifest['camera']['model'];format=manifest['output_format']

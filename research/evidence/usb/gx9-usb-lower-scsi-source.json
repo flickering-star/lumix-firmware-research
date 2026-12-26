@@ -1,0 +1,881 @@
+{
+  "schema": 1,
+  "date": "2026-12-25",
+  "models": [
+    {
+      "model": "GX9",
+      "functions": [
+        {
+          "name": "usb_hw_spinlock",
+          "entry": 88055248,
+          "end_exclusive": 88055306,
+          "image_base": 87752704,
+          "instructions": 21,
+          "embedded_data_ranges": [],
+          "original_sha256": "bbdd4d2fb5e6bb47f7eb9500ea595cd78f36a1bb25b2b47b742bb42cb4eb28b4",
+          "listing_sha256": "5d25a2c56184efa88d53e8c8d2bfecb7d450dad58bda320dfd748aa0517d1083",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_spinlock"
+        },
+        {
+          "name": "usb_hw_phy_power_on",
+          "entry": 88055306,
+          "end_exclusive": 88055410,
+          "image_base": 87752704,
+          "instructions": 38,
+          "embedded_data_ranges": [],
+          "original_sha256": "bc891bf888330f9d081913fba425b48f2773b1de6cf7bd3959873645e04c503d",
+          "listing_sha256": "ab8ac7ba09c64917043d6ec8b77f0e3efdcdb1fbaa9aff73e2dea30d04c65d6b",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_phy_power_on"
+        },
+        {
+          "name": "usb_hw_driver_init",
+          "entry": 88055410,
+          "end_exclusive": 88055436,
+          "image_base": 87752704,
+          "instructions": 11,
+          "embedded_data_ranges": [],
+          "original_sha256": "b400249860acdeec9c2469d2c8cba9ee91414b633769b05884bbc2081fe62cfd",
+          "listing_sha256": "7a0e07cb3a5be52215ec1fcf0c0850b230f8ffb0c3f75329717fe96cd82c30f1",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_driver_init"
+        },
+        {
+          "name": "usb_hw_check_bus_evt",
+          "entry": 88055436,
+          "end_exclusive": 88055470,
+          "image_base": 87752704,
+          "instructions": 15,
+          "embedded_data_ranges": [],
+          "original_sha256": "5b1ed250c89c6d230d4cab6644cbde44420d93269cc16d97fcbd8df8522053cf",
+          "listing_sha256": "8a123a66d6c8566ea4d1710127887c89e11e8402b82948a745098447a85a3351",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_check_bus_evt"
+        },
+        {
+          "name": "usb_hw_get_evt_buf",
+          "entry": 88055470,
+          "end_exclusive": 88055476,
+          "image_base": 87752704,
+          "instructions": 3,
+          "embedded_data_ranges": [],
+          "original_sha256": "a615b37ca023373660539e4f9e0d0949a5fc691b172fad84011368f4eff652c2",
+          "listing_sha256": "45c0953db8e22a7fd125b227221580b665aaa856359a43466d7b391137c719ed",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_get_evt_buf"
+        },
+        {
+          "name": "usb_hw_dma_addr_xlate",
+          "entry": 88055476,
+          "end_exclusive": 88055508,
+          "image_base": 87752704,
+          "instructions": 10,
+          "embedded_data_ranges": [],
+          "original_sha256": "69003307fd7b10a34479b21f8f83f3bf1b6869a4e8a2a5503e3f1c1f18ed3cb9",
+          "listing_sha256": "0246b469e8f36034aca2b968fa34399108571f33450fa8fe8c3ac592aa776d45",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_dma_addr_xlate"
+        },
+        {
+          "name": "usb_hw_phy_power_off",
+          "entry": 88055508,
+          "end_exclusive": 88055668,
+          "image_base": 87752704,
+          "instructions": 57,
+          "embedded_data_ranges": [],
+          "original_sha256": "9fe63601737c0eeae984954a02380a3077756f1d638df5151ccf791c98c76f02",
+          "listing_sha256": "e01dc7df6bdb5ce323064303dba62120403df637b5d15f124beca090c2aa2daf",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_phy_power_off"
+        },
+        {
+          "name": "usb_hw_open",
+          "entry": 88055668,
+          "end_exclusive": 88055724,
+          "image_base": 87752704,
+          "instructions": 23,
+          "embedded_data_ranges": [],
+          "original_sha256": "3bf81da1221215296f90efa9920d957ae7b3cd7c6709fd60ac463b9baf1c25b4",
+          "listing_sha256": "cfddf795db40a42eb65ce3f09cba3985b4044c1f4863c4b6bc53779589bc5bde",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_open"
+        },
+        {
+          "name": "usb_hw_close",
+          "entry": 88055724,
+          "end_exclusive": 88055760,
+          "image_base": 87752704,
+          "instructions": 14,
+          "embedded_data_ranges": [],
+          "original_sha256": "99961f53cb7952f486fecc8edc15becf4c85facd2a5b08eac1120a6b9f2da21b",
+          "listing_sha256": "78afeaf9e6bba632128134601726608c00efb29e8e5dcc5b3bf1105c4c108e4e",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_close"
+        },
+        {
+          "name": "usb_hw_connect",
+          "entry": 88055760,
+          "end_exclusive": 88055782,
+          "image_base": 87752704,
+          "instructions": 10,
+          "embedded_data_ranges": [],
+          "original_sha256": "c3e5692875e64a85d3bc14dd0d41f506f52511bf94476c7ad8b181da332f608c",
+          "listing_sha256": "bff3a636702dbee5b9516640c70a862ac83d39048f96953562e333cbf60f6a80",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_connect"
+        },
+        {
+          "name": "usb_hw_disconnect",
+          "entry": 88055782,
+          "end_exclusive": 88055800,
+          "image_base": 87752704,
+          "instructions": 8,
+          "embedded_data_ranges": [],
+          "original_sha256": "49621f4ed512f7ec3b011aeaa856b657a1d3b1c06a0b99e8a3c90dd1ca7257e6",
+          "listing_sha256": "66456624a0d28d201540ec7994ac070e8fdbc1ca041f8779fac6a19bf6dd3061",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_disconnect"
+        },
+        {
+          "name": "usb_hw_reset",
+          "entry": 88055800,
+          "end_exclusive": 88055818,
+          "image_base": 87752704,
+          "instructions": 8,
+          "embedded_data_ranges": [],
+          "original_sha256": "0545edea69217a3d3b847eb5714ae01eb9d2209ea29c01973542668c9bd6da85",
+          "listing_sha256": "15f15958a352b18b0319baeb731867c5bb5e698378fabc61414616ae1138fda1",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_reset"
+        },
+        {
+          "name": "usb_hw_get_setup",
+          "entry": 88055818,
+          "end_exclusive": 88055934,
+          "image_base": 87752704,
+          "instructions": 44,
+          "embedded_data_ranges": [],
+          "original_sha256": "3b55a23a1850b4838d748c8c57b97ab9bf1e2006dc5a2db5ae1545d086947d3c",
+          "listing_sha256": "605846c1c8a2494417d63f25a0f8e41bfaa2a31f3369eb198a4a0d8f73b73927",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_get_setup"
+        },
+        {
+          "name": "usb_hw_ep_ctl_a",
+          "entry": 88055934,
+          "end_exclusive": 88055950,
+          "image_base": 87752704,
+          "instructions": 7,
+          "embedded_data_ranges": [],
+          "original_sha256": "46a2809244a70006c0f39389527f3f1f6e12730868015b11a5f7bcb83b4aa8de",
+          "listing_sha256": "eb500a5e55c7b9d4bc80e7b6ca20c992520c2acf39acca3bc0afb71c98bb81ae",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_ep_ctl_a"
+        },
+        {
+          "name": "usb_hw_ep_ctl_b",
+          "entry": 88055950,
+          "end_exclusive": 88055966,
+          "image_base": 87752704,
+          "instructions": 7,
+          "embedded_data_ranges": [],
+          "original_sha256": "24d74f3751836d44b98c82b475a47d922284c3933a2597b810904ba2cda103a4",
+          "listing_sha256": "d8dec226d7bf11ed6ffcc9f28a8de32a30a006a3dd181a7e74a167e89572bb71",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_ep_ctl_b"
+        },
+        {
+          "name": "usb_hw_ep_nop",
+          "entry": 88055966,
+          "end_exclusive": 88055970,
+          "image_base": 87752704,
+          "instructions": 2,
+          "embedded_data_ranges": [],
+          "original_sha256": "a7ddd513d149ea16fdd4db3f82267f83087aeaddd06b5dde5468adb704205fc4",
+          "listing_sha256": "ff09d1324019ab2f409162223858246560ab4b0d8a65f626ab36a67d99f4ab96",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_ep_nop"
+        },
+        {
+          "name": "usb_hw_ep_ctl_c",
+          "entry": 88055970,
+          "end_exclusive": 88055986,
+          "image_base": 87752704,
+          "instructions": 7,
+          "embedded_data_ranges": [],
+          "original_sha256": "58f12d6ec2767c1a0fe5b126ee56a4287e41c11bcc6fe2f714211b66c8963735",
+          "listing_sha256": "369ccf233a39e97fff82737e4d7b1dd1ef725c60aeb4c65f039a7955bd44953b",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_ep_ctl_c"
+        },
+        {
+          "name": "usb_hw_bulk_in_req",
+          "entry": 88055986,
+          "end_exclusive": 88056024,
+          "image_base": 87752704,
+          "instructions": 16,
+          "embedded_data_ranges": [],
+          "original_sha256": "7931646fec3097c613f199f55a370bfc583637e6710e2f2ebc0eab9dfed94bf6",
+          "listing_sha256": "27e2c6fed14087faa51ceaa73257f99fcb3ff02ac4945029c0586700c0325e3e",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_bulk_in_req"
+        },
+        {
+          "name": "usb_hw_bulk_out_req",
+          "entry": 88056024,
+          "end_exclusive": 88056056,
+          "image_base": 87752704,
+          "instructions": 13,
+          "embedded_data_ranges": [],
+          "original_sha256": "d8726188ddc1816c8d275c34b2ff74d6f4e0514108bf9a475812b49a6474e1e6",
+          "listing_sha256": "5cfb50478be48e6d6c369efbd7b4210e2a1ab4b14c027caaaf19ae6685c60a91",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_bulk_out_req"
+        },
+        {
+          "name": "usb_hw_ep_stall",
+          "entry": 88056056,
+          "end_exclusive": 88056072,
+          "image_base": 87752704,
+          "instructions": 7,
+          "embedded_data_ranges": [],
+          "original_sha256": "571de07b9527777c723bc41ac86698590bc0f322f8042b992a1817cff9fa1347",
+          "listing_sha256": "d75451a02057f1fa063c5733d5b449bf7322524a6f7f9eba0662d2ba10e6817b",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_ep_stall"
+        },
+        {
+          "name": "usb_hw_phy_reg_set",
+          "entry": 88056072,
+          "end_exclusive": 88056294,
+          "image_base": 87752704,
+          "instructions": 94,
+          "embedded_data_ranges": [
+            [
+              88056112,
+              88056120
+            ]
+          ],
+          "original_sha256": "d84508e9961e6f961f5767d640b9b9a512a33fc9c15608c0b7ffb342c437a518",
+          "listing_sha256": "6bed4915821d983f5728cc8de1fb7877bc951fe3cf4a1cab251ca65854e099c9",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_phy_reg_set"
+        },
+        {
+          "name": "usb_hw_delay_loop",
+          "entry": 88057032,
+          "end_exclusive": 88057070,
+          "image_base": 87752704,
+          "instructions": 18,
+          "embedded_data_ranges": [],
+          "original_sha256": "cad0285da6b1285aeee2a270b4330d6b2bb76f3993bd06483bf9533b0ed1c716",
+          "listing_sha256": "adb0e48fbf040f90f825007ce1404c5ac9d296ccd5d37dfe9b3576661bc63273",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_delay_loop"
+        },
+        {
+          "name": "usb_hw_spinunlock",
+          "entry": 88057070,
+          "end_exclusive": 88057122,
+          "image_base": 87752704,
+          "instructions": 18,
+          "embedded_data_ranges": [],
+          "original_sha256": "a9c19f53d3708814526c57469029f5124829fbdf4e8ab575f8a9a75b621bf81d",
+          "listing_sha256": "5dc024cc7efa4627ee3e16ddb51250c663a7a0f13ae849d6698d631d2d92e47a",
+          "complete_body": true,
+          "research_C": "gx9_usb_hw_spinunlock"
+        },
+        {
+          "name": "usb6c_post_mbx76",
+          "entry": 88084800,
+          "end_exclusive": 88084866,
+          "image_base": 87752704,
+          "instructions": 28,
+          "embedded_data_ranges": [],
+          "original_sha256": "a18d04e65e25c59d493e931a055931a4304c8d09040bf4ec2400b1c49659671e",
+          "listing_sha256": "e702015e7b7bf469c671861b0678640f5c7dede62e3f1dfb6ad164bd18d03c55",
+          "complete_body": true,
+          "research_C": "gx9_usb6c_post_mbx76"
+        },
+        {
+          "name": "usb6c_init",
+          "entry": 88084866,
+          "end_exclusive": 88084902,
+          "image_base": 87752704,
+          "instructions": 15,
+          "embedded_data_ranges": [],
+          "original_sha256": "3ddad996eed57cb8e5c8aaf2804a16928083ec1bca9e9658c41ac20a6e894e95",
+          "listing_sha256": "a0b5fadf56e610d0679186f4b59e649dd56e90b39a1d4fed8cfa231c9ad6e2bd",
+          "complete_body": true,
+          "research_C": "gx9_usb6c_init"
+        },
+        {
+          "name": "usb6c_get_mode",
+          "entry": 88084902,
+          "end_exclusive": 88084908,
+          "image_base": 87752704,
+          "instructions": 3,
+          "embedded_data_ranges": [],
+          "original_sha256": "26d1238c2b46c256e66cd0b051168a5511a02153cd2e85146267ab273d52544b",
+          "listing_sha256": "cc9b70be3790bedac3a6f83f7e1c62b9838f37dd779fd38ed8652448b0babd36",
+          "complete_body": true,
+          "research_C": "gx9_usb6c_get_mode"
+        },
+        {
+          "name": "usb6c_mode_dispatch",
+          "entry": 88084908,
+          "end_exclusive": 88085002,
+          "image_base": 87752704,
+          "instructions": 27,
+          "embedded_data_ranges": [
+            [
+              88084922,
+              88084932
+            ],
+            [
+              88084972,
+              88084980
+            ]
+          ],
+          "original_sha256": "e80f89ecd107fbdc252629af95aca0d8a7dcba2684c9900ed7cf38a4dc5efa8f",
+          "listing_sha256": "6b16065068382bf6b15d07b3d7136776608012b32154327c44b225a8f3612722",
+          "complete_body": true,
+          "research_C": "gx9_usb6c_mode_dispatch"
+        },
+        {
+          "name": "usb6c_bus_evt_dispatch",
+          "entry": 88085002,
+          "end_exclusive": 88085042,
+          "image_base": 87752704,
+          "instructions": 11,
+          "embedded_data_ranges": [
+            [
+              88085016,
+              88085024
+            ]
+          ],
+          "original_sha256": "11abcb8c89023d86ea79ac3c0985acc6bf059a38cdeff5e7f8a7f76a917f55e2",
+          "listing_sha256": "c75b447791a57b2f5e4f222a4a1dca3f34719738e1076c8099da0c977b0524ce",
+          "complete_body": true,
+          "research_C": "gx9_usb6c_bus_evt_dispatch"
+        },
+        {
+          "name": "usb6c_set_mode",
+          "entry": 88085042,
+          "end_exclusive": 88085048,
+          "image_base": 87752704,
+          "instructions": 3,
+          "embedded_data_ranges": [],
+          "original_sha256": "c1cf20004b420661f4de510cde644658ca5086bb8b0d59396bcd5043905da451",
+          "listing_sha256": "c8f0d7dcf9f7d84c52808025ebcff86f53d133a7ae37d11b636e046509dae737",
+          "complete_body": true,
+          "research_C": "gx9_usb6c_set_mode"
+        },
+        {
+          "name": "usb6c_flag76_ctl",
+          "entry": 88085048,
+          "end_exclusive": 88085074,
+          "image_base": 87752704,
+          "instructions": 11,
+          "embedded_data_ranges": [],
+          "original_sha256": "75794b533cc4efb7c9b5c524f87504cb9c8a8579388b7880994407cc00c8b005",
+          "listing_sha256": "3dbfce8025b7ae9239413f30067802754aed8021516601291c9f487703be3ee8",
+          "complete_body": true,
+          "research_C": "gx9_usb6c_flag76_ctl"
+        },
+        {
+          "name": "usb6c_reject_reply",
+          "entry": 88085074,
+          "end_exclusive": 88085094,
+          "image_base": 87752704,
+          "instructions": 10,
+          "embedded_data_ranges": [],
+          "original_sha256": "881c87ec5d7374e36b238bed2aaa4e61de5eda43809e6be518bbb6741bcd3630",
+          "listing_sha256": "002d9100d61c9eacc7c6a300e01862f7d4b0a5570a05d5f19e84f636f2b9b563",
+          "complete_body": true,
+          "research_C": "gx9_usb6c_reject_reply"
+        },
+        {
+          "name": "usb6c_build_dev_desc",
+          "entry": 88085108,
+          "end_exclusive": 88085194,
+          "image_base": 87752704,
+          "instructions": 39,
+          "embedded_data_ranges": [],
+          "original_sha256": "bc24d3c703fcfbb868960f4f23cdd58fd0de113a2095b328be920bd5fb4453f5",
+          "listing_sha256": "dd98becd97485e3877d14417a3fddf2228ccc107eee981934f9b39fbde3dfbf1",
+          "complete_body": true,
+          "research_C": "gx9_usb6c_build_dev_desc"
+        },
+        {
+          "name": "usb6c_build_cfg_desc",
+          "entry": 88085194,
+          "end_exclusive": 88085254,
+          "image_base": 87752704,
+          "instructions": 30,
+          "embedded_data_ranges": [],
+          "original_sha256": "9490bd7372a94324d9d4e6431eddffe4b51834806208d3cf918758995c2f2bfa",
+          "listing_sha256": "bccde98ae9e24ed700c9f9094432d0064396dbda38de9f32b4b84831ec5fb633",
+          "complete_body": true,
+          "research_C": "gx9_usb6c_build_cfg_desc"
+        },
+        {
+          "name": "scsi_csw_write",
+          "entry": 88068040,
+          "end_exclusive": 88068070,
+          "image_base": 87752704,
+          "instructions": 13,
+          "embedded_data_ranges": [],
+          "original_sha256": "7f9ca3e790a304c0ca38e6105f25bb1e62607b570732cd690bb63b41aad10907",
+          "listing_sha256": "b0b895309a370e891783a3bea7a636f74e7106a117f20d574b02de360da33417",
+          "complete_body": true,
+          "research_C": "gx9_scsi_csw_write"
+        },
+        {
+          "name": "scsi_csw_finish",
+          "entry": 88068070,
+          "end_exclusive": 88068120,
+          "image_base": 87752704,
+          "instructions": 18,
+          "embedded_data_ranges": [
+            [
+              88068098,
+              88068104
+            ]
+          ],
+          "original_sha256": "086694ae5c86ecaa4689dab0a0324226a90a9dcaef532078d15bacbbf9598ba6",
+          "listing_sha256": "e4a5ddb168b1950dd6cc19144ee8ffee9adcb8b96c5d8d082baa5c72cd543372",
+          "complete_body": true,
+          "research_C": "gx9_scsi_csw_finish"
+        },
+        {
+          "name": "scsi_set_sense",
+          "entry": 88068120,
+          "end_exclusive": 88068238,
+          "image_base": 87752704,
+          "instructions": 56,
+          "embedded_data_ranges": [],
+          "original_sha256": "cd094000214d6fd77a9981144e9f66fe10520a8813a2c2e7af8e115b6100650c",
+          "listing_sha256": "b68d5511dfcbe93134e3eb2bc90f5c92750463fff6a6dcd7261581c5614d0eaf",
+          "complete_body": true,
+          "research_C": "gx9_scsi_set_sense"
+        },
+        {
+          "name": "scsi_parse_cbw",
+          "entry": 88068238,
+          "end_exclusive": 88068408,
+          "image_base": 87752704,
+          "instructions": 74,
+          "embedded_data_ranges": [],
+          "original_sha256": "851456e377f6a5e13c62201aa8c1714cfd87f5b5434c498636a48eeef455e6f3",
+          "listing_sha256": "3671c10288f5e17a9bdb4ec409436265771e82cbe91d9066a1f3bb94d184f2fb",
+          "complete_body": true,
+          "research_C": "gx9_scsi_parse_cbw"
+        },
+        {
+          "name": "scsi_unsupported",
+          "entry": 88068408,
+          "end_exclusive": 88068462,
+          "image_base": 87752704,
+          "instructions": 24,
+          "embedded_data_ranges": [],
+          "original_sha256": "f40ed48f4d9a861471631a837fcf2bc60692f01bb9e268a1e9efe81d6e52cf23",
+          "listing_sha256": "1d751a149c31fffcfc13506119b1e5adde32f82d0b1c31a0459f2f3098c9ee1c",
+          "complete_body": true,
+          "research_C": "gx9_scsi_unsupported"
+        },
+        {
+          "name": "scsi_write_cmd",
+          "entry": 88068462,
+          "end_exclusive": 88068724,
+          "image_base": 87752704,
+          "instructions": 107,
+          "embedded_data_ranges": [],
+          "original_sha256": "aa0a384135ebd2aa10c2d62ab93e387c95de693c816e7f59239474f38b527768",
+          "listing_sha256": "9369e4f647ff7c06f96e1aadc88600ff184e44c61426b7576335bef412be491c",
+          "complete_body": true,
+          "research_C": "gx9_scsi_write_cmd"
+        },
+        {
+          "name": "scsi_read_cmd",
+          "entry": 88068818,
+          "end_exclusive": 88069214,
+          "image_base": 87752704,
+          "instructions": 154,
+          "embedded_data_ranges": [],
+          "original_sha256": "7c4145cbeb8e039a5d31f969b8ffd0a70eb9e20211f428043c6a80b3a0cfe8f5",
+          "listing_sha256": "ff0149f54cb695598ca98b04fadbaaa8fcb5381b97a3b3bb205726b15a1e008c",
+          "complete_body": true,
+          "research_C": "gx9_scsi_read_cmd"
+        },
+        {
+          "name": "scsi_request_sense",
+          "entry": 88069214,
+          "end_exclusive": 88069386,
+          "image_base": 87752704,
+          "instructions": 62,
+          "embedded_data_ranges": [],
+          "original_sha256": "9e302622c024927175bcae5b5ad10cfd44f1ccfdf564d01eab7780dd68fd9885",
+          "listing_sha256": "25bdb3b0350b2122039c3e14f43dbcb8374b8b0a06aa3c54271f40ef96c515dc",
+          "complete_body": true,
+          "research_C": "gx9_scsi_request_sense"
+        },
+        {
+          "name": "scsi_test_unit_ready",
+          "entry": 88069386,
+          "end_exclusive": 88069426,
+          "image_base": 87752704,
+          "instructions": 18,
+          "embedded_data_ranges": [],
+          "original_sha256": "31cdf8bd0728e3b17be9aad9bca5f679cd2fcac5eb7edb0eb34a39c4c49def77",
+          "listing_sha256": "57751aeb0d3ddce67b48bdeb9cd0577dbaa82c3e3d3efc6b244ee2533b4face9",
+          "complete_body": true,
+          "research_C": "gx9_scsi_test_unit_ready"
+        },
+        {
+          "name": "scsi_e5_a6_raw_erase",
+          "entry": 88069426,
+          "end_exclusive": 88069526,
+          "image_base": 87752704,
+          "instructions": 38,
+          "embedded_data_ranges": [],
+          "original_sha256": "9afb37d99b580f6cdf59fcfc4ac2c4f12dc29d0e92234054657d465e9892eedb",
+          "listing_sha256": "9d922e3567944f89a6b3e1da86d815851d24d0b4afaccf6329a49e543dcfa7e9",
+          "complete_body": true,
+          "research_C": "gx9_scsi_e5_a6_raw_erase"
+        },
+        {
+          "name": "scsi_e5_a5_raw_write",
+          "entry": 88069526,
+          "end_exclusive": 88069648,
+          "image_base": 87752704,
+          "instructions": 56,
+          "embedded_data_ranges": [],
+          "original_sha256": "fc2ceadf8eb3fce6875a13ffc2d6f23d1c542365c186dc993407d49ced1130dd",
+          "listing_sha256": "ad171ffffcbd98eb5244ae1a5d2593ba494da0b2246fd6a4236541fdf28608a6",
+          "complete_body": true,
+          "research_C": "gx9_scsi_e5_a5_raw_write"
+        },
+        {
+          "name": "scsi_e5_a4_raw_read",
+          "entry": 88069648,
+          "end_exclusive": 88069834,
+          "image_base": 87752704,
+          "instructions": 62,
+          "embedded_data_ranges": [
+            [
+              88069776,
+              88069812
+            ]
+          ],
+          "original_sha256": "52642b9727457f3705258aa16768bf7f7e9224eb708f9f20a212e609b3bf7106",
+          "listing_sha256": "73d0185b1d0cc654146046e4d9a3daca701b44b780cb22b2e8319e38cfdf2244",
+          "complete_body": true,
+          "research_C": "gx9_scsi_e5_a4_raw_read"
+        },
+        {
+          "name": "scsi_e5_a3_raw_info",
+          "entry": 88069834,
+          "end_exclusive": 88069936,
+          "image_base": 87752704,
+          "instructions": 46,
+          "embedded_data_ranges": [],
+          "original_sha256": "cb8381292ed10f13fd7177e81e10555c084a7ef04b37b2379812a7cdd2ff90db",
+          "listing_sha256": "c33761dc46a107350ce3efc7a76f2f7d42374de6e499913c00974fe363c355f7",
+          "complete_body": true,
+          "research_C": "gx9_scsi_e5_a3_raw_info"
+        },
+        {
+          "name": "scsi_e5_3d_bank_write",
+          "entry": 88069936,
+          "end_exclusive": 88070096,
+          "image_base": 87752704,
+          "instructions": 67,
+          "embedded_data_ranges": [],
+          "original_sha256": "e4c5fbe37026f14b072ad560528f0541aa2864bcf397994b69575d7286c569cd",
+          "listing_sha256": "8ed64772e713ef853de0658254892b7262f7a06e8255e350101e132bdcd204e9",
+          "complete_body": true,
+          "research_C": "gx9_scsi_e5_3d_bank_write"
+        },
+        {
+          "name": "scsi_e5_3e_bank_read",
+          "entry": 88070096,
+          "end_exclusive": 88070306,
+          "image_base": 87752704,
+          "instructions": 91,
+          "embedded_data_ranges": [],
+          "original_sha256": "98f560a7ba6e70b6b802ecca2dfbb18d9e08c791bf3371a16f977dd426e9be44",
+          "listing_sha256": "c022583ef37d7751e7a437e41f536a3b4be70270865806dbf653189ae9cdf90d",
+          "complete_body": true,
+          "research_C": "gx9_scsi_e5_3e_bank_read"
+        },
+        {
+          "name": "scsi_e5_dispatch",
+          "entry": 88070306,
+          "end_exclusive": 88070406,
+          "image_base": 87752704,
+          "instructions": 43,
+          "embedded_data_ranges": [],
+          "original_sha256": "a6ae20ec97d3230284d98b5ca432460e4323b3702813f3242c49e5e54d0ff020",
+          "listing_sha256": "fca720082521dde065d43489a1f904d60b2c404ffb81312a8c2a1036753e03ce",
+          "complete_body": true,
+          "research_C": "gx9_scsi_e5_dispatch"
+        },
+        {
+          "name": "scsi_e2_e4_mem_read",
+          "entry": 88070406,
+          "end_exclusive": 88070544,
+          "image_base": 87752704,
+          "instructions": 63,
+          "embedded_data_ranges": [],
+          "original_sha256": "7264ec89294b9b060e7ca1c6b39506e01f23544e1fec3809201401f012b477e0",
+          "listing_sha256": "ee2053d2812bada146dbdde648af3066b507202b3ff8a6f63bc6cc50bee43798",
+          "complete_body": true,
+          "research_C": "gx9_scsi_e2_e4_mem_read"
+        },
+        {
+          "name": "scsi_cbw_dispatch",
+          "entry": 88070544,
+          "end_exclusive": 88070622,
+          "image_base": 87752704,
+          "instructions": 37,
+          "embedded_data_ranges": [],
+          "original_sha256": "31a1a6e66b1b8ae2e94385ee3cec122e7db8b2499b69e3f7bc36d87719312956",
+          "listing_sha256": "725f14404a42ef3e839831fc8cbf6db6be39a267434849f1f4773a952ef54c76",
+          "complete_body": true,
+          "research_C": "gx9_scsi_cbw_dispatch"
+        },
+        {
+          "name": "scsi_csw_ok_a",
+          "entry": 88070622,
+          "end_exclusive": 88070652,
+          "image_base": 87752704,
+          "instructions": 13,
+          "embedded_data_ranges": [],
+          "original_sha256": "92d27dcec671d035dd3b2fae92dab090eb5d9b70d6bbaf2b66986a30b139503a",
+          "listing_sha256": "b24718b1e55c79801ba3eb3581b72a6a88f20d2eb57683b889fce70549669084",
+          "complete_body": true,
+          "research_C": "gx9_scsi_csw_ok_a"
+        },
+        {
+          "name": "scsi_csw_ok_b",
+          "entry": 88070652,
+          "end_exclusive": 88070682,
+          "image_base": 87752704,
+          "instructions": 13,
+          "embedded_data_ranges": [],
+          "original_sha256": "4e4a3c1ed47f4639cf71a664241a6088b923e5194355327aae10d966b052657d",
+          "listing_sha256": "c8b87af16a77b67a20534a2f18a154d0c3426c3cc4c8a568ed880eb42a82ff74",
+          "complete_body": true,
+          "research_C": "gx9_scsi_csw_ok_b"
+        },
+        {
+          "name": "scsi_csw_ok_c",
+          "entry": 88070682,
+          "end_exclusive": 88070712,
+          "image_base": 87752704,
+          "instructions": 13,
+          "embedded_data_ranges": [],
+          "original_sha256": "9f50c1c01dbdc5cf635ad655a7e8737bc5bb6aa6e069afa574abf3e726ad4dd0",
+          "listing_sha256": "f6e75329e05863874ef9f13928c0a8b410de0ba075037040f0cc1b47307e00f1",
+          "complete_body": true,
+          "research_C": "gx9_scsi_csw_ok_c"
+        },
+        {
+          "name": "scsi_csw_ok_d",
+          "entry": 88070712,
+          "end_exclusive": 88070742,
+          "image_base": 87752704,
+          "instructions": 13,
+          "embedded_data_ranges": [],
+          "original_sha256": "d9629095cfff26aa7d6ad6774df30e83f1a2eb616d8c6ed89356a3c29a58e061",
+          "listing_sha256": "55f86e80c391534dbac92fd74e0fccc5c024dc2b8ed97b7eaaa32bb39beece1c",
+          "complete_body": true,
+          "research_C": "gx9_scsi_csw_ok_d"
+        },
+        {
+          "name": "scsi_csw_ok_e",
+          "entry": 88070742,
+          "end_exclusive": 88070772,
+          "image_base": 87752704,
+          "instructions": 13,
+          "embedded_data_ranges": [],
+          "original_sha256": "b28f8791a287cfb9eca3f9151e21c28564e5beb45126935c7d736a78d666e545",
+          "listing_sha256": "a075ad50d648780f4fa1ddee91ed29dc9cd248ea92f9284cf64ab42eaa79e894",
+          "complete_body": true,
+          "research_C": "gx9_scsi_csw_ok_e"
+        },
+        {
+          "name": "scsi_e5_done_dispatch",
+          "entry": 88070772,
+          "end_exclusive": 88070880,
+          "image_base": 87752704,
+          "instructions": 21,
+          "embedded_data_ranges": [
+            [
+              88070812,
+              88070872
+            ]
+          ],
+          "original_sha256": "cb97da14f5357d421c2633c858a1181db24d138aafd2f86789e208f140981a30",
+          "listing_sha256": "b0a4398dd6cf78464b124a327e5245d5f93544e7fbd5efd5830d22537354063c",
+          "complete_body": true,
+          "research_C": "gx9_scsi_e5_done_dispatch"
+        }
+      ],
+      "original_images": [
+        {
+          "path": "work/gx9-components-v14-decoded/program.plaintext.bin",
+          "base": 65536000,
+          "sha256": "1ea24a84e5bbc1fa24beef59628a8c0fc13d8de042efbe187730031dc4f263d5"
+        },
+        {
+          "path": "work/gx9-components-v14-decoded/postboot1.plaintext.bin",
+          "base": 75431936,
+          "sha256": "76e071e60e1c2cec98dd8bdda49fa0a02120e218e38ece36f97da3965b3b64ca"
+        },
+        {
+          "path": "work/gx9-components-v14-decoded/postboot5.plaintext.bin",
+          "base": 87752704,
+          "sha256": "ea085c958d0ff4b3bf0bf091f0a885357a65045348513d507acb75c70347f08e"
+        }
+      ],
+      "pinned_bindings": {
+        "usb_clk_mmio": 2083792408,
+        "usb_rst_mmio": 2083794068,
+        "usb_ctrl_mmio": 2080460800,
+        "usb_phy_mux_mmio": 2081751792,
+        "hw_spinlock_base": 393216,
+        "usb_irq_ids": [
+          806354947,
+          806354948
+        ],
+        "usb6c_ring_base": 145392964,
+        "usb6c_ring_slots": 10,
+        "scsi_cbw_base": 145392224,
+        "scsi_xfer_base": 145392392,
+        "scsi_stage_bank": 423454720,
+        "scsi_stage_raw": 423810048,
+        "nand_banks": {
+          "0x10": 1088028672,
+          "0x11": 1088159744,
+          "0x21": 1088290816,
+          "0x22": 1088421888
+        },
+        "ram_banks": {
+          "0x10_11": 65667072,
+          "0x21": 65929216,
+          "0x22": 66060288,
+          "0x30": 101870376
+        }
+      },
+      "tbb_tables": [
+        {
+          "function": "usb_hw_phy_reg_set",
+          "table_address": 88056112,
+          "entries": 8,
+          "targets": [
+            88056120,
+            88056126,
+            88056134,
+            88056142,
+            88056150,
+            88056158,
+            88056166,
+            88056174
+          ]
+        },
+        {
+          "function": "usb6c_mode_dispatch",
+          "table_address": 88084922,
+          "entries": 10,
+          "targets": [
+            88084940,
+            88084944,
+            88085000,
+            88085000,
+            88084932,
+            88084936,
+            88084940,
+            88085000,
+            88085000,
+            88084948
+          ]
+        },
+        {
+          "function": "usb6c_mode_dispatch",
+          "table_address": 88084972,
+          "entries": 7,
+          "targets": [
+            88084984,
+            88084988,
+            88084988,
+            88084996,
+            88084980,
+            88084992,
+            88084984
+          ]
+        },
+        {
+          "function": "usb6c_bus_evt_dispatch",
+          "table_address": 88085016,
+          "entries": 7,
+          "targets": [
+            88085032,
+            88085036,
+            88085040,
+            88085040,
+            88085024,
+            88085028,
+            88085032
+          ]
+        },
+        {
+          "function": "scsi_csw_finish",
+          "table_address": 88068098,
+          "entries": 6,
+          "targets": [
+            88068104,
+            88068104,
+            88068104,
+            88068104,
+            88068104,
+            88068110
+          ]
+        }
+      ]
+    }
+  ],
+  "research_C": {
+    "path": "research/decompiled/gx9_native_usb_lower_scsi.c",
+    "sha256": "191ec7585338a8f2bfbe5f68143bc4a8a51c993a36f4879495cc03d26e4c8a57",
+    "templates": 57,
+    "model_views": [
+      {
+        "model": "GX9",
+        "file": "/Volumes/X9 Pro/lumix-firmware-research/private/gx9-usb-lower-scsi-source-20261225-1/gx9-usb-lower-scsi.c",
+        "sha256": "191ec7585338a8f2bfbe5f68143bc4a8a51c993a36f4879495cc03d26e4c8a57",
+        "functions": 57,
+        "compile_command": [
+          "clang",
+          "-std=c11",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fsyntax-only",
+          "/Volumes/X9 Pro/lumix-firmware-research/private/gx9-usb-lower-scsi-source-20261225-1/gx9-usb-lower-scsi.c"
+        ],
+        "syntax_compilation_only": true
+      }
+    ]
+  },
+  "complete_model_functions": 57,
+  "original_instructions": 1743,
+  "tests_run": false,
+  "native_or_C_execution": false,
+  "camera_contacted": false,
+  "C_reconstruction_is_rebuildable_firmware": false,
+  "source_sha256": "92055e77cc99039bab3d7db00e499e29770f33a4e6340408f8fddc1c7f3c55ad",
+  "scope": "Qualify 57 complete GX9 ARM/Thumb lower USB HW, task 0x6c, and SCSI/E5 bodies.\n\nMaps GX9 postboot5.plaintext.bin (0x053b0000):\n- Cluster A (23 functions, 053f9dd0..053fa522): LDREX/STREX hardware spinlock,\n  USB PHY/clock power on/off (0x7c342618, 0x7c342c94, USB controller MMIO\n  0x7c015000+0x58, IRQs 0x30100003/0x30100004), bus-event bit-0 check, CPU->DMA\n  address translator, RTOS USB controller driver wrappers (0x48b09f0..0x48b0a5c),\n  and PHY mux register 0x7c1502f0 8-nibble writer.\n- Cluster B (10 functions, 05401140..05401306): Task 0x6c mailbox-0x76 ring\n  poster, init, mode get/set, 10-way mode + 7-way idle-config dispatcher,\n  7-way bus-event/disconnect dispatcher, flag 0x76 wrapper, reject reply, and\n  18B Device / 9B Configuration descriptor builders.\n- Cluster C (24 functions, 053fcfc8..053fdae0): Complete SCSI CBW (\"USBC\")\n  parser, 11-CDB dispatcher, CSW builder/finisher, sense codes, READ/WRITE\n  6/10/12, REQUEST SENSE, TEST UNIT READY, CDB E2/E4 CPU-memory read setup,\n  CDB E5 dispatcher and all 6 selectors (3d bank write, 3e bank/NAND read,\n  a3 raw storage info, a4 raw read, a5 raw write, a6 raw erase), plus E5\n  completion CSW wrappers.\nStatic Capstone disassembly and C11 syntax compilation only.\n"
+}

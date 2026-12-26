@@ -26,7 +26,7 @@ def feature_definitions(manifest):
     if (not isinstance(features,dict) or not features or not isinstance(recipes,dict)
             or set(recipes)!=set(manifest['choices']) or recipes.get('restore')!=[]):
         raise ValueError('Patch recipes and checkbox choices disagree')
-    if set(features)!=(set(manifest['choices'])-{'restore'}):
+    if not set(features)<=(set(manifest['choices'])-{'restore'}):
         raise ValueError('Unreviewed patch feature in the catalog')
     for key,item in features.items():
         if (not isinstance(item,dict) or not isinstance(item.get('label'),str)

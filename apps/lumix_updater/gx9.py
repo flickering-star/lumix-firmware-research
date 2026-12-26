@@ -100,7 +100,8 @@ def build(raw,key,codec,choice,*,assets,progress,camera_profile,model,delivery='
     selection=resolve_selection(choice,manifest);choice=selection.choice
     if delivery not in ('baked','plugin'):raise ValueError('Choose baked firmware or SD plugin')
     plan=manifest['choices'][choice]
-    if choice=='luts' and delivery=='plugin':plan=plan['deliveries']['plugin']
+    if 'luts' in selection.included and delivery=='plugin' and 'plugin' in plan.get('deliveries',{}):
+        plan=plan['deliveries']['plugin']
     else:delivery='baked'
     image=bytearray(raw);changed=[]
     if set(plan['components'])!={'program','eep_fix'}:raise ValueError('Unexpected GX9 patch component set')

@@ -1,7 +1,7 @@
 {
   "schema": "lumix-coordinated-is-interface-map",
-  "schema_version": 3,
-  "revision_date": "2026-11-30",
+  "schema_version": 4,
+  "revision_date": "2026-12-25",
   "documentation": "docs/lumix-dualis2-protocol.md",
   "status": "mapped software interfaces; incomplete physical DualIS2 protocol",
   "address_encoding": "hexadecimal strings; instruction addresses have Thumb bit clear",
@@ -36,7 +36,16 @@
         "first_ready_u32_offset": "0xbe4",
         "second_ready_u32_offset": "0xbe8",
         "admission_gate": "0x0418564c",
-        "gate_constructor_tables": ["0x0461b498", "0x0461b528"]
+        "gate_constructor_tables": ["0x0461b498", "0x0461b528"],
+        "mount_sequence_tables": ["0x0461b488", "0x0461b518"],
+        "runtime_startup_tables": ["0x0461f5c0", "0x0461f638"],
+        "caps_81ed_gate": "0x0418368c",
+        "caps_81ed_synthesis_parser": "0x0403a670",
+        "caps_81e9_gate": "0x041836b2",
+        "tables_cached_skip_gate": "0x04185550",
+        "table_pointer_binder": "0x041853ba",
+        "stroke_budget_mount_gate": "0x041836e0",
+        "stroke_budget_runtime_gate": "0x041836fc"
       },
       "input_routing": {
         "contract": "GX9_G9_input_routing_publication",
@@ -74,16 +83,72 @@
         "runtime_decision": "0x04183dea",
         "control_caller": "0x04181152",
         "constructors": {
+          "0x81ed": "0x0403a6a8",
+          "0x81e9": "0x0403a6c6",
+          "0xe0fd": "0x0403a6e0",
+          "0x81e8": "0x0403a8bc",
+          "0x81eb": "0x0403a86c",
+          "0x81ea": "0x0403a8a2",
+          "0x81ec": "0x0403a886",
+          "0xe0fe_mount": "0x0403a7b2",
+          "0xe0ff_mount": "0x0403a7c8",
+          "0xe0fe_runtime": "0x0403a7de",
+          "0xe0ff_runtime": "0x0403a7f4",
+          "0x81ee_active": "0x0403a74e",
+          "0x81ee_query": "0x0403a79c",
+          "0x81ef_poll": "0x0403a6f6",
+          "0x81ef_status8": "0x0403a83e",
           "0x6010": "0x0403a216",
           "0x6011": "0x0403a280",
           "0x6080": "0x0403a1e4",
           "0x6081": "0x0403a254"
         },
+        "table_buffer_base_pointer_slot": "0x05ec67d0",
+        "table_buffer_offsets": {
+          "0x81e8": "0x1060",
+          "0x81eb": "0x1080",
+          "0x81ec": "0xd000",
+          "0x81ea": "0x19000"
+        },
+        "header_81e8_consumer": "0x04139a32",
+        "circle_81ec_interpolator": "0x04184a90",
+        "circle_81ec_mount_min": "0x0418511c",
+        "circle_81ec_runtime_getter": "0x041850d4",
+        "circle_fallback_table_selector": "0x041845d0",
+        "ois_81ea_um_converter": "0x0418503e",
+        "ois_81ea_mdeg_helper": "0x04185364",
+        "stroke_budget_wrappers": {
+          "0xe0fe_mount": "0x04184188",
+          "0xe0ff_mount": "0x041841ae",
+          "0xe0fe_runtime": "0x041841d4",
+          "0xe0ff_runtime": "0x041841fa"
+        },
+        "stroke_budget_builders": {
+          "0xe0fe_mount": "0x041c3fb6",
+          "0xe0ff_mount": "0x041c4004",
+          "0xe0fe_runtime": "0x041c4052",
+          "0xe0ff_runtime": "0x041c40a0"
+        },
+        "dual_is_1_mode_selector": "0x041c415e",
+        "offset_clamp_helper": "0x041c41f6",
+        "offset_startup_handler": "0x041c423a",
+        "sync_81ef_poll_parser": "0x041c42ce",
+        "sync_81ef_status8_parser": "0x0403a80a",
+        "ratio_calculator": "0x041c21da",
+        "pair_producer": "0x041c23e0",
+        "pair_first_u16": "0x05fa2e26",
+        "pair_second_u16": "0x05fa2e28",
+        "ratio_threshold_ROM": "0x03f069c4",
+        "stroke_cap_table_ROM": "0x03f06d80",
+        "focal_length_mm_u16_state_offset": "0xb2c",
+        "lens_id_u16_state_offset": "0x500",
+        "vendor_id_u16_state_offset": "0xb74",
         "packed_weight_u16": "0x05ecb2b4",
         "length_adjust_u16": "0x05ecb2be",
         "weight_producer": "0x041c22a4",
         "weight_and_bit15_setter": "0x04185236",
         "flag_13_12_14_setter": "0x0418526c",
+        "flag_13_12_14_caller": "0x041c4734",
         "body_coefficient_store": "0x04139378",
         "physical_transport_and_lens_ACK_proven": false
       },
@@ -209,8 +274,15 @@
         "version_pointer_offset": "0x580",
         "first_ready_u32_offset": "0xbcc",
         "second_ready_u32_offset": "0xbd0",
-        "admission_gate": null,
-        "gate_constructor_tables": null
+        "admission_gate": "0x063b08d6",
+        "gate_constructor_tables": ["0x069204bc", "0x06920558"],
+        "mount_sequence_tables": ["0x069204ac", "0x06920548"],
+        "caps_81ed_gate": "0x063ae984",
+        "caps_81ed_synthesis_parser": "0x0624442e",
+        "caps_81e9_gate": "0x063ae9aa",
+        "tables_cached_skip_gate": "0x063b07da",
+        "table_pointer_binder": "0x063b069a",
+        "stroke_budget_mount_gate": "0x063ae9d8"
       },
       "input_routing": {
         "contract": "GX9_G9_input_routing_publication",
@@ -228,9 +300,80 @@
         "physical_sensor_identity_axes_units": null
       },
       "lens_commands": {
-        "descriptor_contract": null,
-        "descriptor_address": null,
-        "startup_reply_contract": null,
+        "descriptor_contract": "GX9_15_lens_descriptor",
+        "descriptor_address": "0x0851369c",
+        "payload_address": "0x085136c4",
+        "negotiation_constructor": "0x0624449e",
+        "startup_constructor": "0x0624450c",
+        "startup_reply_parser": "0x062444cc",
+        "startup_reply_buffer": "0x085136e6",
+        "startup_reply_contract": "GX9_15_startup_reply",
+        "startup_requested_u16_offset": "0xc6c",
+        "startup_reply_mode_u8_offset": "0xc6e",
+        "startup_reply_val1_s32_offset": "0xc70",
+        "startup_reply_val2_s32_offset": "0xc74",
+        "startup_mode_cache_u16": "0x081c4ec4",
+        "startup_high_measurement_pointer_slot": "0x086982c4",
+        "startup_high_measurement_s16_offset": "0x16",
+        "constructors": {
+          "0x81ed": "0x06244466",
+          "0x81e9": "0x06244484",
+          "0xe0fd": "0x0624449e",
+          "0x81e8": "0x062446b6",
+          "0x81eb": "0x06244666",
+          "0x81ea": "0x0624469c",
+          "0x81ec": "0x06244680",
+          "0xe0fe_mount": "0x062445ac",
+          "0xe0ff_mount": "0x062445c2",
+          "0xe0fe_runtime": "0x062445d8",
+          "0xe0ff_runtime": "0x062445ee",
+          "0x81ee_active": "0x0624450c",
+          "0x81ee_query": "0x06244598",
+          "0x81ef_poll": "0x062444b4",
+          "0x81ef_status8": "0x06244638",
+          "0x6010": "0x06243fec",
+          "0x6011": "0x06244048",
+          "0x6080": "0x06243fb8",
+          "0x6081": "0x0624401a"
+        },
+        "table_buffer_base_pointer_slot": "0x081bfc78",
+        "table_buffer_offsets": {
+          "0x81e8": "0x1060",
+          "0x81eb": "0x1080",
+          "0x81ec": "0xd000",
+          "0x81ea": "0x19000"
+        },
+        "circle_81ec_interpolator": "0x063afddc",
+        "circle_81ec_mount_min": "0x063b03b2",
+        "stroke_budget_wrappers": {
+          "0xe0fe_mount": "0x063af452",
+          "0xe0ff_mount": "0x063af478",
+          "0xe0fe_runtime": "0x063af49e",
+          "0xe0ff_runtime": "0x063af4c4"
+        },
+        "stroke_budget_builders": {
+          "0xe0fe_mount": "0x0628adba",
+          "0xe0ff_mount": "0x0628ae08",
+          "0xe0fe_runtime": "0x0628ae56",
+          "0xe0ff_runtime": "0x0628aea4"
+        },
+        "dual_is_1_mode_selector": "0x0628af12",
+        "offset_clamp_helper": "0x0628afac",
+        "offset_startup_handler": "0x0628aff0",
+        "sync_81ef_poll_parser": "0x0628b086",
+        "sync_81ef_status8_parser": "0x06244604",
+        "ratio_calculator": "0x06288b7c",
+        "pair_producer_body_block": "0x06288d90",
+        "pair_first_u16": "0x0830e76e",
+        "pair_second_u16": "0x0830e770",
+        "ratio_threshold_ROM": "0x061269c4",
+        "stroke_cap_table_ROM": "0x06126d80",
+        "lens_id_u16_state_offset": "0x5b0",
+        "packed_weight_u16": "0x081c4f10",
+        "weight_producer": "0x06288bfe",
+        "weight_and_bit15_setter": "0x063b0514",
+        "flag_13_12_14_setter": "0x063b0548",
+        "body_coefficient_store": "0x063a5bc6",
         "physical_transport_and_lens_ACK_proven": false
       },
       "sequencer": {
@@ -279,12 +422,53 @@
     "GX9_15_startup_reply": {
       "bytes": 9,
       "fields": [
-        {"offset": 0, "bytes": 1, "type": "u8", "state_offset": "0xc82", "name": "mode"},
-        {"offset": 1, "bytes": 4, "type": "u32", "state_offset": "0xc84", "name": "value_1_meaning_unresolved"},
-        {"offset": 5, "bytes": 4, "type": "u32", "state_offset": "0xc88", "name": "value_2_meaning_unresolved"}
+        {"offset": 0, "bytes": 1, "type": "u8", "state_offset_GX9": "0xc82", "state_offset_G9": "0xc6e", "name": "mode"},
+        {"offset": 1, "bytes": 4, "type": "s32", "state_offset_GX9": "0xc84", "state_offset_G9": "0xc70", "name": "axis_1_optical_offset_clamped_s16"},
+        {"offset": 5, "bytes": 4, "type": "s32", "state_offset_GX9": "0xc88", "state_offset_G9": "0xc74", "name": "axis_0_optical_offset_clamped_s16"}
       ],
+      "clamp_limit": "10 * LE16(state + 0x82)",
       "parser_checksum": "none in reviewed parser; preceding transport validation unresolved",
       "physical_ACK_frame": null
+    },
+    "GX9_G9_mft_dual_is_tables_and_budgets": {
+      "mount_order": ["0x81ed", "0x81e9", "0xe0fd", "0x81e8", "0x81eb", "0x81ea", "0x81ec", "0xe0ff", "0xe0fe"],
+      "caps_81ed_post_parse_synthesis": "if version >= 0x1900 && (caps & 0x2000): caps |= 0x0080; caps = (caps & ~0x000c) | ((caps & 0x4000) ? 0x0008 : 0x0004)",
+      "caps_81e9_gate": "(caps & 0x8000) != 0 && version >= 0x2200",
+      "lens_id_quirk_e0fd_gate": "if vendor_id == 2 && lens_id in {0x1027, 0x1030}: caps = (caps & ~0x0300) | 0x0100",
+      "header_81e8": {
+        "gate": "caps & 0x000c",
+        "consumed_bytes": 10,
+        "layout": ["3x (u8, u8) component byte pairs at +0..+5", "u16 LE gain_0_q10 at +6 (0 < v < 0x1000, default 0x0400)", "u16 LE gain_1_q10 at +8 (0 < v < 0x1000, default 0x0400)"]
+      },
+      "meta_81eb": {
+        "gate": "caps & 0x0800",
+        "payload_layout": null
+      },
+      "ois_stroke_81ea": {
+        "gate": "caps & 0x0080",
+        "layout": "u8 n_focus, u8 n_zoom, LE16[n_focus][n_zoom] (focus-major, Q10 degrees)",
+        "um_formula": "floor((raw_q10 * 1000.0 / 1024.0) * 62832.0 * focal_len_mm / 3600000.0)",
+        "mdeg_formula": "(raw_q10 * 1000) >> 10"
+      },
+      "circle_81ec": {
+        "gate": "caps & 0x0020",
+        "argument": "((caps >> 5) & 1) | (((caps >> 6) & 1) << 1)",
+        "layout": "u8 n_zoom, u8 n_focus, u8 focus_breaks[n_focus], u8 n_ap, LE16 ap_breaks[n_ap], LE16 grid1[n_ap][n_focus][n_zoom] (um), optional grid2 when caps & 0x0040",
+        "default_circle_um": 11505,
+        "runtime_lookup": "bilinear interpolation over (focus_breaks, ap_breaks) for Grid 1 (still) and Grid 2 (movie/crop)"
+      },
+      "stroke_budget_e0fe_e0ff": {
+        "mount_gate": "caps & 0x0003",
+        "runtime_gate": "(caps & 0x0003) != 0 && version >= 0x2100",
+        "sensor_diag_sq_still_f64": 114306034.0,
+        "sensor_diag_sq_movie_f64": 96366933.0,
+        "inv_sqrt2_f64": 0.707106782373095,
+        "primary_rom_limit_um": 600,
+        "rom_cap_table_um": [600, 650, 900, 1200, 1500, 750, 2000, 1397],
+        "formula": "min(ROM_limit, floor((R_circle - sqrt(diag_sq)) * 0.707106782373095))",
+        "lens_1027_quirk": "if lens_id == 0x1027 && lens_fw_ver <= 0x1000: budget_um = 400"
+      },
+      "dual_is_1_81ee_mode": "(caps & 3) == 1 ? 1 : (caps & 3) == 2 ? 2 : 0"
     },
     "GX9_15_sample_mailbox": {
       "bytes": 32,
@@ -508,11 +692,21 @@
         {"command": "0x6081", "kind": "other", "variant_bit_set": true, "length": 14}
       ],
       "earlier_AF_iris_fields": "native-owned; fixture zeros are not a general payload specification",
-      "packed_weight_bits": {"0..7": "weight0..200", "8..11": "preserved/unresolved", "12": "flag-setter argument1 bit0", "13": "flag-setter argument0 bit0", "14": "flag-setter argument2 bit0", "15": "cooperative-enable boolean in reviewed weight path"},
+      "packed_weight_bits": {
+        "0..7": "weight0..200",
+        "8..11": "preserved/unresolved",
+        "12": "flag-setter argument1 bit0 (GX9 0x041c4734: ([0x0656b04c+6]>>1)&1)",
+        "13": "flag-setter argument0 bit0 (GX9 0x041c4734: ([0x0656b04c+2]>>1)&1)",
+        "14": "flag-setter argument2 bit0 (GX9 0x041c4734: [0x05fa2da0+0x2e]&1)",
+        "15": "cooperative-enable boolean in reviewed weight path"
+      },
       "setter_admission": "caps & 0x000c",
       "body_coefficient_when_enabled": "(200 - applied_weight) / 200",
       "body_Q20": "trunc(body_coefficient * 1048576)",
-      "weight_pair_physical_units": null
+      "weight_pair_physical_units": "micrometers",
+      "pair_first_formula": "body_cap_um = min(ROM_cap, floor(floor(R_circle - sqrt(diag_sq)) * 0.707106782373095))",
+      "pair_second_formula": "lens_cap_um = floor((ois_deg_q10 * 1000.0 / 1024.0) * 62832.0 * focal_len_mm / 3600000.0)",
+      "ratio_thresholds_200": {"lower": 62, "upper": 160}
     }
   },
   "unresolved_for_complete_port": [
@@ -522,7 +716,7 @@
     "physical peer cache/alias/interrupt configuration and full normal sample-consumer dataflow",
     "complete actuator commands, feedback, body/lens timing and hardware compatibility",
     "image-derived input exclusion for the entire selected correction path",
-    "unreviewed G9/new-model descriptor, reply and peer fields"
+    "unreviewed G9 peer/mailbox fields and new-model descriptor, reply and peer bindings"
   ],
   "evidence": [
     "evidence/gx9-is-g9-native-reference.json",
