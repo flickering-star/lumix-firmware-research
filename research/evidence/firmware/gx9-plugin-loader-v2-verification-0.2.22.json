@@ -1,0 +1,492 @@
+{
+  "schema": 1,
+  "version": "0.2.22",
+  "passed": true,
+  "camera_contacted": false,
+  "hardware_confirmation": {
+    "camera": "Japanese DC-GX7MK3 (GX9 1.5)",
+    "confirmed_behavior": "Resident SD plugin loader v2 loads shipping GX9V15.PLG at normal boot and LUT library appears in Photo Style",
+    "confirmed_program_sha256": "9dab19e2d417b6685026dc006e0c8f4c61abba13814ae74ae7582508f2cf39cb",
+    "startup_upd_chord": "Q.MENU + UP + Playback + AF/AE LOCK while powering on"
+  },
+  "changed_files_vs_0221": [
+    "catalog.json",
+    "gx9/catalog.json",
+    "gx9/dualis2-plugin-program.lxdp",
+    "gx9/plugin-program.lxdp"
+  ],
+  "patch_assets_checked": 76,
+  "checkbox_combinations_checked": 36,
+  "gx9_plugin_loader_v2": {
+    "luts": {
+      "file": "plugin-program.lxdp",
+      "delta_bytes": 1364,
+      "patch_sha256": "f71c114572847de42d9c69703c10ec29f0acdd2e64ca75e1edf8ea338ba74b9b",
+      "target_sha256": "2d8a1c63739179a1dee0afef3db4d549ed8d15b4169a6bb70808f469611d2507"
+    },
+    "luts_dualis2": {
+      "file": "dualis2-plugin-program.lxdp",
+      "delta_bytes": 1370,
+      "patch_sha256": "16a76dee3cb6676bb46515ae9c789f6b0d3ec572c7a9ed13e79f860d0b0bfee6",
+      "target_sha256": "9dab19e2d417b6685026dc006e0c8f4c61abba13814ae74ae7582508f2cf39cb"
+    },
+    "catalog_sha256": "760f41b52f6a5f7479368ba1c004cc48c5a10081fa58507a723e3f35e6492616",
+    "resident_slices": [
+      {
+        "name": "cache",
+        "address": 74819392,
+        "bytes": 100,
+        "sha256": "127dc08c08b682aad334873f212055a80c5b8df0a740d97365c9782836b7f2e5"
+      },
+      {
+        "name": "plugin_sync_entry",
+        "address": 74819520,
+        "bytes": 12,
+        "sha256": "d349217a3e988da0491d1dc7121c6c2e1bf17a3fc9b7ca776da791c3f66d552a"
+      },
+      {
+        "name": "fixed_entry",
+        "address": 74817600,
+        "bytes": 1264,
+        "sha256": "2415e762f07dc062fd92e69d3ec2e1f62f09891632ad867cf0815a6a9894c24c"
+      },
+      {
+        "name": "hook",
+        "address": 74817536,
+        "bytes": 36,
+        "sha256": "29d313fc29e34a5681f0568c53a759d6d08daeb7be263de9db769778f5529c13"
+      }
+    ],
+    "entry_points": {
+      "gx9_plugin_dma_sync": "0x475a741",
+      "gx9_plugin_code_sync": "0x475a769",
+      "gx9_plugin_sync_entry": "0x475a7c1",
+      "gx9_plugin_fixed_start": "0x475a041",
+      "gx9_plugin_fixed_hook": "0x475a001"
+    },
+    "plugin_dualis2_1byte_diff_verified": true,
+    "hardware_confirmed_program_sha256_matched": true
+  },
+  "gx9_plugin_loader_v2_e2e_emulation": {
+    "luts_plugin": {
+      "program_sha256": "2d8a1c63739179a1dee0afef3db4d549ed8d15b4169a6bb70808f469611d2507",
+      "upd_sha256": "a1a0835721c670f940ee84876a4da9b5d6fd52c9a68d9374553b8a09caa913c6",
+      "extra_files": [
+        {
+          "file": "GX9V15.PLG",
+          "bytes": 36560,
+          "sha256": "cfc5528194759143ff2e2d3066da60941d74eab249f0e17c03d0ac1da1f61876"
+        }
+      ],
+      "compat": {
+        "usb_policy_guards_preserved": true,
+        "plugin_boot_guards_preserved": true,
+        "lut_call_site_preimage_preserved": true,
+        "lut_slice_count_verified": 10,
+        "lut_runtime_bindings_total": 106,
+        "lut_runtime_bindings_in_program_verified": 54,
+        "overlaps_with_lut_or_plugin_patches": 0,
+        "dualis_mode_byte": "0x01 (stock Dual I.S. 1)"
+      },
+      "native_dualis2": null,
+      "e2e_no_sd": {
+        "scenario": "no_sd",
+        "reached_original_0x04094428": true,
+        "all_registers_sp_lr_apsr_preserved": true,
+        "phase": 1,
+        "prep_rc": "0x0",
+        "open_rc": "0x0",
+        "prep_calls": 0,
+        "release_calls": 0,
+        "delay_calls": [],
+        "postboot_waits": [],
+        "cache_ops": 0
+      },
+      "e2e_lut_plugin": {
+        "scenario": "lut_plugin",
+        "reached_original_0x04094428": true,
+        "all_registers_sp_lr_apsr_preserved": true,
+        "phase": 6,
+        "prep_rc": "0x0",
+        "open_rc": "0x0",
+        "prep_calls": 1,
+        "release_calls": 1,
+        "delay_calls": [],
+        "postboot_waits": [
+          [
+            "0x2",
+            "0xffffffff"
+          ]
+        ],
+        "cache_ops": 126,
+        "reached_gx9_lut_start": true,
+        "lut_start_api_addr": "0x475b04c",
+        "lut_slices_copied_and_verified": 10
+      },
+      "e2e_diag_plugin": null
+    },
+    "luts_dualis2_plugin": {
+      "program_sha256": "9dab19e2d417b6685026dc006e0c8f4c61abba13814ae74ae7582508f2cf39cb",
+      "upd_sha256": "baf1238de213e08f7cc91f215322ec9487372ffd804d626bed76653483e15fc1",
+      "extra_files": [
+        {
+          "file": "GX9V15.PLG",
+          "bytes": 36560,
+          "sha256": "cfc5528194759143ff2e2d3066da60941d74eab249f0e17c03d0ac1da1f61876"
+        }
+      ],
+      "compat": {
+        "usb_policy_guards_preserved": true,
+        "plugin_boot_guards_preserved": true,
+        "lut_call_site_preimage_preserved": true,
+        "lut_slice_count_verified": 10,
+        "lut_runtime_bindings_total": 106,
+        "lut_runtime_bindings_in_program_verified": 54,
+        "overlaps_with_lut_or_plugin_patches": 0
+      },
+      "native_dualis2": {
+        "body_mode_getter_return": 2,
+        "e0fd_04e5_param": "0x6",
+        "e0fd_04e5_second_ready_set": true,
+        "e0fd_0001_first_ready_preserved": true,
+        "mode_consumer_04e5_direct_branch": true,
+        "active_dual_is_level_second_ready": 2,
+        "active_dual_is_level_first_ready": 1,
+        "offline_cortex_a7_checks_passed": true
+      },
+      "e2e_no_sd": {
+        "scenario": "no_sd",
+        "reached_original_0x04094428": true,
+        "all_registers_sp_lr_apsr_preserved": true,
+        "phase": 1,
+        "prep_rc": "0x0",
+        "open_rc": "0x0",
+        "prep_calls": 0,
+        "release_calls": 0,
+        "delay_calls": [],
+        "postboot_waits": [],
+        "cache_ops": 0
+      },
+      "e2e_lut_plugin": {
+        "scenario": "lut_plugin",
+        "reached_original_0x04094428": true,
+        "all_registers_sp_lr_apsr_preserved": true,
+        "phase": 6,
+        "prep_rc": "0x0",
+        "open_rc": "0x0",
+        "prep_calls": 1,
+        "release_calls": 1,
+        "delay_calls": [],
+        "postboot_waits": [
+          [
+            "0x2",
+            "0xffffffff"
+          ]
+        ],
+        "cache_ops": 126,
+        "reached_gx9_lut_start": true,
+        "lut_start_api_addr": "0x475b04c",
+        "lut_slices_copied_and_verified": 10
+      },
+      "e2e_diag_plugin": {
+        "scenario": "diag_plugin",
+        "reached_original_0x04094428": true,
+        "all_registers_sp_lr_apsr_preserved": true,
+        "phase": 6,
+        "prep_rc": "0x0",
+        "open_rc": "0x0",
+        "prep_calls": 2,
+        "release_calls": 2,
+        "delay_calls": [
+          30
+        ],
+        "postboot_waits": [
+          [
+            "0x2",
+            "0xffffffff"
+          ]
+        ],
+        "cache_ops": 14,
+        "isboot_bytes": 64,
+        "isboot_magic": "GISB",
+        "isboot_body_mode": 2,
+        "isboot_crc_ok": true,
+        "diag_hooks_installed": {
+          "ui_0x03f6d610": "0xde50f005",
+          "is_0x041c37a8": "0xf5aef1af"
+        }
+      }
+    }
+  },
+  "gx9_cases": [
+    {
+      "model": "DC-GX9",
+      "requested": [],
+      "delivery": "baked",
+      "choice": "restore",
+      "program_sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
+      "upd_sha256": "c08354c91d083d74b274c4884ab4f06d3f72e47ea289ea80c9685f2292f5b801",
+      "extra_files": [],
+      "emulation": null,
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "stable"
+      ],
+      "delivery": "baked",
+      "choice": "stable",
+      "program_sha256": "730dbad920376dc3bfe364ec5b0edf2630f2f5711dd4ae5d51c2e2a262409ab2",
+      "upd_sha256": "424d5813c0d8c78ed9f7cadaab24fbcb6a737477607599876b8bc6e2f5defd31",
+      "extra_files": [],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "luts"
+      ],
+      "delivery": "baked",
+      "choice": "luts",
+      "program_sha256": "8b732221fa3da4041f0018c047f8d395b3e510f0641e114104986137bf1a9d02",
+      "upd_sha256": "3155761919c55438bd1d75f3256fe459e4ea9c1d3e4576892a630fd89dba4d42",
+      "extra_files": [],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "luts"
+      ],
+      "delivery": "plugin",
+      "choice": "luts",
+      "program_sha256": "2d8a1c63739179a1dee0afef3db4d549ed8d15b4169a6bb70808f469611d2507",
+      "upd_sha256": "a1a0835721c670f940ee84876a4da9b5d6fd52c9a68d9374553b8a09caa913c6",
+      "extra_files": [
+        "GX9V15.PLG"
+      ],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "dualis2"
+      ],
+      "delivery": "baked",
+      "choice": "dualis2",
+      "program_sha256": "8674075749fc69a823a6cd8349c863c3bea6f16e8234287f0ca70355785966be",
+      "upd_sha256": "81fb1856d7043aaaddc00d0fb412b0520f391564212e46bd3bbfcdf4f9894671",
+      "extra_files": [],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "dualis2"
+      ],
+      "delivery": "baked",
+      "choice": "dualis2",
+      "program_sha256": "8674075749fc69a823a6cd8349c863c3bea6f16e8234287f0ca70355785966be",
+      "upd_sha256": "81fb1856d7043aaaddc00d0fb412b0520f391564212e46bd3bbfcdf4f9894671",
+      "extra_files": [],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "luts",
+        "dualis2"
+      ],
+      "delivery": "baked",
+      "choice": "luts_dualis2",
+      "program_sha256": "20e457de43f635c8c91b5f751ff533938efbc49c5bb53aa9e545bcc513e76b38",
+      "upd_sha256": "ab4d7676922b84485133348956765d0a0f8b22df2a0478fd39292660fa1757f6",
+      "extra_files": [],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX9",
+      "requested": [
+        "luts",
+        "dualis2"
+      ],
+      "delivery": "plugin",
+      "choice": "luts_dualis2",
+      "program_sha256": "9dab19e2d417b6685026dc006e0c8f4c61abba13814ae74ae7582508f2cf39cb",
+      "upd_sha256": "baf1238de213e08f7cc91f215322ec9487372ffd804d626bed76653483e15fc1",
+      "extra_files": [
+        "GX9V15.PLG"
+      ],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX7MK3",
+      "requested": [
+        "luts",
+        "dualis2"
+      ],
+      "delivery": "plugin",
+      "choice": "luts_dualis2",
+      "program_sha256": "9dab19e2d417b6685026dc006e0c8f4c61abba13814ae74ae7582508f2cf39cb",
+      "upd_sha256": "baf1238de213e08f7cc91f215322ec9487372ffd804d626bed76653483e15fc1",
+      "extra_files": [
+        "GX9V15.PLG"
+      ],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    },
+    {
+      "model": "DC-GX7MK3",
+      "requested": [
+        "dualis2"
+      ],
+      "delivery": "baked",
+      "choice": "dualis2",
+      "program_sha256": "8674075749fc69a823a6cd8349c863c3bea6f16e8234287f0ca70355785966be",
+      "upd_sha256": "81fb1856d7043aaaddc00d0fb412b0520f391564212e46bd3bbfcdf4f9894671",
+      "extra_files": [],
+      "emulation": {
+        "s1_same": "0x33",
+        "s1_mask1": "0x33",
+        "s1_older": "0x33",
+        "s1_zero": "0xe0",
+        "s1_wrong": "0x80",
+        "s2_same": "0x0",
+        "s2_mode3": "0x0",
+        "s2_older": "0x0",
+        "s2_wrong": "0x80000064"
+      },
+      "passed": true
+    }
+  ],
+  "gm_cases_count": 8,
+  "gm_0220_upgrade_cases_count": 8,
+  "gm_official_cases_count": 7,
+  "gm1s_inspect_guard": {
+    "stock_accepted": true,
+    "patched_0221_accepted": true,
+    "bad_opcode_refused": true,
+    "unrelated_byte_refused": true
+  },
+  "gm1s_0100": {
+    "usb_inspect": true,
+    "usb_enable_addr": "0x70a4eb70",
+    "bad_0106_patch_refused": true,
+    "cases": {
+      "stable": {
+        "upd_sha256": "c53a91767636c797e0213f6ea9e3680c8ba77a3994f5c09f7e1cf0bb42ba026e",
+        "target_rev": "0106",
+        "passed": true
+      },
+      "luts": {
+        "upd_sha256": "e725144fa0c28bd85ffa4914c3a5116668f4c7af879db252f91119a4a06d7a1b",
+        "target_rev": "0106",
+        "passed": true
+      },
+      "xpan": {
+        "upd_sha256": "42d95b562c91ffddb6bc91d8307b6de11765786d092ccdddbc14585d5ec4febe",
+        "target_rev": "0106",
+        "passed": true
+      },
+      "restore": {
+        "upd_sha256": "421080e35df2ed250f17c4d8db4c797456595f9317fe1f33bd0194a8a428e4b2",
+        "target_rev": "0100",
+        "passed": true
+      }
+    },
+    "emulation": {
+      "s1_0107_policy0": "0x33",
+      "s2_0107_policy0": "0x0"
+    }
+  },
+  "refusals_count": 26,
+  "emulation_executed": true
+}

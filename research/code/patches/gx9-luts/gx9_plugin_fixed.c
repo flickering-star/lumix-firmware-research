@@ -15,6 +15,8 @@
 #define CONTEXT ((struct gx9_native_plugin_loader *)GX9_FIXED_CONTEXT)
 #define IO (CONTEXT->io)
 #define PHASE (*(volatile u32 *)GX9_FIXED_PHASE)
+#define DIAG_PREP_RC (*(volatile u32 *)(GX9_FIXED_PHASE + 4u))
+#define DIAG_OPEN_RC (*(volatile u32 *)(GX9_FIXED_PHASE + 8u))
 
 typedef u32 (*parse_fn)(const char *,u32 *,const char **,u16 *);
 typedef u32 (*open_fn)(u32,u32 *,const char *,u32);
@@ -42,17 +44,27 @@ u32 gx9_plugin_fixed_start(void *unused) {
     u8 *dst=(u8 *)GX9_FIXED_STAGE;
     (void)unused;
     b->error=b->loaded_bytes=b->entry=0;b->plugin_status=0;b->api.image_bytes=0;
-    PHASE=0;
+    PHASE=0;DIAG_PREP_RC=0;DIAG_OPEN_RC=0;
     if (*(const volatile u32 *)0x04027808u!=0x8b40486au ||
         *(const volatile u32 *)0x040279b4u!=0x03f18000u ||
         *(const volatile u32 *)0x04200494u!=0x1651f240u) return 0;
     PHASE=1;
     if (((u32 (*)(u32))0x040ebc85u)(0)!=1) return 0;
     if (((u32 (*)(u32,u32))0x04177b0fu)(drive,1)) {
-        PHASE=2;
-        ((u32 (*)(u32 *,u32,u32))0x04179d07u)(&drive,0,0);
-        PHASE=3;
-        if (drive==0x18dcd3d8u) prepared_drive=drive;
+        u32 attempt;
+        for (attempt=0;attempt<2u;++attempt) {
+            drive=0x18dcd3d8u;
+            PHASE=2;
+            DIAG_PREP_RC=((u32 (*)(u32 *,u32,u32))0x04179d07u)(&drive,0,0);
+            PHASE=3;
+            if (drive==0x18dcd3d8u) prepared_drive=drive;
+            if (drive==0x18dcd3d8u && !((u32 (*)(u32,u32))0x04177b0fu)(drive,1)) break;
+            if (prepared_drive) {
+                ((u32 (*)(u32))0x04179e73u)(prepared_drive);
+                prepared_drive=0;
+            }
+            if (!attempt) ((void (*)(u32))0x041b2f35u)(30u);
+        }
         b->error=1;
         if (drive!=0x18dcd3d8u || ((u32 (*)(u32,u32))0x04177b0fu)(drive,1)) goto out;
     }
@@ -64,7 +76,8 @@ u32 gx9_plugin_fixed_start(void *unused) {
     if (((parse_fn)0x040ebb49u)((const char *)path,&drive,&relative,&index) ||
         !drive || !relative || index) goto out;
     b->error=3;
-    if (((open_fn)0x0409a0a5u)(drive,&fd,relative,GX9_NATIVE_FILE_READ_EXISTING)) goto out;
+    DIAG_OPEN_RC=((open_fn)0x0409a0a5u)(drive,&fd,relative,GX9_NATIVE_FILE_READ_EXISTING);
+    if (DIAG_OPEN_RC) goto out;
     b->error=4;
     if (!read_exact(fd,64)) goto close;
     b->error=5;
@@ -106,6 +119,14 @@ close:
     b->api.workspace_address=GX9_FIXED_WORK;b->api.workspace_bytes=64;
     b->entry=(GX9_FIXED_STAGE+entry)|flags;
     ((void (*)(void *,u32))GX9_FIXED_CODE_SYNC)(dst,payload);
+    /* Wait for postboot1 (0x047f0000..0x04c30000) to finish loading from NAND
+     * before entering the plugin so LUT plugins can safely check/bind postboot1
+     * addresses. 0x0407e49c(2, -1) uses TWF_ANDW (mode 0, non-clearing), so
+     * stock boot's later wait in 0x0407e4e4 still sees bit 2 set.
+     */
+    PHASE=5;
+    ((u32 (*)(u32,u32))0x0407e49du)(2u,0xffffffffu);
+    PHASE=6;
     b->plugin_status=((gx9_sd_plugin_entry)b->entry)(&b->api);
     route=GX9_SD_BOOT_PLUGIN;
 out:

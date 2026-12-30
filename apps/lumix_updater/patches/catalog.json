@@ -40,8 +40,8 @@
   "model_catalog_sha256": {
     "DMC-GM1": "bca0767b5449c3d717c6481ff773d99ed9eaf4d8a939053130a6ba35fa602ece",
     "DMC-GM1S": "ad3ed69b8ea85fb28514f27b62de1ed15de3f9d8adcd069ca2f344156a5e5f56",
-    "DC-GX9": "df1dc833ee4895b9d3cda34e93a4fcafdf59b737cf69d5b440fc21994617ed17",
-    "DC-GX7MK3": "df1dc833ee4895b9d3cda34e93a4fcafdf59b737cf69d5b440fc21994617ed17"
+    "DC-GX9": "760f41b52f6a5f7479368ba1c004cc48c5a10081fa58507a723e3f35e6492616",
+    "DC-GX7MK3": "760f41b52f6a5f7479368ba1c004cc48c5a10081fa58507a723e3f35e6492616"
   },
   "choices": {
     "stable": {

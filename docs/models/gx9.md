@@ -3,8 +3,8 @@
 The app targets firmware 1.5 only. Japanese GX7MK3 and global GX9
 use the same retained 1.5 payload, with different normal Playback filenames:
 `GX7M3V15.bin` and `GX9__V15.bin`. Both startup paths use `MC282.upd`.
-Japanese GX7MK3 startup UPD is owner-confirmed with Playback +
-AF/AE LOCK + UP while powering on. Global GX9 activation remains
+Japanese GX7MK3 startup UPD is owner-confirmed with **Q.MENU + UP +
+Playback + AF/AE LOCK while powering on**. Global GX9 activation remains
 independently unconfirmed.
 
 ## Update policy and components
@@ -28,8 +28,16 @@ tree exposes CPU3 and a 47 MiB region; that does not identify every RTOS task/co
 
 - **10-cell LUT library (baked or SD plugin):** Baked and SD-plugin LUT deliveries
   share an implementation and differ in storage policy (internal `B:` vs SD-only
-  `GX9V15.PLG`). SD plugin delivery is recommended. Switching profiles can briefly
-  pause live view.
+  `GX9V15.PLG`). SD plugin delivery is recommended. Updater 0.2.22 fixes the
+  resident SD plugin loader by moving its `TASK1_STARTUP` hook from `0x03f78e2c`
+  (before `PMIC_INIT` `0x0420111a` at `0x03f78e90`, where the SD power/voltage
+  rail was still uninitialized on normal boot) to `0x03f78ed6` (`bl 0x04094428`),
+  adding a 30 ms `DRIVE_PREP` retry for slow/large SDXC cards and an idempotent
+  non-clearing `postboot1` wait (`0x0407e49c(2, 0xffffffff)`) before entering
+  the plugin while keeping the `GX9V15.PLG` ABI unchanged. SD plugin LUT loading
+  is owner-confirmed on Japanese DC-GX7MK3 (see
+  [gx9-plugin-loader-v2-verification-0.2.22.json](../../research/evidence/firmware/gx9-plugin-loader-v2-verification-0.2.22.json)).
+  Switching profiles can briefly pause live view.
 - **Persistent policy-patch version-check bypass:** Updater 0.2.21 disables
   Stage 1 (`0x03f6d9de`) and Stage 2 (`0x040157a2`) version/build-ID rejection in
   every non-restore recipe so unmodified official `GX9__V15.bin` / `GX7M3V15.bin`

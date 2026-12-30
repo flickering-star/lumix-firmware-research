@@ -1,9 +1,12 @@
-/* Fixed post-UPD wrapper. Preserve all original integer inputs, flags, SP/LR,
- * call the fixed entry with no configuration dependency, then invoke stock.
- * The entry ignores its first argument. No original boot routine is moved.
+/* Fixed TASK1_STARTUP plugin hook wrapper. Preserve all original integer
+ * inputs, flags, SP/LR, call the fixed entry with no configuration dependency,
+ * then tail-branch to the original call target. No original boot routine is moved.
  */
 #ifndef GX9_PLUGIN_FIXED_ENTRY
 #error GX9_PLUGIN_FIXED_ENTRY must name the reviewed fixed-entry code
+#endif
+#ifndef GX9_PLUGIN_FIXED_ORIGINAL
+#define GX9_PLUGIN_FIXED_ORIGINAL 0x04094429
 #endif
 .syntax unified
 .arch armv7-a
@@ -24,5 +27,5 @@ gx9_plugin_fixed_hook:
     ldr.w pc,.Loriginal
     .balign 4
 .Lentry: .word GX9_PLUGIN_FIXED_ENTRY
-.Loriginal: .word 0x03f78571
+.Loriginal: .word GX9_PLUGIN_FIXED_ORIGINAL
 .size gx9_plugin_fixed_hook,.-gx9_plugin_fixed_hook

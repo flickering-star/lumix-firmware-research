@@ -344,7 +344,7 @@ class App:
         key=list(FORMATS)[self.format_menu.current()];self.format.set(key);self.format_hint.set(FORMATS[key][1])
         if self.workflow.inspection and model_spec(self.workflow.inspection.model).get('family')=='gx9':
             if key=='ahx':key='upd';self.format_menu.current(2);self.format.set(key)
-            startup=('GX7MK3: hold Playback + AF/AE LOCK + UP while powering on.'
+            startup=('GX7MK3: hold Q.MENU + UP + Playback + AF/AE LOCK while powering on.'
                 if self.workflow.inspection.model=='DC-GX7MK3' else 'Global GX9 startup buttons remain unconfirmed.')
             self.format_hint.set('MC282.upd requires established policy1. '+startup if key=='upd' else
                 'GX9/GX7MK3: normal Playback update, using the detected model’s filename. Modified firmware requires live policy1; Enable this update is available after preparation.')

@@ -1,6 +1,6 @@
 # Desktop updater
 
-The [public 0.2.21 release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.21) (see [RELEASE-NOTES.md](../../RELEASE-NOTES.md))
+The [public 0.2.22 release](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.22) (see [RELEASE-NOTES.md](../../RELEASE-NOTES.md))
 supports reviewed GM1, GM1S, GM5 and GX9/GX7MK3 builds. It prepares SD update files; it does
 not flash the camera over USB or write the SD card automatically.
 
@@ -96,7 +96,10 @@ Completed backups are checked locally and against available USB identity and
 
 ## GX9 delivery and Experimental Dual I.S. 2
 
-The plugin output includes `GX9V15.PLG` and the minimal loader update. Keep the
+The plugin output includes `GX9V15.PLG` and the minimal loader update (fixed in
+0.2.22 to hook `TASK1_STARTUP` at `0x03f78ed6` after `PMIC_INIT` `0x0420111a`,
+with a 30 ms `DRIVE_PREP` retry and `postboot1` wait — owner-confirmed loading
+the 10-cell LUT library on Japanese DC-GX7MK3). Keep the
 matching PLG at the SD root. It stores LUT tables, opacity and tuning on SD;
 baked firmware uses internal B: storage. There is no store migration. Switching
 profiles can briefly pause live view, so it is a little slower than native style
@@ -110,8 +113,7 @@ Dual I.S. 2 lens with updated lens firmware (Dual I.S. 1 lenses fall back to
 Dual I.S. 1), and stabilization performance remains under evaluation. After
 installation, power off and reinsert the battery once.
 
-On Japanese GX7MK3, startup `MC282.upd` is owner-confirmed with **Playback +
-AF/AE LOCK + UP while powering on**, the service chord with UP in
-place of RIGHT. Modified UPD requires established policy 1. The global GX9
+On Japanese GX7MK3, startup `MC282.upd` is owner-confirmed with **Q.MENU + UP +
+Playback + AF/AE LOCK while powering on**. Modified UPD requires established policy 1. The global GX9
 combination is not independently confirmed; normal Playback BIN remains
 available with the model-specific filename. Read the [known issues](known-issues.md).

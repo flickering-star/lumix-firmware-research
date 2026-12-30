@@ -10,7 +10,7 @@
       "description": "Original GX9 1.5 with stored policy 1 and firmware version-check bypass (accepts equal/older unmodified official Panasonic stock .bin files directly); native language behavior.",
       "limitations": [
         "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
-        "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
+        "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Q.MENU + UP + Playback + AF/AE LOCK while powering on. The global GX9 combination is not independently confirmed.",
         "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only.",
         "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
       ],
@@ -39,7 +39,7 @@
         "Baked LUT tables, opacity and per-cell contrast, sharpness, noise reduction and saturation use the camera\u2019s native internal B: filesystem. No SD plugin is installed.",
         "Switching profiles can briefly pause live view. It is a little slower than native style switching; the owner reports the current build works properly.",
         "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
-        "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
+        "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Q.MENU + UP + Playback + AF/AE LOCK while powering on. The global GX9 combination is not independently confirmed.",
         "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only.",
         "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
       ],
@@ -68,17 +68,17 @@
             "Keep GX9V15.PLG at the SD root. Plugin LUT tables, opacity and tuning use SD only. Without the plugin, the loader follows standard startup. Baked storage is not migrated.",
             "Switching profiles can briefly pause live view. It is a little slower than native style switching; the owner reports the current build works properly.",
             "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
-            "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
+            "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Q.MENU + UP + Playback + AF/AE LOCK while powering on. The global GX9 combination is not independently confirmed.",
             "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only.",
             "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
           ],
           "components": {
             "program": {
               "source_sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
-              "target_sha256": "35c5f0970aea546f416bd3ca4924ab51705de0b2ff77d71e99f9d853201bf03f",
+              "target_sha256": "2d8a1c63739179a1dee0afef3db4d549ed8d15b4169a6bb70808f469611d2507",
               "write_bytes": 9895936,
               "file": "plugin-program.lxdp",
-              "patch_sha256": "849a342010349f1e53e86ca8a3a1ba64f78f4ff0a8312283f7115c41d7d0e0f8"
+              "patch_sha256": "f71c114572847de42d9c69703c10ec29f0acdd2e64ca75e1edf8ea338ba74b9b"
             },
             "eep_fix": {
               "source_sha256": "e1a6a8d65902cdc8755aa38562411e9b33e4c2234c028182881883e1b4bf3fa2",
@@ -104,7 +104,7 @@
       "description": "The original complete Panasonic 1.5 update.",
       "limitations": [
         "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
-        "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
+        "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Q.MENU + UP + Playback + AF/AE LOCK while powering on. The global GX9 combination is not independently confirmed.",
         "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only."
       ],
       "components": {
@@ -133,7 +133,7 @@
         "Requires a Dual I.S. 2 capable lens with updated lens firmware; Dual I.S. 1-only lenses fall back to Dual I.S. 1 automatically.",
         "After installation, power off and remove/reinsert the battery once before testing. Revert to stock Dual I.S. 1 at any time by flashing a recipe without Dual I.S. 2.",
         "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
-        "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
+        "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Q.MENU + UP + Playback + AF/AE LOCK while powering on. The global GX9 combination is not independently confirmed.",
         "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only.",
         "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
       ],
@@ -166,7 +166,7 @@
         "Baked LUT tables, opacity and per-cell contrast, sharpness, noise reduction and saturation use the camera\u2019s native internal B: filesystem. No SD plugin is installed.",
         "Switching profiles can briefly pause live view. It is a little slower than native style switching; the owner reports the current build works properly.",
         "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
-        "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
+        "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Q.MENU + UP + Playback + AF/AE LOCK while powering on. The global GX9 combination is not independently confirmed.",
         "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only.",
         "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
       ],
@@ -199,17 +199,17 @@
             "Keep GX9V15.PLG at the SD root. Plugin LUT tables, opacity and tuning use SD only. Without the plugin, the loader follows standard startup. Baked storage is not migrated.",
             "Switching profiles can briefly pause live view. It is a little slower than native style switching; the owner reports the current build works properly.",
             "GX9 modified updates use policy1. A USB policy change affects live RAM; persistence across switching off is not assumed.",
-            "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Playback + AF/AE LOCK + UP while powering on. The global GX9 combination is not independently confirmed.",
+            "MC282.upd startup is owner-confirmed on Japanese GX7MK3: Q.MENU + UP + Playback + AF/AE LOCK while powering on. The global GX9 combination is not independently confirmed.",
             "Keep a same-body backup before modifications. This app\u2019s full32MiB backup/AHX feature supports GM cameras only.",
             "Includes the firmware version-check bypass (Stage 1 preflight and Stage 2 install header policy) so unmodified official Panasonic stock .bin files of equal or older version can be flashed directly. Model name, container magic, digest, CRC32 and signature checks remain enforced; first-flash USB RAM unlock stays policy-only."
           ],
           "components": {
             "program": {
               "source_sha256": "72f1c9063ed462c6105f1f7ddfadef582d7c832a6aa394ce1e87a1790b03c65c",
-              "target_sha256": "75e84ee1d639f853884815dca526972b1f1f36dccab93af7f87df468199f7668",
+              "target_sha256": "9dab19e2d417b6685026dc006e0c8f4c61abba13814ae74ae7582508f2cf39cb",
               "write_bytes": 9895936,
               "file": "dualis2-plugin-program.lxdp",
-              "patch_sha256": "fad914fe2f2b02ab56007184cb373f027c5c8882e4f32fa1d65107a8a8ed3682"
+              "patch_sha256": "16a76dee3cb6676bb46515ae9c789f6b0d3ec572c7a9ed13e79f860d0b0bfee6"
             },
             "eep_fix": {
               "source_sha256": "e1a6a8d65902cdc8755aa38562411e9b33e4c2234c028182881883e1b4bf3fa2",
@@ -239,10 +239,12 @@
     "plugin_candidate": 8,
     "shared_patch_sha256": "c67c304fdc8290d92f03f33cee20584ca1b1381d81179b3407a8cc55fd350d16",
     "owner_reports_current_package_working": true,
-    "individually_tested_delivery_unspecified": true,
+    "individually_tested_delivery_unspecified": false,
     "known_profile_switch_pause": true,
-    "plugin_loader_UPD_unchanged": true,
-    "new_original_native_function_body_changes": false
+    "plugin_loader_UPD_unchanged": false,
+    "new_original_native_function_body_changes": false,
+    "sd_plugin_owner_confirmed_on_gx7mk3": true,
+    "plugin_loader_revision": "v2-post-pmic-0x03f78ed6"
   },
   "patch_selection": {
     "schema": 1,
@@ -321,5 +323,50 @@
       ]
     },
     "updated_utc": "2026-12-26T15:50:39.296324+00:00"
+  },
+  "sd_plugin_loader_fix": {
+    "old_hook_site": "0x3f78e2c",
+    "old_hook_restored_to_stock": "0x3f78570",
+    "new_hook_site": "0x3f78ed6",
+    "new_hook_original_target": "0x4094428",
+    "pmic_init_call_site": "0x03f78e90 -> 0x0420111a",
+    "drive_prep_retry_delay_ms": 30,
+    "postboot1_wait": "0x0407e49c(2, 0xffffffff)",
+    "gx9v15_plg_abi_unchanged": true,
+    "owner_confirmed_on_gx7mk3": true,
+    "resident_slices": [
+      {
+        "name": "cache",
+        "address": 74819392,
+        "bytes": 100,
+        "sha256": "127dc08c08b682aad334873f212055a80c5b8df0a740d97365c9782836b7f2e5"
+      },
+      {
+        "name": "plugin_sync_entry",
+        "address": 74819520,
+        "bytes": 12,
+        "sha256": "d349217a3e988da0491d1dc7121c6c2e1bf17a3fc9b7ca776da791c3f66d552a"
+      },
+      {
+        "name": "fixed_entry",
+        "address": 74817600,
+        "bytes": 1264,
+        "sha256": "2415e762f07dc062fd92e69d3ec2e1f62f09891632ad867cf0815a6a9894c24c"
+      },
+      {
+        "name": "hook",
+        "address": 74817536,
+        "bytes": 36,
+        "sha256": "29d313fc29e34a5681f0568c53a759d6d08daeb7be263de9db769778f5529c13"
+      }
+    ],
+    "entry_points": {
+      "gx9_plugin_dma_sync": "0x475a741",
+      "gx9_plugin_code_sync": "0x475a769",
+      "gx9_plugin_sync_entry": "0x475a7c1",
+      "gx9_plugin_fixed_start": "0x475a041",
+      "gx9_plugin_fixed_hook": "0x475a001"
+    },
+    "updated_utc": "2026-12-30T17:38:02.218601+00:00"
   }
 }

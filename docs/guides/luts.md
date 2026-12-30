@@ -1,6 +1,6 @@
 # LUT processing and storage
 
-Updater 0.2.21 provides a 21-cell LUT library with per-cell calibration on GM1,
+Updater 0.2.22 provides a 21-cell LUT library with per-cell calibration on GM1,
 GM1S and GM5, and a 10-cell LUT library (SD plugin recommended or baked) on
 GX9 / Japanese GX7MK3 firmware 1.5. See the [app guide](desktop-app.md) for
 build compatibility.
@@ -30,10 +30,12 @@ prefix before those banks. Full AHX instead rewrites those areas from its raw
 image. Because the v3 21-cell bank format differs from the older 0.2.19 10-cell
 bank format, keep a backup and your original `.VLT`/`.CUBE` files when upgrading.
 
-GM1, GM1S and GM5 in updater 0.2.21 support direct root `.VLT`/`.CUBE` import
+GM1, GM1S and GM5 in updater 0.2.22 support direct root `.VLT`/`.CUBE` import
 on both **FAT32 and exFAT** SD cards, plus `DISP.` Clear in the LUT library.
 
-GX9 baked/plugin implementations share LUT logic. The SD plugin is recommended;
+GX9 baked/plugin implementations share LUT logic. The SD plugin is recommended
+(the 0.2.22 post-`PMIC_INIT` resident loader at `0x03f78ed6` is owner-confirmed
+loading `GX9V15.PLG` on Japanese DC-GX7MK3);
 baked stores tables/tuning internally, while the plugin uses SD. There is no
 automatic migration between those stores. Switching profiles can briefly pause
 live view.

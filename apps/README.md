@@ -1,6 +1,6 @@
 # Desktop updater source
 
-The public app is [0.2.21](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.21) (see [RELEASE-NOTES.md](../RELEASE-NOTES.md)),
+The public app is [0.2.22](https://github.com/flickering-star/lumix-firmware-research/releases/tag/updater-v0.2.22) (see [RELEASE-NOTES.md](../RELEASE-NOTES.md)),
 for reviewed GM1, GM1S, GM5 and GX9/GX7MK3 layouts. Read the [app guide](../docs/guides/desktop-app.md)
 for compatibility, backup, driver and installation instructions. GM1, GM1S and GM5
 include 21-cell LUTs, per-cell calibration, FAT32/exFAT import and confirmed 65:24;

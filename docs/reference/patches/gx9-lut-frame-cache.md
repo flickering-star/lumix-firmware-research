@@ -5,7 +5,9 @@ table-cache ID. This addresses unnecessary interference with the original
 loader; the intermittent black frame is not yet confirmed fixed.
 
 Both forms contain the same shared32,224-byte LUT image. Baked uses internal
-B: storage; plugin uses SD. The plugin loader firmware is unchanged. PRESET
+B: storage; plugin uses SD. (`GX9V15.PLG` ABI is unchanged; updater 0.2.22
+moved the resident loader hook from `0x03f78e2c` to `0x03f78ed6` after
+`PMIC_INIT` so `GX9V15.PLG` actually loads on normal boot.) PRESET
 keeps seven columns and CUSTOM its native layout. Original Photo Style apply,
 save countdowns, native Reset, memory reservations and binding sites remain.
 

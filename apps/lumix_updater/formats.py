@@ -58,8 +58,8 @@ def route_instructions(model,format,policy_change_needed):
             return text+('Insert the card with the camera off, reconnect in service mode and use Enable this update '
                 'if the app reports policy0. Unplug USB without powering off or letting the camera sleep, then '
                 'use the normal Playback firmware-update confirmation. GX9 uses policy1 for modified updates.\n')
-        startup=('Hold Playback + AF/AE LOCK + UP while switching on; this is the service-mode '
-            'combination with UP instead of RIGHT. This startup route is owner-confirmed on Japanese GX7MK3. '
+        startup=('Hold Q.MENU + UP + Playback + AF/AE LOCK while switching on. '
+            'This startup route is owner-confirmed on Japanese GX7MK3. '
             if model=='DC-GX7MK3' else 'The global GX9 startup combination is not independently confirmed. '
             'For normal Playback installation, prepare BIN instead. ')
         return text+('Remove unintended MC282e.upd files; they take precedence. GX9 uses the internal MC282 tag '

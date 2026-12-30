@@ -6648,13 +6648,13 @@
     {
       "legacy": "research/gx9_plugin_fixed.c",
       "path": "research/code/patches/gx9-luts/gx9_plugin_fixed.c",
-      "sha256": "543cb8abaa2b34ab9ad25a97f44c82aa5469b76d57d6898709a360bc81831fc2",
+      "sha256": "a7dd3991766d1862b657eac37fe904ef3ed1d9fe393ac6a5216e1242755fb607",
       "mode": "100644"
     },
     {
       "legacy": "research/gx9_plugin_fixed_hook.S",
       "path": "research/code/patches/gx9-luts/gx9_plugin_fixed_hook.S",
-      "sha256": "f4866c124e0e8f7f5dd0375847ac40a93023a94be4261db1af48af50446e929d",
+      "sha256": "099afdbdf1e79072f821caa3df86651590cc393d80a7bed07c03492c5fd762d2",
       "mode": "100644"
     },
     {
